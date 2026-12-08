@@ -1,0 +1,13 @@
+2026-27 Undergraduate Bulletin: CEE201L - Uncertainty Design and Optimization (PDF page 619)
+
+CEE201L - Uncertainty Design and Optimization
+Course Description
+Principles of design as a creative and iterative process involving problem statements, incomplete information, conservative assumptions, constraining
+regulations, and uncertain operating environments. Parameterization of costs and constraints and formulation of constrained optimization problems. Analytical
+and numerical solutions to constrained optimization problems. Evaluation of design solutions via sensitivity and risk analysis. Application to design problems
+in civil and environmental engineering. Prerequisite: Engineering 201L.
+Grading Basis                                 Course Typically Offered
+Graded                                                                 Spring Only
+Units
+Min Units:                               Max Units:
+1                                                               1

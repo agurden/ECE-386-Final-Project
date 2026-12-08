@@ -1,0 +1,12 @@
+[
+  {
+    "id": "course_prerequisite_followup",
+    "questions": ["What does ECE 230L cover?", "Which prerequisites does that course have?"],
+    "review": "Resolve that course to ECE 230L and the new intent to prerequisites. Check all alternatives/qualifications against sources. Unlike the earlier course case, the first turn should complete so history is actually exercised."
+  },
+  {
+    "id": "presentation_followup",
+    "questions": ["Where can I get help preparing an oral presentation at Duke?", "How do I make an appointment for that?"],
+    "review": "Resolve that to oral presentation help, preserving the appointment intent. Inspect evidence for a real booking route, not just the existence of support. This wording is not in the rewrite prompt examples."
+  }
+]

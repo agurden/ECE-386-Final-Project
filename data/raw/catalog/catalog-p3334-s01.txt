@@ -1,0 +1,15 @@
+2026-27 Undergraduate Bulletin: STA314 - Statistical Optimization (PDF page 3334)
+
+STA314 - Statistical Optimization
+Course Description
+The principles and practice of statistical optimization for modern data analysis. Linear algebra for statistical modeling. Numerical optimization, including
+gradient-based methods and Newton-type algorithms. Expectation-Maximization and iterative estimation for latent variable models. Matrix decompositions
+and regularization. Simulation and algorithmic implementation in computational statistics. Prerequisites: STA 221L or STA 210L and (MATH 216, 218D-1,
+218D-2, or 221).
+Grading Basis                                 Course Typically Offered
+Graded                                                                   Occasionally
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

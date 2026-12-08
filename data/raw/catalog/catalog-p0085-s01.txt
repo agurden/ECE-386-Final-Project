@@ -1,0 +1,31 @@
+2026-27 Undergraduate Bulletin: Data Science: Math+CS, Interdepartmental (BS) (PDF page 85)
+
+Data Science: Math+CS, Interdepartmental (BS)
+Program Code: U-IDASC-BS
+Degree Designation: Bachelor of Science
+Department: Computer Science Department, Mathematics Department
+Website: cs.duke.edu/undergrad/idm/mathematics
+Program Summary
+The Departments of Mathematics and Computer Science have collaboratively mapped out a data science pathway for an IDM (interdepartmental major) between
+the two departments. This pathway makes it easier for you to identify courses relevant to a career in data science, and to plan and optimize your program of
+study accordingly.
+This IDM is intended for students interested in data science and its mathematical foundations, but not necessarily all the lower-level computational aspects. An
+IDM in STA+CS on Data Science is also available.
+Go to Programs by Department to view all related programs.
+Academic Requirements
+At least 12 units total to complete the major. At least 34 units total to earn a degree.
+•  Required Computer Science Courses (4 units)
+◦  COMPSCI 201
+◦  COMPSCI 210D, or COMPSCI 250D
+◦  COMPSCI 330
+◦  COMPSCI 370D, or COMPSCI 371, or COMPSCI 372, or COMPSCI 570, or COMPSCI 671D
+•  Required Math Courses (4 units)
+◦ MATH 221
+◦ MATH 230, or MATH 340
+◦ MATH 401, or MATH 431, or MATH 501, or MATH 531
+◦ MATH 403, or MATH 465, or MATH 412
+•  Electives (4 units)
+◦  Must include at least 3 COMPSCI courses
+▪ A comprehensive list of elective courses is available to students in the degree audit system.
+◦  Must include at least 1 MATH course
+▪ A comprehensive list of elective courses is available to students in the degree audit system.

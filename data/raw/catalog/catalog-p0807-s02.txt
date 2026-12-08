@@ -1,0 +1,13 @@
+2026-27 Undergraduate Bulletin: COMPSCI250D - Computer Architecture (PDF page 807)
+
+COMPSCI250D - Computer Architecture
+Course Description
+Computer structure, assembly language, instruction execution, addressing techniques, and digital representation of data. Computer system organization, logic
+design, microprogramming, cache and memory systems, and input/output interfaces. Prerequisite: Computer Science 201.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall and/or Spring
+Units
+Min Units:                               Max Units:
+1                                                               1
+Crosslisted Courses
+ECE250D COMPUTER ARCHITECTURE

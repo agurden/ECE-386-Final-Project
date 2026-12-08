@@ -1,0 +1,11 @@
+2026-27 Undergraduate Bulletin: COMPSCI249 - Computer Science Education Research (PDF page 807)
+
+COMPSCI249 - Computer Science Education Research
+Course Description
+A project-based course involving computer science education, issues on computer science curricula, and educational techniques in general. Students should
+have previous or current experience in teaching or tutoring Computer Science. May be repeated. Instructor consent is required.
+Grading Basis                                 Course Typically Offered
+Satisfactory/Unsatisfactory                                                      Fall and/or Spring
+Units
+Min Units:                               Max Units:
+0.5                                                                         0.5

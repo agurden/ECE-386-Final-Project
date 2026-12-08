@@ -1,0 +1,43 @@
+ECE Undergraduate Handbook (2023-2024 Academic Year, Fall) (duke.app.box.com; applicability unverified) (PDF page 47)
+
+BME Major/ECE Minor
+   Core courses (choose at least one, and up to three)1,2:
+       o ECE 230L Microelectronic Devices & Circuits,
+       o ECE 250D Computer Architecture,
+       o ECE 270DL Fields & Waves.
+    Upper-level courses: Take a minimum of two upper-level courses3. Student may choose to
+       replace up to two (of three) ECE core courses with additional upper-level ECE courses to
+      meet the minimum requirement of 5 ECE courses.
+
+1 ECE 110L cannot count toward the ECE Minor (ECE 110L is required for BME major)
+2 ECE 280L cannot count toward the ECE Minor (BME 271 or ECE 280L is required for BME major)
+3 Because the BME major requires ECE 110L and ECE 280L or their equivalents, a student majoring in BME can choose to
+ reduce the number of ECE core courses taken to fulfill Minor requirements to as few as one, and take additional upper-level
+ courses to meet the minimum requirement of 5 ECE courses.
+
+
+Majors in Trinity
+     Physics 142L or Physics 162L are considered equivalent to Physics 152L for purposes of
+       meeting ECE course prerequisites.
+
+
+
+COMPSCI Major/ECE Minor
+   Core courses (choose at least two, and up to three)1:
+       o ECE 110L Fundamentals of ECE,
+       o ECE 230L Microelectronic Devices & Circuits,
+       o ECE 270DL Fields & Waves,
+       o ECE 280L Signals & Systems
+    Upper-level courses: Take a minimum of two upper-level courses2. Student may choose to
+       replace up to one (of three) ECE core courses with additional upper-level ECE courses.
+
+1 ECE 250D cannot count toward the ECE Minor (COMPSCI 250D is equivalent)
+2 Because the COMPSCI major requires COMPSCI 210 or 250D, a student majoring in COMPSCI can choose to reduce the
+ number of ECE core courses taken to fulfill Minor requirements to as few as two, and take additional upper-level courses to
+ meet the minimum requirement of 5 ECE courses.
+
+
+
+
+
+Version F23 10.25.2023                                                         47

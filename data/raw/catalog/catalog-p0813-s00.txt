@@ -1,0 +1,15 @@
+2026-27 Undergraduate Bulletin: COMPSCI316 - Introduction to Database Systems (PDF page 813)
+
+COMPSCI316 - Introduction to Database Systems
+Course Description
+Databases and relational database management systems. Data modeling, database design theory, data definition and manipulation languages, storaging and
+indexing techniques, query processing and optimization, concurrency control and recovery, database programming interfaces. Current research issues
+including XML, web data management, data integration and dissemination, data mining. Hands-on programming projects and a term project. Prerequisite:
+CompSci 201, and either CompSci 210D or CompSci 250D.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall Only
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

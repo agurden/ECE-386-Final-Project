@@ -1,0 +1,102 @@
+CS+: Computer Science Projects Beyond the Classroom (cs.duke.edu; applicability unverified)
+
+CS+: Computer Science Projects Beyond the Classroom
+Applications are closed for 2026! Please check back next year in January for the 2027 projects.
+What is CS+?
+CS+ is a ten week summer program exclusively for Duke undergraduates to get involved in computer science research projects with faculty in a fast-paced but supportive community environment. Students participate in teams of 2-4 and are jointly mentored by a faculty project lead and a graduate student mentor. The experience is meant as a rich entry point into computer science research and applications beyond the classroom.
+Logistics
+Only students enrolled at Duke University are eligible to apply.
+The program this summer will run from Monday, May 18th, 2026, through Friday, July 24th, 2026. [Corrected]
+The program is held in-person, following Duke guidelines for summer programs. There is no virtual option available, and students must reside in Durham during the summer (on or off campus) to participate.
+Students participate in this program full-time (40 hours/week). You cannot take summer courses or do other internships/fellowships while doing CS+.
+Participants receive a stipend of $5,000 to cover expenses.
+Applications received by Friday, February 13, 2026 will receive full consideration (afterwards applications will be considered depending on whether positions have been filled).
+If you have questions about the program, please email
+csplus@cs.duke.edu
+.
+Apply Now
+CS+ Project Offerings Summer 2026
+Knowledge Extraction in Transformers
+Lead:
+Rong Ge
+Description:
+"Recently there has been some works in how simple transformers can extract and store knowledge in their parameters (see e.g.,
+https://arxiv.org/abs/2412.06538
+and the references). In general, understanding how transformers store and recall knowledge is a key step in understanding how large language models work. In this project we hope to run some experiments on small scale transformers to form hypothesis towards understanding where knowledge is stored, how efficient can the storage be and more explicitly what is the mechanism of knowledge recall."
+Goals/Deliverables:
+We will start by reading papers on this direction to get up to speed (this is an extremely active area and there might be more results between now and summer). Then we will design several experiments to see how transformers store knowledge in different settings, and form hypothesis. We will then design experiments to verify or refute the hypothesis and/or analyze the mechanisms theoretically (if it seems feasible). The final product is most likely a report although if everything goes smoothly it has the potential to turn into a paper.
+Student Background/Prerequisites:
+Familiarity with deep learning and pytorch, basic math courses such as linear algebra, multivariate calculus and probability.
+Prior experience as a UTA providing help in any course will be useful but not mandatory, as is rich first-hand help-seeking experiences as a student.
+Exploring Side-Channel Security in Trusted Execution Environments (TEEs)
+Lead:
+Danfeng Zhang
+Description:
+Trusted Execution Environments (TEEs) such as Intel SGX and ARM TrustZone provide hardware-isolated regions for running sensitive computations. While TEEs strengthen system security, they remain vulnerable to side-channel attacks: attacks that exploit information leaked through timing, memory access patterns, cache behavior, or other unintended channels.
+In this project, students will investigate how side-channel vulnerabilities arise in TEEs and explore practical techniques for detecting, demonstrating, or mitigating such attacks. Depending on interest, work may involve building small proof-of-concept attacks, analyzing existing TEE implementations, designing defenses, or evaluating performance-security trade-offs.
+Goals/Deliverables:
+Learn how TEEs work and why they are vulnerable to side channel attacks.
+Learn how to model system behavior, analyze system security, and mitigate vulnerabilities considering performance-security trade-offs.
+Student Background/Prerequisites:
+This project is ideal for students with a solid background in operating systems and systems security.
+Harnessing Deep Learning to Probe the Molecular Landscape of Cells
+Lead:
+Alberto Bartesaghi
+Description:
+Cryogenic electron microscopes -or cryo-EM for short- allow researchers to peer at the microscopic shape of cellular proteins like never before. These machines blast proteins with a 300,000-volt beam of electrons so that highly sensitive detectors underneath can tease out their shapes based on the interaction that occurs. Being able to “see” proteins -life’s crucial building materials- can help determine how they work. Recognizing protein structure and function is essential for scientists trying to design better drugs to tackle some the world’s most devastating diseases, including HIV, cancer, COVID-19 and Alzheimer’s disease. A 300,000-volt electron beam is, however, extremely damaging to the proteins it is trying to image. To help protect the samples in the machine, researchers cryogenically freeze them to help maintain their integrity and use very low electron doses to prevent structural damage which results in extremely noisy images.
+An emerging modality of cryo-EM called cryo-electron tomography (cryo-ET) uses computerized tomography principles to provide an accurate representation of the 3D molecular architecture of entire cells. The mining of the rich information contained in the native cellular environment is hindered by the crowded nature of cells populated by many different molecular species. The accurate detection of individual molecules in 3D is a critical step towards allowing the visualization of these molecular machines at high-resolution [1]. Motivated by recent advances in deep neural network approaches for molecular pattern mining [2], this project seeks to improve these methods to detect the position of challenging macromolecules within 3D images of frozen hydrated cells with the ultimate goal of understanding cellular function and disease at the molecular level.
+[1] Liu, HF., Zhou, Y., Huang, Q. et al. In situ structure determination of conformationally flexible targets using nextPYP. Nature Protocols (2025).
+https://doi.org/10.1038/s41596-025-01218-9
+.
+[2] Huang, Q., Zhou, Y. & Bartesaghi, A. MiLoPYP: self-supervised molecular pattern mining and particle localization in situ. Nature Methods 21, 1863–1872 (2024).
+https://doi.org/10.1038/s41592-024-02403-6
+."
+Goals/Deliverables:
+As part of this project, students will write computer code that will take as input 3D volumes of cells and automatically detect the location of multiple molecular species so they can later be extracted and used for high-resolution 3D visualization. Students will carry out the development in a dedicated high-performance computing (HPC) environment and at the end of the project will incorporate their code to the web-based application nextPYP (
+https://www.nextpyp.app
+). Depending on the progress they make, a research paper describing their approach and presenting results obtained on real datasets will be produced.
+Student Background/Prerequisites:
+Skills required include Python programming (including PyTorch/TensorFlow frameworks), experience with image analysis, data science, or computer vision. Familiarity with HPC cluster environments is desirable.
+A Close Study of Random Error Correcting Codes
+Lead:
+Siqi Liu
+We conduct research in theoretical computer science, focusing on the properties of random error-correcting codes. Error-correcting codes play a central role in data transmission and communication protocols by introducing carefully designed redundancy that allows errors incurred during transmission to be detected and corrected.
+Polynomial codes are a well-studied family of error-correcting codes with many desirable properties, such as local correctability, list decodability, and local testability. In this project, we aim to understand whether these nice properties are preserved when random modifications are applied to these codes.
+Goals/Deliverables:
+Students will become familiar with state-of-the-art research on error correcting codes, gain an understanding of several applications of these codes, and produce a written report or research paper on the topic.
+Student Background/Prerequisites:
+A strong foundation in discrete math, probability, and computational complexity is highly desirable.
+Online Network Topology Map Discovery
+Lead:
+Xiaowei Yang
+Description:
+Network topology information is useful in many ways. For instance, it enables users and network operators debug network issues such as routing inefficiencies and supports operators in planning future network expansions. However, topology discovery remains an open challenge in networking research. Recent advances in AI/ML can help address this open challenge. Many ISPs, including cloud providers such as AWS, Azure, and Google Cloud, publish schematic maps of their networks online. In this project, you will investigate how to apply AI/ML techniques to discover network topology maps by crawling the public Internet and detecting the existence of such maps.
+Goals/Deliverables:
+A large corpus of publicly available network topology maps.
+Student Background/Prerequisites:
+Basic programming and scripting skills and understand how to apply AI/ML to identify network maps.
+FAQs
+What is the difference between Code+, Data+, Climate+, and CS+?
+All three “plus” programs have the same model: students collaborating in teams on a project in tech/data for the same 10 weeks of the summer and receiving a stipend of the same amount. We also partner to provide some common events (talks, social events, final poster fair, etc) in order to create a larger ecosystem of students studying in tech and data over the summer; over 100 students participated in 2019 across all three programs.
+Each program has its own application.
+CS+
+focuses on projects in computer science research and applications and is run by the Department of Computer Science. Project leads are typically computer science faculty.
+Data+
+focuses on interdisciplinary data science projects from all over the university, and is run by Rhodes I.I.D. in Gross Hall. Project leads are typically faculty from diverse areas of the university, with frequent additional participation from community and/or industry partners.
+Code+
+focuses on projects in software and product development and is run by Duke OIT taking place at the American Tobacco Campus in downtown Durham. Project leads are professional IT developers with the emphasis on developing real-world development experience.
+Climate+
+focuses on climate-related, data-driven interdisciplinary research projects on diverse topics like electricity consumption, wetland carbon emissions, climate change’s impacts on river and ocean ecosystems, and the use of remote sensing data to inform climate strategies. Project leads are data science experts, and also climate, environment, and energy researchers and practitioners with additional participation from other project teams.
+Do I apply to the program, or can I pick the projects I want to be a part of?
+You can apply specifically to the projects and faculty of interest to you.
+How much background do I need?
+CS+ is intended for students who have some computer science experience, but students do not need to be computer science majors or rising seniors in order to apply. We welcome and encourage applications from rising 2nd and 3rd year students who have completed the introductory course sequence in computer science and have skills and interests that make them a good fit for their projects. Feel free to reach out to individual project leaders to discuss background for specific projects.
+Summer Research Projects:
+Main
+2025
+2024
+2023
+2022
+2021
+2020
+2019

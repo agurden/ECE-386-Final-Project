@@ -1,0 +1,12 @@
+2026-27 Undergraduate Bulletin: BME354L - Introduction to Medical Instrumentation (PDF page 602)
+
+BME354L - Introduction to Medical Instrumentation
+Course Description
+Study of the basic principles of biomedical electronics with emphasis on transducers, instruments, micro-controller and PC based systems for data acquisition
+and processing. Laboratories focus on measurements and circuit design emphasizing design criteria appropriate for biomedical instrumentation. Prerequisite:
+Physics 152L; Mathematics 353 or 353A; BME 244L; ECE 110L or BME 253L; BME 271 or BME 271A or ECE 280L; or consent of the instructor.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall and/or Spring
+Units
+Min Units:                               Max Units:
+1                                                               1

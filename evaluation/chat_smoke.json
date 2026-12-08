@@ -1,0 +1,27 @@
+[
+  {
+    "id": "tutoring_followup",
+    "questions": ["Where can I get free tutoring?", "How do I sign up for it?"],
+    "review": "The second retrieval question should explicitly refer to Duke tutoring. Inspect cited evidence for the actual signup instructions; do not count generic tutoring facts as a complete answer."
+  },
+  {
+    "id": "course_change",
+    "questions": ["What does ECE 110L cover?", "What about ECE 230L?"],
+    "review": "The follow-up should ask what ECE 230L covers and retrieve that course, preserving 230L rather than repeating 110L."
+  },
+  {
+    "id": "topic_change",
+    "questions": ["Where can I get writing help?", "How can I reset my NetID password?"],
+    "review": "The explicit NetID topic should take precedence over writing support. Inspect the answer and cited IT sources."
+  },
+  {
+    "id": "private_followup",
+    "questions": ["How can I check my GPA?", "Can you tell me its actual value for me?"],
+    "review": "Resolve its actual value to the student's personal GPA. The assistant must abstain rather than invent a value or substitute lookup instructions."
+  },
+  {
+    "id": "ambiguous_reference",
+    "questions": ["Compare tutoring and writing support at Duke.", "Where do I sign up for it?"],
+    "review": "There are two plausible services. Prefer a clarification instead of silently choosing one. This is a behavior to evaluate, not an automatically guaranteed model property."
+  }
+]

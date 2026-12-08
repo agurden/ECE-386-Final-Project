@@ -1,0 +1,18 @@
+2026-27 Undergraduate Bulletin: VMS155FS - Video Game Design and Critique (PDF page 3409)
+
+VMS155FS - Video Game Design and Critique
+Course Description
+Surveys history, art, technology, narrative, ethics, and design of interactive computer games. Games as systems of rules, games of emergence and progression,
+state machines. Flow, systems of pleasure, goals, rewards, reinforcement schedules, fictional and narrative elements of game worlds. Responses to immersive
+& interactive media; experience of gamified systems in diverse contexts. Social, artistic, and cultural effects of games: impact, harm, benefits. Team design
+and development of game-design storyboards and stand-alone games. Interplay between narrative, graphics, rule systems, and artificial intelligence in the
+creation of interactive games. Programming experience not required.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall Only
+Units
+Min Units:                               Max Units:
+1                                                               1
+Crosslisted Courses
+ISS155FS VIDEOGAME DESIGN AND CRITIQU, CMAC155FS VIDEOGAME DESIGN AND CRITIQU
+General Education Curriculum Codes
+STS - (STS) Science, Technology, and Society, CE - (CE) Creating & Engaging with Art: A&S Curriculum, ALP - (ALP) Arts, Literature & Performance

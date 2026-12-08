@@ -1,0 +1,24 @@
+2026-27 Undergraduate Bulletin: Computer Science Artificial Intelligence Minor (PDF page 145)
+
+Computer Science Artificial Intelligence Minor
+Program Code: U-CPSAI-M
+Plan Type: Minor
+Department: Computer Science Department
+Program Summary
+The minor in computer science artificial intelligence prepares students to understand artificial intelligence (AI) within a broader context, and to wisely consider
+its growing social, cultural, and ethical impact.
+This interdisciplinary minor builds bridges with a number of departments across Trinity. It offers students not majoring in computer science solid technical
+grounding in AI, machine learning (ML), computer science, mathematics, and statistics. It also asks students to explore the cognitive, ethical, historical, legal,
+linguistic, neuroscientific, philosophical, policy, or social aspects of AI.
+Go to Programs by Department to view all related programs.
+Academic Requirements
+At least 5 units total to complete the minor. At least 34 units total to earn a degree.
+•  Prerequisites (5 units)
+◦  COMPSCI 101L
+◦  COMPSCI 230, or COMPSCI 232
+◦ MATH 212
+◦ MATH 216, or MATH 218, or MATH 221
+◦ MATH 230, or MATH 340
+•  Required Courses (3 units)
+◦  COMPSCI 201
+◦  COMPSCI 370D or 570

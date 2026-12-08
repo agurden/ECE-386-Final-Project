@@ -1,0 +1,65 @@
+Download handbook (Fall 2025 version for Summer 2025 Matriculants and earler) (duke.app.box.com; applicability unverified) (PDF page 21)
+
+Table A.2a
+
+   ECE with Computer Science (COMPSCI) Second Major (F2021<=matric<=Su2025)
+
+ NOTE: Students are advised to consult with CompSci regarding COMPSCI major requirements.
+
+
+                                                     First Year
+Fall Semester                                       Spring Semester
+EGR 101L Engineering Design & Communication       ECE 110L Fundamentals of ECE
+Math 111L Introductory Calculus I                    Math 112L Introductory Calculus II
+EGR 103L Computational Methods in Engineering or
+EGR 105L Computing for Engineers or CS 201 Data        Physics 151L Introductory Mechanics3
+Structures & Algorithms1
+Writing 101 / Chem 101DL Core Concepts in Chemistry2   Chem 101DL Core Concepts in Chemistry / Writing 101
+
+                                      Sophomore Year
+Fall Semester                                       Spring Semester
+ECE 280L Signals and Systems                   ECE 230L / ECE 270DL
+COMPSCI 201 Data Structures and Algorithms (if not
+                                       ECE 250D Computer Architecture
+already taken to replace EGR 103L or EGR 105L)
+Math 218D-2 Matrices and Vectors                    Math 219 Multivariable Calculus
+Physics 152L Intro Electricity, Magnetism, Optics3          Social Science or Humanities Elective 2
+Social Science or Humanities Elective 1
+
+                                              Junior Year
+Fall Semester                                       Spring Semester
+ECE 230L / ECE 270DL                       ECE Area Elective 16
+COMPSCI Systems Elective4 or COMPSCI Elective5     COMPSCI Elective or COMPSCI Systems Elective
+Math 353 Ordinary & Partial Differential Equations           Statistics Elective7
+Social Science or Humanities Elective 3                    Social Science or Humanities Elective 4
+
+                                               Senior Year
+Fall Semester                                       Spring Semester
+ECE Area Elective 2 or ECE Elective8               ECE Elective or ECE Concentration Elective 2
+ECE Area Elective 3 or ECE Design Elective9          ECE Design Elective or ECE Area Elective 3
+COMPSCI 330 Design & Analysis of Algorithms10       COMPSCI Elective
+ECE Area Elective 4 or COMPSCI Elective           COMPSCI Elective or ECE Area Elective 4
+Social Science or Humanities Elective 5
+
+        1.   Students who place into CompSci 201 are not required to take EGR 103L or EGR 105L.
+        2.  AP credit for Chem 20 or 21 is also acceptable.
+        3.   See also the Physics requirements.
+        4.  COMPSCI Systems Elective: Selected from one of the approved systems elective courses (consult with CompSci for current list).
+        5.  COMPSCI Elective: Any COMPSCI elective at the 200 level or above. May not be an Independent Study course. If a CompSci course
+                is crosslisted in ECE, the course may satisfy both a COMPSCI elective requirement and an ECE Area elective (if the ECE course is
+           approved as one) or ECE Elective (if 300-level or higher). The COMPSCI elective then becomes a Free Elective. Enrollment should be
+           under the ECE course number.
+        6.  ECE Area Electives: Four courses selected from the set approved for the ECE program. Courses must be selected from at least two areas,
+           and at least two courses must be from the same area. See Appendix D: Approved ECE Curricular Area Elective for a complete course
+               listing.
+        7.    Statistics Elective selected from the list of approved Statistics electives, found in Appendix E.
+        8.  ECE Elective: Any ECE course at the 300 level or above.
+        9.   Approved ECE Design Elective: Approved ECE Design Elective taken after meeting all Math, Science, and ECE Core curriculum
+            requirements. In addition, each approved design elective has one or more pre-requisite upper-level ECE courses. The elected design
+            course may not simultaneously also count as an ECE Area Elective, ECE Extension Elective or ECE Elective. See Appendix E for a list
+             of all currently approved Design courses.
+      10. COMPSCI 330 is required of the CompSci major and satisfies the ECE Extension Elective requirement.
+
+
+
+ Version F25.1 10.15.2025                                                       21

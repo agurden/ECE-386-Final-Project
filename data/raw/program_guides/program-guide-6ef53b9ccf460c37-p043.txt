@@ -1,0 +1,67 @@
+ECE Undergraduate Handbook (2023-2024 Academic Year, Fall) (duke.app.box.com; applicability unverified) (PDF page 43)
+
+Electrical & Computer Engineering                       ________________________________
+ECE with PHYSICS Second Major (matric 2018 – 2020)               Name
+
+                                                         Semester Taken    Grade    Notes
+         Writing
+       1.  Writing 101
+
+         Mathematics and Natural Science
+       2.  MATH 111L [or AP credit for Math 21]
+       3.  MATH 112L [or AP credit for Math 22]
+       4.  MATH 212
+       5.  MATH 216
+       6.  MATH 353
+       7.   Statistics elective  ________                                                                       Approved options: STA 130 or Stat 240L or Math
+                                                                                                                     230 or Math 340 or EGR 238L or ECE 380 or ECE
+                                                                                                                     555
+       8.  CHEM 101DL [or AP credit for Chem 20 or 21]
+       9.  PHY 151L [or AP credit for Physics 25]
+     10.  PHY 152L [or if AP credit for Physics 25 & 26, then PHY 163D]1
+    11a.  PHY 164L (0.5 credit)
+    11b.  PHY 165L (0.5 credit)
+     12.  PHY 264L
+     13.  PHY 361
+     14.  PHY 362
+     15.  PHY 363                                                                                                             Satisfies the ECE Extension elective
+     16.  PHY 417S
+     17.  PHY 464
+
+      ECE Foundation Courses
+     18.  EGR 101L
+     19.  EGR 103L2
+     20.  COMPSCI 201
+     21.  ECE 110L
+     22.  ECE 230L
+     23.  ECE 250D
+     24.  ECE 270DL
+     25.  ECE 280L
+
+      ECE Concentration & Application Electives
+     26.  ECE Conc Elec 1 (EP) / PHY Elec 13      ________                                 One of: ECE 340L, 523, 621, or 623
+     27.  ECE Conc Elec 2 (EP) / PHY Elec 23      ________                                 One of: ECE 340L, 523, 621, or 623
+     28.  ECE Concentration Elective 3 (non-EP)    ________
+     29.  ECE Concentration Elective 4 (any area)   ________
+     30.  ECE Elective  ________                                                         Any ECE course at the 300-level or above
+     31.  ECE Design Elective __________                                            ECE 449, 458, 459, 469, 487, 489, 532, 539,
+                                                                                                                    559, or 496.01 (S20, S21) or 496.02 (S20, S21)
+
+         Humanities and Social Sciences4                            Area
+     32.  __________
+     33.  __________
+     34.  __________
+     35.  __________
+     36.  __________
+
+             1.  The sequence of PHY 161L and 162L is also accepted in lieu of PHY 151L and 152L. Students with AP credit for PHY 25 and 26 are encouraged
+                 to take PHY 163D in lieu of 151L/152L or 161L/162L sequence.
+             2.  Students who place into CompSci 201 are not required to take EGR 103L.
+             3.  Two of ECE 340L (PHY 320L), ECE 523 (PHY 627), ECE 621 (PHY 628), and ECE 623 (PHY 623) can be used to satisfy ECE Concentration Electives
+              1 & 2 (EP area) and also satisfy 2 PHY electives since they are crosslisted. If different ECE courses are chosen for ECE Conc Elec 1 & ECE Conc Elec 2,
+                then additional Physics elective courses (one 200+, one 300+-level) must be taken to fulfill the Physics requirements.
+             4.  Five required. At least one SS and 2 from remaining areas of knowledge (FL, CZ, ALP). For depth, two must be from the same approved department or
+              program – and one course must be at the 200-level or above. See Pratt Policies & Procedures for detailed list of approved departments and programs
+                (http://www.pratt.duke.edu/undergrad/policies/3505#humanities).
+
+Version F23 10.25.2023                                                                     43

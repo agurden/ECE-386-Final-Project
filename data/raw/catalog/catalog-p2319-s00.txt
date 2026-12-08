@@ -1,0 +1,16 @@
+2026-27 Undergraduate Bulletin: MATH282S - Mathematical and interdisciplinary modeling seminar (PDF page 2319)
+
+MATH282S - Mathematical and interdisciplinary modeling seminar
+Course Description
+Introduction to mathematical techniques and their applications to real world problems. Class meetings will start with an introduction to a mathematical tool
+(and often its implementation), with the remainder of the class devoted to working in teams on modeling strategies for a given problem. Practice problems will
+be drawn from the COMAP Mathematical or Interdisciplinary Contest for Modeling, and students may have the opportunity to participate in the contest in
+February. Students will learn about a range of tools useful for modeling and write reports describing models and results. Prerequisite: Math 111 (or 121) and
+112 (or 122). Some programming experience is useful but not required.
+Grading Basis                                 Course Typically Offered
+Graded                                                                 Spring Only
+Units
+Min Units:                               Max Units:
+0.5                                                                         0.5
+General Education Curriculum Codes
+W - (W) Writing, QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

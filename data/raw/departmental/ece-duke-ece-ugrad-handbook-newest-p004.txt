@@ -1,0 +1,24 @@
+ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 4)
+
+A. Sample Programs of Study (Fall 2025 Matriculants and after)                24
+
+B. Major-specific Requirements for the Minor in ECE                          35
+   B.1. ME Major / ECE Minor  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .   35
+   B.2. BME Major/ECE Minor  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .   36
+   B.3. Computer Science Major/ECE Minor  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .   36
+   B.4. Physics Major/ECE Minor  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .   37
+
+C. ECE Approved Curricular Area Elective Courses                           38
+   C.1. Computer Engineering and Digital Systems .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .   38
+   C.2. Signal Processing, Communications, and Control Systems .  .  .  .  .  .  .  .  .  .  .  .  .  .  .   40
+   C.3. Solid-State Devices and Integrated Circuits .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .   41
+   C.4. Engineering Physics .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .   42
+   C.5. Photonics   .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .   43
+
+D. Approved ECE Design, Natural Science, and Statistics Electives              44
+
+
+
+
+
+Duke ECE Undergraduate Handbook 2026-2027 v1.1 for Fall 2025 Matriculants and After      4

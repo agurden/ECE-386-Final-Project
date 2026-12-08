@@ -1,0 +1,223 @@
+Duke OIT: Student Technology, Software, Printing and Labs
+
+Welcome to Duke!
+Technology will be central to your experience in and out of the classroom. Let us help support you on your Duke journey!
+Duke Tech Week 2026
+(https://oit.duke.edu/we-specialize-technology/)
+Students
+Skip to content
+(https://oit.duke.edu/resources/students/#main-content-skip)
+Information for New and Returning Students
+ID, Email, and Calendar
+DukeCard
+(http://dukecard.duke.edu)
+Your Mobile DukeCard gives you an all-access pass to the ultimate campus experience. The Mobile DukeCard makes it easier and more convenient for you to make payments around campus and to access residence halls, and academic and administrative buildings.
+Submit your photo
+(https://dukecard.duke.edu/new-duke/first-year-students/)
+prior to arriving at Duke.
+Add your DukeCard to your Apple or Android mobile device
+(https://dukecard.duke.edu/)
+.
+NetID
+(https://oit.duke.edu/service/manage-your-netid-password/)
+Your “NetID” is your electronic key to online resources, including your Duke email account, DukeHub (course registration/grades), Sakai (course information), MyDuke (student portal), Box cloud storage and more. We’ll email your NetID to you before you arrive on campus, with instructions on how to set up a secure password. Choose a strong password and don't share it. If you'd like to, you can
+grant others "proxy" access to your student information
+(https://sissoffice.duke.edu/)
+.
+Multi-Factor Authentication (MFA)
+(https://oit.duke.edu/service/duo/)
+For added security, we require Multi-Factor Authentication (MFA, or two-step verification) for most online services that require a NetID. Once you have your NetID,
+enroll in MFA
+(https://oit.duke.edu/service/duo/)
+.
+Email & Calendaring
+(https://oit.duke.edu/service/email-and-calendar/)
+Duke provides email and calendar via Microsoft Officer 365. You can access your email and calendar account using any email client (e.g. Microsoft Outlook), from an app on your mobile device, or via the web at
+mail.duke.edu
+(http://mail.duke.edu)
+. Check out our short videos on how to set up email on your
+iPhone
+(https://www.youtube.com/watch?v=JcZrUToHUmU)
+or
+Android
+(https://www.youtube.com/watch?v=_t9_Xqgb3y8)
+. To manage your email settings, such as forwarding your mail or creating an email alias, visit
+Account Self Service
+(https://oit.duke.edu/service/account-self-service/)
+.
+Zoom Meetings
+(https://oit.duke.edu/service/zoom-workplace/)
+You can sign up for a free Duke Zoom account. Follow the
+Getting Started Guide
+(https://oit.duke.edu/help/articles/kb0029318/)
+to learn how to authenticate your Zoom app for the best Zoom experience at Duke. Be sure to follow
+OIT security recommendations
+(https://oit.duke.edu/help/articles/kb0032713/)
+to keep your meeting secure and free from disruption.
+Network & Security
+Connecting to Duke's Network
+Duke provides secure wired (Ethernet) and
+wireless (Wi-Fi)
+(https://oit.duke.edu/service/wireless-network/)
+connections to the "Dukeblue" network on campus. Connect all your devices, including gaming consoles and printers to the wireless network. The "DukeOpen" and "DukeVisitor" wireless networks are for "Internet-of-Things" devices and visitors respectively -- these networks are not secured.
+IT Security
+(https://security.duke.edu/)
+Duke's IT Security Office provides guidance on how to keep your devices and data safe. Check the
+IT Security website
+(https://security.duke.edu/students)
+for recommendations on anti-virus software, passwords and the latest phishing alerts, as well as suggestions on
+working securely from off-campus
+(https://security.duke.edu/work-securely-home)
+.
+Watch this video
+(https://youtu.be/fXNweWbCXMU)
+on IT Security's top five tech tips.
+Devices
+Personal Computer
+The
+Duke Technology Center
+(https://www.dukestores.duke.edu/index.php/duke-technology-center/)
+(DTC), located on the lower level of the Duke University Stores in the Bryan University Center, sells computers configured specifically for Duke’s environment. The DTC offers the lowest prices on the most current models from Apple, Dell, Lenovo, and Microsoft. It offers an extended four-year warranty with four years of accidental damage coverage. Repair services for Apple, Dell, Lenovo, and Microsoft are facilitated through the DTC and OIT Service Desk located in The Link. Purchasing through the DTC also offers the added advantage of the loaner program for the duration of the repair of your device. If you plan to bring a computer from home, please check our
+recommended specifications
+(https://oit.duke.edu/help/articles/kb0025071/)
+.
+Mobile Apps
+Canvas
+Student App
+Access your Duke courses, view assignments and grades, track upcoming coursework, receive course notifications and reminders, and participate in class discussions conveniently from your mobile device with the
+Canvas Student App
+(https://go.canvas.duke.edu/students/)
+, available at the
+Apple App store
+(https://apps.apple.com/us/app/canvas-student/id480883488)
+or
+Google Play
+(https://play.google.com/store/apps/details?id=com.instructure.candroid&hl=en_US&gl=US)
+. Open the Canvas by Instructure app and click on Find My School.
+Duke Dine-Out Mobile Ordering App
+Browse menus and order food for pickup from participating Duke Dining locations with the Duke Dine-Out Mobile Ordering App. It allows you to pay with a credit card, DukeCard, or eligible meal plan, and receive updates when your order is ready. To get started with mobile ordering, download the “Transact Mobile Ordering” app from
+Apple
+(https://apps.apple.com/us/app/transact-mobile-ordering/id1494719529)
+or
+Google Play
+(https://play.google.com/store/apps/details?id=com.blackboard.mobileorder&hl=en_US)
+. Search for and select “Duke University” within the app.
+DukeMobile App
+DukeMobile is your pocket guide to life at Duke! Explore campus, find places to eat, and discover upcoming events and news – all from your phone. Customize the Home screen with your most-used features, log in for quick access to services such as DukeCard and ePrint, and enable push notifications so you never miss an alert from DukeHub. You can even check gym occupancy and book group study spaces directly in the app. Download
+DukeMobile
+(https://oit.duke.edu/service/dukemobile/)
+for your Apple or Android device.
+LiveSafe
+Connect directly with Duke University Police through Duke’s mobile safety app,
+LiveSafe
+(https://pcpi.app.link/?$deeplink_path=chooseorg&orgid=236&sourceid=5&edc=1422315663000&hash=4266946991736&_p=c71229c09d017af1ea1890fbe0)
+. Contact Duke Police, submit tips by text, photo, video, or audio, and use SafeWalk to share your location with a friend or family member while traveling to your destination. The app also provides access to Duke safety and emergency resources.
+MyRec Mobile App
+Your source for all things active on campus! View facility locations and hours, register for your favorite group fitness programs, learn-to-swim, outdoor programs, and more. Stay up-to-date with alerts and push notifications. Available at the
+Apple App Store
+(https://apps.apple.com/us/app/duke-university-myrec-mobile/id1522917665)
+and
+Google Play
+(https://play.google.com/store/apps/details?id=com.innosoftfusiongo.dukeuniversity&hl=en_US)
+.
+Transact eAccounts
+App
+The
+Transact eAccounts app
+(https://dukecard.duke.edu/mobile-dukecard/eaccounts/)
+enables your Android or Apple mobile device to be used to securely manage your Flex account balance, make deposits, access university buildings and pay for purchases at campus, Duke Health facilities, stores, and gift shops. View balances, add funds, and review recent transactions. You can also
+add your DukeCard to Apple Wallet to use your iPhone or Apple Watch
+(https://apps.apple.com/us/app/transact-eaccounts/id1493974212)
+for campus building access and payments where your DukeCard is accepted.
+International students
+(https://dukecard.duke.edu/mobile-dukecard/eaccounts/transact-eaccounts-international-students/)
+are encouraged to download the eAccounts app and provision their Mobile DukeCard prior to coming to campus.
+Software, Printing & Labs
+Software
+(http://software.duke.edu)
+Duke provides many free or discounted software applications and packages, including ePrint and EndNote.
+Printing
+(https://oit.duke.edu/service/printing/)
+Duke offers free (black and white) and low-cost (color) printing at dozens of locations throughout campus -- all you need is the
+ePrint app
+(https://oit.duke.edu/service/eprint/)
+on your computer or mobile device. Once you send your print job, visit any ePrint station and swipe your DukeCard.
+Computing Labs
+(https://oit.duke.edu/service/computing-labs/)
+OIT supports several computer labs on campus, including the Innovation
+Co-Lab
+(https://oit.duke.edu/service/co-lab-studio/)
+for 3D printing and fabrication.
+Watch a video
+(https://www.youtube.com/watch?v=RItljADHI_w)
+about the Co-Lab to learn more.
+AI Tools
+AI can make your life easier at Duke. Learn how. Duke offers a suite of AI tools—including
+ChatGPT
+(https://oit.duke.edu/service/chatgpt-edu/)
+and
+Microsoft Copilot
+(https://oit.duke.edu/service/microsoft-copilot/)
+—and discover smart, responsible ways to use them.
+From deepening learning to staying on top of your schedule, discover how AI can support your academic success, boost your productivity, keep you organized (without doing the thinking
+for
+you), and help you get the most out of your Duke experience. Explore Duke's
+Artificial Intelligence tools and services
+(https://oit.duke.edu/services-tools/artificial-intelligence/)
+.
+Audio/Video Production Resources
+The
+Bryan Center Studios
+(https://oit.duke.edu/service/bryan-center-studios/)
+’ self-service video, audio podcast, graphics workstation and Zoom interview studios are available to all students 24/7. Help is available from 9 a.m. - 6 p.m., Monday-Friday, from one of our full time producers to help make your project a success.
+Co-curricular Programs
+Code+
+(https://codeplus.duke.edu/)
+The Code+ summer program is designed to provide students with little or no tech-related work experience with a real-world coding/product development experience, to help them obtain an industry internship the following summer. Past participants have secured internships with Google, Square, Facebook, Salesforce, and may other large as well as smaller "boutique" tech companies. Code+ began in 2018 as a pilot with six students working on one project guided by an IT professional. The program now runs as many as twelve projects each summer with four to six students on a team and typically two IT professionals coaching each team. Code+ follows the successful format of other
++Programs
+(https://codeplus.duke.edu/plus_programs/)
+such as
+Data+
+(https://bigdata.duke.edu/data)
+and
+CS+
+(https://www.cs.duke.edu/undergrad/summer_research)
+. Learn more about
+Code+
+(https://codeplus.duke.edu/)
+.
+Innovation Co-Lab's Roots Program
+(https://colab.duke.edu/roots-workshops/)
+The Innovation Co-Lab’s Roots Program offers free, hands-on technology workshops—live and self-paced—open to all Duke students, faculty, and staff. Whether you’re just starting with coding, exploring Raspberry Pi projects, or diving into DIY projects, our immersive sessions have something for everyone. Visit Pathways—Duke’s co-curricular learning portal—to browse, enroll, and track your progress. Ignite your creativity and join your next workshop today!
+Website Tools
+OIT provides many web-based services, including
+Sites@Duke Express
+(https://oit.duke.edu/service/sitesduke-express-wordpress/)
+(for personal or course WordPress sites).
+Getting Help
+Students can visit the Link (on the lower level of Perkins Library on West Campus), or go to
+oit.duke.edu/help
+(https://oit.duke.edu/help/)
+, to get nearly 24/5 access to help with technology. The OIT Service Desk can help new students get up to speed right away by helping them install free software like MS Office, and set up critical security items such as a
+virtual private network
+(https://oit.duke.edu/service/vpn/)
+(VPN),
+multi-factor authentication
+(https://oit.duke.edu/service/multi-factor-authentication/)
+,
+Duke Unlock
+(https://oit.duke.edu/service/duke-unlock/)
+and
+antivirus and malware protection
+(https://oit.duke.edu/service/antivirus-and-malware-protection/)
+. Students can also get free computer diagnostic testing, and
+rent equipment
+(https://oit.duke.edu/service/link-equipment/)
+.
+Welcome to Duke Class of 2029! Enjoy this overview of the resources Duke's Office of Information Technology can provide to set you for success your first semester and beyond.
+Get the tools and support you need
+The Office of Information Technology (OIT) can help you get connected for a quick start, from getting your DukeCard to helping set up your laptop on a secure network. Below you'll find information about free and discounted software, computing labs, 3D printing and other IT resources at Duke.
+Note to Graduate Students
+: Your school or department may provide additional services; contact your local IT support to learn more.
+Join the OIT Student MArketing Committee!
+(https://oit.duke.edu/oit-student-marketing-committee/)

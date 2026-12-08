@@ -1,0 +1,15 @@
+2026-27 Undergraduate Bulletin: STA440L - Case Studies in the Practice of Statistics (PDF page 3339)
+
+STA440L - Case Studies in the Practice of Statistics
+Course Description
+Students apply statistical analysis skills to in-depth data analysis projects ranging across diverse application areas including but not limited to energy,
+environmental sustainability, global health, information and culture, brain sciences, and social networks. Students practice cutting-edge statistical methods and
+communicate their results both technically and non-technically via presentations and written reports. Prerequisite: STA 360L or STA 402L.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall and/or Spring
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+R - (R) Research, W - (W) Writing, QC - (QC) Quant & Comp Reasoning: A&S Curriculum, WR - (WR) Writing: A&S Curriculum, QS - (QS) Quantitative
+Studies

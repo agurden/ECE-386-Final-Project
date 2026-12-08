@@ -1,0 +1,16 @@
+2026-27 Undergraduate Bulletin: ECS211 - Remote Sensing for Earth and Environmental Science (PDF page 1110)
+
+ECS211 - Remote Sensing for Earth and Environmental Science
+Course Description
+This course is an introduction to remote sensing. Often this is in the form of digital imagery acquired by aircraft or satellites, but a variety of other types of
+remote sensing exist. The course provides an overview of the physical science principles involved in remote sensing, the instruments and platforms used to
+collect data, and the analysis of the acquired information. Topics include data acquisition and pre-processing, image enhancement, data classification, and
+visualization. The emphasis is on pixel-based raster spectral data (such as satellite or drone imagery) and other types, such as lidar, radar, and structure-from-
+motion (SfM) are also addressed in lectures and lab exercises.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall and/or Spring
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+NW - (NW) Investigating Natural World: A&S Curriculum, NS - (NS) Natural Sciences

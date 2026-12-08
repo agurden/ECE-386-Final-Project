@@ -1,0 +1,13 @@
+2026-27 Undergraduate Bulletin: EGR224L - Electrical Fundamentals of Mechatronics (PDF page 1180)
+
+EGR224L - Electrical Fundamentals of Mechatronics
+Course Description
+Introduction to mechatronics with a special emphasis on electrical components, sensing, and information processing. Topics include circuit analysis and
+design, system response characterization, conversion between digital and analog signals, data acquisition, sensors, and motors. Laboratory projects focus on
+analysis, characterization, and design of electrical and mechatronic systems. Prerequisite: (Engineering 103L or Computer Science 201); (Mathematics 112L
+or 22 or equivalent); and (Physics 152L or equivalent).
+Grading Basis
+Graded
+Units
+Min Units:                               Max Units:
+1                                                               1

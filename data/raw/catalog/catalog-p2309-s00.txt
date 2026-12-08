@@ -1,0 +1,14 @@
+2026-27 Undergraduate Bulletin: MATH212A - Multivariable Calculus (PDF page 2309)
+
+MATH212A - Multivariable Calculus
+Course Description
+Partial differentiation, multiple integrals, and topics in differential and integral vector calculus, including Green's theorem, the divergence theorem, and
+Stokes's theorem. Taught in Beaufort at Duke Marine Lab. Not open to students who have taken Mathematics 202, 219, or 222. Prerequisite: Mathematics 22,
+112L, 122, or 122L.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall and/or Spring
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

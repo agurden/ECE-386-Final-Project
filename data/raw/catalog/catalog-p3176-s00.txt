@@ -1,0 +1,17 @@
+2026-27 Undergraduate Bulletin: SCISOC165FS - Cryptography and Society (PDF page 3176)
+
+SCISOC165FS - Cryptography and Society
+Course Description
+Introduction to topics in mathematical cryptography, and the role of cryptography within society, in both historic and modern contexts. Cryptographic systems
+studied will include: early historical ciphers; the Enigma machines of WWII; modern public channel cryptography. Students will learn: to encode/decode using
+each system; to quantify the complexity, strength, and weaknesses of each system; to use elementary techniques from combinatorics, graph theory, abstract
+algebra, and number theory; about the role cryptography plays in human society. Open only to students in the Focus Program. Department consent required.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall Only
+Units
+Min Units:                               Max Units:
+1                                                               1
+Crosslisted Courses
+MATH165FS CRYPTOGRAPHY AND SOCIETY
+General Education Curriculum Codes
+STS - (STS) Science, Technology, and Society, W - (W) Writing, QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

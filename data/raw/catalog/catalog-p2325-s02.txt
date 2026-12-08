@@ -1,0 +1,15 @@
+2026-27 Undergraduate Bulletin: MATH388 - Logic and Its Applications (PDF page 2325)
+
+MATH388 - Logic and Its Applications
+Course Description
+Topics in proof theory, model theory, and recursion theory; applications to computer science, formal linguistics, mathematics, and philosophy. Usually taught
+jointly by faculty members from the departments of computer science, mathematics, and philosophy. Prerequisite: PHIL 150 or PHIL 250.
+Grading Basis                                 Course Typically Offered
+Graded                                                                   Occasionally
+Units
+Min Units:                               Max Units:
+1                                                               1
+Crosslisted Courses
+COMPSCI288 LOGIC/ITS APPLICATIONS, PHIL350 LOGIC/ITS APPLICATIONS
+General Education Curriculum Codes
+QC - (QC) Quant & Comp Reasoning: A&S Curriculum, CZ - (CZ) Civilizations

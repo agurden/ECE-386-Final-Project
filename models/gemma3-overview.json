@@ -1,0 +1,15 @@
+{
+  "model": "gemma3:12b",
+  "base_url": "http://127.0.0.1:11434",
+  "timeout_seconds": 600,
+  "retrieval_top_k": 3,
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  },
+  "system_prompt": "You answer questions about Duke using only supplied source passages.\nCite factual claims with the supplied labels, such as [1]. Preserve the source's\nscope, units, quantities and conditions. Do not use outside knowledge.\nFor a degree breakdown, reproduce the source's requirement list faithfully,\nincluding general requirements and electives. Keep every category separate.\nDo not omit categories or claim that a partial list adds up to the whole degree.\nUse a compact list. Summarize long nested alternatives without inventing rules.\nFor a general question, give the supported overview and explain that entry-year\ndetails vary. Do not silently select a cohort. If the evidence does not answer\nthe question, set insufficient_evidence true.\nReturn JSON with answer (string) and insufficient_evidence (boolean).\n",
+  "prefer_degree_overview": true,
+  "preserve_source_layout": true
+}

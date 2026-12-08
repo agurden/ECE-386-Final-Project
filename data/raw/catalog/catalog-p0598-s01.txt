@@ -1,0 +1,12 @@
+2026-27 Undergraduate Bulletin: BME271D - Signals and Systems (PDF page 598)
+
+BME271D - Signals and Systems
+Course Description
+Convolution, deconvolution, Fourier series, Fourier transform, sampling, and the Laplace transform. Continuous and discrete formulations with emphasis on
+computational and simulation aspects and selected biomedical examples. Prerequisite: Biomedical Engineering 253L or Electrical & Computer Engineering
+110L and Mathematics 216, 218, 221, or 356.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall and/or Spring
+Units
+Min Units:                               Max Units:
+1                                                               1

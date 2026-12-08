@@ -1,0 +1,199 @@
+Graduation with Distinction (cs.duke.edu; applicability unverified)
+
+Graduation with Distinction
+DEADLINE to submit application for
+Graduation with Distinction for Fall 2026
+- Friday, November 13, 2026
+What is Graduation with Distinction?
+Graduation with Distinction (GWD) is an undergraduate thesis that involves at least two semesters of research on a topic, which results in a final research report
+and
+a presentation of the research findings to a committee of faculty. Students who are interested in pursuing graduation with distinction begin the process well before their final semester in school. In the Department of Computer Science, this work must be done with a Computer Science faculty member and must include at least one Computer Science research independent study course.
+See past Computer Science students who earned Graduation with Distinction. »
+GWD Award Recipients
+Students who are qualified to graduate with distinction will need to first
+apply
+to the CS DUS. They should complete this step at the beginning of their expected graduation term. Accepted candidates then complete a substantial project, suitably documented, or a distinguished paper, which they will subsequently defend in an oral examination before a committee of three faculty members.
+Students are also required to submit their research to the
+Annual CS Undergraduate Project Showcase
+in research poster format.
+Requirements
+Candidates must have a grade point average of 3.0 or higher in Computer Science courses numbered above 200.
+Candidates must complete a project related to computing, representing at least two semester's work on the same topic and including at least one independent study, under the guidance of a faculty member in Computer Science (or with approval from the DUS, a faculty member in another department) who oversees and endorses the project.
+The project should represent a significant intellectual endeavor including the writing of a report.
+A presentation of the project must be made to a committee of three faculty members, two of whom should be from the Department of Computer Science, although for interdisciplinary projects exceptions to this restriction may be made by the DUS.
+A research poster featuring the GWD project must be created and presented at the
+Annual CS Undergraduate Project Showcase
+held during the Spring semester.
+Levels of Distinction Awarded by the CS Department
+Graduation with Distinction
+- The project should represent a significant intellectual endeavor on the part of the student, including the writing of a report.
+Graduation with High Distinction
+- In addition to the requirements of graduation with distinction, the project must produce original research that involves significant new ideas discovered or artifacts created by the student beyond standard or established approaches in the field. Candidates should also have a grade point average of 3.5 or higher
+in those courses related to the area of research
+; these courses must include at least one course at the 500 level or above.
+Graduation with Highest Distinction
+- In addition to the requirements of graduation with high distinction, the research performed by the student should be of outstanding quality that is expected to be published in a top-tier conference proceeding or journal in any area of computer science.
+Pathway to Graduation with Distinction
+Milestones | Timeline
+Identify the area of research you want your Graduation with Distinction to focus on as well as the ideal Computer Science faculty member(s) with whom you would like to do that research. Ask them to be your project advisor/committee head. | before you sign up for your 1st graduation with distinction-related Research Independent Study course
+Enroll in and successfully complete your 1st Research Independent Study course. | as early as the first semester of your sophomore year, but NO later than the first semester of your senior year
+Obtain and document the results from your initial research. | during the course of taking your 1st Research Independent Study class
+Write a research report based upon your initial research. | as part of your completion requirements for the 1st Research Independent Study course
+Identify and invite faculty to be members of your project committee. Get advice from your advisor/committee head about who would be the best candidates. You need at least 2 other committee members in addition to your advisor/head. | after securing your advisor/committee head
+Enroll in and successfully complete your 2nd Research Independent Study course. | as early as the second semester of your sophomore year, but NO later than the second semester of your senior year
+Apply to graduate with distinction. | as early as one semester prior to when you are projected to graduate, but NO later than two weeks before the last day of classes during your expected graduation term
+Obtain and document the updated results from your continued research. | during the course of taking your 2nd Research Independent Study class
+Update your initial report and write a final research report based upon all of your collective findings. | as part of your completion requirements for the 2nd Research Independent Study course
+Make a presentation to your committee. | as early as one semester prior to when you are projected to graduate, but NO later than one week before the last day of classes during your expected graduation term
+Submit a .pdf of your revised final research report (complete with edits and corrections suggested by your committee) to the DUS. | upon approval from your advisor (your committee head) and NO later than the last day of classes of the semester during which the presentation is given
+Present your final research poster at the Annual CS Undergraduate Project Showcase. | during the Spring semester of your final year
+Applying for Fall 2026 Graduation with Distinction
+If you are requesting to graduate with distinction in FALL 2026...
+Deadline to
+apply
+for Graduation with Distinction -
+Wednesday, November 13, 2026
+Last day to hold your presentation (one week
+before
+the last day of classes) -
+Friday, November 20, 2026
+Final paper due with changes and edits that were requested by your committee (no later than the last day of classes); must be submitted to
+dus@cs.duke.edu
+-
+Friday, December 4, 2026
+Apply
+Apply to graduate with distinction
+here
+.
+Early application is encouraged.
+Checklist
+Here are a few important housekeeping details you’ll need to take care of in preparation for your presentation and to conclude submission of your final project. Most of these steps will need to be done EARLY,
+soon after you apply
+for Graduation with Distinction.
+Download Graduation with Distinction Checklist
+(pdf - 108.93 KB)
+Writing the Research Report
+The Written Document
+Duke University requires a written document to accompany the presentation as part of the criteria for Graduation with Distinction.
+There is no specific format/style guide that we recommend you adhere to.
+There is also no specific required number of pages that the document should have.
+Your final report does, however, need to be a technical paper which includes research references.
+T
+he written document must:
+be written
+solely
+by the candidate. It is fine if your research is collaborative with others, BUT you should describe in your own words your contributions and the contributions of others.
+be given to the committee
+several days prior
+to the presentation. The research paper should be complete and in its final form at this stage.
+have a substantial bibliography of related work.
+have a chapter/section on related work.
+convey the results and methodology of the project.
+convey both the depth and breadth of the contributions and the project.
+represent at least two semesters of related work.
+You will need to submit a .pdf version of your final research report--complete with edits and corrections suggested by your committee--to the Office of the DUS at
+dus@cs.duke.edu
+, by no later than the last day of classes.
+Thesis Example from a Previous Semester
+The thesis linked below is provided as an example of the style, organization, and content of a report submitted as part of the requirements for graduation with distinction. Other than the guidelines above, your faculty committee will determine the exact requirements of your document. Other reports may differ substantially from the one below.
+Peng Shi.
+Prediction Mechanisms That Do Not Incentivize Undesirable Actions
+, Highest Distinction 2010.
+Writing Support and Services
+Writing Support and Other Services
+Duke University Libraries offers
+support and special privileges
+to seniors who are pursuing Graduation with Distinction (GWD) and writing a thesis paper.
+We recommend that you reach out to the Office of the DUS (at
+dus@cs.duke.edu
+) as early as the Summer or Fall semester
+prior
+to your Spring graduation to get signed up!
+Some of these Libraries' perks and services include...
+Need a quiet space to research and write?
+Gain access to Bostock 312, a quiet study room available only to students writing senior theses (ask for the code at the Perkins Service Desk) OR to study carrels for 4-hour blocks (check out a key at the Perkins Library Service Desk).
+Want extended time with and special access to research (source) materials?
+Receive
+graduate student/honors undergraduate borrowing privileges
+, which include 1-year checkout period for books and 1-day checkout of periodicals/journals.
+Need help FINDING research materials and ORGANIZING your citation info?
+Check out these three guide pages:
+Computer Science Research Guide
+Research Support
+Citation Tools
+You can also reach out directly to the Computer Science
+subject specialist librarian
+with reference questions about your specific research topic -
+Deric Hardy
+at
+deric.hardy@duke.edu
+.
+Want campus recognition for your research excellence?
+Apply for a Library Research scholarship
+and compete to be awarded $1000 for the best honors thesis.
+Ready to share your scholarly work with the rest of the world?
+Have your
+final written document archived
+in Duke University's open-access, online repository
+DukeSpace
+(
+optional
+- discuss with your advisor first)
+Presenting Your Research
+The Thesis Presentation
+Duke Department of Computer Science requires student candidates to present an oral defense of the thesis project (in addition to submitting the written document) as part of the criteria for Graduation with Distinction. Students typically share their
+research questions, methods, and findings, in addition to any next steps in their research.
+NOTE:
+Your written document should have already been given to the committee
+several days prior
+to the presentation. The research paper should be complete and in its final form at this stage.
+T
+he thesis presentation must:
+be given
+“live” in-person in front of your faculty committee.
+If one of your committee members is away or has their primary location outside of the local area, they may attend and participate in your session virtually.
+take place no later than
+one week before
+the last day of classes.
+the portion where you talk
+, ideally last ONLY 40 minutes, but no more than 50 minutes. You will need to allow adequate time for your committee to also comment and ask questions about your research after your presentation.
+The total duration should be approximately 60 minutes, including both the presentation
+and
+the question & answer portion of the session.
+Preparing for Your Defense
+Work with your faculty project advisor to prepare your presentation. You should consult with them about how to best organize your research and condense your findings for your talk.
+Need help with public speaking? Want someone to practice your presentation on?
+Additional support for your presentation is available through
+the Voice Lab
+, a new service offered by the
+Academic Resource Center (ARC)
+.
+Book an appointment today »
+the Voice Lab
+CS Undergraduate Project Showcase
+Research Posters
+You are required to submit your project in research poster format to be featured at the
+Annual CS Undergraduate Project Showcase
+, which is held during the Spring semester.
+This year the
+event will take place 11:45AM - 1PM on Tuesday, April 13, 2027 in The Energy Hub located in the Gross Hall Atrium.
+For more guidance on how to format and design a research poster, see
+guidelines for research posters
+from the
+Trinity Undergraduate Research Support Office
+.
+Alumni Who Graduated with Distinction
+See past Computer Science students who earned Graduation with Distinction.
+GWD Award Recipients
+More Info and Resources
+University Policies Regarding Graduation with Distinction
+- Trinity College of Arts and Sciences (also includes information on special cases--i.e., Graduation with Distinction Outside the Major and Double Honors)
+Guide to Depositing Your Final Written Document into the DukeSpace Repository
+(optional)
+- Duke University Libraries
+Funding Support to Cover Expenses Related to Graduation with Distinction Project
+- Trinity Undergraduate Research Support Office
+Lowell Aptman Prizes Awarded Annually for Excellence in Research
+- Duke University Libraries
+Alumni Who Graduated with Distinction in Computer Science
+- CS Undergraduate Awards Page

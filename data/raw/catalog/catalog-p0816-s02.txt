@@ -1,0 +1,14 @@
+2026-27 Undergraduate Bulletin: COMPSCI335 - Computational Complexity (PDF page 816)
+
+COMPSCI335 - Computational Complexity
+Course Description
+An introduction to computational complexity theory: Turing machines and computability, (non)deterministic polynomial time (classes P and NP), space
+complexity (classes L, NL, PSPACE), reductions and completeness, parallel and randomized computation, Boolean circuits, Kolmogorov complexity.
+Prerequisite: Computer Science 230, 231, 232 or equivalent.
+Grading Basis                                 Course Typically Offered
+Graded                                                                   Occasionally
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

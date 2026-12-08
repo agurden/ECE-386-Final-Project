@@ -1,0 +1,14 @@
+2026-27 Undergraduate Bulletin: ECON453 - Advanced Econometrics (PDF page 1096)
+
+ECON453 - Advanced Econometrics
+Course Description
+This course surveys the formal theory of causality, how to identify it from data, and how these methods are used in applied microeconomics and public policy.
+While causality is the focus, the course will also introduce various nonparametric statistical methods as necessary. Prerequisite: Economics 204D or 208D.
+Grading Basis                                 Course Typically Offered
+Graded                                                                 Spring Only
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+R - (R) Research, QC - (QC) Quant & Comp Reasoning: A&S Curriculum, SB - (SB) Social & Behavioral Analysis: A&S Curriculum, QS - (QS) Quantitative
+Studies, SS - (SS) Social Sciences

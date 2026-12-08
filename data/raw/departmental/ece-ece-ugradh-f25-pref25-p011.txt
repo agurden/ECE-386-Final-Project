@@ -1,0 +1,46 @@
+ECE Undergraduate Handbook v1.0 (2025-26, earlier entrants) - Students matriculating Summer 2025 or before (PDF page 11)
+
+The completed project assessment must include most of the following elements:
+   •   cost
+   •  environmental impact
+   •  manufacturability
+   •   ethics
+   •   health and safety
+   •   social and political impacts
+
+Approved ECE design courses can be found in Table E.1 Approved ECE Design Electives.
+
+ECE Required Courses (Free ECE Elective)
+Students take elective courses to learn advanced knowledge in specific areas of electrical and
+computer engineering. Students are required to take at least one elective ECE course at the 300-
+level or above. An ECE Free Elective can be any ECE course for which you have the prerequisites
+and which is not a required course for your major. Up to one ECE independent study course (300-
+level or above) can be counted as an ECE Free Elective.
+
+NOTE: For students with a second major, the total number of ECE Area Electives and ECE Free
+Electives required depends on the second major (see Error! Reference source not found.).
+
+ECE Required Courses (ECE Extension Elective)
+Students take one ECE Extension Elective course that enables students to either deepen their
+knowledge in a specific area of ECE, or extend their ECE training in a complementary direction.
+An ECE Extension Elective can be any upper-level (300-level or above) course in Biology,
+Chemistry, Computer Science, Evolutionary Anthropology, Mathematics, Physics, Psychology &
+Neuroscience, or Statistical Science that has an NS or QS code and does not also have an SS
+code; or any upper-level (300-level or above) course in BME, CEE, ECE, or ME; or a course
+selected from a list of approved 200-level ECE Extension Elective courses (see Appendix E for
+approved list). However, if both ECE 380 and ECE 555 are taken and neither is used to satisfy the
+ECE statistics requirement, then the ECE Extension Elective is restricted to be an “engineering
+topics” course at the 300-level or higher that has been approved by the ECE DUS. An ECE
+independent study course (300-level or above) can be counted as an ECE Extension Elective.
+Independent Study courses from other departments cannot be used to satisfy the ECE
+Extension Elective requirement. AP credits cannot be used to satisfy this requirement.
+
+Unrestricted Electives
+The standard ECE curriculum (assuming no AP credit) includes four unrestricted elective
+courses. Only unrestricted electives can be taken on a Satisfactory/Unsatisfactory basis.
+
+
+
+
+
+Version F25.1 10.15.2025                                                          11

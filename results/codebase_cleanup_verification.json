@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-06",
+  "unit_tests": {
+    "passed": 110,
+    "command": "python -m unittest discover -s tests -v",
+    "seconds": 1.643
+  },
+  "pip_check": "No broken requirements found.",
+  "frozen_files_checked": 22,
+  "frozen_hashes": {
+    "data/sources.json": "2ca1a2217b5682db3a3f76305c15753287cc3c8824d70ae06201863a5d22bdae",
+    "data/processed/chunks.jsonl": "070118708c647587067196f19ba57e24fdacb9cacbe7e09cef78205dd1047783",
+    "data/indexes/embeddings.json": "6b31ecfca1d4df73a751a3ef89dd3a8dcee3562afa0a61bb84d866daaac446be",
+    "models/gemma3-12b.json": "c259e482c2b7b57dac332500659350e7633903a5e1296c20f481cd7ab7d977bd",
+    "models/gemma3-4b.json": "1cee119a581f4b4ab484dc38b744cea03138e1cc95f4bdb49d9385bb378d7516",
+    "models/gemma3-overview.json": "0e3d3c6062c5945dbc6610659ce09611beb92d334518a82770107d630c0b5216",
+    "models/gemma3-rag.json": "73cd10cd20218b62f4308f99655d4b58e15ced21424554380bc1c704746c1d08",
+    "models/gemma3-structured-rag.json": "6cb31e62f7da2081c32b34284f2b01f458ac71ad9c6eab051b24a491b0a917a9",
+    "models/gemma3-structured.json": "e288677723087ab56c6accd45942b4b2b4c878434ca05e545ccf38d16a2cb1db",
+    "models/gemma3.json": "0e3d3c6062c5945dbc6610659ce09611beb92d334518a82770107d630c0b5216",
+    "src/retrieve.py": "58f349ab03e9efbfe4626b120a3608ff3a450879c6261c833c892e3d7e8639ba",
+    "src/ingest.py": "812c47941414a720e09b180e2d2c6464a5374816ff84286e787caf13ea912da0",
+    "src/chat.py": "6ccf8e5ead730c477491ce30878cf4a16e74cc8a81d8d729e4a9acb7fb7ffe0e",
+    "src/context_layout.py": "f8937b16a53f259e14a22d20203a445c2d7f581d29a60f96f57eedcacdb84108",
+    "src/web.py": "5304c95e24e99c14eedfb2bcb5fa0a6195fe222aee04b0c45197610174800e1e",
+    "results/evaluation/final-reserved-20261206/ai_review.json": "2244b12c4ac596371a5a2dd74c1104248c35357f301c83d31ed21cde675ec754",
+    "results/evaluation/final-reserved-20261206/ai_reviewed_scores.csv": "a5dca9cdfb2603fd6d69113686af753efdf58372986b665013f098820b3a5106",
+    "results/evaluation/final-reserved-20261206/answers.csv": "7ea45f8b0fe7307cfec696a3ae50b89f8c43631bd313c095357f2ef5ee39319b",
+    "results/evaluation/final-reserved-20261206/answers.json": "6cee675cc7aeccdd215f98ef37e2bce12791309b063464717099133db38cda0c",
+    "results/evaluation/final-reserved-20261206/metadata.json": "6d1c944f431d664d18060f43a3829397ccfda2b46b6e7e62e22b614f1dee5cc9",
+    "results/evaluation/final-reserved-20261206/summary.json": "fd2a6ec4bee62cbf189694fc055a37c6e88a0d9aff9b2cf762dd1a136d4173ae",
+    "results/final_evaluation_manifest.json": "7af318ed326f402c9c36326a331edc1835eacc7505e0ac4954478fcc1231f55a"
+  },
+  "changed_frozen_files": [],
+  "archived_files_verified": 25,
+  "answer_ast_only_change": "Ollama connection error names configured model instead of hardcoded 4B",
+  "source_and_test_compilation": "passed",
+  "broken_current_markdown_links": [],
+  "web_smoke": "results/cleanup_web_smoke.json",
+  "backend_revision": "58f0a62d5fc7",
+  "reserved_evaluation_rerun": false,
+  "self_assessment": {
+    "file": "SELF_ASSESSMENT_UPDATED.docx",
+    "sha256": "752b4f15993ccab0837b59777cbc7e251536c52b6fd1bb6450cac65aa97114ca",
+    "pages_rendered_and_visually_checked": 5,
+    "template_fidelity": {
+      "reference_sha256": "7ec8d387bdbcda0a5b2e982fcebb1e5d71e2c4f54cf0b0e1e35f4fdbb7c56147",
+      "output_sha256": "752b4f15993ccab0837b59777cbc7e251536c52b6fd1bb6450cac65aa97114ca",
+      "changed_members": [
+        "word/document.xml"
+      ],
+      "all_other_parts_identical": true,
+      "filled_ml_rows": 14,
+      "nominal_ml_points": 82,
+      "video_dependent_ml_slot_blank": true,
+      "checked_direction_points_using_template": 8,
+      "checked_cohesion_points": 16
+    }
+  },
+  "final_file_hashes": {
+    "README.md": "ac5e25e246754fefa41d3ad3671b413138c93d4619eb2faf235c3882a584d301",
+    "ATTRIBUTION.md": "89059bfaa988c8b41d2503c53293cd691c3851bf2ef2886ddca07ffdbd5a11c1",
+    "docs\\code_map.md": "1e9f9aae7fceca90e53a8f2ae0639775d14c23b1f084c0a942f1d606d8b2fe30",
+    "models\\README.md": "50b50a35f0965c45f352058b46e7da3c522f00094d355139d4765b0ac5a12a13",
+    "results\\codebase_cleanup.md": "75630e4242cc2cccdcb5325565272bc6cccf8639b2e97259a78e3301b00c211b"
+  }
+}

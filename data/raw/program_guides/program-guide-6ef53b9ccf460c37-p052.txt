@@ -1,0 +1,53 @@
+ECE Undergraduate Handbook (2023-2024 Academic Year, Fall) (duke.app.box.com; applicability unverified) (PDF page 52)
+
+Appendix E: Approved ECE Design, Natural Science, and Statistics Electives
+
+
+                      Table E.1 Approved ECE Design Electives
+
+ECE 449              Sensors and Sensor Interface Design (typically offered in the Spring)
+ECE 458              Engineering Software for Maintainability (typically offered in the Spring)
+ECE 459            Embedded Systems Design (typically offered in the Fall)
+ECE 469             Wearable & Ubiquitous Computing Systems Design (typically offered in Spring)
+ECE 487             System Design for Machine Learning & Signal Processing (typically offered Sp)
+ECE 489            Advanced Robot System Design (typically offered in the Spring)
+ECE 496.01 (S20, S21)  Wearable & Ubiquitous Computing Systems (typically offered in the Spring)
+ECE 496.02 (S20, S21, S22) System Design for ML & Signal Processing (typically offered in Spring)
+ECE 532             Analog Integrated Circuit Design (typically offered in the Spring)
+ECE 539         CMOS VLSI Design Methodologies (typically offered in the Fall)
+ECE 559            Advanced Digital System Design (typically offered every term)
+
+
+
+
+                 Table E.2 Approved 200-level ECE Extension Electives
+
+Biology 201L        Gateway to Biology: Molecular Biology
+Biology 202L        Gateway to Biology: Genetics and Evolution
+Biology 203L         Molecular Biology, Genetics, and Evolution
+Biology 275A         Biology for Engineers: Informing Engineering Decisions
+Chemistry 201DL      Organic Chemistry I
+Chemistry 202DL      Organic Chemistry II
+Chemistry 210DL     Modern Applications of Chemical Principles
+Physics 264L          Optics and Modern Physics
+
+AP credits may not be used to satisfy this requirement.
+
+
+
+
+                      Table E.3 Approved ECE Statistics Courses
+
+Statistics 130           Probability and Statistics for Engineers (Note: This course is no longer offered)
+Statistics 240L         Probability for Statistical Inference, Modeling, and Data Analysis
+Math 230               Probability
+Math 340            Advanced Introduction to Probability
+EGR 238L/Math 238L Data and Decision Science
+ECE 380               Introduction to Random Signals and Noise
+ECE 555               Probability for Electrical and Computer Engineers
+
+If ECE 555 is elected, it may not be double-counted as an ECE Concentration Elective or ECE Elective. If
+ECE 380 is elected, it may not be double-counted as an ECE Elective.
+
+
+Version F23 10.25.2023                                                         52

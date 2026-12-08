@@ -1,0 +1,20 @@
+2026-27 Undergraduate Bulletin: Statistical Science (BS) (PDF page 137)
+
+Concentrations
+Students may elect to complete requirements in specified areas of concentration. Available areas of concentration in the statistical science major (BS) are data
+science and mathematical statistics. These concentrations are subsets of the major with specific choices of prerequisites and major courses.
+•  The Concentration in Data Science can be completed through the following course selection as part of the major:
+◦  The linear algebra prerequisite must be MATH 218 or MATH 221
+◦  Of the three electives:
+▪  At least two must come from the group of STA 198L, 198CNL, 199CCL, 310L, 313L, 322, 325L, and 393/493 (with a data
+science focus and prior approval of the Director of Undergraduate Studies), 465, 561D, 571, or 671D
+▪  At least one of these two must come from the subgroup of STA 313L, 325L, 465, 561D, 571, or 671D
+▪  Optionally, one of the electives can be an advanced COMPSCI course, subject to prior approval of the Director of
+Undergraduate Studies
+•  The Concentration in Mathematical Statistics can be completed through the following course selection as part of the major:
+◦  The linear algebra prerequisite must be MATH 221
+◦  The multivariable calculus prerequisite must be MATH 212, MATH 219, or MATH 222
+◦  One of the electives must be either MATH 431 or MATH 531
+Policies
+•  Transfer credit for up to one core or two elective courses can be used toward the major.
+• A maximum of two grades of D+, D, or D- can be counted toward the degree.

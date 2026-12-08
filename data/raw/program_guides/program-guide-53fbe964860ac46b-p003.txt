@@ -1,0 +1,49 @@
+Download Decision Sciences Certificate Founding Document (decisionsciences.trinity.duke.edu; applicability unverified) (PDF page 3)
+
+•   Applied Statistics / Machine Learning: Stat 210 (Applied Regression) or CS 290 (Intro to Machine
+        Learning / Everything Data). Goal: exposure to regression and a statistical programming
+       environment.
+    •  Computer Science: CS 101L (Intro Programming) or CS 201 (Data Structures and Algorithms).
+        Goal: to develop skill with a programming language and the analysis and use of data structures
+      and algorithms).
+    •  Game Theory: PS 631L (Intro to Game Theory)2 or CS 173 (Computational Micro) or Econ 201
+        (Intermediate Micro) or STAT 340 (Decision Analysis). Goal: an understanding of utility, strategic
+        behavior, and game theory.
+    •   Neuroscience: Neurosci 101 (Biological Basis of Behavior). Goal: exposure to neuronal theories
+        of brain function.
+
+The prerequisites, gateway course, and methods foundations must be completed before proceeding
+further in the certificate. These courses may be taken concurrently and should be completed by the end
+of the first five semesters of study at Duke.
+
+Integrated Modeling in the Decision Sciences (1 course): These courses are designed to integrate the
+methods the students have acquired in the previous section. The goal of the certificate is to model
+human choice in a variety of different contexts using mixed methods; as such, these courses will
+typically have an applied bent; e.g., creating / analyzing data, conducting experiments, considering
+extensions into the larger society, and/or modeling economic, political, and social actors with a variety
+of tools. Students must take one of these courses, though there will be some variance in which courses
+in this set are available in any given semester. We will require that future courses intended for this
+requirement must span several methodological traditions and we will keep the number of courses on
+this list small to help develop a cohort effect in the certificate.
+
+Choose one of: CS 270 (Intro to Artificial Intelligence)^ or Econ 368 / 462 (Behavioral Econ)^ or Neurosci
+258 (Decision Neuroscience) or PS 632 (Computational Political Economy).
+^ Both of these courses have prerequisites that are not included in the certificate.
+
+Research Capstone in Interdisciplinary Decision Sciences (1 course): Typically taken in the junior year,
+this capstone course will develop skills in modeling, data analysis, and ethical reasoning to improve
+students’ readiness for related research (e.g., senior theses in their majors). The capstone may be taken
+concurrently with the integrated modeling elective. There are two goals for this course. The first is for
+students to form a cohort across different majors centered on a shared interest in human decision
+making; given differences in electives and majors, this will be an interdisciplinary group. The second is to
+help students develop research projects and to provide feedback throughout this process (from both
+faculty and students). This seminar is not meant to replace senior projects in the major; rather, it seeks
+to feed students into their disciplinary projects with the benefit of an interdisciplinary perspective on
+their research question.
+
+
+
+
+
+2 Depending on demand, Political Science may add an undergraduate only version of this course. That said, there
+are no prerequisites for the existing course and undergraduates frequently succeed in it.

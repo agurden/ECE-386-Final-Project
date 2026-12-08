@@ -1,0 +1,14 @@
+2026-27 Undergraduate Bulletin: PUBPOL150D - Applied Statistics for Public Policy (PDF page 2838)
+
+PUBPOL150D - Applied Statistics for Public Policy
+Course Description
+This course introduces statistics as a tool for understanding and analyzing data in public policy contexts. The course covers applied and conceptual
+foundations of data analysis, statistical inference, and regression methods. Through hands-on labs using statistical software, the course will emphasize
+interpreting results, reasoning under uncertainty, and evaluating evidence. Applications in the course will focus on real-world, policy-relevant topics.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall and/or Spring
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

@@ -1,0 +1,16 @@
+2026-27 Undergraduate Bulletin: STA310L - Generalized Linear Models (PDF page 3333)
+
+STA310L - Generalized Linear Models
+Course Description
+Linear regression and logistic regression can be used analyze multivariable relationships; however, they require data follow a particular structure and that
+certain assumptions be met. Building upon the the content from STA 210, this course will cover the broader class of generalized linear models, focusing on
+models for non-normal response variables. Students will also be introduced to multi-level models, and extension of generalized linear models used to analyze
+data with correlated observations. Focus will be on model fitting and interpretation. Applications will come from a variety of fields. R will be used for
+computing.
+Grading Basis                                 Course Typically Offered
+Graded                                                                 Spring Only
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+R - (R) Research, QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

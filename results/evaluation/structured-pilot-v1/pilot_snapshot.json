@@ -1,0 +1,549 @@
+{
+  "schema_version": 1,
+  "review_status": "AI-derived; student review pending",
+  "seeds_sha256": "02a8f2db1d9e60f745e4f14cbb54be23572803c429f1e1160f77081c4ecd7529",
+  "sources": {
+    "catalog-p0082-s01": {
+      "source_id": "catalog-p0082-s01",
+      "title": "2026-27 Undergraduate Bulletin: Computer Science (BS) (PDF page 82)",
+      "url": "https://undergraduate.bulletins.duke.edu/",
+      "accessed_at": "2026-11-27",
+      "file": "catalog/catalog-p0082-s01.txt",
+      "academic_year": "2026-2027",
+      "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+      "pdf_page": 82,
+      "catalog_kind": "program",
+      "catalog_heading": "Computer Science (BS)",
+      "collector": "bulletin-full-v1",
+      "text_sha256": "13c83f908de51c30bd5d7f8a7185fc1dac757a3ded1610889a06805fb70a3f24"
+    },
+    "catalog-p0083-s00": {
+      "source_id": "catalog-p0083-s00",
+      "title": "2026-27 Undergraduate Bulletin: Computer Science (BS) (PDF page 83)",
+      "url": "https://undergraduate.bulletins.duke.edu/",
+      "accessed_at": "2026-11-27",
+      "file": "catalog/catalog-p0083-s00.txt",
+      "academic_year": "2026-2027",
+      "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+      "pdf_page": 83,
+      "catalog_kind": "program",
+      "catalog_heading": "Computer Science (BS)",
+      "collector": "bulletin-full-v1",
+      "text_sha256": "3fe4a801ec5e029b14715acdd5af48cebd145415b550081ce8a92dd0e21c98aa"
+    },
+    "catalog-p1026-s00": {
+      "source_id": "catalog-p1026-s00",
+      "title": "2026-27 Undergraduate Bulletin: ECE110L - Fundamentals of Electrical and Computer Engineering (PDF page 1026)",
+      "url": "https://undergraduate.bulletins.duke.edu/",
+      "accessed_at": "2026-11-27",
+      "file": "catalog/catalog-p1026-s00.txt",
+      "academic_year": "2026-2027",
+      "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+      "pdf_page": 1026,
+      "catalog_kind": "course",
+      "catalog_heading": "ECE110L - Fundamentals of Electrical and Computer Engineering",
+      "collector": "bulletin-full-v1",
+      "text_sha256": "e8b40cc5aff9ce2bf2ddb686d1505f219e3d460bdd85b1a0f28ca1b91fdffe4e"
+    },
+    "catalog-p1026-s01": {
+      "source_id": "catalog-p1026-s01",
+      "title": "2026-27 Undergraduate Bulletin: ECE230L - Introduction to Microelectronic Devices and Circuits (PDF page 1026)",
+      "url": "https://undergraduate.bulletins.duke.edu/",
+      "accessed_at": "2026-11-27",
+      "file": "catalog/catalog-p1026-s01.txt",
+      "academic_year": "2026-2027",
+      "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+      "pdf_page": 1026,
+      "catalog_kind": "course",
+      "catalog_heading": "ECE230L - Introduction to Microelectronic Devices and Circuits",
+      "collector": "bulletin-full-v1",
+      "text_sha256": "c9e1e554e21e375ebe72ca42fd03e01dd04d6522b86474c5c584f5b7bf4da560"
+    },
+    "catalog-p1026-s02": {
+      "source_id": "catalog-p1026-s02",
+      "title": "2026-27 Undergraduate Bulletin: ECE250D - Computer Architecture (PDF page 1026)",
+      "url": "https://undergraduate.bulletins.duke.edu/",
+      "accessed_at": "2026-11-27",
+      "file": "catalog/catalog-p1026-s02.txt",
+      "academic_year": "2026-2027",
+      "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+      "pdf_page": 1026,
+      "catalog_kind": "course",
+      "catalog_heading": "ECE250D - Computer Architecture",
+      "collector": "bulletin-full-v1",
+      "text_sha256": "1e0970a243e6f0ca587a2e9b8e6b471436b6cb0739fd7801aea86d7ee5f2e952"
+    },
+    "catalog-p1027-s01": {
+      "source_id": "catalog-p1027-s01",
+      "title": "2026-27 Undergraduate Bulletin: ECE270DL - Fields and Waves: Fundamentals of Information Propagation (PDF page 1027)",
+      "url": "https://undergraduate.bulletins.duke.edu/",
+      "accessed_at": "2026-11-27",
+      "file": "catalog/catalog-p1027-s01.txt",
+      "academic_year": "2026-2027",
+      "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+      "pdf_page": 1027,
+      "catalog_kind": "course",
+      "catalog_heading": "ECE270DL - Fields and Waves: Fundamentals of Information Propagation",
+      "collector": "bulletin-full-v1",
+      "text_sha256": "0b3709ffe4bd5d755c294cd8d7f894b86bd4f5bd050e738e2a0aaa0dada4176f"
+    },
+    "catalog-p1027-s02": {
+      "source_id": "catalog-p1027-s02",
+      "title": "2026-27 Undergraduate Bulletin: ECE280L - Introduction to Signals and Systems (PDF page 1027)",
+      "url": "https://undergraduate.bulletins.duke.edu/",
+      "accessed_at": "2026-11-27",
+      "file": "catalog/catalog-p1027-s02.txt",
+      "academic_year": "2026-2027",
+      "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+      "pdf_page": 1027,
+      "catalog_kind": "course",
+      "catalog_heading": "ECE280L - Introduction to Signals and Systems",
+      "collector": "bulletin-full-v1",
+      "text_sha256": "b2c32501a0c9504c5e49f39dc29022477eee8f103312b4f7d99ddfa041ea22e4"
+    },
+    "catalog-p1029-s02": {
+      "source_id": "catalog-p1029-s02",
+      "title": "2026-27 Undergraduate Bulletin: ECE331L - Fundamentals of Microelectronic Circuits (PDF page 1029)",
+      "url": "https://undergraduate.bulletins.duke.edu/",
+      "accessed_at": "2026-11-27",
+      "file": "catalog/catalog-p1029-s02.txt",
+      "academic_year": "2026-2027",
+      "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+      "pdf_page": 1029,
+      "catalog_kind": "course",
+      "catalog_heading": "ECE331L - Fundamentals of Microelectronic Circuits",
+      "collector": "bulletin-full-v1",
+      "text_sha256": "7a663525ddac53583c55773245864a61f2333211962952365f19f3a65e915891"
+    },
+    "ece-minors": {
+      "source_id": "ece-minors",
+      "title": "Duke ECE: Minors and Secondary Credentials",
+      "url": "https://ece.duke.edu/academics/undergrad/minors/",
+      "accessed_at": "2026-11-27",
+      "file": "ece-minors.txt",
+      "scope_note": "Eligibility and requirements for minors described by ECE; distinguish the ECE minor from a major or concentration.",
+      "collector": "resource-html-v1",
+      "text_sha256": "bad1dcb2fb0d0210a82134df4f424e0f36257ff3d735a16c76a2aba5c4fb963f"
+    },
+    "program-guide-a94f14769f84a8a7": {
+      "source_id": "program-guide-a94f14769f84a8a7",
+      "title": "Bachelor of Science in Computer Science (cs.duke.edu; applicability unverified)",
+      "url": "https://cs.duke.edu/undergraduate/degrees/BS",
+      "file": "program_guides/program-guide-a94f14769f84a8a7.txt",
+      "accessed_at": "2026-11-27",
+      "cohort": "Not manually verified; do not assume current cohort applicability",
+      "scope_note": "Departmental source; edition and entry-year applicability not yet manually verified. Preserve school, degree, and cohort distinctions.",
+      "collector": "program-guides-v1",
+      "program_codes": [
+        "U-CPS-BS"
+      ],
+      "text_sha256": "94eea3a0793b29264c7c18ab64ce50ab0a4a6e455c8384164469d341a38aed6d"
+    }
+  },
+  "program": {
+    "name": "Computer Science (BS)",
+    "source_ids": [
+      "catalog-p0082-s01",
+      "catalog-p0083-s00"
+    ],
+    "tree": [
+      {
+        "text": "Prerequisites (4 units)",
+        "children": [
+          {
+            "text": "Intro Course: COMPSCI 101L, or COMPSCI 102L, or COMPSCI 116 (COMPSCI 201 may also count)",
+            "children": [],
+            "spans": [
+              {
+                "source_id": "catalog-p0082-s01",
+                "line": 16
+              }
+            ]
+          },
+          {
+            "text": "Math: MATH 111L & 112L (MATH 21 & 22 and other equivalents may also count)",
+            "children": [],
+            "spans": [
+              {
+                "source_id": "catalog-p0082-s01",
+                "line": 17
+              }
+            ]
+          },
+          {
+            "text": "Math/Statistics: MATH 230, or MATH 230S, or MATH 231, or MATH 340, or STA 240L",
+            "children": [],
+            "spans": [
+              {
+                "source_id": "catalog-p0082-s01",
+                "line": 18
+              }
+            ]
+          }
+        ],
+        "spans": [
+          {
+            "source_id": "catalog-p0082-s01",
+            "line": 15
+          }
+        ]
+      },
+      {
+        "text": "Required Courses (5 units)",
+        "children": [
+          {
+            "text": "COMPSCI 201",
+            "children": [],
+            "spans": [
+              {
+                "source_id": "catalog-p0082-s01",
+                "line": 20
+              }
+            ]
+          },
+          {
+            "text": "COMPSCI 230, or COMPSCI 231D, or COMPSCI 232 (see substitutions)",
+            "children": [],
+            "spans": [
+              {
+                "source_id": "catalog-p0082-s01",
+                "line": 21
+              }
+            ]
+          },
+          {
+            "text": "COMPSCI 210D, or COMPSCI 250D",
+            "children": [],
+            "spans": [
+              {
+                "source_id": "catalog-p0082-s01",
+                "line": 22
+              }
+            ]
+          },
+          {
+            "text": "COMPSCI 270, or two of the following courses:",
+            "children": [
+              {
+                "text": "one of MATH 202, MATH 212, or MATH 219",
+                "children": [],
+                "spans": [
+                  {
+                    "source_id": "catalog-p0082-s01",
+                    "line": 24
+                  }
+                ]
+              },
+              {
+                "text": "one of MATH 216, MATH 218, or MATH 221",
+                "children": [],
+                "spans": [
+                  {
+                    "source_id": "catalog-p0082-s01",
+                    "line": 25
+                  }
+                ]
+              }
+            ],
+            "spans": [
+              {
+                "source_id": "catalog-p0082-s01",
+                "line": 23
+              }
+            ]
+          },
+          {
+            "text": "COMPSCI 330",
+            "children": [],
+            "spans": [
+              {
+                "source_id": "catalog-p0082-s01",
+                "line": 26
+              }
+            ]
+          }
+        ],
+        "spans": [
+          {
+            "source_id": "catalog-p0082-s01",
+            "line": 19
+          }
+        ]
+      },
+      {
+        "text": "Systems (1 unit)",
+        "children": [
+          {
+            "text": "COMPSCI 310 or 510",
+            "children": [],
+            "spans": [
+              {
+                "source_id": "catalog-p0082-s01",
+                "line": 28
+              }
+            ]
+          },
+          {
+            "text": "COMPSCI 316 or 516",
+            "children": [],
+            "spans": [
+              {
+                "source_id": "catalog-p0082-s01",
+                "line": 29
+              }
+            ]
+          },
+          {
+            "text": "COMPSCI 345",
+            "children": [],
+            "spans": [
+              {
+                "source_id": "catalog-p0082-s01",
+                "line": 30
+              }
+            ]
+          },
+          {
+            "text": "COMPSCI 350L or 550",
+            "children": [],
+            "spans": [
+              {
+                "source_id": "catalog-p0082-s01",
+                "line": 31
+              }
+            ]
+          },
+          {
+            "text": "COMPSCI 351 or 581",
+            "children": [],
+            "spans": [
+              {
+                "source_id": "catalog-p0082-s01",
+                "line": 32
+              }
+            ]
+          },
+          {
+            "text": "COMPSCI 356 or 514",
+            "children": [],
+            "spans": [
+              {
+                "source_id": "catalog-p0082-s01",
+                "line": 33
+              }
+            ]
+          },
+          {
+            "text": "COMPSCI 512",
+            "children": [],
+            "spans": [
+              {
+                "source_id": "catalog-p0082-s01",
+                "line": 34
+              }
+            ]
+          }
+        ],
+        "spans": [
+          {
+            "source_id": "catalog-p0082-s01",
+            "line": 27
+          }
+        ]
+      },
+      {
+        "text": "Artificial Intelligence Core Course (1 unit)",
+        "children": [
+          {
+            "text": "One of the following:",
+            "children": [
+              {
+                "text": "COMPSCI 370 or 570",
+                "children": [],
+                "spans": [
+                  {
+                    "source_id": "catalog-p0083-s00",
+                    "line": 5
+                  }
+                ]
+              },
+              {
+                "text": "COMPSCI 371 or 671",
+                "children": [],
+                "spans": [
+                  {
+                    "source_id": "catalog-p0083-s00",
+                    "line": 6
+                  }
+                ]
+              },
+              {
+                "text": "COMPSCI 376",
+                "children": [],
+                "spans": [
+                  {
+                    "source_id": "catalog-p0083-s00",
+                    "line": 7
+                  }
+                ]
+              },
+              {
+                "text": "COMPSCI 526",
+                "children": [],
+                "spans": [
+                  {
+                    "source_id": "catalog-p0083-s00",
+                    "line": 8
+                  }
+                ]
+              },
+              {
+                "text": "COMPSCI 527",
+                "children": [],
+                "spans": [
+                  {
+                    "source_id": "catalog-p0083-s00",
+                    "line": 9
+                  }
+                ]
+              },
+              {
+                "text": "COMPSCI 575",
+                "children": [],
+                "spans": [
+                  {
+                    "source_id": "catalog-p0083-s00",
+                    "line": 10
+                  }
+                ]
+              }
+            ],
+            "spans": [
+              {
+                "source_id": "catalog-p0083-s00",
+                "line": 4
+              }
+            ]
+          }
+        ],
+        "spans": [
+          {
+            "source_id": "catalog-p0083-s00",
+            "line": 3
+          }
+        ]
+      },
+      {
+        "text": "Electives (4 units)",
+        "children": [
+          {
+            "text": "3 COMPSCI courses - 200-level or higher with the QC code, one of which may be a COMPSCI independent study course",
+            "children": [],
+            "spans": [
+              {
+                "source_id": "catalog-p0083-s00",
+                "line": 12
+              }
+            ]
+          },
+          {
+            "text": "1 COMPSCI course - 200-level or higher and may be an independent study course that has a substantial emphasis on computer science topics within any department approved by the Director of Undergraduate Studies (DUS). (This course could be a social and policy oriented computing course.)",
+            "children": [],
+            "spans": [
+              {
+                "source_id": "catalog-p0083-s00",
+                "line": 13
+              },
+              {
+                "source_id": "catalog-p0083-s00",
+                "line": 14
+              },
+              {
+                "source_id": "catalog-p0083-s00",
+                "line": 15
+              }
+            ]
+          },
+          {
+            "text": "A comprehensive list of elective courses is available to students in the degree audit system.",
+            "children": [],
+            "spans": [
+              {
+                "source_id": "catalog-p0083-s00",
+                "line": 16
+              }
+            ]
+          }
+        ],
+        "spans": [
+          {
+            "source_id": "catalog-p0083-s00",
+            "line": 11
+          }
+        ]
+      }
+    ],
+    "totals": [
+      {
+        "text": "At least 15 units total to complete the major. At least 34 units total to earn a degree.",
+        "spans": [
+          {
+            "source_id": "catalog-p0082-s01",
+            "line": 14
+          }
+        ]
+      }
+    ],
+    "text": "2026-27 bulletin requirements; academic-year snapshot, not a personal degree audit.\nAll requirement sections below apply together. Nested alternatives retain their groups.\nAt least 15 units total to complete the major. At least 34 units total to earn a degree.\n- Prerequisites (4 units) [ALL child rows]\n  - Intro Course: COMPSCI 101L, or COMPSCI 102L, or COMPSCI 116 (COMPSCI 201 may also count)\n  - Math: MATH 111L & 112L (MATH 21 & 22 and other equivalents may also count)\n  - Math/Statistics: MATH 230, or MATH 230S, or MATH 231, or MATH 340, or STA 240L\n- Required Courses (5 units) [ALL child rows]\n  - COMPSCI 201\n  - COMPSCI 230, or COMPSCI 231D, or COMPSCI 232 (see substitutions)\n  - COMPSCI 210D, or COMPSCI 250D\n  - EITHER COMPSCI 270 OR BOTH: (one of MATH 202, MATH 212, or MATH 219) AND (one of MATH 216, MATH 218, or MATH 221)\n  - COMPSCI 330\n- Systems (1 unit) [CHOOSE ONE child rows]\n  - COMPSCI 310 or 510\n  - COMPSCI 316 or 516\n  - COMPSCI 345\n  - COMPSCI 350L or 550\n  - COMPSCI 351 or 581\n  - COMPSCI 356 or 514\n  - COMPSCI 512\n- Artificial Intelligence Core Course (1 unit) [ALL child rows]\n  - One of the following: [CHOOSE ONE child rows]\n    - COMPSCI 370 or 570\n    - COMPSCI 371 or 671\n    - COMPSCI 376\n    - COMPSCI 526\n    - COMPSCI 527\n    - COMPSCI 575\n- Electives (4 units) [ALL child rows]\n  - 3 COMPSCI courses - 200-level or higher with the QC code, one of which may be a COMPSCI independent study course\n  - 1 COMPSCI course - 200-level or higher and may be an independent study course that has a substantial emphasis on computer science topics within any department approved by the Director of Undergraduate Studies (DUS). (This course could be a social and policy oriented computing course.)\n  - A comprehensive list of elective courses is available to students in the degree audit system.",
+    "logic_reference": "program-guide-a94f14769f84a8a7",
+    "scope_note": "2026-27 bulletin only; not an entering-year equivalence or personal audit. Department page used only to verify group operators, not to substitute different AI elective lists."
+  },
+  "courses": {
+    "ECE110L": {
+      "source_id": "catalog-p1026-s00",
+      "explicit": {
+        "label": "Prerequisite/corequisite",
+        "expression": "(Engineering 103L or Engineering 105L or Computer Science 201) and (Mathematics 112L or 22 or equivalent)",
+        "source_quote": "Prerequisite/corequisite: (Engineering 103L or Engineering 105L or Computer Science 201) and (Mathematics 112L or 22 or equivalent)."
+      },
+      "minor_guidance_source_id": null
+    },
+    "ECE230L": {
+      "source_id": "catalog-p1026-s01",
+      "explicit": null,
+      "minor_guidance_source_id": "ece-minors"
+    },
+    "ECE250D": {
+      "source_id": "catalog-p1026-s02",
+      "explicit": {
+        "label": "Prerequisite",
+        "expression": "Computer Science 201",
+        "source_quote": "Prerequisite: Computer Science 201."
+      },
+      "minor_guidance_source_id": "ece-minors"
+    },
+    "ECE270DL": {
+      "source_id": "catalog-p1027-s01",
+      "explicit": {
+        "label": "Prerequisite",
+        "expression": "Physics 152L, Math 212 or 219 or 222, & ECE 110L",
+        "source_quote": "Prerequisite: Physics 152L, Math 212 or 219 or 222, & ECE 110L."
+      },
+      "minor_guidance_source_id": "ece-minors"
+    },
+    "ECE280L": {
+      "source_id": "catalog-p1027-s02",
+      "explicit": null,
+      "minor_guidance_source_id": "ece-minors"
+    },
+    "ECE331L": {
+      "source_id": "catalog-p1029-s02",
+      "explicit": {
+        "label": "Prerequisite",
+        "expression": "Electrical and Computer Engineering 230L",
+        "source_quote": "Prerequisite: Electrical and Computer Engineering 230L."
+      },
+      "minor_guidance_source_id": null
+    }
+  }
+}

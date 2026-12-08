@@ -1,0 +1,14 @@
+2026-27 Undergraduate Bulletin: MATH356 - Elementary Differential Equations (PDF page 2323)
+
+MATH356 - Elementary Differential Equations
+Course Description
+First and second order differential equations with applications; linear systems of differential equations; Fourier series and applications to partial differential
+equations. Additional topics may include stability, nonlinear systems, bifurcations, or numerical methods. Not open to students who have had Mathematics
+216 or Mathematics 353. Recommended prerequisite: Mathematics 218 or 221 and one of 202, 212, or 222.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall and/or Spring
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

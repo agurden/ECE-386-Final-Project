@@ -1,0 +1,20 @@
+2026-27 Undergraduate Bulletin: Electrical and Computer Engineering (BSE) (PDF page 92)
+
+•  Statistics Course (1 unit)
+◦  ECE 555
+◦  STA 130L
+◦ EGR 238L
+◦  STA 230
+◦  STA 231
+◦  ECE 380
+◦  STA 240L
+◦ MATH 231
+•  Electives (7 units)
+◦  Must include 4 ECE concentration courses, representing at least 2 concentration areas with at least 2 courses in the same area
+▪  Concentration areas: computer engineering and digital systems; signal processing, communications, and control systems;
+solid-state devices and integrated circuits; engineering physics; and photonics
+◦  Must include at least 1 ECE course 300-level and above
+◦  Must include at least 1 ECE Extension Elective course 300-level and above
+◦  Must include at least 1 design elective
+◦ A comprehensive list of elective courses is available to students in the degree audit system.
+A sample semester-by-semester sequencing of the requirements for the major is available online at ece.duke.edu/undergrad/degrees/planning.

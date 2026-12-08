@@ -1,0 +1,37 @@
+ECE Undergraduate Handbook (2025-2026 Academic Year, Fall) (duke.app.box.com; applicability unverified) (PDF page 2)
+
+Highlights of Important Changes from F25 Version
+
+   • Several new ECE Area Electives have been approved:
+      ◦Computer Engineering and Digital Systems
+             • ECE 351 Software Engineering
+        ◦Solid-State Devices and Integrated Circuits
+             • ECE 461/461A Ocean Engineering
+       ◦Signal Processing, Communications, and Controls
+             • COMPSCI 372 / ECE 386 Introduction to Applied Machine Learning (starting Fall
+              2026)
+             • ECE 590 / ME 555 Robot Learning
+   • Options for the Concentration in Machine Learning have been expanded:
+     ◦COMPSCI 372 for Fall 2025 and Spring 2026 has been added as an Option 5 course for
+          those two offerings.
+     ◦COMPSCI 372 has been cross-listed as ECE 386 starting in Fall of 2026 and has been
+         added as an Option 1/2/3/4/5 course starting in Fall 2026.
+     ◦COMPSCI 590 Generative Models: Foundations and Applications has been added as an
+         Option 5 course.
+    ◦ME 555 Data-Driven Dynamic Systems has been added as an Option 5 course.
+   • The following courses have been removed from the system:
+     ◦ECE 538 VLSI System Testing
+     ◦ECE 555 Probability for Electrical and Computer Engineers
+     ◦ECE 559 Advanced Digital System Design
+     ◦ECE 561 Datacenter Architecture
+     ◦ECE 563 Cloud Computing
+   • PHYSICS 152L has been removed from the pre-requisite list of ECE 230L; as a result, ECE
+     230L moved earlier in the sample schedules.
+   • Sample schedules show greater flexibility in timing for ECE core courses.
+   • Design courses listed with prerequisite courses in Table D.1.
+
+
+
+
+
+Duke ECE Undergraduate Handbook 2025-2026 v2.0 for Fall 2025 Matriculants and After      2

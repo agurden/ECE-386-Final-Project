@@ -1,0 +1,58 @@
+ME check sheet (duke.app.box.com; applicability unverified) (PDF page 2)
+
+Mechanical Engineering Annotated Check Sheet (for matriculation before Fall 2025)
+                                                    Date Taken   Grade
+       Writing
+   1.   Writing 101                                                            Required of all Duke 1st year students
+      Mathematics and Natural Science
+   2.  MATH 111L                                                      5 Course Pratt Math Sequence.
+   3.  MATH 112                                                                                                    If 2 Math APs, must still take at least 3 Math
+   4.  MATH 218D-2                                                            courses at Duke. Consult DUS if Math 219
+   5.  MATH 219                                                              content is taken elsewhere.
+   6.  MATH 353                                                     Must complete before junior year spring
+   7.  CHEM 101DL [or AP CHEM 20/21 (18/19)]
+   8.  PHY 151L [or AP PHY 25] First Year Spring                                                       If AP credit for BOTH PHY 25 & 26, then must take
+   9.  PHY 152L [or AP PHY 26]                                                       certain higher level PHY courses w/ DUS approval for
+  10.   Natural Science / Data Science / Math Elective*                               Physics requirement. This WILL NOT also satisfy the
+                                                                NS elective*
+       Engineering
+  11.  EGR 101L take in fall of 1st year if possible                                 Required for all Pratt 1st year students
+  12.  EGR 105L [or CS201] take in 1st year if possible                           Computing taken by all Pratt 1st years
+  13.  EGR 121L take in 2nd semester of 1st year if possible                         Req’d for MEMS (late soph. transfers consult DUS)
+  14.  EGR 201L prereq for EGR 244L, ME221L
+  15.  EGR 244L** prereq for ME 336L & other jr courses                       SPRING ONLY – Must complete before junior year!
+  16.  EGR 224L *** prereq for ME 344L                                    SPRING ONLY
+  17.  ME 221L prereq for ME 321L                                       Must complete before senior year!
+  18.  ME 344L *** prereq for ME 424L
+  19.  ME 331L prereq for ME 336L                                       Must complete before senior year
+  20.  ME 336L prereq for ME 431L                                       Must complete before senior year
+  21.  ME 321L **** prereq for ME421L                                   Must complete before senior year
+  22.  ME 421L **** prereq for ME 424L                                        FALL SENIOR YEAR ONLY
+  23.  ME 431L prereq for ME 424L
+  24.  ME 424L **** Capstone Design                                      SPRING SENIOR YEAR ONLY
+  25.   400-level ME Technical elective 1 § __________
+  26.   400-level ME Technical elective 2 § __________
+        Social Sciences and Humanities (SSH)                    Area
+  27.  __________                                                                   Five required (each in one of 4 Areas of Knowledge
+  28.  __________                                                                          (SS, FL, CZ, ALP)). At least one SS and 2 from the 3
+  29.  __________                                                            remaining Areas. For depth, two must be from the
+  30.  __________                                                  same department, and one of those must be at the
+  31.  __________                                                     200 level or higher. Limit of 2 APs here.
+
+       Upper-Level General Electives §§ (Two required)
+  32.  __________                                              No APs here. Not necessarily engineering. Can also
+  33.  __________                                                                          satisfy certificate, minors, 2nd major requirements
+       General Elective
+  34.  __________                                                                           Full credit course only. No APs. No ½ credit courses
+
+   *  Approved Natural Science courses in the MEMS Undergraduate Handbook; alternatives require DUS approval.
+  **   All ME students must complete EGR244L Dynamics before rising to junior year.
+ ***   2-semester Mechatronics sequence. EGR 224L (only taught in Spring) is a firm pre-requisite for ME 344L.
+****   3-semester Mechanics & Design sequence. ME 321L Mechanical Analysis must be taken junior year as a firm pre-req for ME 421L
+          (Fall only) which is a firm prereq for ME 424L Capstone Design (Spring only).
+   §   Courses must be at 400 level. Exception: Independent Study with ME faculty advisor counts. Independent study ME39X taken during
+        junior year can count as an upper level ME Technical Elective. Sophomore level independent study does not count.
+  §§  SSH electives at the 200-level of higher may be used. Upper-level engineering electives can be used, as can additional math or
+       science electives. Engineering electives at any level taken during freshman and sophomore years may be used.
+
+           Table 1b: Mechanical Engineering Annotated Check Sheet (Matriculation before Fall 2025)

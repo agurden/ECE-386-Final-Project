@@ -1,0 +1,52 @@
+ECE Undergraduate Handbook (2025-2026 Academic Year, Fall) (duke.app.box.com; applicability unverified) (PDF page 26)
+
+Table A.1: Electrical and Computer Engineering (ECE) Major (matric ≥Fall 2025)
+                                First Year
+  Fall Semester                                 Spring Semester
+ EGR 101L Engineering Design & Communication     ECE 110L Fundamentals of ECE
+ EGR 105L Computing for Engineers or            WRITING 120
+ COMPSCI 201 Data Structures & Algorithmsa
+ MATH 111L Introductory Calculus I            MATH 112L Introductory Calculus II
+ CHEM 101DL Core Concepts in Chemistryb         PHYSICS 151L Introductory Mechanicsc
+                      Sophomore Year
+  Fall Semester                                 Spring Semester
+ ECE 230L Intro. to Microelectronic Dev. and Ckts. or  ECE 280L Signals and Systems
+ ECE 280L Signals and Systems                ECE 230L Intro. to Microelectronic Dev. and Circuits
+ COMPSCI 201 Data Structures and Algorithms      ECE 250D Computer Architecture
+   (if not already taken to replace EGR 105L)
+ MATH 218D-2 Matrices and Vectors            MATH 219 Multivariable Calculus
+  Liberal Arts Elective 1d                       PHYSICS 152L Intro Electricity, Magnetism, Opticsc
+                            Junior Year
+  Fall Semester                                 Spring Semester
+ ECE 270DL Fields and Waves                 ECE Area Elective 2e
+ ECE Area Elective 1e                      ECE Electivef
+ MATH 353 Ordinary & Partial Differential Equations    Statistics Electiveg
+  Liberal Arts Elective 2d                                 Liberal Arts Elective 3d
+  Free Elective                                          Free Elective
+                            Senior Year
+  Fall Semester                                 Spring Semester
+ ECE Extension Electiveh or ECE Design Electivei     ECE Design Elective or ECE Extension Elective
+ ECE Area Elective 3e                      ECE Area Elective 4e
+  Liberal Arts Elective 4d                                 Liberal Arts Elective 5d
+  Free Elective                                          Free Elective
+
+
+
+
+
+ aStudents who place into COMPSCI 201 are not required to take EGR 105L.
+ bAP credit for CHEM 20 or 21 is also acceptable.
+ cSee Physics requirements on page 10.
+ dSee Liberal Arts requirements on page 11.
+ eSee ECE Approved Curricular Area Electives requirements on page 12 and Appendix C ECE Approved Curricular
+   Area Elective Courses starting on page 38 for a complete course listing.
+ fECE Elective: Any ECE course at the 300 level or above.
+ gSee Statistics requirements on page 10 and Table D.3 on page 44 for a list of all currently approved statistics
+    courses.
+ hSee ECE Extension Elective requirements on page 13.
+  iSee ECE Design Elective requirements on page 13 and Table D.1 on page 43 for a list of all currently approved
+   design elective courses.
+
+
+
+Duke ECE Undergraduate Handbook 2025-2026 v2.0 for Fall 2025 Matriculants and After     26

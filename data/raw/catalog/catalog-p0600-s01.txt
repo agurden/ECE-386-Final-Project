@@ -1,0 +1,13 @@
+2026-27 Undergraduate Bulletin: BME303L - Modern Diagnostic Imaging Systems (AC or GE) (PDF page 600)
+
+BME303L - Modern Diagnostic Imaging Systems (AC or GE)
+Course Description
+The underlying concepts and instrumentation of several modern medical imaging modalities. Review of applicable linear systems theory and relevant
+principles of physics. Modalities studied include X-ray radiography (conventional film-screen imaging and modern electronic imaging), computerized
+tomography (including the theory of reconstruction), ultrasound, and nuclear magnetic resonance imaging. Prerequisite: BME 244L; BME 271 or 271A or
+ECE 280L; junior or senior standing. Graduate students must get permission.
+Grading Basis                                 Course Typically Offered
+Graded                                                                 Spring Only
+Units
+Min Units:                               Max Units:
+1                                                               1

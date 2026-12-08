@@ -1,0 +1,14 @@
+2026-27 Undergraduate Bulletin: MATH353 - Ordinary and Partial Differential Equations (PDF page 2323)
+
+MATH353 - Ordinary and Partial Differential Equations
+Course Description
+First and second order ordinary differential equations with applications, Laplace transforms, series solutions and qualitative behavior, Fourier series, partial
+differential equations, boundary value problems, Sturm-Liouville theory. Intended primarily for engineering and science students. Prerequisite: (Mathematics
+202, 202D, 212, 219, or 222) and (Mathematics 216, 218-1, 218-2, or 221). Not open to students who have taken Mathematics 356.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall and/or Spring
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

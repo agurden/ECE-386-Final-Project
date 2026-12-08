@@ -1,0 +1,19 @@
+2026-27 Undergraduate Bulletin: POLSCI189FS - Introduction to Machine Learning and Computational Models in the Social Sciences (PDF page 2659)
+
+POLSCI189FS - Introduction to Machine Learning and Computational Models in the
+Social Sciences
+Course Description
+Our goal as social scientists is to build models of the world and provide advice to policy makers. Given that human actors are often strategic and the games
+they play are complex, building and testing these models is difficult and distinct from common examples of machine learning. A task that is often used to
+motivate introductions to machine learning is teaching a model to recognize hand-written characters using MNIST data (https://www.tensorflow.org/datasets/
+catalog/mnist). Our task is harder: we must build models that involve forecasting human behavior ranging from votes in a legislature to changes in stock
+prices.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall and/or Spring
+Units
+Min Units:                               Max Units:
+1                                                               1
+Crosslisted Courses
+DECSCI189FS INTRO TO MACHINE LEARNING
+General Education Curriculum Codes
+R - (R) Research, SB - (SB) Social & Behavioral Analysis: A&S Curriculum, SS - (SS) Social Sciences

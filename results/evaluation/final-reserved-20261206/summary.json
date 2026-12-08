@@ -1,0 +1,60 @@
+{
+  "reviewed_cases": 5,
+  "unscored_cases": 0,
+  "retrieval_complete": {
+    "numerator": 3,
+    "denominator": 4,
+    "fraction": 0.75
+  },
+  "retrieval_unavailable": 0,
+  "claims_correct": {
+    "numerator": 3,
+    "denominator": 4,
+    "fraction": 0.75
+  },
+  "answers_complete": {
+    "numerator": 3,
+    "denominator": 4,
+    "fraction": 0.75
+  },
+  "citations_supported": {
+    "numerator": 3,
+    "denominator": 4,
+    "fraction": 0.75
+  },
+  "full_answer_success": {
+    "numerator": 2,
+    "denominator": 4,
+    "fraction": 0.5
+  },
+  "generated_full_answer_success": {
+    "numerator": 2,
+    "denominator": 4,
+    "fraction": 0.5
+  },
+  "correct_abstentions": {
+    "numerator": 1,
+    "denominator": 1,
+    "fraction": 1.0
+  },
+  "generated_correct_abstentions": {
+    "numerator": 1,
+    "denominator": 1,
+    "fraction": 1.0
+  },
+  "errors": {
+    "numerator": 0,
+    "denominator": 5,
+    "fraction": 0.0
+  },
+  "latency": {
+    "available_cases": 5,
+    "median_total_seconds": 23.978,
+    "min_total_seconds": 11.34,
+    "max_total_seconds": 179.304
+  },
+  "reviewers": [
+    "OpenAI Codex"
+  ],
+  "note": "Small reserved-set system check. Scores reflect the named reviewer, not automatic truth verification or a population accuracy estimate."
+}

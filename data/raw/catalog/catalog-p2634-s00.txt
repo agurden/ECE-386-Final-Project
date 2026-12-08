@@ -1,0 +1,16 @@
+2026-27 Undergraduate Bulletin: PHYSICS464 - Quantum Mechanics I (PDF page 2634)
+
+PHYSICS464 - Quantum Mechanics I
+Course Description
+Introduction to the non-relativistic quantum description of matter. Topics include experimental foundations, wave-particle duality, Schrodinger wave equation,
+interpretation of the wave function, the state vector, Hilbert space, Dirac notation, Heisenberg uncertainty principle, one-dimensional quantum problems,
+tunneling, the harmonic oscillator, three-dimensional quantum problems, angular momentum, the hydrogen atom, spin, angular momentum addition, identical
+particles, elementary perturbation theory, fine/hyperfine structure of hydrogen, dynamics of two-level systems, and applications to atoms, molecules, and other
+systems. Prerequisite: Mathematics 216 or 221 and Physics 264L.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall Only
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+NW - (NW) Investigating Natural World: A&S Curriculum, NS - (NS) Natural Sciences, QS - (QS) Quantitative Studies

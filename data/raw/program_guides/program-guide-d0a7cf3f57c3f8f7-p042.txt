@@ -1,0 +1,55 @@
+Download (cee.duke.edu; applicability unverified) (PDF page 42)
+
+CEE 462L             Biological Principles in Environmental Engineering
+CEE 463L          Water Resources Engineering
+CEE 469             Integrated Environmental Design
+CEE 560            Environmental Transport Phenomena                (see CEE 560 note)
+ME 331L           Thermodynamics                                   (see ME 331L note)
+STA 130              Probability and Statistics in Engineering              (see STA 130 note)
+
+EGR 101L: If EGR 101L is not taken in the first-year then it must be replaced with an upper-level
+environmental course.
+
+CEE 560: It is recommended to have completed CEE 301L (fluids) and MATH 353 (diff eqns) before
+taking this course, however, it is not required. There is a benefit to taking this course before CEE
+462L, but it is not required. Each student should consult with their adviser to determine the
+optimal sequence for them.
+
+STA 130: The Statistics Department has opted to no longer offer STA 130 after Fall 2019.
+Further, MATH 238L will not be offered Spring 2025—and perhaps beyond. To complete this
+requirement take one of the following courses in lieu of STA 130:
+
+   o MATH 230/STA 230,  Probability
+   o MATH 231,        An Algorithmic Introduction to Probability & Applications
+   o MATH 238L/EGR 238L, Fundamentals of Data Analysis and Decision Science
+   o MATH 340,         Advanced Introduction to Probability
+   o  STA 111L,            Probability and Statistical Inference
+   o ECON 104D,          Statistical Foundations of Econometrics & Data Science
+
+Statistics AP Credit: AP credit for statistics cannot be used to satisfy the STA 130 requirement.
+
+ME 331L: ME 331L may be replaced with an approved thermodynamics course.
+
+Natural Science Elective
+
+All EnvE majors must take on of the following biology courses to satisfy the natural science
+elective:
+
+BIOLOGY 201L     Gateway to Biology: Molecular Biology
+BIOLOGY 202L     Gateway to Biology: Genetics and Evolution
+BIOLOGY 212L      General Microbiology
+
+Biology AP Credit: AP credit for BIOLOGY may be used to satisfy this requirement.
+
+Marine Lab: One of the following courses also satisfies this requirement:
+BIOLOGY 308A/309A Oceans in Human and Environmental Health
+
+Inactive Courses: The following courses satisfy this requirement; however, they are inactive
+and it is not anticipated that they will be offered again:
+BIOLOGY 275A      Biology for Engineers: Informing Engineering Decisions
+
+
+
+
+
+26                                                                2025-26 Edition v1

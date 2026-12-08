@@ -1,0 +1,44 @@
+Download (cee.duke.edu; applicability unverified) (PDF page 144)
+
+CE-S/M + AE Certificate
+
+Matriculation: F19, F20
+
+
+                        Fall Semester                                       Spring Semester
+  First Year
+ MATH 111L Differential Calculus                 MATH 112L Integral Calculus
+ CHEM 101DL Core Concepts in Chemistry           PHYSICS 151L Mechanics
+ WRITING 101 or EGR 103L                   EGR 103L or WRITING 101
+ EGR 101L, Engr Design & Communication          CEE 132L Engineering the Planet
+ Sophomore Year
+ MATH 212 Multivariable Calculus                MATH 216 Linear Algebra and Differential Eqns
+ PHYSICS 152L Electricity, Magnetism, & Optics      EGR 244L Dynamics
+ EGR 201L Mechanics of Solids                  CEE 201L Uncertainty, Design & Optimization
+ ARTHIST 285/285D/286D Modern Arch. (CZ,ALP)        Elective
+ Elective                                                   Elective
+ Junior Year
+ MATH 353 Ordinary and Partial Differential Eqns      CEE 302L Soil Mechanics
+ CEE 301L Fluid Mechanics                    CEE 422L Reinforced Concrete Design
+ CEE 421L Structural Analysis                    STA 130 Probability & Statistics
+ EGR 305 Systems Optimization & Economics             Elective
+ Senior Year
+ CEE 423L Structural Steel Design                CEE 429 Integrated Structural Design
+ CEE 311 Architectural Engineering I              CEE 411 Architectural Engineering II
+ Elective                                                   Elective
+ Elective                                                   Elective
+
+NOTES
+(1) Schedule, consisting of 34 units, assumes no AP credit
+(2) Course subject codes and numbers in bold font are typically only offered once a year—during the semester
+    indicated.
+(3) Electives are (a) 4 SS/H, (b) 1 NS, (c) 1 E&AS, (d) 1 AE certificate elective, and (d) 1 Free.
+(4) CEE 311 and CEE 411 are the 2 upper-level CEE electives; ARTHIST 285/285D/286D counts as a SS/H course
+   and possesses ALP and CZ codes.
+(5) Double counted courses: CEE 422L and CEE 423L
+
+
+
+
+
+128                            Sample Schedule                  2025-26 Edition v1

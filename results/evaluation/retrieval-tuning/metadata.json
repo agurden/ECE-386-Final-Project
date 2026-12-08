@@ -1,0 +1,55 @@
+{
+  "experiment": "retrieval_top_k_validation",
+  "plan": {
+    "parameter": "retrieval_top_k",
+    "values": [
+      3,
+      5,
+      8
+    ],
+    "validation_ids": [
+      "q01",
+      "q02",
+      "q03",
+      "q04",
+      "q05",
+      "q08",
+      "q09",
+      "q10",
+      "q11",
+      "q12",
+      "q13",
+      "q14",
+      "q15",
+      "q18",
+      "q19",
+      "q20"
+    ],
+    "split": "development",
+    "selection_rule": "Maximize fully correct/complete/cited answer rate on answerable validation cases; then overall per-case quality (sum of correctness/completeness/citations divided by 6, or correct abstention for unanswerable cases); then fewer errors; then smaller k. Candidate must correctly abstain on all three unanswerable cases; otherwise do not select a replacement.",
+    "controls": "Same corpus/index, MiniLM, entity reranker, 1700-word evidence cap, prompt, Gemma 3 4B, temperature 0, seed 42, context 4096 and output cap 1024. Rotate configuration order across questions. Record actual returned bundle counts and identical inputs.",
+    "reference_policy": "Prior AI-reviewed reference notes are provisional and require student confirmation. These questions were previously used for development; this is validation tuning, not held-out final accuracy. Reserved cases and deterministic guard/handbook cases are excluded. No automatic factual grading."
+  },
+  "config": {
+    "model": "gemma3:4b",
+    "base_url": "http://127.0.0.1:11434",
+    "timeout_seconds": 600,
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 4096,
+      "num_predict": 1024
+    }
+  },
+  "sha256": {
+    "evaluation\\retrieval_tuning_plan.json": "2d0b1f2389c16e4515f38b06c404c42840db2103bf04130918710d841a78f2fc",
+    "evaluation\\questions.json": "be5d8378e60cbc4f7a2d1d5df4c0c57259870f551a04b5495b8cb5edca103513",
+    "models\\gemma3-rag.json": "73cd10cd20218b62f4308f99655d4b58e15ced21424554380bc1c704746c1d08",
+    "data\\indexes\\embeddings.json": "dad365fe5c9490c1c795235107b6251c324de0a7448d7f14b60e71284e3dfff2",
+    "data\\processed\\chunks.jsonl": "dfa734725e36eb153d5d955d8dab2b4875b1b479b15620d7711761c4028a43f3",
+    "src\\retrieve.py": "6ff9e2c949ed60a7150d4af3ba970ba15913bb00e6ce09d517a72f769a132b09",
+    "src\\answer.py": "1e7602f38a7790613fb9538e2ee296f0868fbd77ca60b5382f00e200f912e864",
+    "C:\\Users\\agurd\\OneDrive\\Documents\\ChatGPT\\ECE 386 Final Project\\src\\tune_retrieval.py": "7d1dba02e252915dfb7ee94e7f7c2ba4f927366f03237173af157104e335cdbc",
+    "results\\evaluation\\retrieval-v4\\ai_review.json": "801b92aa3b3da361fd6f01cb3b898c38a8c66370bb5017c4f368116d49b8c525"
+  }
+}

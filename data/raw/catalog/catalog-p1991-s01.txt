@@ -1,0 +1,18 @@
+2026-27 Undergraduate Bulletin: ISS315 - Mapping History with Geographic Information Systems (PDF page 1991)
+
+ISS315 - Mapping History with Geographic Information Systems
+Course Description
+Beginner/intermediate Geographic Information System (GIS) course designed to help students learn how to investigate history spatially. Emphasizes
+perspectives, procedures, and tools that are relevant to applications of GIS in Art History and Humanistic disciplines. Designed as a hybrid lecture/lab format
+in which direct instruction is supplemented by hands on learning labs using ArcGIS software and real-world spatial data. The main skills students will gain
+are: integration of spatial and tabular data, geoprocessing, data visualization, creating features, editing features, vector and raster integration, spatial analysis,
+georeferencing.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall Only
+Units
+Min Units:                               Max Units:
+1                                                               1
+Crosslisted Courses
+VMS304 MAPPING HISTORY WITH GIS, ARTHIST315 MAPPING HISTORY WITH GIS, CMAC315 MAPPING HISTORY WITH GIS
+General Education Curriculum Codes
+STS - (STS) Science, Technology, and Society, CZ - (CZ) Civilizations

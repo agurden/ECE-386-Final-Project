@@ -1,0 +1,15 @@
+2026-27 Undergraduate Bulletin: ECON445 - Economics of Crime (PDF page 1094)
+
+ECON445 - Economics of Crime
+Course Description
+In the United States there is widespread interest across the political spectrum in reforming criminal justice policies. Social scientists have responded to this
+phenomenon with a flurry of research attempting to understand the circumstances that led to the creation of this new, expansive criminal justice system and its
+consequences. This course considers empirical research from economics literature on a variety of topics related to the criminal justice system. STATA or R
+required. Prerequisite: Economics 204D.
+Grading Basis                                 Course Typically Offered
+Graded                                                                   Occasionally
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+SB - (SB) Social & Behavioral Analysis: A&S Curriculum, SS - (SS) Social Sciences

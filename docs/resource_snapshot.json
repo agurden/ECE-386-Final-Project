@@ -1,0 +1,172 @@
+[
+  {
+    "source_id": "arc-learning-consultations",
+    "url": "https://arc.duke.edu/learning-consultations/",
+    "requested_url": "https://arc.duke.edu/learning-consultations/",
+    "accessed_at": "2026-11-27",
+    "html_sha256": "bbc4d66d76c247664ed42156f842aaafb8dd9820d78e42e954a17605332d4468",
+    "text_sha256": "1817ebf9fda222492fc12ed29e0af7cca50637a38737704961dc76e032958049",
+    "words": 740,
+    "scope_note": "Undergraduate learning strategies and consultation process; not course-content tutoring."
+  },
+  {
+    "source_id": "arc-peer-education",
+    "url": "https://arc.duke.edu/peer-education/",
+    "requested_url": "https://arc.duke.edu/peer-education/",
+    "accessed_at": "2026-11-27",
+    "html_sha256": "ab831e189a93a3284a1bd6d5fa93c85c55599001fa48e9109268ba191e1cf6fd",
+    "text_sha256": "6e7365194674d738f968a172cd0da4497777e294d82b361a8fbc1358b67f9cc2",
+    "words": 787,
+    "scope_note": "Peer-group services and individual-tutoring referral conditions. Course lists and signup dates are snapshot-specific."
+  },
+  {
+    "source_id": "arc-voice-lab",
+    "url": "https://arc.duke.edu/voice-lab/",
+    "requested_url": "https://arc.duke.edu/voice-lab/",
+    "accessed_at": "2026-11-27",
+    "html_sha256": "02564c91385909622dc08f51585e9a5f1ed2c4d86bdfd5877652b69b39871517",
+    "text_sha256": "5adb54ceb6b5ca2c14d5f1513885b0fd4d4a5b334efaa4f8b8813bfeeb57de29",
+    "words": 176,
+    "scope_note": "Communication and presentation support."
+  },
+  {
+    "source_id": "writing-communication-center",
+    "url": "https://wrp.duke.edu/wcc",
+    "requested_url": "https://wrp.duke.edu/wcc",
+    "accessed_at": "2026-11-27",
+    "html_sha256": "1b3049cd471bb401ca414beae25d3676c364e8ff2d37fa8c1570db357d8ea256",
+    "text_sha256": "74f873889034541e630494e25c1d39da3a4fe2f7f8c0d68d78ac79b783b49064",
+    "words": 720,
+    "scope_note": "Writing support, consultation types, and user eligibility. Hours may change."
+  },
+  {
+    "source_id": "writing-appointments",
+    "url": "https://wrp.duke.edu/twp-writing-studio/appointments/appointment",
+    "requested_url": "https://wrp.duke.edu/twp-writing-studio/appointments/appointment",
+    "accessed_at": "2026-11-27",
+    "html_sha256": "0ed1c451c33cfa347b1af0f81553c4897bf3fa5b2ca892c3e045037c6d1fc4ad",
+    "text_sha256": "1283ce773674f14321c7b10eb8d0aae106763076b8b76e7808e48cbbf0401ca1",
+    "words": 438,
+    "scope_note": "Appointment process, synchronous and asynchronous eligibility, and appointment policies."
+  },
+  {
+    "source_id": "trinity-quad-advising",
+    "url": "https://advising.duke.edu/academic-advising-center/who-we-are/",
+    "requested_url": "https://advising.duke.edu/academic-advising-center/who-we-are/",
+    "accessed_at": "2026-11-27",
+    "html_sha256": "f53daab50066c57fe6290bafe4c35bd0885ea9be2851f43f446478c16ff57ccb",
+    "text_sha256": "8fc44ca4187b70d267ec8be56797c89b12ff8f39f509edfc2fd9a9eac31720cf",
+    "words": 88,
+    "scope_note": "Trinity pre-major advising; do not apply this assignment process to Pratt."
+  },
+  {
+    "source_id": "pratt-advising",
+    "url": "https://pratt.duke.edu/life/resources/advising/",
+    "requested_url": "https://pratt.duke.edu/life/resources/advising/",
+    "accessed_at": "2026-11-27",
+    "html_sha256": "c0f7142fe11878ac91f025c0fa06075c6f3a45038158306e0db23f61ee6f4b27",
+    "text_sha256": "1b57ceeebbf0711b2c91a550ef91c56ef5207f80d94fd50fb112a4c85a2b5030",
+    "words": 628,
+    "scope_note": "Engineering advising; page also includes graduate information, which must retain its audience label."
+  },
+  {
+    "source_id": "math-help-rooms",
+    "url": "https://math.duke.edu/undergraduate/help-tutoring/help-rooms",
+    "requested_url": "https://math.duke.edu/undergraduate/help-tutoring/help-rooms",
+    "accessed_at": "2026-11-27",
+    "html_sha256": "f3661d8d4157f64c54927b445b0e91d1eb655c4bc96d18d21f35da77875a1063",
+    "text_sha256": "00a7d91ff9aa5e036840cb16722816b33b122b902cbaed667d5a06c612feef8e",
+    "words": 451,
+    "scope_note": "Drop-in math support and course coverage. Hours, locations, and closures are dated snapshot information."
+  },
+  {
+    "source_id": "library-undergraduate-services",
+    "url": "https://library.duke.edu/services/undergraduate",
+    "requested_url": "https://library.duke.edu/services/undergraduate",
+    "accessed_at": "2026-11-27",
+    "html_sha256": "8f51ef3a719e5a3854a695139e64e08a0466c8e02cd1ad421037557ac4255b2c",
+    "text_sha256": "65d65fae7accb2357974f2600d4feb8d1b49da6d89f54aa232f454f887fd86d9",
+    "words": 191,
+    "scope_note": "Undergraduate library services and research help; live availability is not captured."
+  },
+  {
+    "source_id": "access-accommodation-requests",
+    "url": "https://access.duke.edu/requests/",
+    "requested_url": "https://access.duke.edu/requests/",
+    "accessed_at": "2026-11-27",
+    "html_sha256": "93c9e2f17bb616c0743682e68c030b327e312b209bfbc6af79f519fdc5aec67a",
+    "text_sha256": "c7ccd445938c52f6d9f6fed453acb58ce35b6236a1f8f39a3d39343f09813312",
+    "words": 249,
+    "scope_note": "Student request process; employee and visitor requirements on the same page must not be applied to students."
+  },
+  {
+    "source_id": "ece-degree-planning",
+    "url": "https://ece.duke.edu/students/bse-degree-planning/",
+    "requested_url": "https://ece.duke.edu/students/bse-degree-planning/",
+    "accessed_at": "2026-11-27",
+    "html_sha256": "b17955063d176510d91486e7b9b0463d69fac4fb4e9a3350e9829b542f7f52dd",
+    "text_sha256": "d4391f8857f80b3d746f2546b527f0e60ea54a26c4245031f3951d1ede17574f",
+    "words": 958,
+    "scope_note": "ECE requirements, sample plans, and document links. Distinguish Fall 2025 onward from Summer 2025 and earlier matriculants; sample plans are illustrative."
+  },
+  {
+    "source_id": "ece-curricular-areas",
+    "url": "https://ece.duke.edu/academics/undergrad/areas/",
+    "requested_url": "https://ece.duke.edu/academics/undergrad/areas/",
+    "accessed_at": "2026-11-27",
+    "html_sha256": "1a73250ec7d22436587cd00b29e3974dd433e666b929093fa20d059c2f202a80",
+    "text_sha256": "59f0d67fca3e43c1c7e7c0e02ca73be6836b9b6e90d8118c02c7910ffaf6418f",
+    "words": 2029,
+    "scope_note": "Approved ECE area courses, prerequisites, and dormant/formerly offered courses; snapshot lists update as of October 19, 2026. Typical terms are not guaranteed live offerings."
+  },
+  {
+    "source_id": "ece-concentrations",
+    "url": "https://ece.duke.edu/academics/undergrad/concentrations/",
+    "requested_url": "https://ece.duke.edu/academics/undergrad/concentrations/",
+    "accessed_at": "2026-11-27",
+    "html_sha256": "acf772401a80f75df6e295441d52a92c12879fb72b9eb938f929659d75686a95",
+    "text_sha256": "ad59c6cee39e44caa9ed5508171f65c1cbcb220f8f84da8a6896120e1fe45e41",
+    "words": 640,
+    "scope_note": "Transcriptable ECE concentrations; do not confuse with the curricular-area breadth/depth requirement."
+  },
+  {
+    "source_id": "ece-minors",
+    "url": "https://ece.duke.edu/academics/undergrad/minors/",
+    "requested_url": "https://ece.duke.edu/academics/undergrad/minors/",
+    "accessed_at": "2026-11-27",
+    "html_sha256": "be18e0c2af0767f145fb35388df0e2a1b007bc1835d9677dcb300f3dfdd35c45",
+    "text_sha256": "b0892276438672436a51730dad79a5323c6657618d1cc2009cd3f4a4dcb145c7",
+    "words": 1528,
+    "scope_note": "Eligibility and requirements for minors described by ECE; distinguish the ECE minor from a major or concentration."
+  },
+  {
+    "source_id": "ece-senior-design",
+    "url": "https://ece.duke.edu/students/senior-design/",
+    "requested_url": "https://ece.duke.edu/students/senior-design/",
+    "accessed_at": "2026-11-27",
+    "html_sha256": "92cd413774361a5e04d4dabdba67087cc5c8ca6b06fb3ccae06ea0dfc9915e04",
+    "text_sha256": "67a8fd18a38c86578c7118e9619f26ab3fd9e75fc577e7cb4008bbbcb69187b0",
+    "words": 227,
+    "scope_note": "Senior design expectations and approved design electives. Typical fall/spring listings do not guarantee current availability."
+  },
+  {
+    "source_id": "trinity-major-declaration",
+    "url": "https://advising.duke.edu/major-declaration/",
+    "requested_url": "https://advising.duke.edu/major-declaration/",
+    "accessed_at": "2026-11-27",
+    "html_sha256": "9744dc3a0215c96c88d99994f8ccd49e085c97a8f695bed1e118c9283520ba90",
+    "text_sha256": "f750579c0a9ff202b71e3210d94861dfbcdd95e64c78d6676d5f3f2a3d6a0a21",
+    "words": 907,
+    "scope_note": "Trinity declaration and planning process; do not apply these steps to Pratt without supporting evidence."
+  },
+  {
+    "source_id": "registrar-academic-plan-change",
+    "url": "https://registrar.duke.edu/help-guides/academic-plan-change/",
+    "requested_url": "https://registrar.duke.edu/help-guides/academic-plan-change/",
+    "accessed_at": "2026-11-27",
+    "html_sha256": "1d1c3c3d1dc0bc5131c21b6534650194c1d8c149ec42a546411bf1f995a87049",
+    "text_sha256": "c3d7f83524be7fe63c5baf52cf734cc2f942a47e77c3a71f1057a277e2dda238",
+    "words": 342,
+    "scope_note": "DukeHub plan changes with separate Trinity/Pratt restrictions and exceptions for graduating students."
+  }
+]

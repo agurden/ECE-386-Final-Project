@@ -1,0 +1,56 @@
+Download Handbook (duke.app.box.com; applicability unverified) (PDF page 66)
+
+BME 523      Biomedical Polymers
+   BME 524      Nanotechnology in Medicine
+  BME 517      Neuronal Control of Movement
+  BME 521      Biomaterials: Interfaces between Materials and Biology
+  BME 522     Advanced Biomaterials
+  BME 523      Biomedical Polymers
+  BME 524      Nanotechnology in Medicine
+  BME 525      Biomedical Materials and Artificial Organs (C-L: ME 518)
+  BME 526       Elasticity (C-L: CEE 521)
+  BME 527      Cell Mechanics and Mechanotransduction
+  BME 528      Biofluid Mechanics
+  BME 529      Theoretical and Applied Polymer Science (C-L: ME 514)
+  BME 530      Introduction to Tissue Biomechanics
+  BME 531      Intermediate Biomechanics
+  BME 535      Biomedical Aspects of Blasts and Ballistics
+  BME 542       Principles of Ultrasound Imaging
+  BME 543L     Cardiac Ultrasound Imaging and Function
+  BME 544       Digital Image Processing
+  BME 545      Acoustics and Hearing
+  BME 546     MRI: Physical Principles and Sequence Design
+  BME 547      Medical Software Design
+  BME 548L    Machine Learning and Imaging
+  BME 550     Modern Microscopy
+  BME 551L    Biomedical Optical Spectroscopy and Tissue Optics
+  BME 552     Advanced Optics (C-L: Physics 621 and ECE 541)
+  BME 553     Deep Tissue Optics
+  BME 554L    Embedded Medical Devices
+  BME 555     Advances in Photonics
+  BME 560      Molecular Basis of Membrane Transport
+  BME 561      Synaptic Biology Synthetic Technology
+  BME 562      Biology by Design
+  BME 563      Transport Process in HIV Transmission and Prevention
+  BME 564L    Gene Engineering Lab
+  BME 565L     Environmental Molecular Biotechnology (C-L: CEE 661L)
+  BME 566      Transport Phenomena: Cells and Organs
+  BME 567      Biosensors
+  BME 568      Laboratory in Cellular and Biosurface Engineering
+  BME 569      Cell Transport Mechanisms
+  BME 570      Introduction to Biomolecular Engineering
+  BME 571L    Biotechnology and Bioprocess Engineering
+  BME 574     Modeling and Engineering Gene Circuits
+  BME 577     Drug Delivery
+  BME 578      Quantitative Cell and Tissue Engineering
+  BME 580     An Introduction to Biomedical Data Science
+  BME 581L    Computational Drug Development
+    *Cross-listing (C-L) is shown if the course is administered by another department.
+
+   General Electives:
+  BME 195FS   Medical Instrumentation in the Developing World
+  BME 230L    Global Women’s Health Technologies
+  BME 500-1    Regulation and Reimbursement of Medical Products: Practice and Policy
+
+
+Version 2026-2027                                                                      65

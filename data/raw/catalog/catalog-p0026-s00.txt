@@ -1,0 +1,29 @@
+2026-27 Undergraduate Bulletin: B.4.d. The Pratt First-Year Curriculum (PDF page 26)
+
+B.4.d. The Pratt First-Year Curriculum
+The first year of study in the Pratt School of Engineering is largely common to all engineering students, with seven of the eight first-year courses being required
+by all engineering majors. The first-year curriculum offers
+•  a general education in the fundamentals of mathematics, physics, and chemistry, on which the science and practice of engineering are based;
+•  instruction in modern engineering problem solving skills, including the use of digital technology for both computational and laboratory applications;
+and
+•  instruction to build skills in effective academic writing, through satisfaction of the university writing requirement.
+Students predisposed toward a particular Pratt major use the eighth course to begin fulfilling degree requirements for that major as indicated below, while
+undecided students are encouraged to use this eighth course to aid in their subsequent selection of a major. The general layout for the curriculum is as follows
+(assuming no AP credit):
+FIRST SEMESTER                COURSES          SECOND SEMESTER                  COURSES
+MATH 111L                                  1.0              MATH 112L                                        1.0
+CHEM 101DL                                1.0                 PHYSICS 151L                                     1.0
+EGR 105L                                    1.0                WRITING 120                                     1.0
+EGR 101L                                    1.0                        Technical Course                                   1.0
+Total                                         4.0                       Total                                               4.0
+In the event that Entrance credit (PMC/AP/IPC) is granted for one or more of the above courses, substitutions of upper-level technical requirements can be made
+or other curricular interests may be pursued (including first-year Focus Programs or initiation of a Trinity second major, minor, or certificate program).
+The first-year technical course should be selected according to the student’s intended major:
+INTENDED MAJOR                               SUGGESTED TECHNICAL COURSE
+Biomedical Engineering                                BIOLOGY 201L
+Civil Engineering                                    CEE 132L
+Electrical and Computer Engineering                        ECE 110L
+Environmental Engineering                              CEE 132L
+Mechanical Engineering                              EGR 121L
+Undecided                                                               Select from all above
+B.4. Pratt School Degree Requirements

@@ -1,0 +1,46 @@
+ECE Undergraduate Handbook (2025-2026 Academic Year, Fall) (duke.app.box.com; applicability unverified) (PDF page 23)
+
+8.2. Requirements for a Minor in Machine Learning and Artificial
+     Intelligence
+A minor in machine learning and artificial intelligence provides Duke undergraduates with a cred-
+itable exposure to this rapidly growing field in a way that complements the program of study in
+their first major. It is designed to provide students with the foundations of ML/AI while providing
+the opportunity to explore advanced topics tailored to a student’s specific interests.
+
+The minor in machine learning and artificial intelligence requires a minimum of five technical courses.
+Three courses provide the statistical and practical underpinnings of the field and two must be upper-
+level courses.
+
+     • Fundamental courses (3): Complete the following coursesa:
+          ◦Intermediate Statistics/Probability
+               • ECE 480 Applied Probability for Statistical Learning
+          ◦Introductory Machine Learning & Artificial Intelligence
+               • ECE 580 Introduction to Machine Learning
+          ◦Intermediate Machine Learning & Artificial Intelligence (choose one):
+               • ECE 682D/CS 571D/STA 561D
+               • ECE 687D/CS 671D/STA 671D
+     • Upper-level courses (2): Two courses at or above the 300-level
+      ◦ECE 585 Signal Detection and Extraction Theory
+      ◦ECE 588 Image & Video Processing
+      ◦ECE 661 Computer Engineering Machine Learning & Deep Neural Networks
+      ◦ECE 662 Machine Learning Acceleration & Neuromorphic Computing
+      ◦ECE 684 Natural Language Processing
+      ◦ECE 685D Deep Learning
+      ◦COMPSCI 527 Computer Vision
+      ◦MATH 412 Topological Data Analysis
+      ◦MATH 465/COMPSCI 445 Introduction to High Dimensional Data Analysis
+      ◦STA 340 Introduction to Statistical Decision Analysis
+      ◦STA 360 Bayesian Inference and Modern Statistical Methods
+     ◦ME 555 (F23, F24, F25): Robot Learning
+      ◦BME 590 (F23) Machine Learning in Pharmacology
+      ◦ECE 590 Special Topics courses on machine learning and artificial intelligence topics
+            (with ECE DUS approval)
+
+   aStudents with credit for any of these courses (e.g., exact or equivalent course taken to satisfy a requirement of
+      their major(s)) may substitute additional upper-level courses. The ECE DUS must approve such exceptions.
+
+
+
+
+
+Duke ECE Undergraduate Handbook 2025-2026 v2.0 for Fall 2025 Matriculants and After     23

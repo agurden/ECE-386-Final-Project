@@ -1,0 +1,14 @@
+# AI-generated with OpenAI Codex; see ATTRIBUTION.md, implementation step 1.
+__pycache__/
+*.py[cod]
+.venv/
+.env
+tmp/
+data/processed/*.jsonl
+data/indexes/*
+!data/indexes/.gitkeep
+
+# Self-assessment is submitted separately on Gradescope; retain copies locally.
+SELF_ASSESSMENT*.docx
+# Temporary Microsoft Office lock files are not project deliverables.
+~$*

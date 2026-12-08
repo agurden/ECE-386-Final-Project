@@ -1,0 +1,14 @@
+2026-27 Undergraduate Bulletin: ECE380 - Introduction to Random Signals and Noise (PDF page 1034)
+
+ECE380 - Introduction to Random Signals and Noise
+Course Description
+Introduction to probability and random processes with example applications to processing data with uncertainty. Probability, conditional probability, discrete &
+continuous random variables, expected values, characteristic functions, multiple random variables. Intro to random processes, random discrete-time signals,
+power spectrum, autocorrelation, analysis of linear systems driven by wide-sense stationary random processes. Gaussian random processes, band limited white
+Gaussian noise. Intro to binary hypothesis testing, Bayesian signal detection, applications involving uncertain & random signals & noise. Prerequisite: ECE
+280L, Math 212 or 219.
+Grading Basis                                 Course Typically Offered
+Graded                                                                 Spring Only
+Units
+Min Units:                               Max Units:
+1                                                               1

@@ -1,0 +1,58 @@
+{
+  "note": "Real web API checks; source-based review required. No held-out claim.",
+  "health": {
+    "backend_revision": "546212ed8820",
+    "model": "gemma3:12b",
+    "ready": true
+  },
+  "config_sha256": "0e3d3c6062c5945dbc6610659ce09611beb92d334518a82770107d630c0b5216",
+  "turns": [
+    {
+      "question": "How are the graduation requirements broken down for an ECE major at Duke?",
+      "result": {
+        "answer": "The general requirements and departmental requirements for a BSE with the electrical and computer engineering major require the completion of 34 distinct courses, including:\n\n- WRITING 101 or 120\n- EGR 101L\n- A computing course (see NOTE 1)\n- Five mathematics courses\n- Three natural science courses\n- Five liberal arts courses\n- An additional approved course in statistics or mathematics\n- COMPSCI 201\n- Five foundation courses: ECE 110L, 230L, 250D, 270DL, and 280L\n- Four approved ECE Area Electives (in two different areas with at least two courses in one area)\n- One ECE course at the 300-level or above\n- One ECE Extension Elective course selected from: a 300+ regular course in ECE, BME, MEMS, or CEE; an upper-level independent study in ECE; or specific courses in Biology, Chemistry, Physics, etc. (choices vary by entry year)\n- An approved ECE Design Elective\n- Four Free Electives [1]",
+        "conversation_seconds": 79.575,
+        "original_question": "How are the graduation requirements broken down for an ECE major at Duke?",
+        "resolved_question": "How are the graduation requirements broken down for an ECE major at Duke?",
+        "rewrite_used": false,
+        "sources": [
+          {
+            "accessed_at": "2026-11-27",
+            "citation": 1,
+            "pdf_pages": [],
+            "scope_note": "ECE requirements, sample plans, and document links. Distinguish Fall 2025 onward from Summer 2025 and earlier matriculants; sample plans are illustrative.",
+            "text": "Degree Requirements\n\nThe general requirements and departmental requirements for a BSE with the electrical and computer engineering major require the completion of 34 distinct courses:\n\n- All BSE students must take WRITING 101 or 120, EGR 101L, a computing course (see NOTE 1), five mathematics courses, three natural science courses, and 5 liberal arts courses – see https://pratt.duke.edu/academics/undergrad/requirements/ for more information on these general requirements and restrictions.\n- In addition, students pursuing an ECE major must take:\n  - An additional approved course in statistics or mathematics,\n  - COMPSCI 201\n  - 5 foundation courses in electrical engineering: ECE 110L, 230L, 250D, 270DL, and 280L\n  - 4 approved ECE Area Electives , in two different areas with at least two courses in one of the elected areas\n  - 1 Elective ECE Course at the 300-level or above\n  - 1 ECE Extension Elective course selected from: a 300-level (or above) course as follows\n    - Any upper-level (300+) regular course in ECE, BME, MEMS, or CEE, or\n    - An upper-level (300+) independent study in ECE, or\n    - BIOLOGY 201L, 202L, 203L, 275A, CHEM 201DL, 202DL, or 210DL, or PHYS 264L, or,\n    - An upper-level (300+) course as follows:\n      - Summer 2025 matriculants and before may choose an upper-level (300+) course from the departments of Biology, Chemistry, Computer Science, Evolutionary Anthropology, Mathematics, Physics, Psychology & Neuroscience, or Statistical Science that has an NS and/or QS code (and does not have an SS code)\n      - Fall 2025 matriculants and after may choose an upper-level (300+) course that has an NW and/or QC code\n    - Neither Independent Study courses from other departments nor AP/IPC credits can be used to satisfy the ECE Extension Elective requirement.\n  - An approved ECE Design Elective (note: all pre-requisites must be completed before enrolling in this course!)\n  - 4 Free Electives\n\nAn elective course that belongs to more than one requirement category may be counted only once.\n\nNOTE 1: Students who place into COMPSCI 201 are not required to take EGR 105L – it may be replaced with a free elective.",
+            "title": "Duke ECE: BSE Degree Planning, Handbooks and Checksheets",
+            "url": "https://ece.duke.edu/students/bse-degree-planning/"
+          }
+        ],
+        "status": "answered"
+      },
+      "request_seconds": 79.593
+    },
+    {
+      "question": "How are the credits broken down for a mechanical engineering major at Duke?",
+      "result": {
+        "answer": "The Bachelor of Science in Engineering (BSE) degree with a mechanical engineering major requires the completion of 34 courses: 19 general requirements, and 15 departmental requirements [1].",
+        "conversation_seconds": 14.854,
+        "original_question": "How are the credits broken down for a mechanical engineering major at Duke?",
+        "resolved_question": "How are the graduation requirements broken down for a mechanical engineering major at Duke?",
+        "rewrite_used": true,
+        "sources": [
+          {
+            "accessed_at": "2026-11-27",
+            "citation": 1,
+            "cohort": "Not manually verified; do not assume current cohort applicability",
+            "pdf_pages": [],
+            "scope_note": "Departmental source; edition and entry-year applicability not yet manually verified. Preserve school, degree, and cohort distinctions.",
+            "text": "Degree Requirements The Bachelor of Science in Engineering (BSE) degree with a mechanical engineering major requires the completion of 34 courses: 19 general requirements, and 15 departmental requirements The freshman year course sequence represents the Signature First Year Experience —enabling all students to fully explore their options before choosing a major. These courses lay the foundation for advanced engineering courses by establishing and reinforcing the principles of mathematics, physics, chemistry, writing and computation. Core courses for the ME major start in the second year.",
+            "title": "Degree Planning (BSE) (mems.duke.edu; applicability unverified)",
+            "url": "https://mems.duke.edu/students/bse-degree-planning/"
+          }
+        ],
+        "status": "answered"
+      },
+      "request_seconds": 14.862
+    }
+  ]
+}

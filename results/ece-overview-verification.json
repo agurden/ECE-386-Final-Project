@@ -1,0 +1,45 @@
+{
+  "verified_on": "2026-12-06",
+  "note": "Artifact, configuration and running-server verification; source-based review remains AI-produced and pending student confirmation. Software tests were separately run, all 106 passed. No new accuracy score.",
+  "checks": {
+    "saved_input_code_hashes_match": true,
+    "default_equals_tested_profile": true,
+    "default_matches_live_web_run": true,
+    "baseline_4b_preserved": true,
+    "active_backend_matches_code": true,
+    "active_backend_matches_live_web_run": true,
+    "active_model_ready": true,
+    "seven_conversational_turns": true,
+    "two_live_web_turns": true
+  },
+  "tracked_run_inputs": {
+    "evaluation\\ece_overview_conversations.json": true,
+    "models\\gemma3-overview.json": true,
+    "src\\chat.py": true,
+    "src\\answer.py": true,
+    "src\\retrieve.py": true,
+    "src\\evaluate_chat.py": true,
+    "src\\context_layout.py": true,
+    "data\\sources.json": true,
+    "data\\indexes\\embeddings.json": true,
+    "data\\processed\\chunks.jsonl": true
+  },
+  "active_health": {
+    "backend_revision": "546212ed8820",
+    "model": "gemma3:12b",
+    "ready": true
+  },
+  "software_tests_passed": 106,
+  "sha256": {
+    "models/gemma3.json": "0e3d3c6062c5945dbc6610659ce09611beb92d334518a82770107d630c0b5216",
+    "models/gemma3-4b.json": "1cee119a581f4b4ab484dc38b744cea03138e1cc95f4bdb49d9385bb378d7516",
+    "src/context_layout.py": "f8937b16a53f259e14a22d20203a445c2d7f581d29a60f96f57eedcacdb84108",
+    "src/answer.py": "ec4c4f12e7b35280c4d56e7b9999dbbf04816ac994acb7e24049014ea27411f7",
+    "src/web.py": "5304c95e24e99c14eedfb2bcb5fa0a6195fe222aee04b0c45197610174800e1e",
+    "src/evaluate_chat.py": "18410ed9ba6636fd0a8f4b622bbd5c8991d1fa6ef5d9f3ded0267707e5448fa1",
+    "data/raw/ece-degree-planning.html": "2f622836ffe749c9cad5719ea7a7bbc4da4347202091cdd69650b7ee3cbc6322",
+    "results/ece-overview-conversations.json": "41aa132d1a3a26cd2f50280f60399436ab77305e330589fd69852ff68cbd589c",
+    "results/ece-overview-web.json": "3b019768628419aca2b12a5123d7994b5c52ae110c740a1e28ff187e136e0873",
+    "results/ece_overview_check.md": "4e86bff0baa3c1132b13d650a32c224df4dba6489aacb9ace7c7095ad64904f3"
+  }
+}

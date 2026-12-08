@@ -1,0 +1,15 @@
+2026-27 Undergraduate Bulletin: EGR105L - Computing for Engineers (PDF page 1177)
+
+EGR105L - Computing for Engineers
+Course Description
+Introduction to computational thinking, modeling, and programming to solve authentic engineering problems. Students will learn to visualize data; as well as a
+design, test, and deliver solutions with an industry-standard computational tools. Topics include: devising an algorithm and writing, documenting, testing, and
+debugging code. Course emphasizes both strategic collaboration and individual resourcefulness in seeking solutions. Primary computational language used in
+this class is Python. No prior knowledge of computer programming is required. Open to Pratt first-year students. Others, by permission only.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall and/or Spring
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+QC - (QC) Quant & Comp Reasoning: A&S Curriculum

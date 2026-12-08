@@ -1,0 +1,12 @@
+2026-27 Undergraduate Bulletin: ME473 - Aerospace Structures (PDF page 2343)
+
+ME473 - Aerospace Structures
+Course Description
+A rigorous course covering the analysis of aerospace structures. Basic elasticity, the stiffness method, plate and box-like structures, buckling, vibrations, loads,
+materials, design. Some project work and use of software. Prerequisite: EGR 201L, EGR 244L, Math 216. Use of Sakai. Text: Megson, 'Aircraft Structures',
+Eslevier, 2012.
+Grading Basis
+Graded
+Units
+Min Units:                               Max Units:
+1                                                               1

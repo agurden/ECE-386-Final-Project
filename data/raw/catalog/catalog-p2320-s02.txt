@@ -1,0 +1,15 @@
+2026-27 Undergraduate Bulletin: MATH304 - Introduction to Cryptography (PDF page 2320)
+
+MATH304 - Introduction to Cryptography
+Course Description
+Introduction to techniques in cryptography, accompanied by analysis of historical and societal consequences. Topics include elementary combinatorics and
+number theory, including modular arithmetic and prime numbers; classical ciphers and accompanying attacks; the Enigma machines; modern encryption
+schemes, including public channel cryptography. Prerequisite: Mathematics 212, 216, 219, 221, or 222, or consent of instructor. Not open to students who have
+taken Mathematics 404.
+Grading Basis                                 Course Typically Offered
+Graded                                                                   Occasionally
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+STS - (STS) Science, Technology, and Society, QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

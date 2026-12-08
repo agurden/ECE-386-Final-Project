@@ -1,0 +1,30 @@
+ECE Undergraduate Handbook (2025-2026 Academic Year, Fall) (duke.app.box.com; applicability unverified) (PDF page 4)
+
+• The following courses have been removed from the system:
+     ◦ECE 486 Wireless Communication Systems
+     ◦ECE 525 Semiconductor Physics
+     ◦ECE 562 Energy-Efficient Computer Systems
+     ◦ECE 578 Inverse Problems in Electromagnetics and Acoustics
+     ◦ECE 584 Acoustics and Hearing
+     ◦ECE 611 Nanoscale and Molecular Scale Computing
+     ◦ECE 676 Lens Design
+   • The following courses, while still in the system, have not been taught for several semesters,
+      are currently considered dormant, and will not be included in this handbook:
+     ◦ECE 488 Digital Image and Multidimensional Processing
+     ◦ECE 489 Advanced Robot System Design
+     ◦ECE 496 Wireless Technology and Wave Propagation
+     ◦ECE 561 Datacenter Architecture
+     ◦ECE 563 Cloud Computing
+     ◦ECE 573 Optical Communication Systems
+     ◦ECE 577 Computational Electromagnetics
+     ◦ECE 582 Digital Signal Processing
+     ◦ECE 631 Analog and RF Integrated Circuit Design, Fab and Test
+     ◦ECE 681 Pattern Classification and Recognition Technology
+     ◦ECE 683 Digital Communication Systems
+     ◦ECE 686 Adaptive Filters
+
+
+
+
+
+Duke ECE Undergraduate Handbook 2025-2026 v2.0 for Fall 2025 Matriculants and After      4

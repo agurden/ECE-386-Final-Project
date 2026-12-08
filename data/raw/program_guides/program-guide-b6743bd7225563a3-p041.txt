@@ -1,0 +1,35 @@
+ECE Undergraduate Handbook (2025-2026 Academic Year, Fall) (duke.app.box.com; applicability unverified) (PDF page 41)
+
+C.4. Engineering Physics
+The discipline concerned with the underlying laws of nature (specifically those governing electro-
+magnetic, optical, and quantum phenomena) and how those laws can be applied. Application areas
+for electromagnetics, optics, and quantum mechanics are extremely broad and include communica-
+tion systems, radar, radio astronomy, transmission lines, waveguides, optical fibers, cameras, remote
+sensing, quantum-based communication encryption, and quantum computing.
+
+
+                Table C.4: Approved Engineering Physics Area Courses
+   • ECE 340L Optics and Photonics [ECE 270DL]
+   • ECE 370D Intermediate Electromagnetic Theory [ECE 270DL]
+   • ECE 420/520 (Grad) Intro to Quantum Engineering [ECE 270DL and ECE 280L and Math 218D-2]
+   • ECE 521 Quantum Mechanics [Math 216 or Math 218D-2]
+   • ECE 522 Quantum Engineering with Atoms [ECE 521 or PHY 464] (course taught as ECE 590 S23
+      also counts)
+   • ECE 523 Quantum Computing [ECE 521 or PHYSICS 464]
+   • ECE 524 Introduction to Solid State Physics [ECE 521 or PHYSICS 264L]
+   • ECE 541 Advanced Optics [ECE 340L]
+   • ECE 542 Holography and Coherent Imaging [ECE 270DL]
+   • ECE 543 Statistical Optics [ECE 270DL]
+   • ECE 571 Electromagnetic Theory [ECE 270DL]
+   • ECE 572 Electromagnetic Communication Systems [ECE 270DL]
+   • ECE 574 Waves in Matter [ECE 270DL]
+   • ECE 575 Microwave Electronic Circuits [ECE 270DL]
+   • ECE 577 Computational Electromagnetics [ECE 270DL]
+   • ECE 621 Quantum Error Correction [ECE 420 or ECE 520 or ECE 523]
+   • ECE 623 Quantum Information Theory [ECE 521 or PHYSICS 464 or (MATH 216 or 218D-2)]
+
+
+
+
+
+Duke ECE Undergraduate Handbook 2025-2026 v2.0 for Fall 2025 Matriculants and After     41

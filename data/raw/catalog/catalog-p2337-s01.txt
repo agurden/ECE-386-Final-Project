@@ -1,0 +1,12 @@
+2026-27 Undergraduate Bulletin: ME336L - Fluid Mechanics (PDF page 2337)
+
+ME336L - Fluid Mechanics
+Course Description
+An introductory course emphasizing the application of the principles of conservation of mass, momentum, and energy in a fluid system. Physical properties of
+fluids, dimensional analysis and similitude, viscous effects and integral boundary layer theory, subsonic and supersonic flows, normal shockwaves. Selected
+laboratory work. Prerequisites: Engineering 244L and Mechanical Engineering 331L, Co-requisite or prerequisite: Mathematics 353.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall and/or Spring
+Units
+Min Units:                               Max Units:
+1                                                               1

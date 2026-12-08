@@ -1,0 +1,40 @@
+Duke ECE: Senior Design and Approved Design Electives
+
+Senior Design
+This capstone design course involves multidisciplinary teams which build and test custom-designed systems, components or engineering processes.
+The undergraduate ECE Program includes an approved ECE Design Elective. This course is normally taken during Senior Year after a student has completed core ECE, core Math, and core Science courses.
+Students gain experience in designing/building/testing/demonstrating processes intrinsic to engineering design as practiced by engineering graduates.
+Requirements
+General
+Design plan incorporating engineering standards and realistic constraints
+Timeline indicating project milestones
+Written project report, including an assessment of the results
+Oral presentations to the class
+Project Assessment
+Must include most of the following elements:
+Cost
+Environmental impact
+Manufacturability
+Ethics
+Health and safety impacts
+Social and political impacts
+Approved Electives
+Typically Offered in Fall
+ECE 449: Sensor and Sensor Interface Design
+ECE 459: Embedded Systems Design
+ECE 539: CMOS VLSI Design Methodologies
+Typically Offered in Spring
+ECE 458: Engineering Software for Maintainability
+ECE 469: Wearable and Ubiquitous Computing Systems Design
+ECE 487: System Design for Machine Learning & Signal Processing
+ECE 532: Analog Integrated Circuit Design
+Undergraduate Contacts
+Maranda Burwell Profile Photo
+Maranda Burwell
+Assistant to the Director of Undergraduate Studies
+Michael Richard Gustafson Profile Photo
+Michael Richard Gustafson
+ECE Director of Undergraduate Studies, Associate Professor of the Practice
+Rabih Younes Profile Photo
+Rabih Younes
+Associate Director of Undergraduate Studies, Associate Professor of the Practice in the Department of ECE

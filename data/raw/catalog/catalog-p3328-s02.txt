@@ -1,0 +1,17 @@
+2026-27 Undergraduate Bulletin: STA198CNL - Introduction to Global Health Data Science (PDF page 3328)
+
+STA198CNL - Introduction to Global Health Data Science
+Course Description
+Rigorous introduction to health data science using current applications in biomedical research, epidemiology, and health policy. Use modern statistical
+software to conduct reproducible data exploration, visualization, and analysis. Interpret and translate results for interdisciplinary researchers. Critically
+evaluate data-based claims, decisions, and policies. Includes exploratory data analysis, visualization, basics of probability and inference, predictive modeling,
+and classification. This course focuses on the R computing language. No statistics or computing background is necessary.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall Only
+Units
+Min Units:                               Max Units:
+1                                                               1
+Crosslisted Courses
+GLHLTH198CNL INTRO GLBL HTH DATA SCIENCE
+General Education Curriculum Codes
+QC - (QC) Quant & Comp Reasoning: A&S Curriculum

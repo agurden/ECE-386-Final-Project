@@ -1,0 +1,56 @@
+Download Handbook (duke.app.box.com; applicability unverified) (PDF page 61)
+
+Table 7: BME Advanced Electives with an Area of Focus
+  (See                (BB)     Biomechanics and Biomaterials              (EL)      Electrobiology
+  also                Core Class: BME 302L Fundamentals of               Core Class: BME 301L Bioelectricity
+Table 10)                Biomaterials and Biomechanics
+                                                   BME 502      Connectomic Neuromodulation
+          BME 507      Cardiovasc System Egr, Disease, Therapy*    BME 503       Computational Neuroengineering
+          BME 520L    Computing Foundations for Large-Scale      BME 504      Fundamentals of Electrical Stimulation of the
+                          Biomedical Simulation                                  Nervous System
+          BME 521       Biomaterials: Biointerfaces              BME 505L      Biopotential Amplifiers and Implant Devices
+          BME 527       Cell Mechanics and Mechanotransduction    BME 506      Measurement and Control of Cardiac Electr Events
+          BME 528       Biofluid Mechanics*                  BME 507      Cardiovasc System Egr, Disease, Therapy
+          BME 529       Theoretical and Applied Polymer Science     BME 510       Bayesian Analysis on Biomed Engineering
+          BME 530       Intro to Tissue Biomechanics            BME 513       Introduction to Neurodynamics
+          BME 531      Intermediate Biomechanics             BME 515      Neural Prosthetic Systems
+          BME 532       Viscoelastic Biomechanics              BME 517      Neuronal Control of Movement
+          BME 535      Biomedical Aspects of Blasts and Ballistics    BME 561      Synaptic Biology Synthetic Technology
+          BME 563      Transport Proc in HIV Transm & Prevention*
+          BME 570L     Introduction to Biomolecular Engineering
+          BME 577      Drug Delivery*
+          BME 578       Quantitative Cell and Tissue Engineering
+                                                           `
+                 (IM)      Imaging and Measurement               (MC)      Molecular, Cellular and Tissue Eng
+                     Systems Core Class: BME 303L,                    Core Classes: BME 307, Transport
+                     Modern Diagnostic Imaging                      Phenomena in Biological Systems or the
+                      Systems                                  new 306L, 305L/390L courses
+          BME 473L     Medical Device Design I (first class of a      BME 405L      Biotech Design I
+                         Two-semester design sequence; see p.12)
+          BME 502     Connectomic Neuromodulation
+          BME 505L     Biopotential Amplifiers and Implant Devices*  BME 521       Biomaterials: Biointerfaces
+          BME 506     Measurem and Control Cardiac Electr Events* BME 527       Cell Mechanics and Mechanotransduction
+          BME 515      Neural Prosthetic Systems*             BME 528        Biofluid Mechanics
+          BME 540      Mobile Devices for Biomedicine           BME 561      Synaptic Biology Synthetic Technology
+          BME 542       Principles of Ultrasound Imaging          BME 562       Biology by Design
+          BME 543L     Cardiac Ultrasound Imaging and Function    BME 563       Transport Proc in HIV Transm & Prevention
+          BME 544       Digital Image Processing               BME 564L     Gene Engineering Laboratory
+          BME 546      MRI: Physical Principles and Sequence Design BME 565L      Environmental Molecular Biotechnology
+          BME 547      Medical Software Design               BME 566       Transport Phenomena in Cells and Organs
+          BME 548L     Machine Learning and Imaging            BME 567       Biosensors
+          BME 550     Modern Microscopy                  BME 568      Lab in Cellular and Biosurface Eng
+          BME 551L    Biomed Opt Spectroscopy and Tissue Optics  BME 569       Cell Transport Mechanisms
+          BME 552      Advanced Optics                    BME 570L       Intro. To Biomolecular Engineering
+          BME 553       Principles of Biomedical Optics           BME 574      Modeling and Engineering Gene Circuits
+          BME 554L    Embedded Medical Devices             BME 577      Drug Delivery
+          BME 555     Advances in Photonics                 BME 578       Quantitative Cell and Tissue Engineering
+          BME 567      Biosensors
+             (DS)       Data Science                       (DS)      Data Science
+                      Core Class: BME 390L, BME Data
+                        Science
+          BME 520L    Computing Foundations for Large-Scale      BME 544        Digital Image Processing
+                          Biomedical Simulation
+          BME 547      Medical Software Design               BME 548L     Machine Learning and Imaging
+          BME 574      Modeling and Engineering Gene Circuits
+          BME 581L.    Computational Drug Development
+           Version 2026-2027                                                                      60

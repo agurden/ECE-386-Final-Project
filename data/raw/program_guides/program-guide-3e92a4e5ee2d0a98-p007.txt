@@ -1,0 +1,52 @@
+ECE Undergraduate Handbook (2024-2025 Academic Year, Fall) (duke.app.box.com; applicability unverified) (PDF page 7)
+
+Pratt School of Engineering and ECE Major Requirements
+As a program accredited by the Engineering Accreditation Commission of ABET (ABET
+website), the ECE curricula must satisfy minimum requirements in mathematics, sciences, and
+engineering. In addition, the Pratt School of Engineering has requirements for all engineering
+students. To meet these constraints, the Department of Electrical and Computer Engineering has
+developed specific requirements for undergraduate students. Samples of curricula for students
+with different ECE-related major choices are provided in Appendix A: Sample Programs of
+Study for the ECE Major. In summary, ECE students need to take the following courses:
+
+Five Social Sciences and Humanities (SSH) Courses
+All majors in Pratt must take five (5) humanities and social science courses from approved
+departments and programs (see the “Degree Requirements, Engineering” section at
+https://pratt.duke.edu/life/resources/policies/#policies for a complete list) subject to the following
+requirements:
+   •  Social Science: At least one course must be a Social Science (SS).
+   •  Breadth: At least two of the following three areas of knowledge must be covered: Arts,
+        Literature, and Performance (ALP), Civilizations (CZ), and Foreign Language (FL).
+   •  Depth: At least two courses must be taken from the same department subject code, with
+        at least one of the two courses at the 200-level or higher.
+and subject to the following restrictions:
+   •  At most, 2 of the 5 SSH course credits can be met by any combination of two from:
+        o AP credit / IPC credit
+        o  Duke-offered courses that are only offered on an S/U grading basis.
+   •  Courses utilized to meet the SSH requirement can contribute only a single area of
+      knowledge code even if the course possesses multiple codes.
+   •  AP credit cannot be used to meet the “200-level or higher”-component of the depth
+       requirement
+   •   Skill courses cannot be used
+   •  Courses must be from, or cross-listed with, an approved department or program. See the
+      “Degree Requirements, Engineering” section at
+        https://pratt.duke.edu/life/resources/policies/#policies for a brief list of exceptions to this
+        restriction.
+
+Two Physics Courses
+Engineering students must take at least one Physics course post-matriculation. Students with no
+AP credit will take the following:
+
+  •  Physics 151L + Physics 152L
+
+Students with a 4 or 5 on the AP Physics C exam(s) earn Physics 25-Mechanics; and/or
+Physics 26-Electricity & Magnetism. The following options are available:
+  • No AP credit or AP<4: must take Physics 151L and Physics 152L
+  • Physics 25 (AP>=4 on Physics C Mech) only + Physics 152L
+  • Physics 25 (AP>=4 on Physics C E&M) only + Physics 151L
+  • Physics 25 and Physics 26 + A Physics course at Duke (see below)
+
+
+
+
+Version F24.2 10.25.2024                                                        7

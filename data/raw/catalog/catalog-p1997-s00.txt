@@ -1,0 +1,17 @@
+2026-27 Undergraduate Bulletin: ISS366L - Theories and Practices of Data Visualization (PDF page 1997)
+
+ISS366L - Theories and Practices of Data Visualization
+Course Description
+Combination of lectures, labs, and workshops on the theories and practices of data visualization, focused on creative applications of advanced tools and
+software, including introduction to data scraping, data cleaning, and elementary coding. Students will use innovative strategies to develop new databases with
+imperfect information, combining qualitative and quantitative data on the interface of the humanities and the social sciences. Individual and collaborative
+research projects will combine qualitative and quantitative analysis with weekly feedback and assessment.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall and/or Spring
+Units
+Min Units:                               Max Units:
+1                                                               1
+Crosslisted Courses
+VMS366L DATA VISUALIZATION, CMAC366L DATA VISUALIZATION
+General Education Curriculum Codes
+R - (R) Research, STS - (STS) Science, Technology, and Society

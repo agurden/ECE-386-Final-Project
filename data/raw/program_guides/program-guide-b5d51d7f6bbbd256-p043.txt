@@ -1,0 +1,53 @@
+Download Handbook (duke.app.box.com; applicability unverified) (PDF page 43)
+
+Table 3c: BME/ME Second Major (matriculating class of 2023 and 2024)
+
+Fall Semester                                      Spring Semester
+EGR 101L Engineering Design and Communication       Bio 201L Gateway to Biol: Molecular Biology or, with
+                                                    Bio AP=5, Bio 203L
+Chem 101DL Core Concepts in Chemistry or         EGR 103L/105L Computational Methods in
+Chem 110DL or Chem 21                              Engineering or, with AP CS credit, CS 201 Data
+                                                      Structures & Algorithms or Academic Writing 101
+Math 111L Laboratory Calculus I or Math 21            Math 112L Lab Calculus II or Math 22
+EGR 103L Computational Methods in                  Physics 151L Intro Mechanics or Phy 25
+Engineering/105 for 2024 matriculating class or, with
+AP CS credit, CS 201 Data Structures & Algorithms or
+Academic Writing 101
+                                       EGR 121L Engineering Innovation
+
+                           Sophomore Year
+Fall Semester                                      Spring Semester
+BME 244L Quant Physiology with Biostat Appl         ECE 110L Fund Electr and Comput Eng
+EGR 201L Mechanics of Solids                  BME 221L Biomaterials
+Chem 210DL Mod Apps Chem Principles or            Math 219 Multivariable Calculus
+Chem 201DL Organic Chemistry
+Math 218D-2 Matrices and Vectors                EGR 244L Dynamics
+Social Science and Humanities Elect                   Physics 152L Intro Electr Magn Opt or Phy 261
+
+                                      Junior Year
+Fall Semester                                      Spring Semester
+BME 260L Modeling Cellul and Molecul Systems       BME 354L Intro to Medical Instrumentation
+BME 271D Signals & Systems                   BME 302L Fund Biomechanics/Biomaterials
+Math 353 Ordinary and Partial Diff Equations         ME 336L Fluid Mechanics
+ME 331L Thermodynamics                              Social Science and Humanities Elective
+ME 321L ME Analysis for Design
+
+                                   Senior Year
+Fall Semester                                      Spring Semester
+ME 344L Control of Dynamic Systems             ME 424L Mechanical Design2
+ME 421L Mechanical Design                    BME Advanced Elective in BB Area of Focus3
+ME 431L Heat and Mass Transfer                ME Elective 2
+ME Elective 1                                           Social Science and Humanities Elective
+Social Science and Humanities Elective                  Social Science and Humanities Elective
+
+
+ Students with AP credits should pay particular attention to prerequisites when rearranging the schedule.
+  7. See also the Physics requirements on p. 12.
+  8. ME 424L with BME project.
+  9. Selected from Tables 7-8.
+
+
+
+
+
+     Version 2026-2027                                                                      42

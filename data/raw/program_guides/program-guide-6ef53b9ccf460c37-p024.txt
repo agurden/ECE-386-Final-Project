@@ -1,0 +1,68 @@
+ECE Undergraduate Handbook (2023-2024 Academic Year, Fall) (duke.app.box.com; applicability unverified) (PDF page 24)
+
+Table A.3a
+             ECE with BME Second Major (matric 2018 – 2020)
+
+                                            First Year
+Fall Semester                                       Spring Semester
+                                                     Biology 201L Molecular Biology
+EGR 101L Engineering Design & Communication
+                                                                     [alt; Chem 210DL or Chem 201DL]
+Math 111L Introductory Calculus I                    Math 112L Introductory Calculus II
+Chem 101DL Core Concepts in Chemistry1                Physics 151L Introductory Mechanics2
+Writing 101 / EGR 103L Computational Methods in        Writing 101 / EGR 103L Computational Methods in
+Engineering7                                             Engineering7
+
+                              Sophomore Year
+Fall Semester                                             Spring Semester
+ECE 110L Fundamentals of ECE                  ECE 230L  / ECE 270DL / ECE 280L
+EGR 201L Mechanics of Solids                   ECE 230L  / ECE 270DL / ECE 280L
+Math 212 Multivariable Calculus                     Math 216 Linear Algebra & Differential Equations
+Physics 152L Intro Electricity, Magnetism, Optics2       COMPSCI 201 Data Structures and Algorithms
+                                         Chem 210DL Apps Chem Principles or
+BME 244L Quantitative Physiology
+                                         Chem 201DL Organic Chemistry
+[alt: Bio 201L]
+                                                   [alt:BME 244L]
+
+                                     Junior Year
+Fall Semester                                       Spring Semester
+ECE 250D Computer Architecture                 ECE Concentration Elective 13
+ECE 230L  / ECE 270DL / ECE 280L             BME 354L Biomed Electronics and Measurement II
+                                  BME 301L Bioelectricity or
+Math 353 Ordinary & Partial Differential Equations
+                                  BME 303 Modern Diagnostic Imaging Systems5
+BME 221L Biomaterials or ME 221L Structure and
+                                                                 StatisticsElective6
+Properties of Solids
+BME 260L Modeling Cell & Molecular Systems            Social Science or Humanities Elective 1
+
+                                      Senior Year
+Fall Semester                                       Spring Semester
+ECE Elective4 or ECE Concentration Elective 2         ECE Elective or ECE Concentration Elective 2
+BME design: BME 436L or 464L or 474L          BME General Elective
+BME Advanced Elective5                                  Social Science or Humanities Elective 4
+Social Science or Humanities Elective 2                    Social Science or Humanities Elective 5
+Social Science or Humanities Elective 3
+
+       1.   Students are required to have Chem 21 or take Chem 101DL or Chem 110DL.
+
+       2.   See also the Physics requirements.
+
+       3.  ECE Concentration Electives: Two courses selected from the set approved for the ECE program. Both courses must be
+            selected from the same area. See Appendix D: Approved ECE Concentration Elective Areas and Courses for a
+          complete course listing.
+
+       4.  ECE Elective: Any ECE course at the 300-level or above.
+
+       5.    If BME 301L is taken, the Advanced Elective must be in the Electrobiology (EL) Area of Focus.
+              If BME 303 is taken, the Advanced Elective must be in the Imaging and Measurements (IM) Area of Focus.
+          See the BME Undergraduate Program Handbook for details.
+
+       6.   Statistics Elective selected from the list of approved Statistics electives, found in Appendix E.
+
+       7.   Students who place into CompSci 201 are not required to take EGR 103L.
+
+
+
+ Version F23 10.25.2023                                                         24

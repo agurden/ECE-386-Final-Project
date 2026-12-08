@@ -1,0 +1,14 @@
+2026-27 Undergraduate Bulletin: STA210L - Regression Analysis (PDF page 3330)
+
+STA210L - Regression Analysis
+Course Description
+Extensive study of regression modeling. Multiple regression, weighted least squares, logistic regression, log-linear models, analysis of variance, model
+diagnostics, and selection. Emphasis on applications. Examples are drawn from a variety of fields. Prerequisite: 100-level STA course or STA 230, 231, or
+240L. Interested students with different backgrounds should discuss and seek instructor consent.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall and/or Spring
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+R - (R) Research, QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

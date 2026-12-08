@@ -1,0 +1,49 @@
+Download Handbook (duke.app.box.com; applicability unverified) (PDF page 14)
+
+*Matriculation 2025, or later, pre-matriculation credit may not be used as the
+       one after matriculation physics requirement.
+     **PHY 25 is awarded for a 4 or 5 on AP PHY MECHANICS
+      ***PHY 26 is awarded for 4 or 5 on AP PHY E&M. Students are not allowed to take
+      PHY 151L and use PHY 26, unless they only have PHY 26
+
+  Math
+   Five courses are required. For questions about placement, go to
+  https://math.duke.edu/undergraduate/course-placement.
+
+  Math sequence for the 2021 matriculating class, or after: Math 111L, 112L or 122L,
+                                                          218D-2, 219, 353
+
+              IF:                1st MATH COURSE:
+        No AP credit   Math 111L
+          Math 21*        1st Math course satisfied, then take Math 122L (fall only
+                           or take 112L if spring)
+          Math 22**       1st & 2nd Math courses satisfied, then take Math 218D-2
+         *Math 21 is awarded for a 4 on the BC AP exam or 5 on AB AP exam
+         **Math 22 is awarded for a 5 on BC AP exam
+
+    NOTE: If you’re approved by the Math department to skip any required math courses,
+  you must replace them with additional approved Math courses. In total, you need 5 Math
+  courses—this includes any combination of Duke courses, AP credits, or transfer
+   credits.
+
+   2nd Major or Minor in Math
+  Students wishing to complete Math as a second major or minor take: Math 111L, 112L or
+  122L, 221, 222, and 356 (or 353). Additional math major and minor requirements found
+  here.
+
+   Digital Computation and Computer Programming
+
+   Fall 2023 matriculating class, and before: EGR 103L or CS 201 (for students with AP
+  CompSci credit)
+
+   Fall 2024 matriculating class, and after: EGR 105L or CS 201 (for students with AP
+  CompSci credit)
+
+  For placement, take the guided self-placement survey.
+
+   First-Year Design
+
+  EGR 101L: Engineering Design and Communication
+   Pratt students should take EGR 101L in their entering fall semester.
+
+Version 2026-2027                                                                    13

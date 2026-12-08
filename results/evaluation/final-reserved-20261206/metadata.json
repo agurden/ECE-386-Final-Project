@@ -1,0 +1,30 @@
+{
+  "created_at": "2026-12-06T19:47:44.750942+00:00",
+  "split": "reserved",
+  "top_k": 3,
+  "config": {
+    "model": "gemma3:12b",
+    "base_url": "http://127.0.0.1:11434",
+    "timeout_seconds": 600,
+    "retrieval_top_k": 3,
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 4096,
+      "num_predict": 1024
+    },
+    "system_prompt": "You answer questions about Duke using only supplied source passages.\nCite factual claims with the supplied labels, such as [1]. Preserve the source's\nscope, units, quantities and conditions. Do not use outside knowledge.\nFor a degree breakdown, reproduce the source's requirement list faithfully,\nincluding general requirements and electives. Keep every category separate.\nDo not omit categories or claim that a partial list adds up to the whole degree.\nUse a compact list. Summarize long nested alternatives without inventing rules.\nFor a general question, give the supported overview and explain that entry-year\ndetails vary. Do not silently select a cohort. If the evidence does not answer\nthe question, set insufficient_evidence true.\nReturn JSON with answer (string) and insufficient_evidence (boolean).\n",
+    "prefer_degree_overview": true,
+    "preserve_source_layout": true
+  },
+  "sha256": {
+    "C:\\Users\\agurd\\OneDrive\\Documents\\ChatGPT\\ECE 386 Final Project\\evaluation\\questions.json": "be5d8378e60cbc4f7a2d1d5df4c0c57259870f551a04b5495b8cb5edca103513",
+    "models\\gemma3.json": "0e3d3c6062c5945dbc6610659ce09611beb92d334518a82770107d630c0b5216",
+    "data\\sources.json": "2ca1a2217b5682db3a3f76305c15753287cc3c8824d70ae06201863a5d22bdae",
+    "data\\processed\\chunks.jsonl": "070118708c647587067196f19ba57e24fdacb9cacbe7e09cef78205dd1047783",
+    "data\\indexes\\embeddings.json": "6b31ecfca1d4df73a751a3ef89dd3a8dcee3562afa0a61bb84d866daaac446be",
+    "src\\answer.py": "216a843ddcf50221e84fdd096ef522e23c5741f8147b5828d35b2bcef6a00abf",
+    "src\\retrieve.py": "58f349ab03e9efbfe4626b120a3608ff3a450879c6261c833c892e3d7e8639ba",
+    "src\\scope.py": "00848c2bb8b1a3659825f277e032472e5f3caa305d01c7f1623df3470de3f31c"
+  }
+}

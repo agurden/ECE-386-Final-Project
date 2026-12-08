@@ -1,0 +1,26 @@
+{
+  "src\\retrieve.py": {
+    "sha256": "2cfdd56c578efbf9b7243389b9e96b0311bfcae36fc1e8a5cf637ff23dfaa5d6",
+    "ast_sha256": "08eacc8fa1ea2df7171ebd1cb6dd81cc48871673ae719169a457c066234a327b",
+    "documented_sha256": "58f349ab03e9efbfe4626b120a3608ff3a450879c6261c833c892e3d7e8639ba",
+    "ast_unchanged": true
+  },
+  "src\\answer.py": {
+    "sha256": "ec4c4f12e7b35280c4d56e7b9999dbbf04816ac994acb7e24049014ea27411f7",
+    "ast_sha256": "cab7482288c9ed54721fa30d2563c16d948af8337bced474cf88b0e972b6146c",
+    "documented_sha256": "216a843ddcf50221e84fdd096ef522e23c5741f8147b5828d35b2bcef6a00abf",
+    "ast_unchanged": true
+  },
+  "src\\ingest.py": {
+    "sha256": "30a253af27343616634967629c183debb3dbba6549f7e5720b1a784b0db0e745",
+    "ast_sha256": "e282de0872a4b9949faa59477d812e96f15828dfb3e4865f0a805ba48e547b5b",
+    "documented_sha256": "812c47941414a720e09b180e2d2c6464a5374816ff84286e787caf13ea912da0",
+    "ast_unchanged": true
+  },
+  "src\\chat.py": {
+    "sha256": "38ee7cf04774939f2ae8223851445c4ef6b505c34e639f09cec533668d395ff1",
+    "ast_sha256": "18190ecce08ed330f1c944af36cf17882c411dc46959fc97f6a5fe1890083046",
+    "documented_sha256": "6ccf8e5ead730c477491ce30878cf4a16e74cc8a81d8d729e4a9acb7fb7ffe0e",
+    "ast_unchanged": true
+  }
+}

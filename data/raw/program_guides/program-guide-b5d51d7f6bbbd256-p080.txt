@@ -1,0 +1,55 @@
+Download Handbook (duke.app.box.com; applicability unverified) (PDF page 80)
+
+BME(BSE) with CompSci(BS) as a Second Major
+ Graduating class of 2027 and 2028 Course Requirements
+
+                                              Term/Yr     Grade
+                                            Taken
+              Writing
+1.  Writing 101                            ___________  _____
+
+Mathematics and Natural Science
+2.  MATH 111L or 21                        ___________  _____
+3.  MATH 112L or 122L or 22                  ___________  _____
+4.  MATH 218D-2*                          ___________  _____
+5.  MATH 219*                            ___________  _____
+6.  MATH 353*                            ___________  _____
+7.  CHEM 101DL or 110DL or 21               ___________  _____
+8.  CHEM 210DL or 201DL                   ___________  _____
+9.  PHY 151L or 25                         ___________  _____
+10. PHY 152L or [26 + PHY                    ___________  _____
+11. Biology 201L                           ___________  _____
+
+           Engineering
+12. EGR 101L                             ___________  _____
+13. EGR 103L or 105L [if AP CS credit, CS
+         201]                             ___________  _____
+14. EGR 201L                             ___________  _____
+15. BME 221L                             ___________  _____
+16. ECE 110                              ___________  _____
+17. BME 244L                             ___________  _____
+18. BME 260L                             ___________  _____
+19. BME 271D                             ___________  _____
+20. BME 354L                             ___________  _____
+                                                         BME 432L, 436L, 460L, 464L, 490L or
+21. BME Design Course_______________         ___________  _____   2nd course of 2-semester design sequence
+
+                                     Area
+22. BME Area Core Class                    ___________  _____  BME 301L, 302L, 303L, or 307/390L
+23. BME Area Core Class                    ___________  _____  BME 301L, 302L, 303L, or 307/390L
+24. BME Advanced El with CS focus (eg
+    547)***                               ___________  _____
+25. BME Advanced El.***                     ___________  _____
+26. BME Advanced El.***                     ___________  _____
+27. BME General Elective****                 ___________  _____
+28. CS 201                               ___________  _____
+29. CS 210 or 250                          ___________  _____
+30. CS 310, CS 316, or CS 356
+31. CS 330
+32. CS Elective*****
+33. CS Elective*****
+34. CS Elective*****
+
+ Humanities and Social Sciences       Area
+35. ________________________________    ____  ___________  _____   Five required. At least 1 SS and 2 from remaining
+  Version 2026-2027                                                                      79

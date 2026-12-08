@@ -1,0 +1,49 @@
+Download (cee.duke.edu; applicability unverified) (PDF page 157)
+
+Appendix D: Upper-Level Discipline Courses for CE Majors
+
+These are typical courses that are utilized in these areas and for which the prerequisites are
+satisfied by program requirements.
+
+Upper-Level Structural Courses
+
+CEE 393/394  Research Independent Study                                                        fall, spring
+CEE 493/494  Research Independent Study                                                        fall, spring
+CEE 311       Architectural Engineering I                                                                 fall
+CEE 421L     Matrix Structural Analysis                                                                   fall
+CEE 423L     Metallic Structures                                                                           fall
+CEE 511      Construction Management                       even falls (e.g., Fall 2024)
+CEE 530      Introduction to the Finite Element Method                                             fall
+CEE 551      Risk and Resilience Engineering                                         spring
+CEE 315-20   Engr. Sustainable Design and the Global Comm.: Structural Focus         spring
+CEE 411       Architectural Engineering II                                             spring
+CEE 422L    Concrete and Composite Structures                                     spring
+CEE 520     Continuum Mechanics                                             occasionally
+CEE 525     Wave Propagation in Elastic and Poroelastic Media                 occasionally
+CEE 541      Structural Dynamics                                               occasionally
+
+
+Upper-Level Environmental Courses
+
+CEE 393/394  Research Independent Study                                                        fall, spring
+CEE 493/494  Research Independent Study                                                        fall, spring
+CEE 461L    Environmental Aquatic Chemistry                                                        fall
+CEE 463L    Water Resources Engineering                                                              fall
+CEE 506      Environmental Spatial Data Analysis                                                     fall
+CEE 566      Environmental Microbiology                                                               fall
+CEE 683     Groundwater Hydrology and Contaminant Transport                                fall
+CEE 315-60   Engr. Sustainable Design and the Global Comm.: Environmental Focus    spring
+CEE 462L     Biological Principles in Environmental Engineering                       spring
+CEE 551      Risk and Resilience Engineering                                         spring
+CEE 560      Environmental Transport Phenomena                                   spring
+CEE 564      Physical Chemical Processes in Environmental Engineering               spring
+CEE 661L    Environmental Molecular Biotechnology                                 spring
+CEE 666      Aquatic Geochemistry                                                  spring
+CEE 575       Air Pollution Engineering                                          occasionally
+CEE 688      Turbulence 1                                                      occasionally
+
+
+
+
+
+2025-26 Edition v1                                                                141

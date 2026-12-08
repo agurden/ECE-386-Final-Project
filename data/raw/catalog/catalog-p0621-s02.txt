@@ -1,0 +1,11 @@
+2026-27 Undergraduate Bulletin: CEE301L - Fluid Mechanics (PDF page 621)
+
+CEE301L - Fluid Mechanics
+Course Description
+Physical properties of fluids; fluid-flow concepts and basic equations; continuity, energy, and momentum principles; dimensional analysis and dynamic
+similitude; viscous effects; applications emphasizing real fluids. Selected laboratory work. Corequisites: Engineering 244L and Mathematics 353.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall and/or Spring
+Units
+Min Units:                               Max Units:
+1                                                               1

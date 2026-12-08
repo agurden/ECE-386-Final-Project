@@ -1,0 +1,60 @@
+ECE Undergraduate Handbook v1.0 (2025-26, earlier entrants) - Students matriculating Summer 2025 or before (PDF page 20)
+
+Table A.1b
+
+    ECE Major with Concentration in Machine Learning (F2021<=matric<=Su2025)
+
+                                            First Year
+Fall Semester                                       Spring Semester
+EGR 101L Engineering Design & Communication       ECE 110L Fundamentals of ECE
+Math 111L Introductory Calculus I                    Math 112L Introductory Calculus II
+EGR 103L Computational Methods in Engineering or
+EGR 105L Computing for Engineers or CS 201 Data        Physics 151L Introductory Mechanics3
+Structures & Algorithms1
+Writing 101 / Chem 101DL Core Concepts in Chemistry2   Chem 101DL Core Concepts in Chemistry / Writing 101
+
+                              Sophomore Year
+Fall Semester                                       Spring Semester
+ECE 280L Signals and Systems                   ECE 230L / ECE 250D / ECE 270DL
+COMPSCI 201 Data Structures and Algorithms (if not
+                                                                    Statistics Elective4
+already taken to replace EGR 103L or EGR 105L)
+Math 218D-2 Matrices and Vectors                    Math 219 Multivariable Calculus
+Physics 152L Intro Electricity, Magnetism, Optics3          Social Science or Humanities Elective 2
+Social Science or Humanities Elective 1
+
+                                     Junior Year
+Fall Semester                                       Spring Semester
+ECE 230L / ECE 250D / ECE 270DL               ECE 230L / ECE 250D / ECE 270DL
+ECE 480 Applied Prob. for Statistical Learning (ECE     ECE 580 Introduction to Machine Learning (ECE
+Area Elective/ML1)                                    Elective/ML2)
+Math 353 Ordinary & Partial Differential Equations      ECE Area Elective 45
+Social Science or Humanities Elective 3                    Social Science or Humanities Elective 4
+
+                                      Senior Year
+Fall Semester                                       Spring Semester
+ECE Extension Elective/ML56 or ECE Design Elective7   ECE Design Elective or ECE Extension Elective/ML5
+ECE Area Elec 3/ML38 or ECE Elective/ML49         ECE Elective/ML4 or ECE Area Elec 3/ML3
+Social Science or Humanities Elective 5                   Free Elective
+Free Elective                                           Free Elective
+Free Elective
+
+       1.   Students who place into CompSci 201 are not required to take EGR 103L or EGR 105L.
+       2.  AP credit for Chem 20 or 21 is also acceptable.
+       3.   See also the Physics requirements.
+       4.   Statistics Elective selected from the list of approved Statistics electives, found in Appendix E.
+       5.  ECE Area Elective 4: To ensure breadth, course must be selected from an area such that at least one of Area Elective 3
+          and Area Elective 4 is not from SPC&C area. See Appendix D: Approved ECE Curricular Area Elective for a complete
+           course listing.
+       6.  ECE Extension Elective/ML5: See ML Concentration Requirement #5
+       7.  Approved ECE Design Elective: Approved Electrical & Computer Engineering Design Elective taken after meeting all
+          Math, Science, and ECE Core curriculum requirements. In addition, each approved design elective has one or more pre-
+            requisite upper-level ECE courses. The elected design course may not simultaneously also count as an ECE Area
+            Elective, ECE Extension Elective, or ECE Elective. See Appendix E for a list of all currently approved Design courses.
+       8.  ECE Area Elective 3/ML3: See ML Concentration Requirement #3
+       9.  ECE Elective/ML4: See ML Concentration Requirement #4
+
+
+
+
+ Version F25.1 10.15.2025                                                       20

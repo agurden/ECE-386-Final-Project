@@ -1,0 +1,280 @@
+Majors in Statistical Science (stat.duke.edu; applicability unverified)
+
+Majors in Statistical Science
+Statistical Science majors are exposed to a broad range of statistical methods using tools from mathematical and computational sciences. Developing skills and expertise in problem articulation and solving and abilities to appreciate and accommodate uncertainty in decision-making are central goals. Graduating students are well prepared and competitive for beginning careers in data science, analytics, business, technology, finance, law, medicine, and other fields, as well as for graduate study in statistical science and allied disciplines.
+Our program is structured to teach students about the discipline of statistics and provide them with an opportunity to develop a substantial undergraduate research experience. We offer both a Bachelor of Science and a Bachelor of Arts in Statistical Science.
+The graduation requirements for Statistical Science programs changed for students matriculating in Fall 2024 and beyond.
+Did you start at Duke as a First-Year or Transfer student in Fall 2024 or more recently?
+Bachelor of Science for students who matriculated in Fall 2024 or later
+Students pursuing the B.S. in Statistical Science who matriculated in Fall 2024 or later must follow the “new” major requirements outlined below.
+Required Courses
+Prerequisites
+The skills developed and techniques explored in these courses are necessary for the study of statistical methods in the major:
+Calculus I:
+MATH 21 - Introductory Calculus I or MATH 111L - Laboratory Calculus I
+The Calculus I requirement can also be satisfied with the sequence of MATH 105L - Laboratory Calculus and Functions I and MATH 106L - Laboratory Calculus and Functions II courses.
+Calculus II:
+MATH 22 - Introductory Calculus II or MATH 122L - Introductory Calculus II with Applications or MATH 112L - Laboratory Calculus II
+Linear algebra:
+MATH 218 - Matrices and Vector Spaces (good option for many students) or MATH 221 - Linear Algebra and Application (required for math majors, preferred for statistical science students thinking about graduate study in statistics or mathematical science).
+The Concentration in Mathematical Statistics requires MATH 221, and the Concentration in Data Science requires MATH 218 or MATH 221.
+MATH 216 - Linear Algebra and Differential Equations also satisfies the linear algebra requirement however some students may find this course less engaging than MATH 218 or MATH 221.
+Multivariable calculus:
+MATH 219 - Multivariable Calculus or MATH 212 - Multivariable Calculus or MATH 222 - Advanced Multivariable Calculus or MATH 202 - Multivariable Calculus for Economics.
+The Concentration in Mathematical Statistics requires MATH 212, MATH 219, or MATH 222.
+If you are not sure which course is the best fit for you, see the
+Placement Guidelines
+prepared by the Department of Mathematics.
+Recommended
+We recommend that students wishing to major in Statistical Science start with STA 199L - Introduction to Data Science and Statistical Thinking.
+Alternatively, students interested in Statistical Science and Global Health and/or Life Sciences are recommended to take STA 198L - Introduction to Global Health Data Science or STA 198CNL - Introduction to Global Health Data Science (the version of this course offered as part of the
+How do humans and natural systems interact in our complex world?
+Constellation).
+Core
+STA 221L - Regression Analysis: Theory and Applications
+The combination of STA 210L Regression Analysis and STA 211 Mathematics of Regression may also count. STA 211 was taught for the last time in Fall 2024.
+STA 240L - Probability for Statistics (Recommended) or STA 230 / MATH 230 - Probability or STA 230S / MATH 230S - Probability Inquiry Based Learning or STA 231 / MATH 340 - Advanced Introduction to Probability or MATH 231 -
+An Algorithmic Introduction to Probability and its Applications
+STA 323L - Statistical Computing
+(previously numbered STA 323D)
+STA 332 / MATH 343 - Theory and Methods of Statistical Learning and Inference
+(previously numbered STA 432)
+STA 402L - Bayesian Statistical Modeling and Data Analysis
+(previously numbered STA 360L)
+Students wishing to take STA 402L who have already completed STA 210L without STA 211 must first take STA 221L or can petition to the course instructor to take STA 221L and STA 402L concurrently.
+STA 440L - Case Studies in the Practice of Statistics
+This course must be taken in the senior year.
+Electives
+Electives are intended to provide breadth in theory, methods, and applications. The number of elective courses required varies by degree program.
+Bachelor of Science:
+Three Statistical Science courses above STA 240L
+One of these courses can be an advanced MATH or COMPSCI course, with pre-approval from the DUS. For example, for students pursuing the Mathematical Statistics concentration, this course can be MATH 531.
+For both degree programs:
+All electives must contain statistical content beyond what is covered in STA 240L. Exceptions to this rule:
+One of STA 198L, STA 198CNL, or STA 199L can count towards this requirement.
+STA 601, STA 602L, and STA 611 cannot be used towards this requirement.
+Up to one independent study at the 300- or 400-level can be used towards this requirement.
+Faculty advisors and the Director of Undergraduate Studies will help majors
+identify elective courses that align with their academic goals. For potential choices, see
+Course Descriptions
+and
+Pathways
+.
+Concentrations
+Optionally, students pursuing a Bachelor of Science in Statistical Science may choose to focus their studies with either a Concentration in Mathematical Statistics or a Concentration in Data Science.
+Concentration in Mathematical Statistics
+The
+Concentration in Mathematical Statistics
+is a great option for those considering graduate study in statistics or a closely related field.
+This concentration
+can be completed through the following course selection as part of the major:
+The linear algebra prerequisite must be MATH 221.
+The multivariable calculus prerequisite must be MATH 212, MATH 219, or MATH 222.
+One of the electives must be either MATH 431 or MATH 531.
+Concentration in Data Science
+The Concentration in Data Science is a great option for those considering an industry position in data science, analytics, etc.
+This concentration
+can be completed through the following course selection as part of the major:
+The linear algebra prerequisite must be
+MATH 218 or MATH 221
+.
+Of the three electives:
+At least two must come from the group of STA 198L or 198CNL, 199L or 199CCL, 310L (previously numbered 310), 313L, 322, 325L, and 393/493 (with a data science focus), 465, 561D, 571, or 671D.
+At least one of these two must come from the subgroup of STA 313L, 325L, 465, 561D, 571, or 671D.
+Optionally, one of the electives can be an advanced COMPSCI course with pre-approval by the DUS.
+Considering graduate study in Statistical Science or a closely related field?
+Students considering graduate study in statistical science or a closely related field are very strongly encouraged to get as much experience in theoretical mathematics as possible, taking MATH 221 as the linear algebra option and taking a course in real analysis (MATH 531 or 431, preferred in that order). If you're nervous about going straight into real analysis, please consider MATH 240 or MATH 245 as an intermediate step between your linear algebra course (MATH 216, 218, or 221) and real analysis. Students interested in graduate study are also strongly recommended to be involved in research and complete an honors thesis. The Concentration in Mathematical Statistics is a great option for those considering graduate study in statistics.
+Bachelor of Arts for students who matriculated in Fall 2024 or later
+Students who matriculated in Fall 2024 or later must follow the “new” major requirements outlined below. The Bachelor of Arts in Statistical Science does not offer any concentrations. Students interested in a Concentration in Mathematical Statistics or in Data Science should declare for the Bachelor of Science instead of the Bachelor of Arts.
+Required Courses
+Prerequisites
+The skills developed and techniques explored in these courses are necessary for the study of statistical methods in the major:
+Calculus I:
+MATH 21 - Introductory Calculus I or MATH 111L - Laboratory Calculus I
+The Calculus I requirement can also be satisfied with the sequence of MATH 105L - Laboratory Calculus and Functions I and MATH 106L - Laboratory Calculus and Functions II courses.
+Calculus II:
+MATH 22 - Introductory Calculus II or MATH 122L - Introductory Calculus II with Applications or MATH 112L - Laboratory Calculus II
+Linear algebra:
+MATH 218 - Matrices and Vector Spaces (good option for many students) or MATH 221 - Linear Algebra and Application (required for math majors, preferred for statistical science students thinking about graduate study in statistics or mathematical science).
+MATH 216 - Linear Algebra and Differential Equations also satisfies the linear algebra requirement however some students may find this course less engaging than MATH 218 or MATH 221.
+Multivariable calculus:
+MATH 219 - Multivariable Calculus or MATH 212 - Multivariable Calculus or MATH 222 - Advanced Multivariable Calculus or MATH 202 - Multivariable Calculus for Economics.
+If you are not sure which course is the best fit for you, see the
+Placement Guidelines
+prepared by the Department of Mathematics.
+Recommended
+We recommend that students wishing to major in Statistical Science start with STA 199L - Introduction to Data Science and Statistical Thinking.
+Alternatively, students interested in Statistical Science and Global Health and/or Life Sciences are recommended to take STA 198L - Introduction to Global Health Data Science or STA 198CNL - Introduction to Global Health Data Science (the version of this course offered as part of the
+How do humans and natural systems interact in our complex world?
+Constellation).
+Core
+STA 221L - Regression Analysis: Theory and Applications
+The combination of STA 210L Regression Analysis and STA 211 Mathematics of Regression may also count. STA 211 was taught for the last time in Fall 2024.
+STA 240L - Probability for Statistics (Recommended) or STA 230 / MATH 230 - Probability or STA 230S / MATH 230S - Probability Inquiry Based Learning or STA 231 / MATH 340 - Advanced Introduction to Probability or MATH 231 -
+An Algorithmic Introduction to Probability and its Applications
+STA 323L - Statistical Computing
+(previously numbered STA 323D)
+STA 332 / MATH 343 - Theory and Methods of Statistical Learning and Inference
+(previously numbered STA 432)
+STA 402L - Bayesian Statistical Modeling and Data Analysis
+(previously numbered STA 360L)
+Students wishing to take STA 402L who have already completed STA 210L without STA 211 must first take STA 221L or can petition to the course instructor to take STA 221L and STA 402L concurrently.
+STA 440L - Case Studies in the Practice of Statistics
+This course must be taken in the senior year.
+Electives
+Electives are intended to provide breadth in theory, methods, and applications. The number of elective courses required varies by degree program.
+Bachelor of Arts:
+Two Statistical Science courses above STA 240L
+All electives must contain statistical content beyond what is covered in STA 240L. Exceptions to this rule:
+One of STA 198L, STA 198CNL, or STA 199L can count towards this requirement.
+STA 601, STA 602L, and STA 611 cannot be used towards this requirement.
+Up to one independent study at the 300- or 400-level can be used towards this requirement.
+Faculty advisors and the Director of Undergraduate Studies will help majors
+identify elective courses that align with their academic goals. For potential choices, see
+Course Descriptions
+and
+Pathways
+.
+No Concentrations in the Bachelor of Arts
+The Bachelor of Arts in Statistical Science does not offer any concentrations. Students interested in a Concentration in Mathematical Statistics or in Data Science should declare for the Bachelor of Science instead of the Bachelor of Arts. Students considering graduate study in statistical science or a closely related field are very strongly encouraged to pursue the Bachelor of Science with the appropriate concentration instead.
+Did you start at Duke as a First-Year or Transfer student before Fall 2024?
+Bachelor of Science for students who matriculated prior to Fall 2024
+Students who matriculated prior to Fall 2024 have two options:
+Graduate under the"new" major requirements outlined above (under the heading “For students who matriculated in Fall 2024 or later”).
+These students may substitute the combination of STA 210 + STA 211 for STA 221L or consult the DUS to discuss their course selection and planning.
+Graduate under the “old” major requirements outlined below.
+Required Courses:
+Prerequisites
+The skills developed, and techniques explored in these courses are necessary for the study of advanced statistical methods in the major:
+The skills developed, and techniques explored in these courses are necessary for the study of statistical methods in the major:
+Calculus I:
+MATH 21 - Introductory Calculus I or MATH 111L - Laboratory Calculus I
+The Calculus I requirement can also be satisfied with the sequence of MATH 105L - Laboratory Calculus and Functions I and MATH 106L - Laboratory Calculus and Functions II courses.
+Calculus II:
+MATH 22 - Introductory Calculus II or MATH 122 - Introductory Calculus II with Applications or MATH 112L - Laboratory Calculus II
+Linear algebra:
+MATH 218 - Matrices and Vector Spaces (good option for many students) or MATH 221 - Linear Algebra and Application (required for math majors, preferred for statistical science students thinking about graduate study in statistics or mathematical science).
+The Concentration in Mathematical Statistics requires MATH 221, and the Concentration in Data Science requires MATH 218 or MATH 221.
+MATH 216 - Linear Algebra and Differential Equations also satisfies the linear algebra requirement however some students may find this course less engaging than MATH 218 or MATH 221.
+Multivariable calculus:
+MATH 219 - Multivariable Calculus or MATH 212 - Multivariable Calculus or MATH 222 - Advanced Multivariable Calculus or MATH 202 - Multivariable Calculus for Economics.
+The Concentration in Mathematical Statistics requires MATH 212, MATH 219, or MATH 222.
+Computer Science:
+COMPSCI 101L Introduction to Computer Science or COMPSCI 102 Interdisciplinary Computing or COMPSCI 201 Data Structures and Algorithms or EGR 103L Computational Methods. Other COMPSCI courses require pre-approval from the DUS. Students with AP credit for COMPSCI 101 may meet the requirement by taking
+any
+Duke COMPSCI course.
+If you are not sure which course is the best fit for you, see the
+Placement Guidelines
+prepared by the Department of Mathematics.
+Recommended
+We recommend that students wishing to major in Statistical Science start with STA 199L - Introduction to Data Science and Statistical Thinking.
+Alternatively, students interested in Statistical Science and Global Health and/or Life Sciences are recommended to take STA 198L - Introduction to Global Health Data Science.
+Core
+STA 210L - Regression Analysis or STA 221L - Regression Analysis: Theory and Applications
+STA 240L - Probability for Statistics (Recommended) or STA 230 / MATH 230 - Probability or STA 230S / MATH 230S - Probability Inquiry Based Learning or STA 231 / MATH 340 - Advanced Introduction to Probability
+STA 332 / MATH 343 - Statistical Inference
+(previously numbered STA 432)
+STA 402L - Bayesian Statistical Modeling and Data Analysis
+(previously numbered STA 360L)
+For students who have not taken STA 221L, this course requires STA 211 - Mathematics of Regression as a pre-requisite or a co-requisite. STA 211 has been offered for the last time in Fall 2024 and will not be offered in subsequent semesters. Students wishing to take STA 402L who have already completed STA 210L without STA 211 must first take STA 221L or can petition to the course instructor to take STA 221L and STA 402L concurrently.
+STA 440L - Case Studies in the Practice of Statistics
+This course must be taken in the senior year.
+Electives
+Electives are intended to provide breadth in theory, methods, and applications. The number of elective courses required varies by degree program.
+Bachelor of Science:
+Three Statistical Science courses above STA 240L plus one elective from an applied field, such as engineering, mathematics, natural sciences, or one of the quantitative social sciences.
+Applied elective must come from the list of approved courses or must be pre-approved by the Director of Undergraduate Studies. See
+Applied Electives for BS in Statistical Science
+for more information on this requirement.
+All electives must contain statistical content beyond what is covered in STA 240L. Exceptions to this rule:
+Either STA 198L or STA 199L
+can count toward this requirement.
+STA 601, STA 602L, and STA 611
+cannot count toward this requirement.
+Up to one independent study at the 300- or 400-level can be used towards this requirement.
+Faculty advisors and the Director of Undergraduate Studies will help majors to select elective courses in accordance with their academic goals. See
+Course Descriptions
+and
+Pathways
+for options.
+Concentrations
+Optionally, students pursuing a Bachelor of Science in Statistical Science may choose to focus their studies with either the Concentration in Mathematical Statistics or the Concentration in Data Science.
+Concentration in Mathematical Statistics
+The Concentration in Mathematical Statistics is a great option for those considering graduate study in statistics or a closely related field.
+This concentration can be completed through the following course selection as part of the major:
+The linear algebra prerequisite must be MATH 221.
+The multivariable calculus prerequisite must be MATH 212, MATH 219, or MATH 222.
+The applied elective must be either MATH 431 or MATH 531.
+Concentration in Data Science
+The Concentration in Data Science is a great option for those considering an industry position in data science, analytics, etc.
+This concentration
+can be completed through the following course selection as part of the major:
+The linear algebra prerequisite must be
+MATH 218 or MATH 221
+.
+Of the three electives:
+At least two must come from the group of STA 198L, 199L, 310L (previously numbered 310), 313L, 322, 323L
+(previously numbered 323D)
+, 325L, and 393/493 (with a data science focus), 465, 561D, 571, or 671D.
+At least one of these two must come from the subgroup of STA 313L, 323D, 325L, 465, 561D, 571, or 671D.
+The applied elective must be one of COMPSCI 216, 316, 330, 370, 371, 516, or 570, with others possible with pre-approval by the DUS.
+Considering graduate study in Statistical Science or a closely related field?
+Students considering graduate study in statistical science or a closely related field are very strongly encouraged to get as much experience in theoretical mathematics as possible, taking MATH 221 as the linear algebra option and taking a course in real analysis (MATH 531 or 431, preferred in that order). If you're nervous about going straight into real analysis, please consider MATH 240 or MATH 245 as an intermediate step between your linear algebra course (MATH 216, 218, or 221) and real analysis. Students interested in graduate study are also strongly recommended to be involved in research and complete an honors thesis. The Concentration in Mathematical Statistics is a great option for those considering graduate study in statistics.
+Bachelor of Arts for students who matriculated prior to Fall 2024
+Students who matriculated prior to Fall 2024 have two options:
+Graduate under the"new" major requirements outlined above (under the heading “For students who matriculated in Fall 2024 or later”).
+These students may substitute the combination of STA 210L + STA 211 for STA 221L or consult the DUS to discuss their course selection and planning.
+Graduate under the “old” major requirements outlined below.
+Required Courses:
+Prerequisites
+The skills developed, and techniques explored in these courses are necessary for the study of advanced statistical methods in the major:
+The skills developed, and techniques explored in these courses are necessary for the study of statistical methods in the major:
+Calculus I:
+MATH 21 - Introductory Calculus I or MATH 111L - Laboratory Calculus I
+The Calculus I requirement can also be satisfied with the sequence of MATH 105L - Laboratory Calculus and Functions I and MATH 106L - Laboratory Calculus and Functions II courses.
+Calculus II:
+MATH 22 - Introductory Calculus II or MATH 122 - Introductory Calculus II with Applications or MATH 112L - Laboratory Calculus II
+Linear algebra:
+MATH 218 - Matrices and Vector Spaces (good option for many students) or MATH 221 - Linear Algebra and Application (required for math majors, preferred for statistical science students thinking about graduate study in statistics or mathematical science).
+The Concentration in Mathematical Statistics requires MATH 221, and the Concentration in Data Science requires MATH 218 or MATH 221.
+MATH 216 - Linear Algebra and Differential Equations also satisfies the linear algebra requirement however some students may find this course less engaging than MATH 218 or MATH 221.
+Multivariable calculus:
+MATH 219 - Multivariable Calculus or MATH 212 - Multivariable Calculus or MATH 222 - Advanced Multivariable Calculus or MATH 202 - Multivariable Calculus for Economics.
+The Concentration in Mathematical Statistics requires MATH 212, MATH 219, or MATH 222.
+Computer Science:
+COMPSCI 101L Introduction to Computer Science or COMPSCI 102 Interdisciplinary Computing or COMPSCI 201 Data Structures and Algorithms or EGR 103L Computational Methods. Other COMPSCI courses require pre-approval from the DUS. Students with AP credit for COMPSCI 101 may meet the requirement by taking
+any
+Duke COMPSCI course.
+If you are not sure which course is the best fit for you, see the
+Placement Guidelines
+prepared by the Department of Mathematics.
+Recommended
+We recommend that students wishing to major in Statistical Science start with STA 199L - Introduction to Data Science and Statistical Thinking.
+Alternatively, students interested in Statistical Science and Global Health and/or Life Sciences are recommended to take STA 198L - Introduction to Global Health Data Science.
+Core
+STA 210L - Regression Analysis or STA 221L - Regression Analysis: Theory and Applications
+STA 240L - Probability for Statistics (Recommended) or STA 230 / MATH 230 - Probability or STA 230S / MATH 230S - Probability Inquiry Based Learning or STA 231 / MATH 340 - Advanced Introduction to Probability
+STA 332 / MATH 343 - Statistical Inference
+(previously numbered STA 432)
+STA 402L - Bayesian Statistical Modeling and Data Analysis
+(previously numbered STA 360L)
+For students who have not taken STA 221L, this course requires STA 211 - Mathematics of Regression as a pre-requisite or a co-requisite. STA 211 has been offered for the last time in Fall 2024 and will not be offered in subsequent semesters. Students wishing to take STA 402L who have already completed STA 210L must first take STA 221L or can petition to the course instructor to take STA 221L and STA 402L concurrently.
+STA 440L - Case Studies in the Practice of Statistics
+This course must be taken in the senior year.
+Electives
+Electives are intended to provide breadth in theory, methods, and applications. The number of elective courses required varies by degree program.
+Bachelor of Arts:
+Three Statistical Science courses above STA 240L
+All electives must contain statistical content beyond what is covered in STA 240L. Exceptions to this rule:
+One of STA 198L, STA 198CNL, or STA 199L
+can count toward this requirement.
+STA 601, STA 602L, and STA 611
+cannot count toward this requirement.
+Up to one independent study at the 300- or 400-level can be used towards this requirement.
+Faculty advisors and the Director of Undergraduate Studies will help majors to select elective courses in accordance with their academic goals. See
+Course Descriptions
+and
+Pathways
+for options.
+No Concentrations in the Bachelor of Arts
+The Bachelor of Arts in Statistical Science does not offer any concentrations. Students interested in a Concentration in Mathematical Statistics or in Data Science should declare for the Bachelor of Science instead of the Bachelor of Arts. Students considering graduate study in statistical science or a closely related field are very strongly encouraged to pursue the Bachelor of Science with the appropriate concentration instead.

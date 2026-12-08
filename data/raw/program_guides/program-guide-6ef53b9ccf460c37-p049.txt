@@ -1,0 +1,50 @@
+ECE Undergraduate Handbook (2023-2024 Academic Year, Fall) (duke.app.box.com; applicability unverified) (PDF page 49)
+
+Appendix D: Approved ECE Concentration Elective Areas and Courses
+
+Computer Engineering and Digital Systems
+
+The discipline concerned with the operation and design of computers and computer-based systems.
+Although analog computers, in which electrical signals directly represent physical quantities, were
+historically important in the development of modern computers (and continue to be used in some systems),
+digital computers are predominant and are the primary focus of the computer engineering in the ECE
+department in the Pratt School. The Computer Engineering and Digital Systems curriculum begins with a
+core course in computer architecture (ECE 250D). Students can then study logic design (ECE 350L – the
+foundation course), computer networking, VLSI chip design, and other advanced topics. Computer
+engineering  interfaces  strongly  with  many  other  areas  of  electrical  engineering  (electronics,
+electromagnetics, signal processing, and control theory) as well as with computer science.
+
+  FOUNDATION COURSE - ECE 350L Digital Systems [ECE 250D & COMPSCI 201]
+  ECE 353 Intro to Operating Systems (C/L COMPSCI 310) [ECE 250D or COMPSCI 250D]
+  ECE 356 Computer Network Architecture [ECE 250D]
+  ECE 459 Introduction to Embedded System [ECE 330L or ECE 331L or ECE 350L]
+  ECE 534 CAD for Mixed-Signal Circuits [ECE 331L]
+  ECE 536 Synthesis & Verification of VLSI Systems [ECE 350L]
+  ECE 538 VLSI System Testing [ECE 350L]
+  ECE 539 Full Custom VLSI Design [ECE 350L and ECE 331L]
+  ECE 552 Advanced Computer Architecture I [ECE 250D or COMPSCI 250D]
+  ECE 553 Compiler Construction [ECE 250D or COMPSCI 250D]
+  ECE 554 Fault-Tolerant and Testable Computer Systems [ECE 250D or COMPSCI 250D]
+  ECE 555 Probability for Electrical and Computer Engineers [MATH 216]
+  ECE 556 Wireless Networking and Mobile Computing [ECE 356 or COMPSCI 310]
+  ECE 557 Perform. and Reliability of Computer Networks [ECE 356 and ECE 555]
+  ECE 558 Computer Networks and Distributed Systems (C/L COMPSCI 514)
+  ECE 559 Advanced Digital System Design [co-req ECE 331L and pre-req 350L]
+  ECE 560 Computer & Information Security [COMPSCI 310/ECE 353]
+  ECE 561 Datacenter Architecture [ECE 250D or COMPSCI 250D]
+  ECE 562 Energy-Efficient Computer Systems [ECE 250D or COMPSCI 250D]
+  ECE 565 Performance Optimization and Parallelism [ECE 250D and COMPSCI 310 and ECE 552]
+  ECE 566 Enterprise Storage Architecture [COMPSCI 310/ECE 353]
+  ECE 567 Cyberphysical System Design [ECE 350L and ECE 353/COMPSCI 310]
+  ECE 590 Cyberphysical System Formal Methods (S17) [ECE 350L and ECE 353/COMPSCI 310]
+  ECE 590 Emerging Memory and Computer Architecture (F17, S19) [ECE 250D]
+  ECE 590 Conventional & Emerging Memory Systems (S20)
+  ECE 611 Nanoscale and Molecular Scale Computing [ECE 350L and ECE 511]
+  ECE 652 Advanced Computer Architecture II [ECE 552 or COMPSCI 550]
+  ECE 654 Edge Computing [ECE/CS 350L or ECE/CS 356 or CS 310/ECE 353]
+  ECE 661 Computer Engineering Machine Learning and Deep Neural Networks [CS 201]
+  ECE 662 Machine Learning Accelerator & Neuromorphic Computing [ECE/CS 250D or ECE 552]
+  ECE 663 Machine Learning in Adversarial Settings [ECE 580 or ECE 687D or CS 371]
+
+
+Version F23 10.25.2023                                                         49

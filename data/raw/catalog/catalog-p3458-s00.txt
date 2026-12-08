@@ -1,0 +1,17 @@
+2026-27 Undergraduate Bulletin: VMS288L - Fundamentals of Web-Based Multimedia Communications (PDF page 3458)
+
+VMS288L - Fundamentals of Web-Based Multimedia Communications
+Course Description
+Laboratory version of Information Science + Studies 240. Multimedia information systems, including presentation media, hypermedia, graphics, animation,
+sound, video, and integrated authoring techniques; underlying technologies that make them possible. Practice in the design innovation, programming, and
+assessment of web-based digital multimedia information systems. Intended for students in non-technical disciplines. Engineering or Computer Science
+students should take Engineering 206 or Computer Science 408.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall Only
+Units
+Min Units:                               Max Units:
+1                                                               1
+Crosslisted Courses
+ISS240L WEB-BASED MULTIMEDIA COMMUNIC, CMAC240L WEB-BASED MULTIMEDIA COMMUNIC
+General Education Curriculum Codes
+R - (R) Research, ALP - (ALP) Arts, Literature & Performance

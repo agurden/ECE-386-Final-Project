@@ -1,0 +1,33 @@
+2026-27 Undergraduate Bulletin: Data Science: STA+CS, Interdepartmental (BS) (PDF page 86)
+
+Program Summary
+The Departments of Statistical Science and Computer Science have collaboratively mapped out a data science pathway for an interdepartmental major (IDM)
+between the two departments. This pathway makes it easier for you to identify courses relevant to a career in data science, and to plan and optimize your
+program of study accordingly.
+This IDM is intended for students interested in data science, particularly its underpinning statistical techniques, but not necessarily its lower-level computational
+aspects. An IDM in Math+CS on Data Science is also available.
+Go to Programs by Department to view all related programs.
+Academic Requirements
+At least 14 units total to complete the major. At least 34 units total to earn a degree.
+•  Prerequisites (5 units)
+◦  Calculus I: MATH 21, or MATH 106L, or MATH 111L
+◦  Calculus II: MATH 22, or MATH 112L, or MATH 122L
+◦  Computer Science: COMPSCI 101L, or COMPSCI 102L, or COMPSCI 116
+◦  Multivariable Calculus: MATH 202, or MATH 212, or MATH 219, or MATH 222
+◦  Linear Algebra: MATH 216, or MATH 218, or MATH 218D, or MATH 221
+•  Required Computer Science Courses (4 units)
+◦  COMPSCI 201
+◦  COMPSCI 210D, or COMPSCI 250D
+◦  COMPSCI 330
+◦  COMPSCI 370D, or COMPSCI 371, or COMPSCI 372, or COMPSCI 570, or COMPSCI 671D
+•  Required Statistics Courses (5 units)
+◦  STA 199L
+◦  STA 210L, or STA 221L
+◦  STA 240L, or STA 230, or STA 231
+◦  STA 360L
+◦  STA 432
+•  Electives (5 units)
+◦  Must include at least 3 COMPSCI courses
+▪ A comprehensive list of elective courses is available to students in the degree audit system.
+◦  Must include at least 2 STA courses
+▪ A comprehensive list of elective courses is available to students in the degree audit system.

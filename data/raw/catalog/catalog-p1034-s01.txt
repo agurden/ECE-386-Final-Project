@@ -1,0 +1,12 @@
+2026-27 Undergraduate Bulletin: ECE370D - Intermediate Electromagnetic Theory (PDF page 1034)
+
+ECE370D - Intermediate Electromagnetic Theory
+Course Description
+Fundamentals of electrostatic and magnetostatic fields, including fields in matter, and magnetostatic forces. Boundary value problems, Maxwell's Equations,
+and propagation of electromagnetic waves. Fundamentals and application of transmission lines, waveguides, and antennas. Prerequisite: Electrical and
+Computer Engineering 270DL.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall Only
+Units
+Min Units:                               Max Units:
+1                                                               1

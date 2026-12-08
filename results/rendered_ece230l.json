@@ -1,0 +1,111 @@
+{
+  "answer": "Partial answer - ECE230L\nECE minor planning guidance ONLY: ECE 110L is a prerequisite for the listed core course ECE230L. [1]\nThis does not establish the complete course-enrollment prerequisite list or its applicability outside that minor guidance. [1]\nThe collected catalog record has no explicitly labeled prerequisite field. This does not mean there are no prerequisites; the full enrollment requirements are not established here. [2]",
+  "status": "answered",
+  "model": null,
+  "answer_mode": "structured_source_rendering",
+  "answer_completeness": "partial",
+  "generation_seconds": 0,
+  "sources": [
+    {
+      "citation": 1,
+      "source_id": "ece-minors",
+      "title": "Duke ECE: Minors and Secondary Credentials",
+      "url": "https://ece.duke.edu/academics/undergrad/minors/",
+      "accessed_at": "2026-11-27",
+      "file": "ece-minors.txt",
+      "scope_note": "ECE minor guidance only; do not generalize to a complete prerequisite list.",
+      "collector": "resource-html-v1",
+      "text_sha256": "bad1dcb2fb0d0210a82134df4f424e0f36257ff3d735a16c76a2aba5c4fb963f",
+      "chunk_id": "structured:ece-minors",
+      "text": "Target course: ECE230L\nScope: ECE minor planning guidance, not a complete course-enrollment rule.\nThe target is listed among ECE core courses. Source statement: ECE 110L is a prerequisite for the other core courses.\nDerived scoped relationship: prerequisite ECE 110L -> target ECE230L.\nCompleteness: partial; this source does not establish all enrollment requirements.",
+      "context_incomplete": false,
+      "retrieval_method": "structured_source_pilot",
+      "evidence_parts": [],
+      "structured_kind": "minor_guidance",
+      "target_course": "ECE230L",
+      "guidance": {
+        "source_id": "ece-minors",
+        "scope": "ECE minor planning guidance",
+        "prerequisite": "ECE 110L",
+        "source_quote": "ECE 110L is a prerequisite for the other core courses"
+      }
+    },
+    {
+      "citation": 2,
+      "source_id": "catalog-p1026-s01",
+      "title": "2026-27 Undergraduate Bulletin: ECE230L - Introduction to Microelectronic Devices and Circuits (PDF page 1026)",
+      "url": "https://undergraduate.bulletins.duke.edu/",
+      "accessed_at": "2026-11-27",
+      "file": "catalog/catalog-p1026-s01.txt",
+      "academic_year": "2026-2027",
+      "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+      "pdf_page": 1026,
+      "catalog_kind": "course",
+      "catalog_heading": "ECE230L - Introduction to Microelectronic Devices and Circuits",
+      "collector": "bulletin-full-v1",
+      "text_sha256": "c9e1e554e21e375ebe72ca42fd03e01dd04d6522b86474c5c584f5b7bf4da560",
+      "chunk_id": "structured:catalog-p1026-s01",
+      "text": "Target course: ECE230L\nThe complete collected course description has no explicitly labeled prerequisite field. This absence does not establish that the course has no prerequisites.",
+      "scope_note": "Catalog field absence, not a no-prerequisites assertion.",
+      "context_incomplete": false,
+      "retrieval_method": "structured_source_pilot",
+      "evidence_parts": [],
+      "structured_kind": "catalog_field_absence",
+      "target_course": "ECE230L"
+    }
+  ],
+  "question": "What prerequisites does ECE 230L have?",
+  "evidence_pipeline": "structured_source_pilot",
+  "retrieved_chunks": [
+    "structured:ece-minors",
+    "structured:catalog-p1026-s01"
+  ],
+  "retrieved_passages": [
+    {
+      "source_id": "ece-minors",
+      "title": "Duke ECE: Minors and Secondary Credentials",
+      "url": "https://ece.duke.edu/academics/undergrad/minors/",
+      "accessed_at": "2026-11-27",
+      "file": "ece-minors.txt",
+      "scope_note": "ECE minor guidance only; do not generalize to a complete prerequisite list.",
+      "collector": "resource-html-v1",
+      "text_sha256": "bad1dcb2fb0d0210a82134df4f424e0f36257ff3d735a16c76a2aba5c4fb963f",
+      "chunk_id": "structured:ece-minors",
+      "text": "Target course: ECE230L\nScope: ECE minor planning guidance, not a complete course-enrollment rule.\nThe target is listed among ECE core courses. Source statement: ECE 110L is a prerequisite for the other core courses.\nDerived scoped relationship: prerequisite ECE 110L -> target ECE230L.\nCompleteness: partial; this source does not establish all enrollment requirements.",
+      "context_incomplete": false,
+      "retrieval_method": "structured_source_pilot",
+      "evidence_parts": [],
+      "structured_kind": "minor_guidance",
+      "target_course": "ECE230L",
+      "guidance": {
+        "source_id": "ece-minors",
+        "scope": "ECE minor planning guidance",
+        "prerequisite": "ECE 110L",
+        "source_quote": "ECE 110L is a prerequisite for the other core courses"
+      }
+    },
+    {
+      "source_id": "catalog-p1026-s01",
+      "title": "2026-27 Undergraduate Bulletin: ECE230L - Introduction to Microelectronic Devices and Circuits (PDF page 1026)",
+      "url": "https://undergraduate.bulletins.duke.edu/",
+      "accessed_at": "2026-11-27",
+      "file": "catalog/catalog-p1026-s01.txt",
+      "academic_year": "2026-2027",
+      "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+      "pdf_page": 1026,
+      "catalog_kind": "course",
+      "catalog_heading": "ECE230L - Introduction to Microelectronic Devices and Circuits",
+      "collector": "bulletin-full-v1",
+      "text_sha256": "c9e1e554e21e375ebe72ca42fd03e01dd04d6522b86474c5c584f5b7bf4da560",
+      "chunk_id": "structured:catalog-p1026-s01",
+      "text": "Target course: ECE230L\nThe complete collected course description has no explicitly labeled prerequisite field. This absence does not establish that the course has no prerequisites.",
+      "scope_note": "Catalog field absence, not a no-prerequisites assertion.",
+      "context_incomplete": false,
+      "retrieval_method": "structured_source_pilot",
+      "evidence_parts": [],
+      "structured_kind": "catalog_field_absence",
+      "target_course": "ECE230L"
+    }
+  ],
+  "total_seconds": 0.07
+}

@@ -1,0 +1,26 @@
+ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 37)
+
+B.4. Physics Major/ECE Minor
+The Physics major requires a course with significant overlap with ECE 270DL Fields & Waves.
+
+    Physics Major / ECE Minor:
+     • Core courses: Take a minimum of two and up to three of the following core coursesa:
+      ◦ECE 110L Fundamentals of ECE
+      ◦ECE 230L Microelectronic Devices & Circuits
+      ◦ECE 250D Computer Architecture
+      ◦ECE 280L Signals & Systems
+     • Upper-level courses: Take a minimum of two upper-level (300+) coursesb.  Students
+      may also choose to replace up to two (out of three) ECE core courses with additional
+        upper-level ECE courses to meet the minimum requirement of 5 ECE courses.
+
+  aECE 270DL cannot count toward the ECE minor due to a substantially equivalent requirement for the
+     Physics major.
+   bBecause the Physics major requires a course with significant overlap with ECE 270DL, a student majoring
+      in Physics can choose to reduce the number of ECE core courses taken to fulfill ECE Minor requirements to
+      as few as two and take additional upper-level courses to meet the minimum requirement of 5 ECE courses.
+
+
+
+
+
+Duke ECE Undergraduate Handbook 2026-2027 v1.1 for Fall 2025 Matriculants and After     37

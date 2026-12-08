@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-07",
+  "git_eligible_files": 9232,
+  "total_bytes": 173813361,
+  "files_over_100_MiB": [],
+  "top_level_required_files_present": true,
+  "required_folder_markers_present": true,
+  "readme_required_order_and_single_paragraph": true,
+  "broken_main_document_links": [],
+  "source_records": 8600,
+  "source_files_missing_from_git_bundle": [],
+  "code_files_with_attribution_headers": 50,
+  "code_files_missing_attribution": [],
+  "source_only_snapshot": "tmp/submission/push-source-check",
+  "mp4_files_copied_for_tests": false,
+  "unit_tests_pass": true,
+  "unit_tests_tail": "est_web.WebTests.test_questions_use_isolated_sessions_and_preserve_followup_state) ... ok\n\n----------------------------------------------------------------------\nRan 110 tests in 2.895s\n\nOK\n",
+  "source_only_ingestion_pass": true,
+  "rebuilt_chunks_sha256": "070118708c647587067196f19ba57e24fdacb9cacbe7e09cef78205dd1047783",
+  "rebuilt_chunks_identical_to_selected_data": true,
+  "original_chunks_unchanged": true,
+  "pip_check": "No broken requirements found.",
+  "seconds": 126.34,
+  "validation_limit": "Source-only copy uses the already installed development dependencies/model tokenizer cache, not a newly installed Python environment. No embedding rebuild, generation or reserved-set rerun.",
+  "submission_remaining": [
+    "Create/push public GitHub repository",
+    "Enter repository URL in DOCX",
+    "Upload repository link and editable DOCX on Gradescope"
+  ],
+  "rubric_judgment_notes": [
+    "Preprocessing 7-point criterion requires model-performance impact; isolated measurements show input validity/scope, while QA improvement evidence is combined and not causal.",
+    "Staff assess substantive contribution and non-overlap; claimed 103/103 is not a guaranteed grade.",
+    "Optional fifteenth mechanism-explanation claim needs a video evidence pointer."
+  ],
+  "existing_self_assessment_evidence_ranges_reverified": true,
+  "pre_push_audit_log_sha256": "e23639e8be55b12bad2f484a6a6cd68089c155fe94f3cfb1ec827f165c665a4c"
+}

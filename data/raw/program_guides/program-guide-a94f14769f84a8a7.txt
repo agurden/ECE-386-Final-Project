@@ -1,0 +1,133 @@
+Bachelor of Science in Computer Science (cs.duke.edu; applicability unverified)
+
+Bachelor of Science in Computer Science
+Computer Science (BS) - Academic Requirements
+We have revised our BS degree requirements to include AI as part of the core, including two AI courses--COMPSCI 270 and an AI elective. First-year students who matriculate at Duke in Fall 2026 will be subject to these major changes.
+Students who matriculated at Duke prior to Fall 2026 are grandfathered into the old major requirements
+HERE
+.
+Students must successfully complete at least 15 required units to finish the Computer Science major. Degree candidates must successfully complete at least 34 units total to earn the Bachelor of Science degree.
+Prerequisites (4 units)
+Prerequisite Courses (4 units) from the following:
+Introductory Course - COMPSCI 101L*
+OR
+COMPSCI 102L
+OR
+COMPSCI 116
+OR
+equivalent
+Math Requirement - MATH 111L & MATH 112L
+OR
+MATH 21 & MATH 22 / Other equivalents may also count.
+Math/Stats Requirement - one of the following:
+STA 230/MATH 230
+STA 230S/MATH 230S
+STA231/MATH 340
+MATH 231
+STA 240L
+*NOTE: We will waive the COMPSCI 101L requirement if you successfully take and complete COMPSCI 201.
+Core Courses (5 units)
+Core Courses (5 units) from the following:
+COMPSCI 201
+COMPSCI 230
+OR
+COMPSCI 231D
+OR
+COMPSCI 232
+substitutions (ONLY apply to students who matriculated BEFORE Fall 2027)
+COMPSCI 210D
+OR
+COMPSCI 250D
+COMPSCI 270
+OR
+two courses:
+one of MATH 202, MATH 212 or MATH 219
+AND
+one of MATH 216, MATH 218 or MATH 221
+COMPSCI 330
+Systems Core Course (1 unit)
+Systems Course (1 unit) - one of the following:
+COMPSCI 310
+OR
+COMPSCI 510
+COMPSCI 316
+OR
+COMPSCI 516
+COMPSCI 345
+COMPSCI 350L
+OR
+COMPSCI 550
+COMPSCI 351
+OR
+COMPSCI 581
+COMPSCI 356
+OR
+COMPSCI 514
+COMPSCI 512
+Artificial Intelligence Core Course (1 unit)
+Artificial Intelligence Course (1 unit) - one of the following:
+COMPSCI 370
+OR
+COMPSCI 570
+COMPSCI 371
+OR
+COMPSCI 671
+COMPSCI 372
+COMPSCI 526
+COMPSCI 527
+COMPSCI 575
+COMPSCI 590
+- Special Topics in Machine Learning for Healthcare (Spring 2027)
+Electives (4 units)
+Electives (4 units)
+3 COMPSCI courses - 200-level or higher, with QC code, one of which
+MAY
+be a COMPSCI independent study course
+1 COMPSCI course - 200-level or higher and
+MAY
+be an independent study course which has a substantial emphasis on computer science topics within any department approved by the Director of Undergraduate Studies (DUS) (This course could be a
+social and policy oriented computing course
+.)
+A comprehensive list of elective courses is available to students in
+Stellic
+, the degree audit system.
+How can I declare the BS in Computer Science major?
+To add, drop, or change a major, complete the Academic Plan Change form.
+Academic Plan Change
+Note: Spring semester of your sophomore year is considered the ideal time to apply for your major. Students have until the Friday before Spring Break to declare their major.
+Course Substitutions
+Substitutions ONLY apply to students who matriculated BEFORE Fall 2027.
+Eligibility for specific substitutions may vary by academic plan. A consultation with the Director of Undergraduate Studies is required before final approval can be granted to receive credit for a substitution.
+See the CS Course Substitutions Guide for possible course substitutions which have been pre-approved by the DUS.
+Course Substitutions Guide
+Areas of Concentration
+Areas of Concentration
+Students may elect to complete degree requirements in specified areas of concentration. Currently, available areas of concentration in the BS Computer Science major are:
+software systems
+,
+data science
+,
+artificial intelligence and machine learning
+, and
+software engineering and design
+.
+These concentrations are pathways through our curriculum designed to guide students with interests and career goals in these areas. They conform to the BS requirements above and do not require any additional courses, but they may require more specific choices of courses and sometimes additional prerequisites. However, they are
+not
+required for the BS major.
+To declare one of these concentrations for your BS, please refer to the page on
+declaring or changing your major on T-Reqs
+. By successfully completing a pathway below, you will receive the corresponding concentration designation on your official transcript.
+Concentration in Software Systems
+Concentration in Data Science
+Concentration in AI and Machine Learning
+Concentration in Software Engineering and Design (BS)
+For additional information on areas of concentration, contact the Director of Undergraduate Studies in Computer Science (
+dus@cs.duke.edu
+).
+CS Graduation with Distinction
+Departmental Graduation with Distinction
+A program for Graduation with Distinction (GWD) in Computer Science is available. Candidates for a degree with Distinction, High Distinction, or Highest Distinction must apply to the Director of Undergraduate Studies (DUS) and meet certain criteria.
+See the
+CS Graduation with Distinction webpage
+for additional information, resources, and how to apply.
+Learn more

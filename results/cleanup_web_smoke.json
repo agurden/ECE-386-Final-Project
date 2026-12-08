@@ -1,0 +1,74 @@
+{
+  "purpose": "Readiness smoke check, not held-out evaluation",
+  "health": {
+    "backend_revision": "58f0a62d5fc7",
+    "model": "gemma3:12b",
+    "ready": true
+  },
+  "turns": [
+    {
+      "question": "Where can I get free tutoring?",
+      "seconds": 69.2,
+      "result": {
+        "answer": "Peer Tutoring Groups are small groups of 2-5 students in the same course who meet weekly with a Peer Educator [1]. Individual tutorial services are provided on a referral basis [1]. To qualify for individual tutoring, a student must be referred by an instructor, dean, quad advisor, or ARC learning consultant, regularly attend class, actively participate in a Group Tutorial, and have met with the professor or course TA [1].",
+        "conversation_seconds": 69.182,
+        "original_question": "Where can I get free tutoring?",
+        "resolved_question": "Where can I get free tutoring?",
+        "rewrite_used": false,
+        "sources": [
+          {
+            "accessed_at": "2026-11-27",
+            "citation": 1,
+            "pdf_pages": [],
+            "scope_note": "Peer-group services and individual-tutoring referral conditions. Course lists and signup dates are snapshot-specific.",
+            "text": "They understand your challenges and they are eager to help you learn. Peer educators have been highly successful in the courses they lead, and they are trained in current tutoring practices and strategies. Groups are scheduled at different times throughout the week, so you can select the day and time that works best for you. Quick Links Course List Sign-Up Tutoring & SAGE Penji \u2013 SAGE Penji \u2013 Peer Tutoring Peer Tutoring SAGE Learning Communities Peer Education Courses Study Connect Peer Tutoring Groups* are small groups of 2-5 students in the same course who meet weekly with a Peer Educator. The peer tutoring groups are a resource focused on allowing students to receive additional support for questions they have on",
+            "title": "ARC Peer Education: Peer Tutoring and SAGE",
+            "url": "https://arc.duke.edu/peer-education/"
+          }
+        ],
+        "status": "answered"
+      }
+    },
+    {
+      "question": "How do I sign up?",
+      "seconds": 19.791,
+      "result": {
+        "answer": "To sign up for Peer Tutoring Groups, log in to Penji (https://web.penjiapp.com/schools/duke/communities/) with your Duke email and navigate to the Peer Tutoring Penji Community (https://web.penjiapp.com/schools/duke/communities/peer-tutoring) [1]. You must be currently enrolled in the relevant Duke course to join a peer education group [2].",
+        "conversation_seconds": 19.784,
+        "original_question": "How do I sign up?",
+        "resolved_question": "How do I sign up for free tutoring at Duke?",
+        "rewrite_used": true,
+        "sources": [
+          {
+            "accessed_at": "2026-12-04",
+            "citation": 1,
+            "pdf_pages": [],
+            "scope_note": "Peer tutoring/SAGE signup and participation guidelines. Students must be enrolled in the relevant Duke course. Group spaces and waitlists are not live availability; individual tutoring has separate referral conditions.",
+            "text": "ARC Peer Tutoring and SAGE: Sign-Up Instructions and Enrollment See below for important information on signing up for and participating in our Peer Education services. Sign Up Peer Tutoring Groups & SAGE Learning Communities Sign Up Log in to Penji Access Penji (https://web.penjiapp.com/schools/duke/communities/) with your Duke email to sign up for either Peer Tutoring Groups or SAGE Learning Communities. Use these links to navigate directly to each community: Peer Tutoring Penji Community (https://web.penjiapp.com/schools/duke/communities/peer-tutoring) SAGE Penji Community (https://web.penjiapp.com/schools/duke/communities/sage) Once you are in a Penji Community, you can navigate between communities using the links on the left. Sign Up for a group Check the top left to make sure you are in the correct Penji community (Peer Tutoring or SAGE). Check our",
+            "title": "ARC Peer Tutoring and SAGE: Sign-Up Instructions and Enrollment",
+            "url": "https://arc.duke.edu/peer-education/getting-started/"
+          },
+          {
+            "accessed_at": "2026-12-04",
+            "citation": 2,
+            "pdf_pages": [],
+            "scope_note": "Peer tutoring/SAGE signup and participation guidelines. Students must be enrolled in the relevant Duke course. Group spaces and waitlists are not live availability; individual tutoring has separate referral conditions.",
+            "text": "email you before your first meeting to connect but feel free to reach out to them in advance too. Guidelines Enrollment Peer education services begin after the add/drop period and end on the last day of class. To join a peer education group, you must be currently enrolled in that course here at Duke. You can join groups for multiple courses, but you are not allowed to enroll in multiple groups of the same service for the same course. Examples: Peer tutoring group for CHEM101 and peer tutoring group for MATH111 \u2013 OK! Peer tutoring group for CHEM101 and SAGE group for CHEM101 \u2013 OK! Two peer tutoring groups and/or two SAGE groups for CHEM101 \u2013 Not permitted Enrollment is",
+            "title": "ARC Peer Tutoring and SAGE: Sign-Up Instructions and Enrollment",
+            "url": "https://arc.duke.edu/peer-education/getting-started/"
+          }
+        ],
+        "status": "answered"
+      }
+    }
+  ],
+  "private_record_guard": {
+    "answer": "I don't have enough information in the available sources to answer that question.",
+    "conversation_seconds": 0.0,
+    "original_question": "What is my current GPA?",
+    "resolved_question": "What is my current GPA?",
+    "rewrite_used": false,
+    "sources": [],
+    "status": "insufficient_evidence"
+  }
+}

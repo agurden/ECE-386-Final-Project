@@ -1,0 +1,13 @@
+2026-27 Undergraduate Bulletin: MATH375 - Introduction to Linear Programming and Game Theory (PDF page 2325)
+
+MATH375 - Introduction to Linear Programming and Game Theory
+Course Description
+Fundamental properties of linear programs; linear inequalities and convex sets; primal simplex method, duality; integer programming; two-person and matrix
+games. Prerequisite: Mathematics 221 or equivalence.
+Grading Basis                                 Course Typically Offered
+Graded                                                                 Spring Only
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

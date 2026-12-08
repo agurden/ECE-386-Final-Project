@@ -1,0 +1,13 @@
+2026-27 Undergraduate Bulletin: BME464L - Medical Instrument Design (DR) (PDF page 605)
+
+BME464L - Medical Instrument Design (DR)
+Course Description
+General principles of signal acquisition, amplification processing, recording, and display in medical instruments. System design, construction, and evaluation
+techniques will be emphasized. Methods of real-time signal processing will be reviewed and implemented in the laboratory. Each student will design,
+construct, and demonstrate a functional medical instrument and collect and analyze data with that instrument. Formal write-ups and presentations of each
+project will be required. Prerequisite: BME 354L; senior standing.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall Only
+Units
+Min Units:                               Max Units:
+1                                                               1

@@ -1,0 +1,12 @@
+2026-27 Undergraduate Bulletin: ECE341L - Solar Cells (PDF page 1031)
+
+ECE341L - Solar Cells
+Course Description
+A broad overview of solar cells, including solar radiation, device theory, materials options, device fabrication and characterization, and system-level issues.
+Students participate in hands-on laboratory exercises related to the fabrication and characterization of organic, photovoltaic solar cells. Prerequisite: Physics
+152L or equivalent.
+Grading Basis                                 Course Typically Offered
+Graded                                                                 Spring Only
+Units
+Min Units:                               Max Units:
+1                                                               1

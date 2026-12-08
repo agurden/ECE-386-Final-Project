@@ -1,0 +1,57 @@
+ECE Undergraduate Handbook (2025-2026 Academic Year, Fall) (duke.app.box.com; applicability unverified) (PDF page 35)
+
+Major-specific Requirements for the
+Appendix B
+           Minor in ECE
+The basic requirements for a minor in ECE (described in detail on p. 12) include three courses
+at the foundational/core level and two upper-level courses. Below are major-specific modifications
+(e.g., courses that are disallowed for the Minor in ECE because students are required to taken
+essentially equivalent courses for their major).
+
+
+B.1. ME Major / ECE Minor
+The Mechanical Engineering major requires either ECE 224L Electrical Fundamentals of Mecha-
+tronics or both of ECE 110L Fundamentals of ECE and ECE 280L Signals & Systems. Depending
+on which path an ME major takes, the ECE minor looks a little different:
+
+  ME Major / ECE Minor: Path #1 - Taking EGR 224L
+     • Core courses: Take a minimum of one and up to three of the following core coursesa:
+      ◦ECE 230L Microelectronic Devices & Circuits
+      ◦ECE 250D Computer Architecture
+      ◦ECE 270DL Fields & Waves
+     • Upper-level courses: Take a minimum of two upper-level (300+) coursesb.  Students
+      may also choose to replace up to two (out of three) ECE core courses with additional
+        upper-level ECE courses to meet the minimum requirement of 5 ECE courses.
+
+   aAn ME major who has taken EGR 224L cannot take ECE 110L or ECE 280L; however, EGR 224L will
+      satisfy prerequisites for ECE classes in lieu of ECE 110L and ECE 280L.
+   bBecause the ME major requires a course essentially equivalent to ECE 110L and ECE 280L, a student
+     majoring in ME who has taken EGR 224L can choose to reduce the number of ECE core courses taken
+      to fulfill ECE Minor requirements to as few as one and take additional upper-level courses to meet the
+    minimum requirement of 5 ECE courses.
+
+
+  ME Major / ECE Minor: Path #2 - Taking ECE 110L and ECE 280L
+     •  If a student has taken ECE 110L and ECE 280L, but plans on majoring in Mechanical
+       Engineering, ECE will allow ECE 110L to count for an ECE minor and ME will allow
+     ECE 280L to count for EGR 224La.
+     • Core courses: Take a minimum of two and up to three of the following core courses:
+      ◦ECE 110L Fundamentals of ECE
+      ◦ECE 230L Microelectronic Devices & Circuits
+      ◦ECE 250D Computer Architecture
+      ◦ECE 270DL Fields & Waves
+     • Upper-level courses: Take a minimum of two upper-level (300+) coursesb.  Students
+      may also choose to replace up to one (out of three) ECE core courses with additional
+        upper-level ECE courses to meet the minimum requirement of 5 ECE courses.
+
+   aAn ME major who has taken ECE 110L cannot take EGR 224L; however, ECE 110L and ECE 280L together
+       will satisfy prerequisites for ME classes in lieu of EGR 224L.
+   bBecause the ME major requires courses essentially equivalent to ECE 110L and ECE 280L, a student majoring
+      in ME who has taken ECE 110L and ECE 280L can choose to reduce the number of ECE core courses
+     taken to fulfill ECE Minor requirements to as few as two and take additional upper-level courses to meet
+     the minimum requirement of 5 ECE courses.
+
+
+
+
+Duke ECE Undergraduate Handbook 2025-2026 v2.0 for Fall 2025 Matriculants and After     35

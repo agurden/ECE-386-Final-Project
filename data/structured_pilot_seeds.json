@@ -1,0 +1,24 @@
+{
+  "program": {
+    "name": "Computer Science (BS)",
+    "source_ids": ["catalog-p0082-s01", "catalog-p0083-s00"],
+    "logic_reference": "program-guide-a94f14769f84a8a7",
+    "section_modes": {
+      "Prerequisites": "ALL",
+      "Required Courses": "ALL",
+      "Systems": "CHOOSE ONE",
+      "Artificial Intelligence Core Course": "ALL",
+      "Electives": "ALL"
+    }
+  },
+  "courses": {
+    "ECE110L": "catalog-p1026-s00",
+    "ECE230L": "catalog-p1026-s01",
+    "ECE250D": "catalog-p1026-s02",
+    "ECE270DL": "catalog-p1027-s01",
+    "ECE280L": "catalog-p1027-s02",
+    "ECE331L": "catalog-p1029-s02"
+  },
+  "minor_guidance": "ece-minors",
+  "minor_guidance_scope": "ECE minor planning guidance"
+}

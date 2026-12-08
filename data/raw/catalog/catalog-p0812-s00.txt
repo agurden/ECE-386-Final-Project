@@ -1,0 +1,14 @@
+2026-27 Undergraduate Bulletin: COMPSCI308 - Advanced Software Design and Implementation (PDF page 812)
+
+COMPSCI308 - Advanced Software Design and Implementation
+Course Description
+Techniques for design and construction of reliable, maintainable and useful software systems. Programming paradigms and tools for medium to large projects:
+revision control, UNIX tools, performance analysis, GUI, software engineering, testing, documentation. Prerequisite: COMPSCI 201 and (COMPSCI 210D or
+COMPSCI 250D). Not open to students who have taken COMPSCI 307D.
+Grading Basis                                 Course Typically Offered
+Graded                                                                 Spring Only
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

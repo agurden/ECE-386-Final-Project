@@ -1,0 +1,56 @@
+Download Handbook (duke.app.box.com; applicability unverified) (PDF page 63)
+
+Table 10: Area Designations of BME Special Topics Courses
+                               (taught within last four years)
+
+           Course Section                              Areas*
+          BME 290 Ethics of Biomedical Engineering          GE
+          BME 290L Design Prototyping Skills                GE
+          BME 290L Laparoscopic Surgery                  GE
+          BME 290L Medtech Prototyping Skills              GE
+          BME 290L Biotech Prototyping Skills               GE
+
+          BME 490L Biomedical and Clinical Design†
+          BME 490L Engineering Health Solutions
+          BME 490L Biopot Amps and Implant Devices†
+
+          BME 590 Aberration Theory Lens Design                 IM, GE
+          BME 590 Adv Comp Modeling of Biological Networks    DS, MC, GE
+          BME 590 Automation and High-throughput Biology      DS, MC, GE
+          BME 590 Bioconjugation in Biomaterials            MC, GE
+          BME 590 Biodesign                          GE
+          BME 590L Biomanufacturing 1: Upstream            MC, GE
+          BME 590 Biomechanics of Neurotrauma               BB, GE
+          BME 590 Business Fundamentals in Medtech         GE
+          BME 590 Cancer in Bioengineering                 MC, GE
+          BME 590L Computational Drug Development          DS,
+          BME 590 Deep Net Models of the Brain                DS, EL, GE
+          BME 590 Engineering Health Solutions             GE
+          BME 590 Engineering Living Systems               MC, GE
+          BME 590 Fund and Design of Biomaterials              BB, GE
+          BME 590 Introduction to Polymer Physics              BB, GE
+          BME 590L Machine Learning in Pharmacology          DS, MC, GE
+          BME 590L Medical Electrical Equipment                  IM, EL, GE
+          BME 590 Microphysiological Systems                 BB, MC, GE
+          BME 590 Protein Design with Deep Learning            DS, AE, MC,
+                                                  GE
+          BME 590 Protein structure, function, and modeling      DS, MC, GE
+          BME 590 Quality Management Systems             GE
+          BME 590 Quality Systems for BME                 GE
+          BME 590 Spatial Omics                            DS, MC, GE
+          BME 590 Stem Cells in Eng, and Medicine              ???
+          BME 590 Synaptic Biology Synthetic Technology          EL, MC, GE
+          BME 590L Tech Rehab Engineering Research I          BB, GE
+          BME 590 Vascular Bioengineering                 MC, GE
+
+NOTE: Not all electives are offered every year.
+
+*Elective designations: BB: Biomechanics and Biomaterials; EL: Electrobiology; IM: Imaging
+and Measurement Systems; MC: Molecular, Cellular, and Tissue Engineering; DS: Data
+Science; GE: General Elective.
+
+†Satisfies Design Requirement.
+
+
+
+   Version 2026-2027                                                                      62

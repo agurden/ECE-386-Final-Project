@@ -1,0 +1,65 @@
+Download handbook (Fall 2025 version for Summer 2025 Matriculants and earler) (duke.app.box.com; applicability unverified) (PDF page 22)
+
+Table A.2b
+
+ ECE with Concentration in ML and COMPSCI Second Major (F2021<=matric<=Su2025)
+ NOTE: Students are advised to consult with CompSci regarding COMPSCI major requirements.
+
+                                            First Year
+Fall Semester                                       Spring Semester
+EGR 101L Engineering Design & Communication       ECE 110L Fundamentals of ECE
+Math 111L Introductory Calculus I                    Math 112L Introductory Calculus II
+EGR 103L Comp Methods in Eng or EGR 105L Computing for
+                                                        Physics 151L Introductory Mechanics3Engineers or CS 201 Data Structures & Algorithms1
+Writing 101 / Chem 101DL Core Concepts in Chemistry2   Chem 101DL Core Concepts in Chemistry / Writing 101
+
+                              Sophomore Year
+Fall Semester                                       Spring Semester
+ECE 280L Signals and Systems                   ECE 250D Computer Architecture
+COMPSCI 201 Data Structures and Algorithms (if not already
+                                                                    Statistics Elective4
+taken to replace EGR 103L or EGR 105L)
+Math 218D-2 Matrices and Vectors                    Math 219 Multivariable Calculus
+Physics 152L Intro Electricity, Magnetism, Optics3          Social Science or Humanities Elective 2
+Social Science or Humanities Elective 1
+
+                                     Junior Year
+Fall Semester                                       Spring Semester
+ECE 230L / ECE 270DL                       ECE 230L / ECE 270DL
+ECE 480 Applied Prob. for Statistical Learning (ECE     ECE 580 Introduction to Machine Learning (ECE
+Area Elective/ML1)                                    Elective/ML2)
+COMPSCI Systems Elective5 or COMPSCI Elective6     COMPSCI Elective or COMPSCI Systems Elective
+Math 353 Ordinary & Partial Differential Equations         Social Science or Humanities Elective 4
+Social Science or Humanities Elective 3
+
+                                      Senior Year
+Fall Semester                                       Spring Semester
+ECE Extension Elective/ML57 or ECE Design Elective8   ECE Design Elective or ECE Extension Elective/ML5
+ECE Area Elec 3/ML39 or ECE Elective/ML410         ECE Elective/ML4 or ECE Area Elec 3/ML3
+ECE Area Elective 411 or COMPSCI Elective          COMPSCI Elective or ECE Area Elective 4
+COMPSCI 330 Design & Analysis of Algorithms        COMPSCI Elective
+Social Science or Humanities Elective 5
+
+        1.    Students who place into CompSci 201 are not required to take EGR 103L or EGR 105L.
+        2.   AP credit for Chem 20 or 21 is also acceptable.
+        3.   See also the Physics requirements.
+        4.     Statistics Elective selected from the list of approved Statistics electives, found in Appendix E.
+        5.   COMPSCI Systems Elective: Selected from one of the approved systems elective courses (consult with CompSci for current list).
+        6.   COMPSCI Elective: Any COMPSCI elective at the 200 level or above. May not be an Independent Study course. If a CompSci course is
+               crosslisted in ECE, the course may satisfy both a COMPSCI elective requirement and an ECE Area elective (if the ECE course is approved as
+            one) or ECE Elective (if 300-level or higher). The COMPSCI elective then becomes a Free Elective. Enrollment should be under the ECE course
+            number.
+        7.   ECE Extension Elective/ML5: See ML Concentration Requirement #5
+        8.   Approved ECE Design Elective: Approved Electrical & Computer Engineering Design Elective taken after meeting all Math, Science, and ECE
+           Core curriculum requirements. In addition, each approved design elective has one or more pre-requisite upper-level ECE courses. The elected
+             design course may not simultaneously also count as an ECE Area Elective, ECE Extension Elective, or ECE Elective. See Appendix E for a list
+             of all currently approved Design courses.
+        9.   ECE Area Elective 3/ML3: See ML Concentration Requirement #3
+        10.  ECE Elective/ML4: See ML Concentration Requirement #4
+        11.  ECE Area Elective 4: To ensure breadth, course must be selected from an area such that at least one of Area Elective 3 and Area Elective 4 is not
+            from SPC&C area. See Appendix D: Approved ECE Curricular Area Elective for a complete course listing.
+
+
+
+
+ Version F25.1 10.15.2025                                                       22

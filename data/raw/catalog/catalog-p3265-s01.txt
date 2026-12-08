@@ -1,0 +1,16 @@
+2026-27 Undergraduate Bulletin: SOCIOL367S - Studying Society with AI (PDF page 3265)
+
+SOCIOL367S - Studying Society with AI
+Course Description
+Artificial intelligence is revolutionizing many different fields— including social science. This course will introduce students to the techniques necessary to
+design, execute and analyze studies of human behavior using tools such as large language models, application programming interfaces, machine learning, and
+natural language processing. Students will also be introduced to cutting-edge debates in the field about the relationship between AI and bias, social media and
+misinformation, and how new technologies are revolutionizing health care and the economy. Students will complete weekly lab assignments on coding and
+complete an original research paper throughout the course of the semester.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall and/or Spring
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+R - (R) Research, STS - (STS) Science, Technology, and Society, SB - (SB) Social & Behavioral Analysis: A&S Curriculum, SS - (SS) Social Sciences

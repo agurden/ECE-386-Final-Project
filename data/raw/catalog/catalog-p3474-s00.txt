@@ -1,0 +1,17 @@
+2026-27 Undergraduate Bulletin: VMS326S - Introduction to Programming and User Interface Design in Unity 3D (PDF page 3474)
+
+VMS326S - Introduction to Programming and User Interface Design in Unity 3D
+Course Description
+Practical concepts and exercises with the C# programming language. Basic concepts of algorithms and data structures. Discussion of basic computer graphics
+concepts. Introduction to the Unity3D game engine. Importing various model formats into Unity3D. User interface design in Unity3D. Advanced scripting
+using C# for Unity3D. Unity3D common pitfalls and tips for optimizations. Usage of the MiddleVR virtual reality library. Weekly homework and final
+project. No prior coding experience is assumed.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall and/or Spring
+Units
+Min Units:                               Max Units:
+1                                                               1
+Crosslisted Courses
+ISS320S UNITY 3D PROG./INT. DESIGN, CMAC326S UNITY 3D PROG./INT. DESIGN
+General Education Curriculum Codes
+STS - (STS) Science, Technology, and Society

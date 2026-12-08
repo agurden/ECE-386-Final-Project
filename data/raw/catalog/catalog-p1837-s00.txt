@@ -1,0 +1,14 @@
+2026-27 Undergraduate Bulletin: I&E383 - Applied Product Management (Product Management 2) (PDF page 1837)
+
+I&E383 - Applied Product Management (Product Management 2)
+Course Description
+In this course, student teams build usable software components for real products using AI pair-programming tools (e.g. Vercel's v0). Products are sourced from
+various Duke departments, regional startups, and student entrepreneurs. Our goal is to develop Students' Tech Product Leadership Knowledge, Skills, and
+Practices. Product Management education experiences for students should anchor on apprenticeship-style, real world value delivery. We care about making
+meaningful contributions to technology development and commercialization within our Duke and regional community, while educating students on ethical use
+of AI produce development tools.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall and/or Spring
+Units
+Min Units:                               Max Units:
+1                                                               1

@@ -1,0 +1,15 @@
+2026-27 Undergraduate Bulletin: STA344L - Introduction to the Statistical Modeling of Spatial and Time Series Data (PDF page 3337)
+
+STA344L - Introduction to the Statistical Modeling of Spatial and Time Series Data
+Course Description
+Modeling of data with spatial and/or time dependence. This course introduces methods and tools for manipulating, exploring, and modeling spatial (point
+referenced and areal) and time series data (discrete and continuous). Some of the key modeling techniques covered include Gaussian processes and their
+generalizations, CAR, SAR, IAR, and kriging models, ARM, ARMA, and dynamic linear models. The course will cover the underlying statistical theory
+behind these models as well as the use of computational tools for the application of these models to real data.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall Only
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

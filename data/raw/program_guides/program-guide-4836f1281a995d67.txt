@@ -1,0 +1,48 @@
+Placement Guidelines (chem.duke.edu; applicability unverified)
+
+Placement Guidelines
+Below is a chart that provides placement recommendations based on high school background, math SAT (or ACT) score, and your score on the chemistry AP examination or its equivalent (if taken).
+High School Chem | Math SAT (ACT) | Chem AP Score | Entrance Credit | Placement Recommendation
+<1 year and/or ≤650 (27) | None | None | CHEM 99D
+1 year | >650 (27) | None or <4 | None | CHEM 101DL and its lab, CHEM 101L9 (available fall, spring).
+> 1 year | >650 (27) | 4 | CHEM 20 | CHEM 110DL and its lab, CHEM 110L9 (available fall only); OR CHEM 101DL and its lab, CHEM 101L9 (available fall, spring and summer). Students considering Health Professions see cautionary note about starting at CHEM 101DL below.*
+>1 year | >650 (27) | 5 | CHEM 21 | If starting chemistry fall semester : CHEM 201DL.001 or CHEM 201DL.002 and its lab, CHEM 201L9; OR CHEM 110DL and its lab, CHEM 110L9 (available fall only). CHEM 101DL is NOT an option for students having credit for CHEM 21.
+If starting chemistry spring semester : CHEM 201DL and its lab, CHEM 201L9 (available fall, spring and summer). Students with CHEM 21 credit can also start with CHEM 210D, but must get instructor permission before enrolling.
+CHEM 21 credit allows students to skip CHEM 101 or 110. CHEM 21 does not give students credit for CHEM 210D or its corresponding laboratory, CHEM 210L.
+Students who do not have AP Chemistry
+Students who have not taken chemistry in high school should start in Chem 99.
+Students who have taken chemistry, but not taken AP chemistry should use the placement test as a benchmark. Students who earn less than 5/10 on the diagnostic quiz should consider Chem 99. The diagnostic quiz will be given during the first week of class. Students who take Chem 99 are not behind in their respective programs. Taking Chem 99 will increase preparation for Chem 101, and increase students’ success in the chemistry courses.
+CHEM 101DL assumes the following topics are understood:
+Unit Conversions
+Basic Atomic Structure
+Stoichiometry
+Gas Laws
+Course Information
+CHEM 20 | General Chemistry Credit Pre-matriculation credit awarded for a score of 4 on the College Board AP chemistry examination (or the equivalent). Recommended placement is CHEM 110DL, but a student may choose to take CHEM 101DL. CHEM 20 does not exempt students from CHEM 210D/CHEM 210L, which is a required course regardless of AP credit.
+CHEM 21 | General Chemistry Credit. Pre-matriculation credit awarded for a score of 5 on the College Board AP chemistry examination (or the equivalent). Recommended placement is CHEM 201DL, but a student may choose to take CHEM 110DL. CHEM 21 does not exempt students from CHEM 210D/CHEM 210L, which is a required course regardless of AP credit.
+CHEM 99D | Catalog description: CHEM 99D. NS. Introduction to Chemistry and Chemical Problem Solving. Introductory course for students with limited background in chemistry emphasizing chemical problem solving. Topics include atoms, molecules, ions, compounds, and the periodic table, stoichiometry and chemical reactions, reactions in solution, and an introduction to chemical bonding, thermochemistry, and gas laws. To be followed by CHEM 101DL. Not open to students who have credit for CHEM 20, 21 or 101DL. (1 cc)
+Semesters taught: Fall only (Prof. Canelas)
+Registration: register for a discussion section found in DukeHub under CHEM 99D and numbered either 11D or 21D. DukeHub then automatically enrolls you in that discussion section AND the corresponding lecture section, CHEM 99D.001.
+General Information: CHEM 99D counts as one course toward NS area of knowledge, but does NOT fulfill any requirements for a chemistry major, a chemistry minor, medical school admissions, or the general chemistry requirement for engineers.
+Next course: CHEM 101DL
+Placement: Guidelines
+CHEM 101DL | Catalog description: CHEM 101DL. Core Concepts in Chemistry. Emphasizes core concepts required for organic chemistry, including atomic and molecular structure, chemical equilibrium with applications to acids and bases, thermodynamics, chemical kinetics, and reaction mechanisms. Relevance and integrated nature of these concepts illustrated through applications to a modern theme in chemistry, e.g. in biological, materials, or environmental chemistry. Laboratory illustrates experimental applications of these core concepts. Students may not receive credit for both CHEM 101DL and 110DL. (1 cc)
+Semesters taught: Fall and Spring
+Registration: First register for a discussion section found in DukeHub under CHEM 101DL. DukeHub then automatically enrolls you in that discussion section and in the corresponding lecture section: CHEM 101DL.001 or CHEM 101DL.002. Second, you now need to register separately for any lab section found under CHEM 101L9 in DukeHub.
+General information: This course counts as one course toward NS area of knowledge, one course toward a chemistry major or a chemistry minor, and as one (of two) "general chemistry courses with laboratory" required for medical school admissions.
+Next course: CHEM 201DL or CHEM 210DL.
+CHEM 110DL | Catalog description: CHEM 110DL. Honors Chemistry: Core Concepts in Context. Emphasizes core concepts required for organic chemistry, including atomic and molecular structure, chemical equilibrium with applications to acids and bases, thermodynamics, chemical kinetics, and reaction mechanisms. Strong emphasis on applications of these concepts in context of large, interdisciplinary scientific challenge, e.g. in cancer biology or nanoscience. Laboratory illustrates experimental applications of these core concepts. Students may not receive credit for both CHEM 101DL and 110DL. Completion of CHEM 110DL does not give credit for CHEM 210D/CHEM 210L. (1 cc)
+Semesters taught: Fall only
+Registration: First register for the discussion section found in DukeHub under CHEM 110DL and numbered 10D. DukeHub then automatically enrolls you in that discussion section and in the corresponding lecture section: CHEM 110DL.001. Second, you now need to register separately for any lab section found under CHEM 110L9 in DukeHub.
+General information: This course counts as one course toward NS area of knowledge, one course toward a chemistry major or a chemistry minor, and as one (of two) "general chemistry courses with laboratory" required for medical school admissions.
+Next course: CHEM 201DL or CHEM 210DL
+CHEM 201DL | Catalog description: CHEM 201DL: Organic Chemistry. NS, STS. The structures and reactions of the compounds of carbon and the impact of selected organic compounds on society. Laboratory: techniques of separation, organic reactions and preparations, and systematic identification of compounds by their spectral and chemical properties. Prerequisite: CHEM 101DL, 110DL or 21. (1 cc) Corequisite: CHEM 201L9
+Semesters taught: Fall, spring, and summer
+Registration: First select a discussion section found in DukeHub under CHEM 201DL.001 or CHEM 201DL.002. Following selection of a recitation section, DukeHub will automatically enroll you in that discussion section and the lecture section, CHEM 201DL.001 or CHEM 201DL.002. To complete your registration, you now need to register separately for a lab section found under CHEM 201L9 in DukeHub.
+General information: This course counts as one course toward NS area of knowledge, one course toward STS mode of inquiry requirement, one course toward a chemistry major or a chemistry minor, and as one (of two) "organic chemistry courses with laboratory" required for medical school admissions.
+Next course: CHEM 202L or CHEM 210DL
+CHEM 210DL | Catalog description: CHEM 210DL. Modern Applications of Chemical Principles. NS. Modern applications of chemistry in context of larger scientific theme, e.g. in biology, materials science, or environmental chemistry. Revisits core concepts from CHEM 101DL or 110DL, incorporating additional topics including intermolecular interactions, phases of matter, solutions, quantitative treatment of aqueous equilibria, electron transfer reactions, and inorganic and coordination chemistry. Laboratory illustrates experimental approaches to modern problems in biological, materials, and environmental chemistry, as well as analytical and synthetic techniques. Prerequisite: CHEM 21, 101DL, or 110DL. Organic chemistry (CHEM 201DL/CHEM 202D) is not a prerequisite for CHEM 210D. (1 cc)
+Semesters taught: Fall, spring and summer
+Registration: First-year students with CHEM 21 credit are recommended to start in CHEM 110DL or CHEM 201DL instead of CHEM 210D, unless they have approval from the CHEM 210D instructor.
+General information: This course will count as one course toward NS area of knowledge, one course toward a chemistry major or a chemistry minor, and as one (of two) "general chemistry courses with laboratory" required for medical school admissions. Students completing both CHEM 101DL and 210DL or both CHEM 110DL and 210DL forfeit entrance credit for CHEM 20 or 21.
+Next course: CHEM 201DL or CHEM 202L or CHEM 301 or CHEM 310

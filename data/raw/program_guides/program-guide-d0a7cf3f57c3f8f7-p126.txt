@@ -1,0 +1,48 @@
+Download (cee.duke.edu; applicability unverified) (PDF page 126)
+
+CE-S/M + ENRENV Certificate
+
+Matriculation: F21, F22, F23
+
+
+                        Fall Semester                                       Spring Semester
+  First Year
+ MATH 111L Differential Calculus                 MATH 112L Integral Calculus
+ CHEM 101DL Core Concepts in Chemistry           PHYSICS 151L Mechanics
+ WRITING 101 or EGR 103L                   EGR 103L or WRITING 101
+ EGR 101L, Engr Design & Communication          CEE 132L Engineering the Planet
+ Sophomore Year
+ MATH 218-2 Matrices and Vectors               MATH 219 Multivariable Calculus
+ PHYSICS 152L Electricity, Magnetism, & Optics      EGR 244L Dynamics
+                                       CEE 201L Uncertainty, Design & Optimization
+ EGR 201L Mechanics of Solids                                                                 (or CEE 251L)
+ ENVIRON 231 Energy and the Environment              Elective
+ Elective                                                   Elective
+ Junior Year
+ MATH 353 Ordinary and Partial Differential Eqns      CEE 302L Soil Mechanics
+ CEE 301L Fluid Mechanics                    CEE 422L Reinforced Concrete Design
+ CEE 421L Structural Analysis                    STA 130 Probability & Statistics
+ EGR 305 Systems Optimization & Economics                                                            Elective
+ (or CEE 351)
+ Elective
+ Senior Year
+ CEE 423L Structural Steel Design                CEE 429 Integrated Structural Design
+ ENERGY 395 [0.5 unit]                      ENERGY 396
+ Elective                                                   Elective
+ Elective                                                   Elective
+ Elective
+
+NOTES
+(1) Schedule, consisting of 35.5 units, assumes no AP credit
+(2) Course subject codes and numbers in bold font are typically only offered once a year—during the semester
+    indicated.
+(3) Electives are (a) 5 SS/H, (b) 1 NS, (c) 1 E&AS, (d) 2 Upper-level CEE, (e) 1 Markets & Policy, (f) 1 Environment,
+    (g) 1 Energy Sci & Tech, (h) 1 addn’l elective. (a) thru (d) pertain to CE; (e) thru (h) pertain to ENRENV
+(4) Assumed action: Choose Markets & Policy elective to also satisfy upper-level CEE or SS/H
+(5) Assumed action: Choose Environment to also satisfy E&AS or NS or upper-level CEE
+(6) Assumed action: Choose addn’l elective to also satisfy upper-level CEE, SS/H, E&AS, or NS
+(7) Double counted courses: potentially 2 courses (upper-level CEE)
+
+
+
+110                            Sample Schedule                  2025-26 Edition v1

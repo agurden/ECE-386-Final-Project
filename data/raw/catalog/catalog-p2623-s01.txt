@@ -1,0 +1,16 @@
+2026-27 Undergraduate Bulletin: PHYSICS164L - Introductory Experimental Physics I (PDF page 2623)
+
+PHYSICS164L - Introductory Experimental Physics I
+Course Description
+First in a series of half-courses on experimental physics techniques for physics and biophysics majors. Experiments focus on core physics concepts of
+mechanics: force, motion, conservation laws, and oscillations. Students work in teams and use computers to collect, visualize, and analyze data. Key
+components: written documentation of experimental procedures and results in a scientific notebook; interpreting results and testing hypotheses; coding
+(Python), experimental design and refinement; multiple opportunities for open-ended laboratory activities that inspire team and individual creativity.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall and/or Spring
+Units
+Min Units:                               Max Units:
+0.5                                                                         0.5
+General Education Curriculum Codes
+W - (W) Writing, NW - (NW) Investigating Natural World: A&S Curriculum, QC - (QC) Quant & Comp Reasoning: A&S Curriculum, NS - (NS) Natural
+Sciences, QS - (QS) Quantitative Studies

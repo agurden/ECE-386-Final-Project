@@ -1,0 +1,9 @@
+[
+  {"url":"https://chem.duke.edu/degree-options","program_codes":["U-CHEM-BS","U-CHEM-AB"],"reason":"Bulletin's BS starting URL returns 404; current department degree-options page links a degree checklist."},
+  {"url":"https://cs.duke.edu/undergraduate/degrees/minors","program_codes":["U-CPSAI-M"],"reason":"AI minor bulletin entry has no website field; department minor page explicitly includes it."},
+  {"url":"https://nicholas.duke.edu/academics/undergraduate-programs/earth-climate-sciences","program_codes":["U-ECS-AB","U-ECS-BS","U-ECS-MIN"],"reason":"Program requirement panels are rendered outside the short main tag; extraction now includes the explicit program-content region."},
+  {"url":"https://nicholas.duke.edu/academics/undergraduate-programs/marine-science-conservation","program_codes":["U-MSC-AB","U-MSC-BS","U-MSC-MIN"],"reason":"Program requirement panels require the Nicholas-specific extraction rule."},
+  {"url":"https://techpolicy.sanford.duke.edu/tech-policy-minor/","program_codes":["U-TECH-MIN"],"reason":"Current official Technology Policy minor page found through search; old Sanford landing page lacks extractable main content."},
+  {"url":"https://scienceandsociety.duke.edu/undergraduate-education/","program_codes":["U-GSP-C"],"reason":"Old Science and the Public link returns 404. Current site uses Science and Technology: Policy and Practice; equivalence to the bulletin's named certificate is NOT verified."},
+  {"url":"https://mems.duke.edu/students/bse-degree-planning/","program_codes":["U-ME-BSE"],"reason":"Collect the directly linked mechanical-engineering handbook in addition to checksheet and flowchart."}
+]

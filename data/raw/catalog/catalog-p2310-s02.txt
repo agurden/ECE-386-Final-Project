@@ -1,0 +1,15 @@
+2026-27 Undergraduate Bulletin: MATH218L - Matrices and Vector Spaces: Optional Lab Section (PDF page 2310)
+
+MATH218L - Matrices and Vector Spaces: Optional Lab Section
+Course Description
+Optional lab section for Mathematics 218-1: solving systems of linear equations, matrix factorizations and fundamental vector subspaces, orthogonality, least
+squares problems, eigenvalues and eigenvectors, the singular value decomposition and principal component analysis, applications to data-driven problems.
+Intended primarily for students in computer science and other data-focused sciences. Prospective math majors should take Mathematics 221 instead.
+Corequisite: Mathematics 218-1.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall and/or Spring
+Units
+Min Units:                               Max Units:
+0.5                                                                         0.5
+General Education Curriculum Codes
+QC - (QC) Quant & Comp Reasoning: A&S Curriculum

@@ -1,0 +1,46 @@
+Download EvAnth Handbook 26-27 (evolutionaryanthropology.duke.edu; applicability unverified) (PDF page 17)
+
+570S - Energetics, Ecology and Evolution (NS/NW, R)
+Examine the role of energy expenditure in human evolution &
+ecology. [currently on hiatus]
+
+580S - Ethics in Evolutionary Anthropology (NS/NW, EI, STS)
+Prerequisite: at least one course in EvAnth at the 200 or 300 level.
+Ethical issues and controversies in the study of evolutionary
+anthropology including treatment of primates in research;
+appropriate use of human genetic data, skeletal remains, and
+fossils. Professional ethics will also be addressed (e.g., ethical
+behavior in grant and paper reviewing, plagiarism, intellectual
+property). Course will make use of films, interviews and
+discussions of primary and popular literature.
+
+582S - Primate Adaptation (NS/NW)
+Prerequisite: 200+-level anatomy or morphology course or consent
+of instructor. Primate adaptation from an evolutionary perspective.
+History and functional significance of locomotor and feeding
+adaptations, craniofacial morphology, sense organs, reproductive
+systems, language in primates, including humans.
+
+585 – Statistics in Evolutionary Research (NS/NW, QS, R)
+Prerequisite: 200+-level course in EvAnth and Introductory
+Statistics. Application of modern statistical methods in evolutionary
+anthropology and biology, including their theoretical foundations
+and application to phylogenetics, comparative methods,
+morphometrics, etc. The goal is to move from the limitations of
+frequentist statistical tests (i.e., p-values) and toward a richer
+assessment of scientific hypotheses, including Bayesian
+approaches. We will use a flipped classroom to provide hands-on
+team-based learning in R
+
+590S/590L – Seminar or Lab in Selected Topics
+Prerequisites: Consent of instructor. Special topics in
+methodology, theory, or area.
+
+
+
+
+
+                              Research from the Pontzer Lab
+
+
+                             17

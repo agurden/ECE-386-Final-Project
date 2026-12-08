@@ -1,0 +1,25 @@
+2026-27 Undergraduate Bulletin: Computer Science Minor (PDF page 145)
+
+Computer Science Minor
+Program Code: U-CPS-MIN
+Plan Type: Minor
+Department: Computer Science Department
+Website: cs.duke.edu/undergrad/minor
+Program Summary
+The Department of Computer Science provides courses on the concepts of computing and computers, their capabilities, and uses. In most courses students
+make extensive use of the available computing facilities. Students who wish to take a single introductory course as part of their general education usually elect
+COMPSCI 94, 101, 102 or 116.
+Go to Programs by Department to view all related programs.
+Academic Requirements
+At least 5 units total to complete the minor. At least 34 units total to earn a degree.
+•  Intro Course (1 unit)
+◦  COMPSCI 101L
+◦  COMPSCI 102L
+◦  COMPSCI 116
+•  Required Courses (2 units)
+◦  COMPSCI 201
+◦  COMPSCI 210D, or COMPSCI 250D
+•  Electives (3 units)
+◦  Any 3 COMPSCI courses 200-level and above
+◦  May include at most 1 independent study course
+◦  May include at most 1 social and policy oriented computing course

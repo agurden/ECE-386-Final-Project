@@ -1,0 +1,9 @@
+{
+  "parameter": "retrieval_top_k",
+  "values": [3, 5, 8],
+  "validation_ids": ["q01", "q02", "q03", "q04", "q05", "q08", "q09", "q10", "q11", "q12", "q13", "q14", "q15", "q18", "q19", "q20"],
+  "split": "development",
+  "selection_rule": "Maximize fully correct/complete/cited answer rate on answerable validation cases; then overall per-case quality (sum of correctness/completeness/citations divided by 6, or correct abstention for unanswerable cases); then fewer errors; then smaller k. Candidate must correctly abstain on all three unanswerable cases; otherwise do not select a replacement.",
+  "controls": "Same corpus/index, MiniLM, entity reranker, 1700-word evidence cap, prompt, Gemma 3 4B, temperature 0, seed 42, context 4096 and output cap 1024. Rotate configuration order across questions. Record actual returned bundle counts and identical inputs.",
+  "reference_policy": "Prior AI-reviewed reference notes are provisional and require student confirmation. These questions were previously used for development; this is validation tuning, not held-out final accuracy. Reserved cases and deterministic guard/handbook cases are excluded. No automatic factual grading."
+}

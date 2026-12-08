@@ -1,0 +1,19 @@
+2026-27 Undergraduate Bulletin: Software Engineering Minor (PDF page 167)
+
+Software Engineering Minor
+Program Code: U-SWE-MIN
+Plan Type: Minor
+Department: School of Engineering
+Website: ece.duke.edu/academics/undergrad/minors/#sw
+Program Summary
+Operated through Duke Engineering’s Department of Electrical & Computer Engineering (ECE), the software engineering minor provides a roadmap to select
+five courses for students to dive deeply and broadly into software engineering topics. The minor is open to students across all disciplines at Duke.
+Go to Programs by Department to view all related programs.
+Academic Requirements
+At least 5 units total to complete the minor. At least 34 units total to earn a degree.
+•  Fundamental Courses (3 units)
+◦  1 software engineering foundation course (ECE 351)
+◦  1 HCI/UX course (ECE 653, or ECE 657, or another approved HCI/UX course)
+◦  1 systems course (ECE 353, or ECE 356, or ECE 553, or ECE 560, or ECE 566)
+•  Upper-Level Focus Courses (2 units)
+◦ A comprehensive list of courses is available to students in the degree audit system.

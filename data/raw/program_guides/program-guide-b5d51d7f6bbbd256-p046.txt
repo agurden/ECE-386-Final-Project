@@ -1,0 +1,59 @@
+Download Handbook (duke.app.box.com; applicability unverified) (PDF page 46)
+
+Table 4c: BME/CEE Second Major (matriculating class of 2023 and 2024)
+
+                                           First Year
+Fall Semester                                      Spring Semester
+EGR 101L Engineering Design and Communication       Bio 201L Gateway to Biol: Molecular Biology or, with
+                                                    Bio AP=5, Bio 203L for 2023 matriculating class
+Chem 101DL Core Concepts in Chemistry or         EGR 103L/105L Computational Methods in Engineering
+Chem 110DL or Chem 21                                 or, with AP CS credit, CS 201 Data Structures &
+                                                     Algorithms or Academic Writing 101
+Math 111L Laboratory Calculus I or Math 21            Math 112L Lab Calculus II or Math 22
+EGR 103L Computational Methods in                  Physics 151L Intro Mechanics or Phy 25
+Engineering/105 for 2024 matriculating class or, with
+AP CS credit, CS 201 Data Structures & Algorithms or
+Academic Writing 101
+
+                            Sophomore Year
+Fall Semester                                      Spring Semester
+BME 244L Quant Physiology with Biostat Appl          ECE 110L Fund Electr and Comput Eng or BME 290L
+                                                     Biomedical Electronic Measurements
+EGR 201L Mechanics of Solids                  BME 221L Biomaterials
+Chem 210DL Mod Apps Chem Principle or             Math 219 Multivariable Calculus
+Chem 201DL Organic Chemistry
+Math 218D-2 Matrices and Vectors                EGR 244L Dynamics
+Social Science and Humanities Elective                 Physics 152L Intro Electr Magn Opt or Phy 261
+
+                                      Junior Year
+Fall Semester                                      Spring Semester
+BME 260L Modeling Cellul and Molecul Systems       BME 354L Intro to Medical Instrumentation
+BME 271D Signals and Systems                  BME 302L Fund Biomechanics/Biomaterials or
+                                      BME 307 Transport Phenom in Biological Systems
+Math 353 Ordinary and Partial Diff Equations          CEE 462L Bio Principles in Environmental Egr
+CEE 461L Chem Principles in Env Egr               CEE 201L Uncertainty Design and Optimization
+CEE 301L Fluid Mechanics                               Stat 130 Probability and Statistics in Engineering
+
+                                   Senior Year
+Fall Semester                                      Spring Semester
+CEE 463L Water Resources Engineering              BME/CEE Design3
+EGR 305 Egr System Optim Econ                 BME Advanced Elective4
+CEE Elective2                                           Social Science and Humanities Elective
+Social Science and Humanities Elective                  Social Science and Humanities Elective
+Social Science and Humanities Elective
+
+
+       1. See also the Physics requirements on p. 12.
+       2. Selected from the following list of CEE electives:
+        CEE 561 Environmental Aquatic Chemistry                CEE 581 Pollutant Transport Systems
+        CEE 562 Biological Processes in Environ Engineering         CEE   661L   Environmental   Molecular
+          Biotech CEE 563 Chemical Fate of Organic Compounds      CEE 671 Physicochemical Unit Operations
+           in CEE 564 Physical Chemical Processes in Environ Egr                 Water Treatment
+        CEE 571 Control of Hazardous and Toxic Waste             CEE 672 Solid Waste Engineering
+        CEE 575 Air Pollution Control Engineering                 CEE 685 Water Supply Engineering Design
+       3. Currently the only option is CEE 469 Integrated Environmental Design, but contact the CEE DUS in case of updates.
+       4. If BME 302L is taken, the Advanced Elective must be in the Biomaterials/Biomechanics (BB) Area of Focus.
+             If BME 307 is taken, the Advanced Elective must be in the Molecular, Cellular and Tissue Engineering (MC) Area of Focus.
+
+
+ Version 2026-2027                                                                      45

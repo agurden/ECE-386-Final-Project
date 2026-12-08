@@ -1,0 +1,14 @@
+2026-27 Undergraduate Bulletin: STA102L - Introductory Biostatistics (PDF page 3325)
+
+STA102L - Introductory Biostatistics
+Course Description
+Reading and interpretation of statistical analysis from life and health sciences. Topics include: basic concepts and tools of probability, estimation, inference,
+decisions analysis, and modeling. Emphasizes role of biostatistics in modern society. See department website for placement information. Not open to students
+who have taken Statistical Science 100 or above.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall and/or Spring
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+R - (R) Research, STS - (STS) Science, Technology, and Society, QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

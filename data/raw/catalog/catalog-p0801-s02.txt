@@ -1,0 +1,10 @@
+2026-27 Undergraduate Bulletin: COMPSCI190S - Topics in Computer Science (PDF page 801)
+
+COMPSCI190S - Topics in Computer Science
+Course Description
+Seminar version of Computer Science 190, topics from various areas of computer science, changing each year.
+Grading Basis                                 Course Typically Offered
+Graded                                                                   Occasionally
+Units
+Min Units:                               Max Units:
+1                                                               1

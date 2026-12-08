@@ -1,0 +1,14 @@
+2026-27 Undergraduate Bulletin: NEUROSCI301L - Bioelectricity (AC or GE) (PDF page 2512)
+
+NEUROSCI301L - Bioelectricity (AC or GE)
+Course Description
+The electrophysiology of excitable cells from a quantitative perspective. Topics include the ionic basis of action potentials, the Hodgkin-Huxley model,
+impulse propagation, source-field relationships, and an introduction to functional electrical stimulation. Prerequisite: Biomedical Engineering 244L and 260L
+and Mathematics 353 and (Biomedical Engineering 253L or Electrical and Computer Engineering 110L).
+Grading Basis                                 Course Typically Offered
+Graded                                                                 Spring Only
+Units
+Min Units:                               Max Units:
+1                                                               1
+Crosslisted Courses
+BME301L BIOELECTRICITY

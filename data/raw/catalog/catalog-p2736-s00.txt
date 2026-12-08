@@ -1,0 +1,15 @@
+2026-27 Undergraduate Bulletin: POLSCI427S - World in Your Hand (PDF page 2736)
+
+POLSCI427S - World in Your Hand
+Course Description
+Your chance to hold the (simulated) world in your hand. First half of class provides background and tools needed to create computational, simulation models
+of political, social, and economic phenomena. Second half provides practical experience with class-chosen group computational modeling project(s) that will
+be submitted for publication. No prior computer programming experience required or expected, and skills gained in class will translate beyond academia.
+Grading Basis                                 Course Typically Offered
+Graded                                                                   Occasionally
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+R - (R) Research, QC - (QC) Quant & Comp Reasoning: A&S Curriculum, SB - (SB) Social & Behavioral Analysis: A&S Curriculum, QS - (QS) Quantitative
+Studies, SS - (SS) Social Sciences

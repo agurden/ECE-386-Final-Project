@@ -1,0 +1,16 @@
+2026-27 Undergraduate Bulletin: PHYSICS346 - Introduction to Methods and Concepts in Particle Physics (PDF page 2627)
+
+PHYSICS346 - Introduction to Methods and Concepts in Particle Physics
+Course Description
+Particle physics is the study of the fundamental nature of the universe, including its fundamental constituents and the fields through which they interact. This
+course introduces our current understanding, starting with a review of special relativity and quantum mechanics, before discussing their application to particle
+physics, the importance of symmetries, experimental techniques (including introductions to how particle colliders and detectors work), statistical and
+computing methods for data analysis, philosophical considerations in our quest for a fundamental understanding, and prospects for the future. Prerequisite:
+Physics 264L. Recommended prerequisite: Physics 141L/142L, 151L/152L, or 161L/162L.
+Grading Basis                                 Course Typically Offered
+Graded                                                                 Spring Only
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+NW - (NW) Investigating Natural World: A&S Curriculum, NS - (NS) Natural Sciences, QS - (QS) Quantitative Studies

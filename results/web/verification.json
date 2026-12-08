@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-05",
+  "unit_tests_passed": 92,
+  "browser_fixture_check_groups": 6,
+  "live_checks": [
+    "Gemma cited tutoring answer",
+    "Private-record abstention"
+  ],
+  "existing_ml_files_and_corpus_unchanged": true,
+  "sha256": {
+    "src/web.py": "4f255654cb7667a02d69b3bb2818d101c42423a60259a671e0282cfceb01846a",
+    "web/templates/index.html": "815af7682aae10ed98ead8e36de1c6d31fae1fc3beb9c529dbf8e4eeaee0432f",
+    "web/static/app.css": "bc88cf9502915c52e15d69f2e72eb36ae71ddbb1a179a71d27346610e294b73b",
+    "web/static/app.js": "df4ec972e53da9b24b5f8dcfdca698219bc6a9ee97fd4aa7c596e365129e7de8",
+    "web/static/icons.svg": "92a0b17e8a1cbebe232bc0ea3e91128bf61745e8db33c3d552185e765184dc7d",
+    "web/static/favicon.svg": "75957bd6178c060a15440bcb917a5be918e8b49bfdb75ef8703db86267929cf1",
+    "requirements.txt": "97829bdc56d427c996beeb178032467d8b32eb416b4444137f83664cec269387",
+    "requirements-lock.txt": "3b9a5b110ca3bd01832fde56cdb5eaddaf9c93a1de7dbdc42583ad6357aad131",
+    "tests/test_web.py": "938d005a48e94dcced52653baf75b4f44b809e52753f1ac64b50777a2e1cf2ed",
+    "tests/browser_web_check.py": "2c5f4c56d974def6553f2790a773d77eafeb1558caaf5ae4b256ef7ab7372277"
+  }
+}

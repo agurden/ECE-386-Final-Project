@@ -1,0 +1,14 @@
+2026-27 Undergraduate Bulletin: MATH221D - Linear Algebra (PDF page 2311)
+
+MATH221D - Linear Algebra
+Course Description
+Systems of linear equations and elementary row operations, Euclidean n-space and subspaces, linear transformations and matrix representations, Gram-
+Schmidt orthogonalization process, determinants, eigenvectors and eigenvalues; applications. Introduction to proofs. A gateway to more advanced math
+courses. Not open to students who have taken Mathematics 216 or 218. Recommended prerequisite: Mathematics 122, 112L or 122L.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall and/or Spring
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

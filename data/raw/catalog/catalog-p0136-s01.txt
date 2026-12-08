@@ -1,0 +1,43 @@
+2026-27 Undergraduate Bulletin: Statistical Science (BS) (PDF page 136)
+
+Statistical Science (BS)
+Program Code: U-STA-BS
+Degree Designation: Bachelor of Science
+Department: Statistical Science
+Website: stat.duke.edu/undergraduate/major
+Program Summary
+The growth in digital data sources, powerful computing, and artificial intelligence has sparked a revolution in how scientists across all disciplines conduct
+research, how policymakers and governments consider evidence-based policy, and how industry seeks to create value. The Department of Statistical Science is
+helping to lead this revolution through our research, teaching, and service. In its teaching and research, the department’s faculty members emphasize modern
+statistical methods, including computationally intensive stochastic modeling, and their interdisciplinary applications across many fields. The department also
+offers courses in basic statistical and data science methods, as well as advanced mathematical statistics.
+The major in statistical science provides students with exposure to a broad range of statistical methods using tools from mathematical and computational
+sciences. Developing skills and expertise in problem articulation and solving, and the ability to appreciate and accommodate uncertainty in decision-making
+are central goals. Graduating students are well prepared and competitive for beginning careers in data science, analytics, business, technology, finance, law,
+medicine, and other fields, as well as for graduate study in statistical science and allied disciplines. The statistical science major is structured to teach students
+about the discipline of statistics and provide them with an opportunity to develop a substantial undergraduate research experience.
+As part of the course of study, statistical science majors can complete a research project under the supervision of a faculty member. These projects can involve
+the analysis of complex data, the development of new methods or theories, or the extension and evaluation of existing techniques. The Director of Undergraduate
+Studies can facilitate linking majors to a research mentor, who works with students to develop and complete the research project. Students can earn credit for
+their research by taking STA 393 or 493.
+Go to Programs by Department to view all related programs.
+Academic Requirements
+At least 13 units total to complete the major. At least 34 units total to earn a degree.
+Detailed course and sequencing recommendations are available at stat.duke.edu/undergraduate/major.
+•  Prerequisites (4 units)
+◦  Calculus I: MATH 21, or MATH 105L & 106L, or MATH 111L
+◦  Calculus II: MATH 22, or MATH 112L, or MATH 122L
+◦  Linear algebra: MATH 216, or MATH 218D, or MATH 221
+◦  Multivariable calculus: MATH 202, or MATH 212, or MATH 219, or MATH 222
+•  Core Courses (6 units)
+◦  STA 221L
+◦  STA 240L (STA 230, STA 231, or MATH 231 may also count)
+◦  STA 323D
+◦  STA 332
+◦  STA 402L
+◦  STA 440L
+•  Electives (3 units)
+◦  Must include 2 STA courses numbered 241 and above (STA 198L, STA 198CNL, and STA 199CCL may also count)
+◦  May include up to 1 course from another quantitative department, with approval
+◦  May include up to 1 STA 300- or 400-level independent study, with prior approval from the Director of Undergraduate Studies
+◦  STA 601, STA 602L, and STA 611 cannot be used towards this requirement

@@ -1,0 +1,52 @@
+ECE Undergraduate Handbook (2024-2025 Academic Year, Fall) (duke.app.box.com; applicability unverified) (PDF page 9)
+
+Engineering Computation and Computer Programming
+All ECE students must take EGR 103L (if they matriculated prior to Fall 2024) or EGR 105L (if
+they matriculated Fall 2024 or later) and Computer Science 201. NOTE: Students who place into
+Computer Science 201 (e.g., by having CS AP credit) are not required to take EGR 103L or EGR
+105L. Either EGR 103L or EGR 105L or Computer Science 201 must be taken by the end of the
+first year.
+
+ECE Required Courses (Core)
+The following five core courses are required for all ECE majors: ECE 110L, ECE 230L, ECE
+250D, ECE 270DL, ECE 280L.
+
+ECE Required Courses (Concentration Electives)
+ECE majors must select a minimum of four upper-level courses in at least two departmental areas
+of concentration, with no fewer than two courses in one of the selected areas. For students
+expecting to enter the engineering profession after graduation, a two- or three-course sequence
+prepares the student for professional work in that area of concentration. For all students, including
+those expecting to enter fields such as medicine, law, or business, these upper-level courses
+reinforce the broad relevance of the powerful problem-solving methodologies of engineering and
+illuminate enabling technologies for breathtaking applications of technology.
+
+Some concentration areas have a foundation course. If two or more courses are taken in such a
+Concentration Area, the Foundation Course for that area must be taken.
+
+The four ECE Concentration Courses are chosen from the following five areas:
+   •  Computer Engineering and Digital Systems
+   •  Signal Processing, Communications, and Control Systems
+   •   Solid-State Devices and Integrated Circuits
+   •  Engineering Physics
+   •  Photonics
+
+A complete list of approved Concentration Electives in each area can be found in Appendix D:
+Approved ECE Concentration Elective Areas and Courses.
+
+ECE Required Courses (Approved Design Elective)
+The undergraduate ECE Program includes an Approved ECE Design Elective. This course is
+normally taken during the Senior year and only after a student has completed the core courses in
+math and science as well as the core and some advanced courses in ECE. This "capstone design
+course" involves multidisciplinary teams of students who build and test custom designed
+systems, components or engineering processes. Students gain experience in the design, building,
+testing, and demonstration processes intrinsic to engineering design as practiced by engineering
+graduates.
+
+Requirements for the team project include:
+   •  a design plan incorporating engineering standards and realistic constraints
+   •  a timeline indicating project milestones
+   •  a written project report including an assessment of the results
+   •   oral presentations to the class
+
+
+Version F24.2 10.25.2024                                                        9

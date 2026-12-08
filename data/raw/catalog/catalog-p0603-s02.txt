@@ -1,0 +1,14 @@
+2026-27 Undergraduate Bulletin: BME405L - Biotech Design I (GE, MC) (PDF page 603)
+
+BME405L - Biotech Design I (GE, MC)
+Course Description
+This course is the first semester of a two semester biochemical engineering design course sequence on biotechnology. It is a team focused project based
+course. Student teams take on real world problems and evaluate the commercial and technical potential of biotechnological solutions. The first semester course
+is primarily conceptual (on paper) design which students can then build and test in the second semester design course, Biotech Design II. Previous projects
+have included the design of diagnostics, small molecule and protein drugs, cell based therapies, CRISPR based therapeutics as well as novel bioprocesses.
+Prerequisites: BME 260L (GE, MC) and senior standing.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall and/or Spring
+Units
+Min Units:                               Max Units:
+1                                                               1

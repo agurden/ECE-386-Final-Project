@@ -1,0 +1,15 @@
+2026-27 Undergraduate Bulletin: MATH166CN - The Geometry of the Universe (PDF page 2305)
+
+MATH166CN - The Geometry of the Universe
+Course Description
+The mathematics and physics of the geometry of spacetime is explored. Linear algebra is developed for understanding translations and rotations in flat space.
+This is extended to spacetime to understand relativity. This is extended furthermore to curved space and curved spacetime. The large scale structure of the
+universe can then to be discussed with topics including Einstein's theory of gravity, the expanding universe and the big bang, dark energy, inflation and the
+multiverse. Black holes and time travel will also be analyzed.
+Grading Basis                                 Course Typically Offered
+Graded                                                                   Occasionally
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+QC - (QC) Quant & Comp Reasoning: A&S Curriculum

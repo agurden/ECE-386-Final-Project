@@ -1,0 +1,54 @@
+Download (cee.duke.edu; applicability unverified) (PDF page 43)
+
+Earth Science Elective
+
+All EnvE majors must take one (1) of the following earth science courses:
+
+CEE 666            Aquatic Geochemistry
+ECS/EOS 101       The Dynamic Earth
+ECS/EOS 103        Climate Change for Future Leaders
+ECS/EOS 201L      The Solid Earth: Minerals, Rocks, and Structural Geology
+ECS/EOS 202       Ocean and Atmospheric Dynamics
+ECS/EOS 220       Water Sciences
+ECS/EOS 315       Waves, Beaches, and Coastline Dynamics
+ECS/EOS 323       Hydrogeology
+MARSCI 204         Integrative Oceanography
+
+Marine Lab: One of the following courses also satisfies this requirement:
+BIOLOGY 308A/309A Oceans in Human and Environmental Health
+EOS 370A            Physical Oceanography
+ENVIRON 369LA     Biological Oceanography
+ENVIRON 370A      Physical Oceanography
+MARSCI 204A        Integrative Oceanography
+
+Inactive Courses: The following courses satisfy this requirement; however, they are inactive
+and it is not anticipated that they will be offered again:
+ECS/EOS 102       The Dynamic Oceans
+
+Double Counting: This is a reminder that a unique course must be used to meet each degree
+requirement, thus, the same course (e.g., CEE 666) cannot be used to meet both the earth
+science elective and the upper-level environmental elective.
+
+Systems Elective
+
+Matriculation in Fall 2024, or later:
+This elective is not applicable as all EnvE majors are required to take both CEE 251L and CEE
+351 (as indicated above for the EnvE Core).
+
+Matriculation prior to Fall 2024:
+All EnvE majors must take one (1) of the following two (2) courses:
+
+CEE 201L            Uncertainty, Design, and Optimization                       (or CEE 251L)
+EGR 305            Engineering Systems Optimization and Economics           (or CEE 351)
+
+Upper-level Environmental Electives
+
+All EnvE majors must take two (2) approved upper-level environmental electives. Preapproved
+courses include:
+
+CHEM 201DL Organic Chemistry I                                                                   fall, spring
+CHEM 202L  Organic Chemistry II                                                                  fall, spring
+CEE 393/394  Research Independent Study (seek approval of specific topic)              fall, spring
+
+
+2025-26 Edition v1                                                                  27

@@ -1,0 +1,32 @@
+[
+  {
+    "title": "ECE Undergraduate Handbook v1.1 (2026-27)",
+    "cohort": "Students matriculating Fall 2025 or later",
+    "url": "https://duke.box.com/v/Duke-ECE-ugrad-handbook-newest",
+    "discovered_on": "https://ece.duke.edu/students/bse-degree-planning/",
+    "accessed_at": "2026-11-27",
+    "sha256": "5cbc1d5c3231625d92311b3b647a236efe1530cf2533c85ccb09827d380592ff",
+    "pages": 45,
+    "indexed_pages": 45
+  },
+  {
+    "title": "ECE Undergraduate Handbook v1.0 (2025-26, earlier entrants)",
+    "cohort": "Students matriculating Summer 2025 or before",
+    "url": "https://duke.box.com/v/ECE-ugradh-F25-preF25",
+    "discovered_on": "https://ece.duke.edu/students/bse-degree-planning/",
+    "accessed_at": "2026-11-27",
+    "sha256": "28d5f32c27179f8528931a8d0706dd5642b90637bf780e78cb3feb556b37b075",
+    "pages": 43,
+    "indexed_pages": 43
+  },
+  {
+    "title": "ECE Major Requirements Checksheet (2026-27 v1.0)",
+    "cohort": "Students matriculating Fall 2025 or later",
+    "url": "https://duke.box.com/v/CS-ECEF25-Base",
+    "discovered_on": "https://ece.duke.edu/students/bse-degree-planning/",
+    "accessed_at": "2026-11-27",
+    "sha256": "3f7bd3f96b286b3a272c2a534953507a40e70ca3d3930a341c7fb2dffcdc18be",
+    "pages": 2,
+    "indexed_pages": 2
+  }
+]

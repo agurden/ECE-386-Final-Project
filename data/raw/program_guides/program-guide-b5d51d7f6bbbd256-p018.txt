@@ -1,0 +1,45 @@
+Download Handbook (duke.app.box.com; applicability unverified) (PDF page 18)
+
+The two Area Core Classes are chosen from the following five areas (see also Table 7):
+
+     AREA                      CORRESPONDING CORE CLASS
+      EL (Electrobiology)             BME 301L Bioelectricity
+     BB (Biomechanics and Biomaterials)  BME 302L Fundamentals of Biomaterials &
+                                      Biomechanics
+      IM (Imaging and Measurement      BME 303L Modern Diagnostic Imaging Systems
+      System
+    MC (Molecular, Cellular and Tissue   3 options:
+       Eng)                    ➢ BME 305L Molecular
+                                                  Engineering*
+                           ➢ BME 306L Cellular
+                                                 Engineering**
+                           ➢ BME 307 Transport
+                                       Phenomenon in Biological
+                                           Systems
+
+     DS (Data Science)             BME 390L Biomedical Engineering Data Science
+    *BME 305L was previously offered as BME 390L (first offered in Fall 2022). The course was
+       renumbered as BME 305L in 2025
+     **BME 306L was previously offered as BME 390L (first offered in Spring 2022). The course
+    was renumbered as BME 306L in 2024
+
+     Design Course Options
+
+      1. A one-semester design course can be chosen from the following list:
+
+        •  BME 432L Biomechanics and Vehicle Safety Engineering (typically fall
+            only)
+        •  BME 436L Biophotonics Instrumentation (typically spring
+            only)
+        •  BME 462L Design for the Developing World
+        •  BME 464L Medical Instrument Design (typically fall only)
+        •  BME 490L Special Topics in Biomedical Engineering Design
+            (offered occasionally)
+
+
+     2. Two-semester Design
+      These courses form a year-long engineering design sequence and must be taken in order.
+       For example, if the first course is taken in the Fall, the second must be taken in the Spring.
+       Only students who complete the first course can register for the second.
+
+Version 2026-2027                                                                    17

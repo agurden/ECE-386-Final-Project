@@ -1,0 +1,16 @@
+2026-27 Undergraduate Bulletin: ECE353 - Introduction to Operating Systems (PDF page 1032)
+
+ECE353 - Introduction to Operating Systems
+Course Description
+Basic concepts and principles of multiprogrammed operating systems. Processes, interprocess communication, CPU scheduling, mutual exclusion, deadlocks,
+memory management, I/O devices, file systems, protection mechanisms. Also taught as Electrical and Computer Engineering 353. Prerequisites: Computer
+Science 201; and either of Computer Science 210D, Computer Science 250D or Electrical and Computer Engineering 250D.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall Only
+Units
+Min Units:                               Max Units:
+1                                                               1
+Crosslisted Courses
+COMPSCI310 INTRO TO OPERATING SYSTM
+General Education Curriculum Codes
+QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

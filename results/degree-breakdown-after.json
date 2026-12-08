@@ -1,0 +1,845 @@
+{
+  "note": "General degree-breakdown development cases and controls; source review required; no reserved cases used.",
+  "sha256": {
+    "src/retrieve.py": "79e5b19e3696c8035ce5c1ada6cc3dac05309f58b56bd544592bad1ef23f34ec",
+    "src/chat.py": "38ee7cf04774939f2ae8223851445c4ef6b505c34e639f09cec533668d395ff1",
+    "src/answer.py": "12a7ab061e80db5326d072191d81c0936f108d446bc88449bb392499d47b0bc6",
+    "models/gemma3.json": "1cee119a581f4b4ab484dc38b744cea03138e1cc95f4bdb49d9385bb378d7516",
+    "data/indexes/embeddings.json": "6b31ecfca1d4df73a751a3ef89dd3a8dcee3562afa0a61bb84d866daaac446be",
+    "data/processed/chunks.jsonl": "070118708c647587067196f19ba57e24fdacb9cacbe7e09cef78205dd1047783"
+  },
+  "cases": [
+    {
+      "id": "reported_conversation",
+      "questions": [
+        "How many credits are needed to graduate?",
+        "How are the credits broken down for an ECE major?"
+      ],
+      "turns": [
+        {
+          "status": "error",
+          "error": "Model output failed format/citation checks: Answer has missing or invalid source citations",
+          "original_question": "How many credits are needed to graduate?"
+        },
+        {
+          "answer": "I don't have enough information in the available sources to answer that question.",
+          "status": "insufficient_evidence",
+          "sources": [],
+          "model": "gemma3:4b",
+          "generation_seconds": 6.0752077,
+          "prompt_tokens": 3469,
+          "output_tokens": 257,
+          "load_seconds": 0.0201895,
+          "question": "How are the credits broken down for an ECE major?",
+          "evidence_pipeline": "embedding_retrieval",
+          "retrieved_chunks": [
+            "ece-degree-planning:0000",
+            "ece-cs-ecef25-base-p002:0000",
+            "ece-cs-ecef25-base-p001:0000"
+          ],
+          "retrieved_passages": [
+            {
+              "chunk_id": "ece-degree-planning:0000",
+              "source_id": "ece-degree-planning",
+              "title": "Duke ECE: BSE Degree Planning, Handbooks and Checksheets",
+              "url": "https://ece.duke.edu/students/bse-degree-planning/",
+              "accessed_at": "2026-11-27",
+              "text": "Duke ECE: BSE Degree Planning, Handbooks and Checksheets BSE Degree Planning In the handbook, Duke ECE undergraduate students will find typical course sequences that outline the degree requirements semester by semester. More checksheets and degree flowcharts may be found below along with archived copies of the Undergraduate Handbook. Other useful pages include: Approved Curricular Area Courses Senior Design Independent Study / Graduation with Distinction Students contemplating second majors or other special goals should carefully choose courses that meet the minimum ECE requirements and the academic and scheduling requirements for any special goals. Questions about prerequisites, AP/IPC Credits, and course sequencing should be discussed with the student’s academic advisor, the ECE Director of Undergraduate Studies, or the student’s academic dean. Download handbook (Fall 2026 version for Fall 2025 Matriculants and later) Download handbook (Fall 2025 version for Summer 2025 Matriculants and earler) Degree Requirements The general requirements and departmental requirements for a BSE with the electrical and computer engineering major require the completion of 34 distinct courses: All BSE students must take WRITING 101 or 120, EGR 101L, a computing course (see NOTE 1), five mathematics courses, three natural science courses, and 5 liberal arts courses – see https://pratt.duke.edu/academics/undergrad/requirements/ for more information on these general requirements and restrictions. In addition, students pursuing an ECE major must take: An additional approved course in statistics or mathematics, COMPSCI 201 5 foundation courses in electrical engineering: ECE 110L, 230L, 250D, 270DL, and 280L 4 approved ECE Area Electives , in two different areas with at least two courses in one of the elected areas 1 Elective ECE Course at the 300-level or above 1 ECE Extension Elective course selected from: a 300-level (or above) course as follows Any upper-level (300+) regular course in ECE, BME, MEMS, or CEE, or An upper-level (300+) independent study in ECE, or BIOLOGY 201L, 202L, 203L, 275A, CHEM 201DL, 202DL, or 210DL, or PHYS 264L, or, An upper-level (300+) course as follows: Summer 2025 matriculants and before may choose an upper-level (300+) course from the departments of Biology, Chemistry, Computer Science, Evolutionary Anthropology, Mathematics, Physics, Psychology & Neuroscience, or Statistical Science that has an NS and/or QS code (and does not have an SS code) Fall 2025 matriculants and after may choose an upper-level (300+) course that has an NW and/or QC code Neither Independent Study courses from other departments nor AP/IPC credits can be used to satisfy the ECE Extension Elective requirement. An approved ECE Design Elective (note: all pre-requisites must be completed before enrolling in this course!) 4 Free Electives An elective course that belongs to more than one requirement category may be counted only once. NOTE 1: Students who place into COMPSCI 201 are not required to take EGR 105L – it may be replaced with a free elective. Sample Programs of Study, Checksheets, and Flowcharts The following links provide checksheets, flowcharts, and sample 4-year programs of study in PDF format for the ECE major, joint programs, and secondary credentials. Checksheets list all required coursework for each curriculum. Students should use these resources alongside regular consultations with their ECE Faculty Advisor to map and track degree progress. Advising Tip: Use the Checksheet to record credits fulfilled by AP or transfer exams (enter “AP” in the Semester column) and note past or anticipated semesters for remaining requirements. Bring this completed sheet to your scheduled faculty advising appointments. Students Matriculating Fall 2025 or Later Note: Download and open interactive checksheets directly in Adobe Acrobat for full functionality. Sample 4-year programs of study for matriculation Fall 2025 and later are located in the ECE Undergraduate Handbook . Program | Checksheet | Flowchart ECE | PDF | Standard 1 AP Math Start in COMPSCI 201 ECE and COMPSCI | — | — ECE and BME | PDF | — ECE and Physics | PDF | — ECE w/ Minor in Energy Engineering | PDF | — Students Matriculating Summer 2025 or Earlier Program | Sample Program | Checksheet ECE | PDF | PDF ECE w/ ML Concentration | PDF | PDF ECE and COMPSCI | PDF | PDF ECE w/ ML Concentration and COMPSCI | PDF | PDF ECE and BME | PDF | PDF ECE and Physics | PDF | PDF ECE w/ Minor in Energy Engineering | PDF | PDF 4+1: BSE/Master’s Program With careful planning, motivated undergraduates matriculating with Advanced Placement credits and with summer courses as necessary may use program flexibility to take up to two graduate courses in the spring of their senior year to structure an accelerated program leading to a BSE degree in Electrical and Computer Engineering (ECE) at the end of four years and a Master’s degree at the end of a fifth year. Interested students should work with the Director of Undergraduate Studies and the Director of Graduate Studies to develop an appropriate academic plan. More about 4+1 » 2021-2026 Handbook Archives Students matriculating Fall of 2025 or after: Fall 2026: ECE Undergraduate Handbook (2026-2027 Academic Year, Fall) Fall 2025: ECE Undergraduate Handbook (2025-2026 Academic Year, Fall) Students matriculating Summer of 2025 or earlier: Fall 2026: ECE Undergraduate Handbook (2026-2027 Academic Year, Fall) for students matriculating Summer 2025 or Earlier (TBA) Fall 2025: ECE Undergraduate Handbook (2025-2026 Academic Year, Fall) for students matriculating Summer 2025 or Earlier Fall 2024: ECE Undergraduate Handbook (2024-2025 Academic Year, Fall) Fall 2023: ECE Undergraduate Handbook (2023-2024 Academic Year, Fall) Fall 2022: ECE Undergraduate Handbook (2022-2023 Academic Year, Fall) Fall 2021: ECE Undergraduate Handbook (2021-2022 Academic Year, Fall) Undergraduate Contacts Maranda Burwell Profile Photo Maranda Burwell Assistant to the Director of Undergraduate Studies Michael Richard Gustafson Profile Photo Michael Richard Gustafson ECE Director of Undergraduate Studies, Associate Professor of the Practice Rabih Younes Profile Photo Rabih Younes Associate Director of Undergraduate Studies, Associate Professor of the Practice in the Department of ECE",
+              "scope_note": "ECE requirements, sample plans, and document links. Distinguish Fall 2025 onward from Summer 2025 and earlier matriculants; sample plans are illustrative.",
+              "score": 0.5862242360463661,
+              "seed_chunk_id": "ece-degree-planning:0005",
+              "evidence_parts": [
+                {
+                  "chunk_id": "ece-degree-planning:0000",
+                  "source_id": "ece-degree-planning",
+                  "title": "Duke ECE: BSE Degree Planning, Handbooks and Checksheets",
+                  "url": "https://ece.duke.edu/students/bse-degree-planning/"
+                },
+                {
+                  "chunk_id": "ece-degree-planning:0001",
+                  "source_id": "ece-degree-planning",
+                  "title": "Duke ECE: BSE Degree Planning, Handbooks and Checksheets",
+                  "url": "https://ece.duke.edu/students/bse-degree-planning/"
+                },
+                {
+                  "chunk_id": "ece-degree-planning:0002",
+                  "source_id": "ece-degree-planning",
+                  "title": "Duke ECE: BSE Degree Planning, Handbooks and Checksheets",
+                  "url": "https://ece.duke.edu/students/bse-degree-planning/"
+                },
+                {
+                  "chunk_id": "ece-degree-planning:0003",
+                  "source_id": "ece-degree-planning",
+                  "title": "Duke ECE: BSE Degree Planning, Handbooks and Checksheets",
+                  "url": "https://ece.duke.edu/students/bse-degree-planning/"
+                },
+                {
+                  "chunk_id": "ece-degree-planning:0004",
+                  "source_id": "ece-degree-planning",
+                  "title": "Duke ECE: BSE Degree Planning, Handbooks and Checksheets",
+                  "url": "https://ece.duke.edu/students/bse-degree-planning/"
+                },
+                {
+                  "chunk_id": "ece-degree-planning:0005",
+                  "source_id": "ece-degree-planning",
+                  "title": "Duke ECE: BSE Degree Planning, Handbooks and Checksheets",
+                  "url": "https://ece.duke.edu/students/bse-degree-planning/"
+                },
+                {
+                  "chunk_id": "ece-degree-planning:0006",
+                  "source_id": "ece-degree-planning",
+                  "title": "Duke ECE: BSE Degree Planning, Handbooks and Checksheets",
+                  "url": "https://ece.duke.edu/students/bse-degree-planning/"
+                },
+                {
+                  "chunk_id": "ece-degree-planning:0007",
+                  "source_id": "ece-degree-planning",
+                  "title": "Duke ECE: BSE Degree Planning, Handbooks and Checksheets",
+                  "url": "https://ece.duke.edu/students/bse-degree-planning/"
+                },
+                {
+                  "chunk_id": "ece-degree-planning:0008",
+                  "source_id": "ece-degree-planning",
+                  "title": "Duke ECE: BSE Degree Planning, Handbooks and Checksheets",
+                  "url": "https://ece.duke.edu/students/bse-degree-planning/"
+                },
+                {
+                  "chunk_id": "ece-degree-planning:0009",
+                  "source_id": "ece-degree-planning",
+                  "title": "Duke ECE: BSE Degree Planning, Handbooks and Checksheets",
+                  "url": "https://ece.duke.edu/students/bse-degree-planning/"
+                }
+              ],
+              "context_expanded": true,
+              "context_incomplete": false,
+              "context_section": null,
+              "context_prefix_omitted": false,
+              "ranking_score": 0.027730294396961064,
+              "lexical_score": 10.97434913559752,
+              "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+            },
+            {
+              "chunk_id": "ece-cs-ecef25-base-p002:0000",
+              "source_id": "ece-cs-ecef25-base-p002",
+              "title": "ECE Major Requirements Checksheet (2026-27 v1.0) - Students matriculating Fall 2025 or later (PDF page 2)",
+              "url": "https://ece.duke.edu/students/bse-degree-planning/",
+              "accessed_at": "2026-11-27",
+              "text": "ECE Major Requirements Checksheet (2026-27 v1.0) - Students matriculating Fall 2025 or later (PDF page 2) Notes • Chemistry: AP credit for CHEM 20 or CHEM 21 will count for CHEM 101DL. • Computation: All ECE majors must complete COMPSCI 201; students cannot place out of COMPSCI 201. Students who place directly into COMPSCI 201 are not required to take EGR 105L; in this case, the open credit can be satisfied with any 1.0 course credit, including AP credit. • ECE Area Electives: ECE Area Elective courses must be selected from at least two areas, and at least two courses must be from the same area. If a course is used as an ECE Area Elective, it cannot count as the ECE Design Elective, ECE Extension Elective, or ECE Elective. ECE Area Electives are listed in the ECE Undergraduate Program Handbook. • ECE Design Elective: Approved options: ECE 449, ECE 458, ECE 459, ECE 469, ECE 487, ECE 532, or ECE 539. Multidisciplinary design courses (such as EGR 424L) do not satisfy this requirement. All prerequisite courses must be completed before taking an ECE Design Elective. • ECE Elective: Any ECE course at the 300-level or above. • ECE Extension Elective: A 300-level course that has an NW and/or QC code; or a 300-level course from ECE, BME, MEMS, CEE; or a DUS-approved 200-level course (see ECE Undergraduate Program Handbook). Neither AP/IPC credit nor a non-ECE Independent Study course can be used to satisfy the ECE Extension Elective requirement. • Liberal Arts: Students matriculating in Fall of 2025 or after must take five (5) 1.0 credit liberal arts courses. At least four of the following five liberal arts categories must be covered: Creating & Engaging with Art (CE), Humanistic Inquiry (HI), Interpreting Institutions, Justice & Power (IJ), Social & Be- havioral Analysis (SB), and Language (LG). Courses must be taken on a graded basis, unless the course is only offered on a selective Satisfactory/Unsatisfactory grading basis. For courses only offered on an S/U grading basis, up to two such S/U -only courses may contribute (course and/or code) to the Liberal Arts requirement. Neither AP credit nor skill courses can be used to satisfy any part of the Liberal Arts requirement. • Math: All ECE majors must take MATH 111L (or have AP credit for MATH 21), 112L or 122L (or have AP credit for MATH 22), 218D-2, 219, and 353. If the Math Department advises a student to skip any courses in the math sequence listed above, those courses must be replaced with additional math courses approved by the ECE DUS. Students wishing to complete a second major in Math should take MATH 221D, 222, and 356 instead of MATH 218D-2, 219, and 353. Additional math courses are required to complete the Math major – check with the DUS in Math for details. • Physics: Students must take (or have AP credit for) PHYSICS 151L and 152L, and at least one physics course must be taken post-matriculation. If a student has AP credit for both PHYSICS 25 & PHYSICS 26, see guidance in the Undergraduate Handbook. Alternatively, AP credit for PHYSICS 26 can be waived by taking PHYSICS 152L. • Statistics: Approved options: MATH 230 (STA 230), MATH 231, MATH 340 (STA 231), STA 240L. Formerly included EGR 238L or ECE 380 or ECE 555, but these are no longer offered. ECE Major Requirements (matric≥Fall 2025) 2026-2027 v1.0",
+              "academic_year": "2026-2027",
+              "pdf_url": "https://duke.box.com/v/CS-ECEF25-Base",
+              "pdf_page": 2,
+              "cohort": "Students matriculating Fall 2025 or later",
+              "score": 0.5784801175885939,
+              "seed_chunk_id": "ece-cs-ecef25-base-p002:0000",
+              "evidence_parts": [
+                {
+                  "chunk_id": "ece-cs-ecef25-base-p002:0000",
+                  "source_id": "ece-cs-ecef25-base-p002",
+                  "title": "ECE Major Requirements Checksheet (2026-27 v1.0) - Students matriculating Fall 2025 or later (PDF page 2)",
+                  "url": "https://ece.duke.edu/students/bse-degree-planning/",
+                  "pdf_url": "https://duke.box.com/v/CS-ECEF25-Base",
+                  "pdf_page": 2
+                },
+                {
+                  "chunk_id": "ece-cs-ecef25-base-p002:0001",
+                  "source_id": "ece-cs-ecef25-base-p002",
+                  "title": "ECE Major Requirements Checksheet (2026-27 v1.0) - Students matriculating Fall 2025 or later (PDF page 2)",
+                  "url": "https://ece.duke.edu/students/bse-degree-planning/",
+                  "pdf_url": "https://duke.box.com/v/CS-ECEF25-Base",
+                  "pdf_page": 2
+                },
+                {
+                  "chunk_id": "ece-cs-ecef25-base-p002:0002",
+                  "source_id": "ece-cs-ecef25-base-p002",
+                  "title": "ECE Major Requirements Checksheet (2026-27 v1.0) - Students matriculating Fall 2025 or later (PDF page 2)",
+                  "url": "https://ece.duke.edu/students/bse-degree-planning/",
+                  "pdf_url": "https://duke.box.com/v/CS-ECEF25-Base",
+                  "pdf_page": 2
+                },
+                {
+                  "chunk_id": "ece-cs-ecef25-base-p002:0003",
+                  "source_id": "ece-cs-ecef25-base-p002",
+                  "title": "ECE Major Requirements Checksheet (2026-27 v1.0) - Students matriculating Fall 2025 or later (PDF page 2)",
+                  "url": "https://ece.duke.edu/students/bse-degree-planning/",
+                  "pdf_url": "https://duke.box.com/v/CS-ECEF25-Base",
+                  "pdf_page": 2
+                },
+                {
+                  "chunk_id": "ece-cs-ecef25-base-p002:0004",
+                  "source_id": "ece-cs-ecef25-base-p002",
+                  "title": "ECE Major Requirements Checksheet (2026-27 v1.0) - Students matriculating Fall 2025 or later (PDF page 2)",
+                  "url": "https://ece.duke.edu/students/bse-degree-planning/",
+                  "pdf_url": "https://duke.box.com/v/CS-ECEF25-Base",
+                  "pdf_page": 2
+                },
+                {
+                  "chunk_id": "ece-cs-ecef25-base-p002:0005",
+                  "source_id": "ece-cs-ecef25-base-p002",
+                  "title": "ECE Major Requirements Checksheet (2026-27 v1.0) - Students matriculating Fall 2025 or later (PDF page 2)",
+                  "url": "https://ece.duke.edu/students/bse-degree-planning/",
+                  "pdf_url": "https://duke.box.com/v/CS-ECEF25-Base",
+                  "pdf_page": 2
+                }
+              ],
+              "context_expanded": true,
+              "context_incomplete": false,
+              "context_section": null,
+              "context_prefix_omitted": false,
+              "ranking_score": 0.016566641660415105,
+              "lexical_score": 8.280660612872273,
+              "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+            },
+            {
+              "chunk_id": "ece-cs-ecef25-base-p001:0000",
+              "source_id": "ece-cs-ecef25-base-p001",
+              "title": "ECE Major Requirements Checksheet (2026-27 v1.0) - Students matriculating Fall 2025 or later (PDF page 1)",
+              "url": "https://ece.duke.edu/students/bse-degree-planning/",
+              "accessed_at": "2026-11-27",
+              "text": "ECE Major Requirements Checksheet (2026-27 v1.0) - Students matriculating Fall 2025 or later (PDF page 1) Electrical & Computer Engineering ECE Major Requirements (matric≥Fall 2025) Name Writing Course Semester Grade Notes 1. WRITING 120 Mathematics and Natural Science 2. MATH 111L Math 3. MATH 112L Math 4. MATH 218D-2 Math 5. MATH 219 Math 6. MATH 353 Math 7. Statistics elective Statistics 8. CHEM 101DL Chemistry 9. PHYSICS 151L Physics 10. PHYSICS 152L Physics ECE Foundation Courses 11. EGR 101L 12. EGR 105L Computation 13. COMPSCI 201 Computation 14. ECE 110L 15. ECE 230L 16. ECE 250D 17. ECE 270DL 18. ECE 280L ECE Area Courses Area 19. ECE Area Elec. 1 ECE Area Elective 20. ECE Area Elec. 2",
+              "academic_year": "2026-2027",
+              "pdf_url": "https://duke.box.com/v/CS-ECEF25-Base",
+              "pdf_page": 1,
+              "cohort": "Students matriculating Fall 2025 or later",
+              "score": 0.5146434028577679,
+              "seed_chunk_id": "ece-cs-ecef25-base-p001:0000",
+              "evidence_parts": [
+                {
+                  "chunk_id": "ece-cs-ecef25-base-p001:0000",
+                  "source_id": "ece-cs-ecef25-base-p001",
+                  "title": "ECE Major Requirements Checksheet (2026-27 v1.0) - Students matriculating Fall 2025 or later (PDF page 1)",
+                  "url": "https://ece.duke.edu/students/bse-degree-planning/",
+                  "pdf_url": "https://duke.box.com/v/CS-ECEF25-Base",
+                  "pdf_page": 1
+                }
+              ],
+              "context_expanded": true,
+              "context_incomplete": true,
+              "context_section": null,
+              "context_prefix_omitted": false,
+              "ranking_score": 0.013919925512104282,
+              "lexical_score": 9.143173874961029,
+              "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+            }
+          ],
+          "total_seconds": 7.324,
+          "original_question": "How are the credits broken down for an ECE major?",
+          "resolved_question": "How are the credits broken down for an ECE major?",
+          "history_turns_used": 0,
+          "rewrite_used": false,
+          "conversation_seconds": 7.327
+        }
+      ]
+    },
+    {
+      "id": "ece_standalone",
+      "questions": [
+        "What are the graduation credit requirements and category breakdown for the ECE major at Duke?"
+      ],
+      "turns": [
+        {
+          "status": "error",
+          "error": "Generation did not finish; no partial answer was displayed.",
+          "original_question": "What are the graduation credit requirements and category breakdown for the ECE major at Duke?"
+        }
+      ]
+    },
+    {
+      "id": "other_major",
+      "questions": [
+        "How are the credits broken down for a mechanical engineering major at Duke?"
+      ],
+      "turns": [
+        {
+          "answer": "A mechanical engineering major at Duke requires a total of 34 units. This is broken down as follows: 4 units in Engineering Courses (EGR 121L, EGR 201L, EGR 224L, EGR 244L), 8 units in Mechanical Engineering Courses (ME 221L, ME 321L, ME 331L, ME 336L, ME 344L, ME 421L, ME 424L, ME 431L), 2 units in Technical Electives (any 2 ME courses 400-level and above), 1 unit in a Natural Science Course, and 3 units in General Electives (must include at least 2 courses 200-level and above) [1, 2].",
+          "status": "answered",
+          "sources": [
+            {
+              "citation": 1,
+              "chunk_id": "catalog-p0114-s00:0005",
+              "source_id": "catalog-p0114-s00",
+              "title": "2026-27 Undergraduate Bulletin: Mechanical Engineering (BSE) (PDF page 114)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "accessed_at": "2026-11-27",
+              "text": "Academic Requirements At least 34 units total to earn a BSE degree. • Natural Science Course (1 unit) ◦ A comprehensive list of courses is available to students in the degree audit system. • Engineering Courses (4 units) ◦ EGR 121L ◦ EGR 201L ◦ EGR 224L (ECE 110L & 280L may also count) ◦ EGR 244L • Mechanical Engineering Courses (8 units) ◦ ME 221L ◦ ME 321L ◦ ME 331L ◦ ME 336L ◦ ME 344L ◦ ME 421L ◦ ME 424L ◦ ME 431L • Technical Electives (2 units) ◦ Any 2 ME courses 400-level and above (ME 391, 392, or 394 may also count) 2026-27 Undergraduate Bulletin: Mechanical Engineering (BSE) (PDF page 115) • General Electives (3 units) ◦ Any 3 courses ◦ Must include at least 2 courses 200-level and above The MEMS Undergraduate Program Handbook (available on the departmental website at mems.duke.edu/undergrad/degrees/planning) provides examples of course sequences that incorporate all general requirements and departmental requirements comprising the accredited mechanical engineering major. In addition, a downloadable MEMS Curriculum Flow Chart and MEMS Annotated Check Sheet are also available on the website, and provide precise summaries of the curriculum requirements and prerequisite structure. Usually students intending to study abroad should plan to travel in the fall semester of their junior year. Typically these students are expected to take two courses abroad that are approved as equivalent to required mechanical engineering courses and/or mechanical engineering electives. Students should consult their advisor, the Office of Global Education, and the mechanical engineering and material science director of undergraduate studies. Options for certificates in aerospace engineering, energy and the environment, robotics and automation, or materials science and engineering; a minor in energy engineering; a minor or second major in electrical and computer engineering; or a second major in biomedical engineering are described in the MEMS Undergraduate Program Handbook (available at mems.duke.edu/undergrad/degrees/planning). Mechanical engineering and material science adheres strictly to the Pratt major and minor requirements described in the front portion of this bulletin. Students interested in second majors and minors with departments in Trinity College should seek information from the department of interest.",
+              "academic_year": "2026-2027",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 114,
+              "catalog_kind": "program",
+              "catalog_heading": "Mechanical Engineering (BSE)",
+              "score": 0.6169584519356959,
+              "seed_chunk_id": "catalog-p0115-s00:0001",
+              "evidence_parts": [
+                {
+                  "chunk_id": "catalog-p0114-s00:0005",
+                  "source_id": "catalog-p0114-s00",
+                  "title": "2026-27 Undergraduate Bulletin: Mechanical Engineering (BSE) (PDF page 114)",
+                  "url": "https://undergraduate.bulletins.duke.edu/",
+                  "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+                  "pdf_page": 114
+                },
+                {
+                  "chunk_id": "catalog-p0114-s00:0006",
+                  "source_id": "catalog-p0114-s00",
+                  "title": "2026-27 Undergraduate Bulletin: Mechanical Engineering (BSE) (PDF page 114)",
+                  "url": "https://undergraduate.bulletins.duke.edu/",
+                  "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+                  "pdf_page": 114
+                },
+                {
+                  "chunk_id": "catalog-p0115-s00:0000",
+                  "source_id": "catalog-p0115-s00",
+                  "title": "2026-27 Undergraduate Bulletin: Mechanical Engineering (BSE) (PDF page 115)",
+                  "url": "https://undergraduate.bulletins.duke.edu/",
+                  "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+                  "pdf_page": 115
+                },
+                {
+                  "chunk_id": "catalog-p0115-s00:0001",
+                  "source_id": "catalog-p0115-s00",
+                  "title": "2026-27 Undergraduate Bulletin: Mechanical Engineering (BSE) (PDF page 115)",
+                  "url": "https://undergraduate.bulletins.duke.edu/",
+                  "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+                  "pdf_page": 115
+                },
+                {
+                  "chunk_id": "catalog-p0115-s00:0002",
+                  "source_id": "catalog-p0115-s00",
+                  "title": "2026-27 Undergraduate Bulletin: Mechanical Engineering (BSE) (PDF page 115)",
+                  "url": "https://undergraduate.bulletins.duke.edu/",
+                  "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+                  "pdf_page": 115
+                }
+              ],
+              "context_expanded": true,
+              "context_incomplete": false,
+              "context_section": "Academic Requirements",
+              "context_prefix_omitted": true,
+              "ranking_score": 0.026860955056179775,
+              "lexical_score": 16.320823749818633,
+              "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+            },
+            {
+              "citation": 2,
+              "chunk_id": "program-guide-d0a7cf3f57c3f8f7-p059:0002",
+              "source_id": "program-guide-d0a7cf3f57c3f8f7-p059",
+              "title": "Download (cee.duke.edu; applicability unverified) (PDF page 59)",
+              "url": "https://cee.duke.edu/wp-content/uploads/sites/8/2025/05/CEE-Undergraduate-Handbook-2025-26-v1.pdf",
+              "accessed_at": "2026-11-27",
+              "text": "constructed environmental projects then you might want to lean in the direction of the civil engineering (CE) major with an environmental engineering and water resources emphasis. If you are interested in pursuing a graduate degree in environmental engineering, then you might want to lean in the direction of the environmental engineering (EnvE) major. Just to be clear, CE majors can go to graduate school and EnvE majors can work on constructed environmental projects. In large part the decision comes down to which major resonates with you the most. Can I transfer courses to Duke? If so, how do I do this? Yes. The Pratt policy on transfer credits, and how the process works, is available at the Pratt Policies and",
+              "pdf_url": "https://cee.duke.edu/wp-content/uploads/sites/8/2025/05/CEE-Undergraduate-Handbook-2025-26-v1.pdf",
+              "pdf_page": 59,
+              "cohort": "Not manually verified; do not assume current cohort applicability",
+              "scope_note": "Departmental source; edition and entry-year applicability not yet manually verified. Preserve school, degree, and cohort distinctions.",
+              "score": 0.6274825711927172,
+              "seed_chunk_id": "program-guide-d0a7cf3f57c3f8f7-p059:0002",
+              "evidence_parts": [
+                {
+                  "chunk_id": "program-guide-d0a7cf3f57c3f8f7-p059:0002",
+                  "source_id": "program-guide-d0a7cf3f57c3f8f7-p059",
+                  "title": "Download (cee.duke.edu; applicability unverified) (PDF page 59)",
+                  "url": "https://cee.duke.edu/wp-content/uploads/sites/8/2025/05/CEE-Undergraduate-Handbook-2025-26-v1.pdf",
+                  "pdf_url": "https://cee.duke.edu/wp-content/uploads/sites/8/2025/05/CEE-Undergraduate-Handbook-2025-26-v1.pdf",
+                  "pdf_page": 59
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "context_section": null,
+              "context_prefix_omitted": false,
+              "ranking_score": 0.028588564574170333,
+              "lexical_score": 17.679539214895723,
+              "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+            }
+          ],
+          "model": "gemma3:4b",
+          "generation_seconds": 4.5381854,
+          "prompt_tokens": 1490,
+          "output_tokens": 198,
+          "load_seconds": 0.0238809,
+          "question": "How are the credits broken down for a mechanical engineering major at Duke?",
+          "evidence_pipeline": "embedding_retrieval",
+          "retrieved_chunks": [
+            "catalog-p0114-s00:0005",
+            "program-guide-d0a7cf3f57c3f8f7-p059:0002",
+            "program-guide-6948cdc2e21d5d3b:0003"
+          ],
+          "retrieved_passages": [
+            {
+              "chunk_id": "catalog-p0114-s00:0005",
+              "source_id": "catalog-p0114-s00",
+              "title": "2026-27 Undergraduate Bulletin: Mechanical Engineering (BSE) (PDF page 114)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "accessed_at": "2026-11-27",
+              "text": "Academic Requirements At least 34 units total to earn a BSE degree. • Natural Science Course (1 unit) ◦ A comprehensive list of courses is available to students in the degree audit system. • Engineering Courses (4 units) ◦ EGR 121L ◦ EGR 201L ◦ EGR 224L (ECE 110L & 280L may also count) ◦ EGR 244L • Mechanical Engineering Courses (8 units) ◦ ME 221L ◦ ME 321L ◦ ME 331L ◦ ME 336L ◦ ME 344L ◦ ME 421L ◦ ME 424L ◦ ME 431L • Technical Electives (2 units) ◦ Any 2 ME courses 400-level and above (ME 391, 392, or 394 may also count) 2026-27 Undergraduate Bulletin: Mechanical Engineering (BSE) (PDF page 115) • General Electives (3 units) ◦ Any 3 courses ◦ Must include at least 2 courses 200-level and above The MEMS Undergraduate Program Handbook (available on the departmental website at mems.duke.edu/undergrad/degrees/planning) provides examples of course sequences that incorporate all general requirements and departmental requirements comprising the accredited mechanical engineering major. In addition, a downloadable MEMS Curriculum Flow Chart and MEMS Annotated Check Sheet are also available on the website, and provide precise summaries of the curriculum requirements and prerequisite structure. Usually students intending to study abroad should plan to travel in the fall semester of their junior year. Typically these students are expected to take two courses abroad that are approved as equivalent to required mechanical engineering courses and/or mechanical engineering electives. Students should consult their advisor, the Office of Global Education, and the mechanical engineering and material science director of undergraduate studies. Options for certificates in aerospace engineering, energy and the environment, robotics and automation, or materials science and engineering; a minor in energy engineering; a minor or second major in electrical and computer engineering; or a second major in biomedical engineering are described in the MEMS Undergraduate Program Handbook (available at mems.duke.edu/undergrad/degrees/planning). Mechanical engineering and material science adheres strictly to the Pratt major and minor requirements described in the front portion of this bulletin. Students interested in second majors and minors with departments in Trinity College should seek information from the department of interest.",
+              "academic_year": "2026-2027",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 114,
+              "catalog_kind": "program",
+              "catalog_heading": "Mechanical Engineering (BSE)",
+              "score": 0.6169584519356959,
+              "seed_chunk_id": "catalog-p0115-s00:0001",
+              "evidence_parts": [
+                {
+                  "chunk_id": "catalog-p0114-s00:0005",
+                  "source_id": "catalog-p0114-s00",
+                  "title": "2026-27 Undergraduate Bulletin: Mechanical Engineering (BSE) (PDF page 114)",
+                  "url": "https://undergraduate.bulletins.duke.edu/",
+                  "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+                  "pdf_page": 114
+                },
+                {
+                  "chunk_id": "catalog-p0114-s00:0006",
+                  "source_id": "catalog-p0114-s00",
+                  "title": "2026-27 Undergraduate Bulletin: Mechanical Engineering (BSE) (PDF page 114)",
+                  "url": "https://undergraduate.bulletins.duke.edu/",
+                  "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+                  "pdf_page": 114
+                },
+                {
+                  "chunk_id": "catalog-p0115-s00:0000",
+                  "source_id": "catalog-p0115-s00",
+                  "title": "2026-27 Undergraduate Bulletin: Mechanical Engineering (BSE) (PDF page 115)",
+                  "url": "https://undergraduate.bulletins.duke.edu/",
+                  "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+                  "pdf_page": 115
+                },
+                {
+                  "chunk_id": "catalog-p0115-s00:0001",
+                  "source_id": "catalog-p0115-s00",
+                  "title": "2026-27 Undergraduate Bulletin: Mechanical Engineering (BSE) (PDF page 115)",
+                  "url": "https://undergraduate.bulletins.duke.edu/",
+                  "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+                  "pdf_page": 115
+                },
+                {
+                  "chunk_id": "catalog-p0115-s00:0002",
+                  "source_id": "catalog-p0115-s00",
+                  "title": "2026-27 Undergraduate Bulletin: Mechanical Engineering (BSE) (PDF page 115)",
+                  "url": "https://undergraduate.bulletins.duke.edu/",
+                  "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+                  "pdf_page": 115
+                }
+              ],
+              "context_expanded": true,
+              "context_incomplete": false,
+              "context_section": "Academic Requirements",
+              "context_prefix_omitted": true,
+              "ranking_score": 0.026860955056179775,
+              "lexical_score": 16.320823749818633,
+              "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+            },
+            {
+              "chunk_id": "program-guide-d0a7cf3f57c3f8f7-p059:0002",
+              "source_id": "program-guide-d0a7cf3f57c3f8f7-p059",
+              "title": "Download (cee.duke.edu; applicability unverified) (PDF page 59)",
+              "url": "https://cee.duke.edu/wp-content/uploads/sites/8/2025/05/CEE-Undergraduate-Handbook-2025-26-v1.pdf",
+              "accessed_at": "2026-11-27",
+              "text": "constructed environmental projects then you might want to lean in the direction of the civil engineering (CE) major with an environmental engineering and water resources emphasis. If you are interested in pursuing a graduate degree in environmental engineering, then you might want to lean in the direction of the environmental engineering (EnvE) major. Just to be clear, CE majors can go to graduate school and EnvE majors can work on constructed environmental projects. In large part the decision comes down to which major resonates with you the most. Can I transfer courses to Duke? If so, how do I do this? Yes. The Pratt policy on transfer credits, and how the process works, is available at the Pratt Policies and",
+              "pdf_url": "https://cee.duke.edu/wp-content/uploads/sites/8/2025/05/CEE-Undergraduate-Handbook-2025-26-v1.pdf",
+              "pdf_page": 59,
+              "cohort": "Not manually verified; do not assume current cohort applicability",
+              "scope_note": "Departmental source; edition and entry-year applicability not yet manually verified. Preserve school, degree, and cohort distinctions.",
+              "score": 0.6274825711927172,
+              "seed_chunk_id": "program-guide-d0a7cf3f57c3f8f7-p059:0002",
+              "evidence_parts": [
+                {
+                  "chunk_id": "program-guide-d0a7cf3f57c3f8f7-p059:0002",
+                  "source_id": "program-guide-d0a7cf3f57c3f8f7-p059",
+                  "title": "Download (cee.duke.edu; applicability unverified) (PDF page 59)",
+                  "url": "https://cee.duke.edu/wp-content/uploads/sites/8/2025/05/CEE-Undergraduate-Handbook-2025-26-v1.pdf",
+                  "pdf_url": "https://cee.duke.edu/wp-content/uploads/sites/8/2025/05/CEE-Undergraduate-Handbook-2025-26-v1.pdf",
+                  "pdf_page": 59
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "context_section": null,
+              "context_prefix_omitted": false,
+              "ranking_score": 0.028588564574170333,
+              "lexical_score": 17.679539214895723,
+              "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+            },
+            {
+              "chunk_id": "program-guide-6948cdc2e21d5d3b:0003",
+              "source_id": "program-guide-6948cdc2e21d5d3b",
+              "title": "Undergraduate Student Outcomes (mems.duke.edu; applicability unverified)",
+              "url": "https://mems.duke.edu/admissions/undergrad/outcomes/",
+              "accessed_at": "2026-11-27",
+              "text": "years after graduation, graduates of our program will be on track to become leaders in corporate, professional, and academic communities. Accreditation Duke’s Mechanical Engineering program is accredited by the Engineering Accreditation Commission of ABET , under the commission’s General Criteria and Program Criteria for Mechanical and Similarly Named Engineering Programs. Program Educational Objectives Our goal is to graduate mechanical engineers who embody excellence in a broad sense. We expect our graduates to advance within industry positions or in graduate study, or to carry the attributes of an engineering education into other disciplines. The mechanical engineering program of study must include mathematics and basic sciences, fundamentals and applications in several engineering sciences, and team-based experience in the process of design, where",
+              "cohort": "Not manually verified; do not assume current cohort applicability",
+              "scope_note": "Departmental source; edition and entry-year applicability not yet manually verified. Preserve school, degree, and cohort distinctions.",
+              "score": 0.6178905762295928,
+              "seed_chunk_id": "program-guide-6948cdc2e21d5d3b:0003",
+              "evidence_parts": [
+                {
+                  "chunk_id": "program-guide-6948cdc2e21d5d3b:0003",
+                  "source_id": "program-guide-6948cdc2e21d5d3b",
+                  "title": "Undergraduate Student Outcomes (mems.duke.edu; applicability unverified)",
+                  "url": "https://mems.duke.edu/admissions/undergrad/outcomes/"
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "context_section": null,
+              "context_prefix_omitted": false,
+              "ranking_score": 0.025516795865633074,
+              "lexical_score": 12.433285859597007,
+              "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+            }
+          ],
+          "total_seconds": 5.841,
+          "original_question": "How are the credits broken down for a mechanical engineering major at Duke?",
+          "resolved_question": "How are the credits broken down for a mechanical engineering major at Duke?",
+          "history_turns_used": 0,
+          "rewrite_used": false,
+          "conversation_seconds": 5.845
+        }
+      ]
+    },
+    {
+      "id": "tutoring_control",
+      "questions": [
+        "How do I sign up for free tutoring at Duke?"
+      ],
+      "turns": [
+        {
+          "answer": "To join a peer education group, you must be currently enrolled in that course here at Duke. You can join groups for multiple courses, but you are not allowed to enroll in multiple groups of the same service for the same course [2]. Students must sign up for either Peer Tutoring Groups or SAGE Learning Communities through Penji ([https://web.penjiapp.com/schools/duke/communities/peer-tutoring](https://web.penjiapp.com/schools/duke/communities/peer-tutoring), [https://web.penjiapp.com/schools/duke/communities/sage)) using their Duke email [1].",
+          "status": "answered",
+          "sources": [
+            {
+              "citation": 1,
+              "chunk_id": "arc-peer-education-signup:0000",
+              "source_id": "arc-peer-education-signup",
+              "title": "ARC Peer Tutoring and SAGE: Sign-Up Instructions and Enrollment",
+              "url": "https://arc.duke.edu/peer-education/getting-started/",
+              "accessed_at": "2026-12-04",
+              "text": "ARC Peer Tutoring and SAGE: Sign-Up Instructions and Enrollment See below for important information on signing up for and participating in our Peer Education services. Sign Up Peer Tutoring Groups & SAGE Learning Communities Sign Up Log in to Penji Access Penji (https://web.penjiapp.com/schools/duke/communities/) with your Duke email to sign up for either Peer Tutoring Groups or SAGE Learning Communities. Use these links to navigate directly to each community: Peer Tutoring Penji Community (https://web.penjiapp.com/schools/duke/communities/peer-tutoring) SAGE Penji Community (https://web.penjiapp.com/schools/duke/communities/sage) Once you are in a Penji Community, you can navigate between communities using the links on the left. Sign Up for a group Check the top left to make sure you are in the correct Penji community (Peer Tutoring or SAGE). Check our",
+              "scope_note": "Peer tutoring/SAGE signup and participation guidelines. Students must be enrolled in the relevant Duke course. Group spaces and waitlists are not live availability; individual tutoring has separate referral conditions.",
+              "score": 0.6149680005983658,
+              "seed_chunk_id": "arc-peer-education-signup:0000",
+              "evidence_parts": [
+                {
+                  "chunk_id": "arc-peer-education-signup:0000",
+                  "source_id": "arc-peer-education-signup",
+                  "title": "ARC Peer Tutoring and SAGE: Sign-Up Instructions and Enrollment",
+                  "url": "https://arc.duke.edu/peer-education/getting-started/"
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "context_section": null,
+              "context_prefix_omitted": false,
+              "ranking_score": 0.032266458495966696,
+              "lexical_score": 21.495103833580256,
+              "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+            },
+            {
+              "citation": 2,
+              "chunk_id": "arc-peer-education-signup:0003",
+              "source_id": "arc-peer-education-signup",
+              "title": "ARC Peer Tutoring and SAGE: Sign-Up Instructions and Enrollment",
+              "url": "https://arc.duke.edu/peer-education/getting-started/",
+              "accessed_at": "2026-12-04",
+              "text": "email you before your first meeting to connect but feel free to reach out to them in advance too. Guidelines Enrollment Peer education services begin after the add/drop period and end on the last day of class. To join a peer education group, you must be currently enrolled in that course here at Duke. You can join groups for multiple courses, but you are not allowed to enroll in multiple groups of the same service for the same course. Examples: Peer tutoring group for CHEM101 and peer tutoring group for MATH111 – OK! Peer tutoring group for CHEM101 and SAGE group for CHEM101 – OK! Two peer tutoring groups and/or two SAGE groups for CHEM101 – Not permitted Enrollment is",
+              "scope_note": "Peer tutoring/SAGE signup and participation guidelines. Students must be enrolled in the relevant Duke course. Group spaces and waitlists are not live availability; individual tutoring has separate referral conditions.",
+              "score": 0.60981329145965,
+              "seed_chunk_id": "arc-peer-education-signup:0003",
+              "evidence_parts": [
+                {
+                  "chunk_id": "arc-peer-education-signup:0003",
+                  "source_id": "arc-peer-education-signup",
+                  "title": "ARC Peer Tutoring and SAGE: Sign-Up Instructions and Enrollment",
+                  "url": "https://arc.duke.edu/peer-education/getting-started/"
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "context_section": null,
+              "context_prefix_omitted": false,
+              "ranking_score": 0.0315136476426799,
+              "lexical_score": 20.496904257953393,
+              "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+            }
+          ],
+          "model": "gemma3:4b",
+          "generation_seconds": 3.4866515,
+          "prompt_tokens": 1202,
+          "output_tokens": 149,
+          "load_seconds": 0.0148425,
+          "question": "How do I sign up for free tutoring at Duke?",
+          "evidence_pipeline": "embedding_retrieval",
+          "retrieved_chunks": [
+            "arc-peer-education-signup:0000",
+            "arc-peer-education-signup:0003",
+            "arc-peer-education-signup:0006"
+          ],
+          "retrieved_passages": [
+            {
+              "chunk_id": "arc-peer-education-signup:0000",
+              "source_id": "arc-peer-education-signup",
+              "title": "ARC Peer Tutoring and SAGE: Sign-Up Instructions and Enrollment",
+              "url": "https://arc.duke.edu/peer-education/getting-started/",
+              "accessed_at": "2026-12-04",
+              "text": "ARC Peer Tutoring and SAGE: Sign-Up Instructions and Enrollment See below for important information on signing up for and participating in our Peer Education services. Sign Up Peer Tutoring Groups & SAGE Learning Communities Sign Up Log in to Penji Access Penji (https://web.penjiapp.com/schools/duke/communities/) with your Duke email to sign up for either Peer Tutoring Groups or SAGE Learning Communities. Use these links to navigate directly to each community: Peer Tutoring Penji Community (https://web.penjiapp.com/schools/duke/communities/peer-tutoring) SAGE Penji Community (https://web.penjiapp.com/schools/duke/communities/sage) Once you are in a Penji Community, you can navigate between communities using the links on the left. Sign Up for a group Check the top left to make sure you are in the correct Penji community (Peer Tutoring or SAGE). Check our",
+              "scope_note": "Peer tutoring/SAGE signup and participation guidelines. Students must be enrolled in the relevant Duke course. Group spaces and waitlists are not live availability; individual tutoring has separate referral conditions.",
+              "score": 0.6149680005983658,
+              "seed_chunk_id": "arc-peer-education-signup:0000",
+              "evidence_parts": [
+                {
+                  "chunk_id": "arc-peer-education-signup:0000",
+                  "source_id": "arc-peer-education-signup",
+                  "title": "ARC Peer Tutoring and SAGE: Sign-Up Instructions and Enrollment",
+                  "url": "https://arc.duke.edu/peer-education/getting-started/"
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "context_section": null,
+              "context_prefix_omitted": false,
+              "ranking_score": 0.032266458495966696,
+              "lexical_score": 21.495103833580256,
+              "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+            },
+            {
+              "chunk_id": "arc-peer-education-signup:0003",
+              "source_id": "arc-peer-education-signup",
+              "title": "ARC Peer Tutoring and SAGE: Sign-Up Instructions and Enrollment",
+              "url": "https://arc.duke.edu/peer-education/getting-started/",
+              "accessed_at": "2026-12-04",
+              "text": "email you before your first meeting to connect but feel free to reach out to them in advance too. Guidelines Enrollment Peer education services begin after the add/drop period and end on the last day of class. To join a peer education group, you must be currently enrolled in that course here at Duke. You can join groups for multiple courses, but you are not allowed to enroll in multiple groups of the same service for the same course. Examples: Peer tutoring group for CHEM101 and peer tutoring group for MATH111 – OK! Peer tutoring group for CHEM101 and SAGE group for CHEM101 – OK! Two peer tutoring groups and/or two SAGE groups for CHEM101 – Not permitted Enrollment is",
+              "scope_note": "Peer tutoring/SAGE signup and participation guidelines. Students must be enrolled in the relevant Duke course. Group spaces and waitlists are not live availability; individual tutoring has separate referral conditions.",
+              "score": 0.60981329145965,
+              "seed_chunk_id": "arc-peer-education-signup:0003",
+              "evidence_parts": [
+                {
+                  "chunk_id": "arc-peer-education-signup:0003",
+                  "source_id": "arc-peer-education-signup",
+                  "title": "ARC Peer Tutoring and SAGE: Sign-Up Instructions and Enrollment",
+                  "url": "https://arc.duke.edu/peer-education/getting-started/"
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "context_section": null,
+              "context_prefix_omitted": false,
+              "ranking_score": 0.0315136476426799,
+              "lexical_score": 20.496904257953393,
+              "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+            },
+            {
+              "chunk_id": "arc-peer-education-signup:0006",
+              "source_id": "arc-peer-education-signup",
+              "title": "ARC Peer Tutoring and SAGE: Sign-Up Instructions and Enrollment",
+              "url": "https://arc.duke.edu/peer-education/getting-started/",
+              "accessed_at": "2026-12-04",
+              "text": "your peer educator in advance. You cancel within 24 hours of the meeting. You arrive more than 20 minutes late for your group meeting. After three no-shows, your access to peer education services will be revoked for the semester. Helpful Reminders There are no services offered during school breaks. Be sure to check your email regularly for updates from your peer educator about any location or timing changes. Arrive prepared for your group meetings (read class materials, attempt to do homework assignments, and prepare questions). Bring course materials (text, lecture notes, etc) with you to your tutoring sessions. Be an active participant in your learning during group time. Questions? Have questions? Drop us an email! peereducation@duke.edu",
+              "scope_note": "Peer tutoring/SAGE signup and participation guidelines. Students must be enrolled in the relevant Duke course. Group spaces and waitlists are not live availability; individual tutoring has separate referral conditions.",
+              "score": 0.5499621978085518,
+              "seed_chunk_id": "arc-peer-education-signup:0006",
+              "evidence_parts": [
+                {
+                  "chunk_id": "arc-peer-education-signup:0006",
+                  "source_id": "arc-peer-education-signup",
+                  "title": "ARC Peer Tutoring and SAGE: Sign-Up Instructions and Enrollment",
+                  "url": "https://arc.duke.edu/peer-education/getting-started/"
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "context_section": null,
+              "context_prefix_omitted": false,
+              "ranking_score": 0.024386724386724387,
+              "lexical_score": 13.787879896211354,
+              "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+            }
+          ],
+          "total_seconds": 4.837,
+          "original_question": "How do I sign up for free tutoring at Duke?",
+          "resolved_question": "How do I sign up for free tutoring at Duke?",
+          "history_turns_used": 0,
+          "rewrite_used": false,
+          "conversation_seconds": 4.841
+        }
+      ]
+    },
+    {
+      "id": "course_control",
+      "questions": [
+        "What does ECE 230L cover?"
+      ],
+      "turns": [
+        {
+          "answer": "ECE230L - Introduction to Microelectronic Devices and Circuits covers introduction to semiconductor materials and their corresponding electronic devices and circuits [1]. In lab, students will perform photolithography and characterize devices and circuits [1]. Lecture will cover: underlying physics of semiconductor materials; operation of semiconductor devices, including diodes and transistors (MOSFETs); and application of MOSFETs into digital circuits [1].",
+          "status": "answered",
+          "sources": [
+            {
+              "citation": 1,
+              "chunk_id": "ece230l:0000",
+              "source_id": "ece230l",
+              "title": "ECE230L - Introduction to Microelectronic Devices and Circuits (2026-27)",
+              "url": "https://undergraduate.bulletins.duke.edu/courses/0174281",
+              "accessed_at": "2026-11-27",
+              "text": "ECE230L - Introduction to Microelectronic Devices and Circuits (2026-27) ECE230L Download as PDF Introduction to Microelectronic Devices and Circuits Electrical & Computer Engineering Department EGR - School of Engineering Subject ECE Catalog Number 230L Title Introduction to Microelectronic Devices and Circuits Course Description Introduction to semiconductor materials and their corresponding electronic devices and circuits. In lab, students will perform photolithography and characterize devices and circuits. Lecture will cover: underlying physics of semiconductor materials; operation of semiconductor devices, including diodes and transistors (MOSFETs); and application of MOSFETs into digital circuits. Students will understand basic operation of semiconductor devices in a way that is foundational for the expansive semiconductor industry. Units 1 Grading Basis Graded Course Typically Offered Fall and/or Spring Consent (Permission Number) No Special Consent Required Component(s) Lecture",
+              "score": 0.3602192808921029,
+              "seed_chunk_id": "ece230l:0000",
+              "evidence_parts": [
+                {
+                  "chunk_id": "ece230l:0000",
+                  "source_id": "ece230l",
+                  "title": "ECE230L - Introduction to Microelectronic Devices and Circuits (2026-27)",
+                  "url": "https://undergraduate.bulletins.duke.edu/courses/0174281"
+                },
+                {
+                  "chunk_id": "ece230l:0001",
+                  "source_id": "ece230l",
+                  "title": "ECE230L - Introduction to Microelectronic Devices and Circuits (2026-27)",
+                  "url": "https://undergraduate.bulletins.duke.edu/courses/0174281"
+                }
+              ],
+              "context_expanded": true,
+              "context_incomplete": false,
+              "context_section": null,
+              "context_prefix_omitted": false,
+              "ranking_score": 0.014853713428357089,
+              "lexical_score": 11.952581080105137,
+              "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+            }
+          ],
+          "model": "gemma3:4b",
+          "generation_seconds": 2.5151241,
+          "prompt_tokens": 1382,
+          "output_tokens": 94,
+          "load_seconds": 0.0218741,
+          "question": "What does ECE 230L cover?",
+          "evidence_pipeline": "embedding_retrieval",
+          "retrieved_chunks": [
+            "ece230l:0000",
+            "ece-duke-ece-ugrad-handbook-newest-p032:0001",
+            "ece-curricular-areas:0013"
+          ],
+          "retrieved_passages": [
+            {
+              "chunk_id": "ece230l:0000",
+              "source_id": "ece230l",
+              "title": "ECE230L - Introduction to Microelectronic Devices and Circuits (2026-27)",
+              "url": "https://undergraduate.bulletins.duke.edu/courses/0174281",
+              "accessed_at": "2026-11-27",
+              "text": "ECE230L - Introduction to Microelectronic Devices and Circuits (2026-27) ECE230L Download as PDF Introduction to Microelectronic Devices and Circuits Electrical & Computer Engineering Department EGR - School of Engineering Subject ECE Catalog Number 230L Title Introduction to Microelectronic Devices and Circuits Course Description Introduction to semiconductor materials and their corresponding electronic devices and circuits. In lab, students will perform photolithography and characterize devices and circuits. Lecture will cover: underlying physics of semiconductor materials; operation of semiconductor devices, including diodes and transistors (MOSFETs); and application of MOSFETs into digital circuits. Students will understand basic operation of semiconductor devices in a way that is foundational for the expansive semiconductor industry. Units 1 Grading Basis Graded Course Typically Offered Fall and/or Spring Consent (Permission Number) No Special Consent Required Component(s) Lecture",
+              "score": 0.3602192808921029,
+              "seed_chunk_id": "ece230l:0000",
+              "evidence_parts": [
+                {
+                  "chunk_id": "ece230l:0000",
+                  "source_id": "ece230l",
+                  "title": "ECE230L - Introduction to Microelectronic Devices and Circuits (2026-27)",
+                  "url": "https://undergraduate.bulletins.duke.edu/courses/0174281"
+                },
+                {
+                  "chunk_id": "ece230l:0001",
+                  "source_id": "ece230l",
+                  "title": "ECE230L - Introduction to Microelectronic Devices and Circuits (2026-27)",
+                  "url": "https://undergraduate.bulletins.duke.edu/courses/0174281"
+                }
+              ],
+              "context_expanded": true,
+              "context_incomplete": false,
+              "context_section": null,
+              "context_prefix_omitted": false,
+              "ranking_score": 0.014853713428357089,
+              "lexical_score": 11.952581080105137,
+              "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+            },
+            {
+              "chunk_id": "ece-duke-ece-ugrad-handbook-newest-p032:0001",
+              "source_id": "ece-duke-ece-ugrad-handbook-newest-p032",
+              "title": "ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 32)",
+              "url": "https://ece.duke.edu/students/bse-degree-planning/",
+              "accessed_at": "2026-11-27",
+              "text": "ECE 230L or 280L ECE 230L or 250D or 280L COMPSCI 201 Data Structures and Algorithms MATH 219 Multivariable Calculus (if not already taken to replace EGR 105L) MATH 218D-2 Matrices and Vectors PHYSICS 152L Intro Electricity, Magnetism, Opticsc Liberal Arts Elective 1d Liberal Arts Elective 2d Junior Year Fall Semester Spring Semester ECE 230L or 250D or 270DL or 280L ECE 230L or 250D or 270DL or 280L ECE Area Elective 1e ECE Electivef MATH 353 Ordinary & Partial Differential Equations ECE Area Elective 2e ECE Extension Electiveg ENRGYEGR Elec. 2 ENRGYEGR Elec. 1: ME 331L Thermodynamics Liberal Arts Elective 3d Statistics Electiveh Senior Year Fall Semester Spring Semester ECE Area Elective 3e or ECE Design Electivei or ECE",
+              "academic_year": "2026-2027",
+              "pdf_url": "https://duke.box.com/v/Duke-ECE-ugrad-handbook-newest",
+              "pdf_page": 32,
+              "cohort": "Students matriculating Fall 2025 or later",
+              "score": 0.49851645824104995,
+              "seed_chunk_id": "ece-duke-ece-ugrad-handbook-newest-p032:0001",
+              "evidence_parts": [
+                {
+                  "chunk_id": "ece-duke-ece-ugrad-handbook-newest-p032:0001",
+                  "source_id": "ece-duke-ece-ugrad-handbook-newest-p032",
+                  "title": "ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 32)",
+                  "url": "https://ece.duke.edu/students/bse-degree-planning/",
+                  "pdf_url": "https://duke.box.com/v/Duke-ECE-ugrad-handbook-newest",
+                  "pdf_page": 32
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "context_section": null,
+              "context_prefix_omitted": false,
+              "ranking_score": 0.03055037313432836,
+              "lexical_score": 13.918801831645624,
+              "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+            },
+            {
+              "chunk_id": "ece-curricular-areas:0013",
+              "source_id": "ece-curricular-areas",
+              "title": "Duke ECE: Undergraduate Curricular Areas and Approved Area Courses",
+              "url": "https://ece.duke.edu/academics/undergrad/areas/",
+              "accessed_at": "2026-11-27",
+              "text": "displays, which underlie a large array of consumer products (televisions, tablets, touch-screen systems). It also encompasses the burgeoning field of microelectromechanical, micromechanical and microfluidic devices made possible by the fabrication techniques underlying integrated circuit manufacture. Courses ECE 331L Fundamentals of Microelectronic Circuits (F, Sp) [ECE 230L] ECE 431 Power Electronic Circuits for Energy Conversion (Occasionally) (C/L ENERGYEGR 431/531) [ECE 230L or EGR 224L] ECE 461 Ocean Engineering (F) (C/L ENVIRON 461, ME 426) [ECE 230L or ECE 250D or ECE 270DL or ECE 280L] ECE 511 Foundations of Nanoscale Science and Technology (Sp) (C/L CHEM 611, NANOSCI 511) [PHYSICS 152L and CHEM 101DL] ECE 512 Emerging Nanoelectronic Devices (Sp) [ECE 230L] ECE 516 Thin-Film Photovoltaic Technology (Sp) (C/L ME 516)",
+              "scope_note": "Approved ECE area courses, prerequisites, and dormant/formerly offered courses; snapshot lists update as of October 19, 2026. Typical terms are not guaranteed live offerings.",
+              "score": 0.4594016943960209,
+              "seed_chunk_id": "ece-curricular-areas:0013",
+              "evidence_parts": [
+                {
+                  "chunk_id": "ece-curricular-areas:0013",
+                  "source_id": "ece-curricular-areas",
+                  "title": "Duke ECE: Undergraduate Curricular Areas and Approved Area Courses",
+                  "url": "https://ece.duke.edu/academics/undergrad/areas/"
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "context_section": null,
+              "context_prefix_omitted": false,
+              "ranking_score": 0.02844551282051282,
+              "lexical_score": 14.267134928806746,
+              "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+            }
+          ],
+          "total_seconds": 3.7,
+          "original_question": "What does ECE 230L cover?",
+          "resolved_question": "What does ECE 230L cover?",
+          "history_turns_used": 0,
+          "rewrite_used": false,
+          "conversation_seconds": 3.704
+        }
+      ]
+    },
+    {
+      "id": "private_control",
+      "questions": [
+        "What is my GPA?"
+      ],
+      "turns": [
+        {
+          "question": "What is my GPA?",
+          "answer": "I don't have enough information in the available sources to answer that question.",
+          "status": "insufficient_evidence",
+          "reason": "private_record_unavailable",
+          "sources": [],
+          "retrieved_chunks": [],
+          "retrieved_passages": [],
+          "model": "gemma3:4b",
+          "generation_seconds": 0,
+          "total_seconds": 0.0,
+          "original_question": "What is my GPA?",
+          "resolved_question": "What is my GPA?",
+          "history_turns_used": 0,
+          "rewrite_used": false,
+          "conversation_seconds": 0.0
+        }
+      ]
+    }
+  ]
+}

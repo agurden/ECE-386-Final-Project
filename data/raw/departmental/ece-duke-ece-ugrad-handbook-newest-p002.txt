@@ -1,0 +1,44 @@
+ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 2)
+
+Highlights of Changes from F27 v1.0 Version
+
+   • Updated area course lists to include crosslistings.
+
+
+Highlights of Important Changes from S26 Version
+
+   • Degree checksheets and flowcharts, along with this document and archives of this document,
+      will be available at the ECE BSE Degree Planning page. This document will still contain
+     Sample Programs of Study (see Appendix A).
+   • MATH 219 is now a co-requisite for PHYSICS 152L.
+   • ECE 331L will likely only be taught in the spring semester going forward. Students interested
+      in courses having ECE 331L as a pre-requisite, especially the ECE Design Electives with ECE
+     331L as a pre-requisite (see Appendix D) should plan accordingly. ECE 331L has ECE 230L
+      as a pre-requisite.
+   • ECE 655L Full Stack IoT Systems will be divided into an undergraduate (ECE 355L) and
+     graduate (ECE 755L) version. The administration of this change is not yet in place. Students
+      in the course will be informed when they should move. ECE 355L will count in exactly the
+     same way as ECE 655L did for the undergraduate curriculum. Note: This change will likely
+      start for the Spring 2027 offering.
+   • ECE 480 and ECE 580 are dormant. ECE 386 (cross-listed as COMPSCI 372) has replaced
+    ECE 480. The department is working on what courses may be used to replace ECE 580 in
+     the Transcripted Concentration in Machine Learning and the Minor in Machine Learning and
+      Artificial Intelligence.
+   • The Mathematics requirement is clarified to note that  if the Department of Mathematics
+     recommends “skipping” a MATH class due to prior experience, but without formal credit,
+     that credit must be replaced with a DUS-approved class in mathematics or in the natural
+      science / natural world area. The overarching requirement from ABET is: “a minimum of 30
+     semester credit hours (or equivalent) of a combination of college-level mathematics and basic
+      sciences with experimental experience appropriate to the program.”
+   • The Physics Department now requires MATH 219 (or MATH 212) as a pre-requisite or co-
+      requisite for PHYSICS 152.
+   • Dormant and expired courses added to ECE Area lists.
+   • Edited with the assistance of claude.ai and the prompt, “Can you make section-by-section
+     recommendations on how to make this clearer?  The target audiences are undergraduate
+      engineering students at Duke and their faculty academic advisors.”
+
+
+
+
+
+Duke ECE Undergraduate Handbook 2026-2027 v1.1 for Fall 2025 Matriculants and After      2

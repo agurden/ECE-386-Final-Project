@@ -1,0 +1,12 @@
+2026-27 Undergraduate Bulletin: COMPSCI243 - Programming Interview Skills and Practice (PDF page 806)
+
+COMPSCI243 - Programming Interview Skills and Practice
+Course Description
+Techniques and best practices for solving the kind of programming and algorithmic problems typically part of technical interviews. Common genres of
+problems, methods for solving them, engaging peers and interviewers in the process of solving problems. Students will be expected to participate in leetcode,
+hackerrank, and APT problems, with role-playing and discussion of what works and does not work. Prerequisite: Computer Science 201.
+Grading Basis                                 Course Typically Offered
+Satisfactory/Unsatisfactory                                                      Fall and/or Spring
+Units
+Min Units:                               Max Units:
+0.5                                                                         0.5

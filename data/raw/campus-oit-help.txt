@@ -1,0 +1,95 @@
+Duke OIT: Service Desk, Help Tickets and Technology Support
+
+Get Help
+IT Service Status
+Before requesting help, check the IT Service Status page for outages and scheduled maintenance.
+IT Service Status
+(https://status.oit.duke.edu/)
+Image
+In Person
+Find Us
+(https://maps.duke.edu/?focus=20054-PL)
+in the Perkins Library Lower Level
+Hours:
+Monday – Thursday:
+10 a.m. – 7 p.m.
+Fridays:
+8 a.m. – 5 p.m.
+The Service Desk at the LINK will have a delayed opening of 9AM today, December 4th 2026.
+Visit The Link
+(https://oit.duke.edu/service/link-equipment/)
+Image
+Chat OR CALL
+(919) 684-2200
+Hours:
+Monday – Thursday:
+8 a.m. – 7 p.m.
+Fridays:
+8 a.m. – 5 p.m.
+The Service Desk will have a delayed opening of 9AM today, December 4th 2026.
+Start Live Chat
+(https://duke.service-now.com/$sn-va-web-client-app.do)
+Image
+Submit a Help Ticket
+Request help from the OIT Service Desk.
+Report an outage
+(https://duke.kualibuild.com/app/6ad7994e818b430298e60b72/run)
+Report a WiFi issue
+(https://duke.kualibuild.com/app/builder/app/64a4ac7247fa4800f9d78992/run)
+Submit a general help ticket
+(https://duke.kualibuild.com/app/builder/app/649b52f1eddd2c00f8b83f55/run )
+Get help with phone or voicemail
+(https://duke.service-now.com/nav_to.do?uri=%2Fcom.glideapp.servicecatalog_category_view.do%3Fv%3D1%26sysparm_parent%3D279b20314f1046007b338b8d0210c769%26sysparm_no_checkout%3Dfalse%26sysparm_ck%3D2e4f9f9747b63194763c4a88036d43caee5f3d162c68ba8915673282abebc6c83109697d%26sysparm_catalog%3De0d08b13c3330100c8b837659bba8fb4%26sysparm_catalog_view%3Dcatalog_default)
+Modify account or mailing list
+(https://duke.kualibuild.com/app/builder/app/64a5e5a447fa4800f96bce71/run)
+Image
+Help Articles
+Find answers to common questions with step-by-step instructions.
+Manage NetID and password
+(https://oit.duke.edu/service/manage-your-netid-password/)
+Configure Office 365
+(https://oit.duke.edu/help/articles/kb0018074/)
+Login to Canvas
+(https://go.canvas.duke.edu/)
+View All Help Articles
+(https://oit.duke.edu/help/articles/)
+Image
+GradUATE/Professional STUDENT ONELINK Help
+Duke graduate/professional school applicants can get help with OneLink, a service that allows sign in to select Duke online systems.
+OneLink Help For Grad/Prof Students
+(https://sissoffice.duke.edu/educational-applicants-onelink/)
+Image
+for the Duke Community
+Students
+(https://oit.duke.edu/resources/students/)
+Staff
+(https://oit.duke.edu/resources/staff/)
+Faculty/Researchers
+(https://oit.duke.edu/resources/faculty-researchers/)
+IT Professionals
+(https://oit.duke.edu/resources/it-professionals/)
+Information By Audience
+(https://oit.duke.edu/welcome-duke/)
+ACADEMIC, USER & DEVICE SUPPORT
+IT support for academic departments, classroom and research labs, and administrative units across the University.
+ACADEMIC, USER & DEVICE SUPPORT (AUDS)
+(https://oit.duke.edu/service/academic-user-device-support-auds/)
+Health Systems Employees
+Duke Health employees should contact Duke Health Technology Systems Service Desk for assistance.
+Duke Health Service Portal
+(https://duke.service-now.com/ess/)
+Popular Help Articles
+Office 365: Setting an out-of-office or vacation message using OWA
+(https://oit.duke.edu/help/articles/kb0015774/)
+How to sponsor an account
+(https://oit.duke.edu/service/sponsored-accounts-old/)
+Using multi-factor authentication
+(https://oit.duke.edu/service/multi-factor-authentication/)
+Dukeblue: Getting connected on iPad or iPhone
+(https://oit.duke.edu/help/articles/kb0022308/)
+How to reset your NetID password
+(https://oit.duke.edu/service/manage-your-netid-password/)
+Use the self-service tool to reset your email address
+(https://oit.duke.edu/help/articles/kb0017424/)
+See All Help Articles
+(https://oit.duke.edu/help/)

@@ -1,0 +1,55 @@
+ECE Undergraduate Handbook (2024-2025 Academic Year, Fall) (duke.app.box.com; applicability unverified) (PDF page 40)
+
+Signal Processing, Communications, and Control Systems
+
+The disciplines concerned with representing, storing, interpreting, and transmitting information in systems
+of finite capacity in the presence of interference and noise; with extracting information from speech, image,
+video, radar, sonar, and medical data signals; and with using information, including feedback information
+comparing actual and desired system states, for controlling, shaping and stabilizing system performance in
+the presence of noise, delay, and inertia. Applications include telecommunications, intra- and inter-system
+communications, remote sensing, imaging, robotics, feed-back stabilized electronics, and the remote
+control of electro-mechanical systems, both large and small.
+
+•  ECE 381 Fundamentals of Digital Signal Processing [ECE 280L]
+•  ECE 382L Linear Control Systems [ECE 280L]
+•  ECE 383 Introduction to Robotics and Automation [ECE 280L or ME 224L]
+•  ECE 480 Applied Probability for Statistical Learning [Math 216 or Math 218D-2, and statistics]
+•  ECE 483 Introduction to Digital Communication Systems [ECE 280L and statistics]
+•  ECE 485 Digital Audio and Acoustic Signal Processing [ECE 280L and statistics]
+•  ECE 486 Wireless Communications Systems [ECE 280L and statistics]
+•  ECE 488 Digital Image and Multidimensional Signal [ECE 280L and statistics]
+•  ECE 495 Intro to Natural Language Processing (F24) [Math 218D-2 and (EGR 103L or CS 201) and statistics]
+•  ECE 580 Introduction to Machine Learning [(Math 216 or Math 218D-2) and CS 201 and ECE 480]
+•  ECE 588 Image and Video Processing [ECE 280L and (Math 216 or Math 218D-2) and statistics]
+•  ECE 590 The Fourier Transform and Applications (S23, S25) [ECE 280L or ECE 270DL]
+•  ECE 681 Pattern Class & Recognition Tech [ECE 280L and (Math 216 or 218D-2) and statistics]
+•  ECE 682D Probabilistic Machine Learning [(Math 216 or Math 218D-2) and (Stat 250 or Stat 611)]
+•   ECE 684 Natural Language Processing [ECE 480 or ECE 580 or ECE 581 or ECE 682D]
+•  ECE 685D Introduction to Deep Learning [ECE 580 or ECE 681 or ECE 682D/STA 561D/CS 571D]
+•  ECE 687D Theory & Algorithms for Machine Learning [ECE 580 or ECE 681 or ECE 682D/STA 561D/CS 571D]
+
+Solid-State Devices and Integrated Circuits
+
+This area is concerned with the properties and manufacture of building-block devices (diodes, transistors,
+lasers) used in integrated circuits to build electronic and photonic systems. Example applications include:
+digital computer components (CPUs, RAM, GPUs), telecommunications equipment components (parts
+essential for cell phones, digital switches, wifi routers), and displays, which underlie a large array of
+consumer products (televisions, tablets, touch-screen systems). It also encompasses the burgeoning field of
+microelectromechanical, micromechanical and microfluidic devices made possible by the fabrication
+techniques underlying integrated circuit manufacture.
+•  ECE 330L Microelectronic Devices [ECE 230L]
+•  ECE 331L Fundamentals of Microelectronic Circuits [ECE 230L]
+•  ECE 511 Foundations of Nanoscale Science & Technology [Physics 152L & Chem 101DL]
+•  ECE 512 Emerging Nanoelectronic Devices [ECE 230L]
+•  ECE 524 Introduction to Solid State Physics [ECE 521 or Phys 264L]
+•  ECE 526 Devices for Integrated Circuit [ECE 230L]
+•  ECE 527 Analog Integrated Circuits [ECE 526]
+•  ECE 528 Nanoscale Integrated Circuit Chip Technology [ECE 230L and Chem 101DL]
+•  ECE 529 Digital Integrated Circuits [ECE 331L]
+•  ECE 532 Analog Integrated Circuit Design [ECE 330L or ECE 331L]
+•  ECE 539 Full Custom VLSI Design [ECE 350L and ECE 331L]
+
+
+
+
+Version F24.2 10.25.2024                                                       40

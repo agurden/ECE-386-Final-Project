@@ -1,0 +1,31 @@
+Download Handbook (duke.app.box.com; applicability unverified) (PDF page 69)
+
+ECE 110L or BME 253L
+
+
+                    Flowchart of Prerequisites: Matriculating class of 2023, 2024, and 2025
+
+
+
+
+
+                     blue:   Math
+                      red:    Physics
+                   cyan:  Chemistry
+                     purple: Biology
+                    green:  required Engineering courses
+                    black: BME Area Core courses
+                  brown: BME design courses
+                   aqua:  BME Advanced Electives with an Area of Focus
+                  dashed arrows       Co-requisites
+
+                 NOTE: Some courses in the flowchart are prerequisites for specific BME electives
+                      that are not shown; for example, BME 271D is a prerequisite for BME 547 “Medical
+                    Software Design.” See Table 10 and the elective course descriptions each semester
+                        for the most current information.
+
+
+
+
+
+             Version 2026-2027                                                                      68

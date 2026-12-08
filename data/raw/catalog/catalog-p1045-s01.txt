@@ -1,0 +1,14 @@
+2026-27 Undergraduate Bulletin: ECE270L9 - Fields and Waves: Fundamentals of Information Propagation (Lab) (PDF page 1045)
+
+ECE270L9 - Fields and Waves: Fundamentals of Information Propagation (Lab)
+Course Description
+Introduces the concept of fields—a mathematical description of physical quantities that vary from place to place (and potentially from time to time)—and
+explores the mathematical and physical reasons that oscillatory behavior is so ubiquitous across engineering and physics. Introduces the mathematical
+foundations, followed by specific examples in electrical circuits, electromagnetic waves, quantum mechanics, and acoustics as well as the connection to
+Fourier analysis methods. Intended to facilitate subsequent study in any area involving wave phenomena, including analog and microwave circuits,
+electromagnetics, optics, and quantum mechanics. Prerequisite: Physics 152L or 26, Mathematics 212 or 222, and ECE 110L.
+Grading Basis
+Unattached Labs
+Units
+Min Units:                               Max Units:
+0                                                               0

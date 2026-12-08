@@ -1,0 +1,14 @@
+2026-27 Undergraduate Bulletin: ECE488 - Digital Image and Multidimensional Processing (PDF page 1042)
+
+ECE488 - Digital Image and Multidimensional Processing
+Course Description
+Introduction to the theory and methods of digital image and video sampling, denoising, coding, reconstruction, and analysis. Both linear methods (such as 2-
+and 3-D Fourier analysis) and non-linear methods (such as wavelet analysis). Key topics include segmentation, interpolation, registration, noise removal, edge
+enhancement, halftoning and inverse halftoning, deblurring, tomographic reconstruction, superresolution, compression, and feature extraction. While this
+course covers techniques used in a wide variety of contexts, it places a strong emphasis on medical imaging applications. Prerequisite: Electrical and
+Computer Engineering 280L.
+Grading Basis                                 Course Typically Offered
+Graded                                                                 Spring Only
+Units
+Min Units:                               Max Units:
+1                                                               1

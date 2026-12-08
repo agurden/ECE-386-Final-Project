@@ -1,0 +1,14 @@
+2026-27 Undergraduate Bulletin: PHYSICS371L - Electronics for physics measurements and instrumentation (PDF page 2630)
+
+PHYSICS371L - Electronics for physics measurements and instrumentation
+Course Description
+Introductory electronics course with the emphasis on the concepts and circuits relevant for physics instrumentation. Passive circuit elements, transfer
+functions, diodes and other solid-state devices, transistor circuits, operational amplifiers, noise analysis in analogue circuits, digital circuits. Use of basic
+electronic instrumentation, such as oscilloscopes, lock-in amplifiers, and computer interfaces.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall Only
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+NW - (NW) Investigating Natural World: A&S Curriculum, NS - (NS) Natural Sciences

@@ -1,0 +1,11 @@
+2026-27 Undergraduate Bulletin: COMPSCI390 - Topics in Computer Science (PDF page 824)
+
+COMPSCI390 - Topics in Computer Science
+Course Description
+Topics from various areas of computer science, changing each year. Includes research intensive work exposing the student to computer science research
+methodology and resulting in a major document or project. Prerequisite: Computer Science 201.
+Grading Basis
+Graded
+Units
+Min Units:                               Max Units:
+1                                                               1

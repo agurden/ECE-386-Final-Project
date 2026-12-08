@@ -1,0 +1,16 @@
+2026-27 Undergraduate Bulletin: MATH260 - Python Programming in Mathematics (PDF page 2317)
+
+MATH260 - Python Programming in Mathematics
+Course Description
+Introductory programming course in Python providing a foundational background for programming in a mathematical setting. Students will learn the basics of
+object orientated programming: memory storage and variable scoping, recursion, objects and classes, and basic data structures. A variety of numerical methods
+will be introduced, with a focus on their practical implementation, through a series of practice modules covering subjects that may include: linear algebra,
+machine learning, operations research, and genetics. Recommended prerequisite: linear algebra (Mathematics 216, 218, or 221). No programming background
+is required. Not open to students who have taken Computer Science 201.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall and/or Spring
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

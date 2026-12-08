@@ -1,0 +1,12 @@
+2026-27 Undergraduate Bulletin: BME490L - Special Topics in Biomedical Engineering Design (DR) (PDF page 607)
+
+BME490L - Special Topics in Biomedical Engineering Design (DR)
+Course Description
+Design of biomedical devices emphasizing formal engineering design principles, as well as building and testing a prototype. Lecture topics include
+engineering design, intellectual property protection, engineering ethics, and safety. Oral and written reports are required. Used for new design courses in BME.
+Prerequisites: Senior standing and consent of the instructor.
+Grading Basis                                 Course Typically Offered
+Graded                                                                   Occasionally
+Units
+Min Units:                               Max Units:
+1                                                               1

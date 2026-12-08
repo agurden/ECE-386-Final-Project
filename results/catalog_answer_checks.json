@@ -1,0 +1,396 @@
+[
+  {
+    "answer": "The Creative Writing minor requires a total of 5 units, including 4 units in creative writing courses and 1 unit in an English Literature course [1]. At least 34 units are required to earn a degree [1]. At least one upper-level course numbered 320 and above must be included in the creative writing courses [1]. Only one of the five courses may be taken at an institution other than Duke [1]. Advanced Placement credits and courses taken on a Satisfactory/Unsatisfactory grading basis may not be used [1]. For English majors, two courses may overlap [1].",
+    "status": "answered",
+    "sources": [
+      {
+        "citation": 1,
+        "score": 0.8280693875363287,
+        "chunk_id": "catalog-p0146-s01:0002",
+        "source_id": "catalog-p0146-s01",
+        "title": "2026-27 Undergraduate Bulletin: Creative Writing Minor (PDF page 146)",
+        "url": "https://undergraduate.bulletins.duke.edu/",
+        "accessed_at": "2026-11-27",
+        "text": "Requirements At least 5 units total to complete the minor. At least 34 units total to earn a degree. • Creative Writing Courses (4 units) ◦ A comprehensive list of courses is available to students in the degree audit system. ◦ Must include at least 1 upper-level course numbered 320 and above • English Literature Course (1 unit) ◦ Any ENGLISH courses 200-level and above (creative writing courses and ENGLISH 313A do not count) For English majors, two courses will be allowed to overlap. Only one of the five courses may be taken at an institution other than Duke. Advanced Placement credits and courses taken on a Satisfactory/Unsatisfactory grading basis may not be used.",
+        "academic_year": "2026-2027",
+        "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+        "pdf_page": 146,
+        "catalog_kind": "program",
+        "catalog_heading": "Creative Writing Minor"
+      }
+    ],
+    "model": "gemma3:4b",
+    "generation_seconds": 11.2332831,
+    "question": "What are the course requirements for Duke's Creative Writing minor?",
+    "retrieved_chunks": [
+      "catalog-p0146-s01:0002",
+      "program-guide-7c817d3b399642e6:0002",
+      "program-guide-180b0c9ab1ed068e:0000"
+    ],
+    "retrieved_passages": [
+      {
+        "score": 0.8280693875363287,
+        "chunk_id": "catalog-p0146-s01:0002",
+        "source_id": "catalog-p0146-s01",
+        "title": "2026-27 Undergraduate Bulletin: Creative Writing Minor (PDF page 146)",
+        "url": "https://undergraduate.bulletins.duke.edu/",
+        "accessed_at": "2026-11-27",
+        "text": "Requirements At least 5 units total to complete the minor. At least 34 units total to earn a degree. • Creative Writing Courses (4 units) ◦ A comprehensive list of courses is available to students in the degree audit system. ◦ Must include at least 1 upper-level course numbered 320 and above • English Literature Course (1 unit) ◦ Any ENGLISH courses 200-level and above (creative writing courses and ENGLISH 313A do not count) For English majors, two courses will be allowed to overlap. Only one of the five courses may be taken at an institution other than Duke. Advanced Placement credits and courses taken on a Satisfactory/Unsatisfactory grading basis may not be used.",
+        "academic_year": "2026-2027",
+        "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+        "pdf_page": 146,
+        "catalog_kind": "program",
+        "catalog_heading": "Creative Writing Minor"
+      },
+      {
+        "score": 0.8013162225757797,
+        "chunk_id": "program-guide-7c817d3b399642e6:0002",
+        "source_id": "program-guide-7c817d3b399642e6",
+        "title": "Creative Writing Minor (english.duke.edu; applicability unverified)",
+        "url": "https://english.duke.edu/undergraduate/minor-creative-writing",
+        "accessed_at": "2026-11-27",
+        "text": "the Creative Writing minor. Note that all courses are not offered each semester View the Creative Writing Program Brochure for more information on creative writing programming at Duke.",
+        "cohort": "Not manually verified; do not assume current cohort applicability",
+        "scope_note": "Departmental source; edition and entry-year applicability not yet manually verified. Preserve school, degree, and cohort distinctions."
+      },
+      {
+        "score": 0.781023917641529,
+        "chunk_id": "program-guide-180b0c9ab1ed068e:0000",
+        "source_id": "program-guide-180b0c9ab1ed068e",
+        "title": "Requirements for Major & Minors (english.duke.edu; applicability unverified)",
+        "url": "https://english.duke.edu/undergraduate/major-minors",
+        "accessed_at": "2026-11-27",
+        "text": "Requirements for Major & Minors (english.duke.edu; applicability unverified) Requirements for Major & Minors We offer several avenues for students to explore English, critical analysis and creative writing. Credential | Requirements Overview Bachelor of Arts in English | 10 courses (required of Class of 2025 and beyond) : 1 gateway readings course 4 area studies courses 1 criticism, theory or methodology course 1 diversity course 3 electives at 200-level or above English Minor | 5 Courses , to include at least one seminar course Creative Writing Minor | 5 creative writing courses In order to assess how well we are meeting our goals and learning objectives , the English department requires all Senior majors to submit papers for assessment to a",
+        "cohort": "Not manually verified; do not assume current cohort applicability",
+        "scope_note": "Departmental source; edition and entry-year applicability not yet manually verified. Preserve school, degree, and cohort distinctions."
+      }
+    ],
+    "total_seconds": 30.558
+  },
+  {
+    "answer": "Trinity students must complete 34.0 course credits to meet these requirements [2].",
+    "status": "answered",
+    "sources": [
+      {
+        "citation": 2,
+        "score": 0.7442658219538661,
+        "chunk_id": "catalog-p0019-s00:0002",
+        "source_id": "catalog-p0019-s00",
+        "title": "2026-27 Undergraduate Bulletin: B.3. Trinity College of Arts & Sciences Degree Requirements (PDF page 19)",
+        "url": "https://undergraduate.bulletins.duke.edu/",
+        "accessed_at": "2026-11-27",
+        "text": "education requirements and the major requirements. Trinity students must complete 34.0 course credits to meet these requirements. Requirements of the curriculum are listed and explained more fully in the following sections. B.3. Trinity College Degree Requirements",
+        "academic_year": "2026-2027",
+        "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+        "pdf_page": 19,
+        "catalog_kind": "policy",
+        "catalog_heading": "B.3. Trinity College of Arts & Sciences Degree Requirements"
+      }
+    ],
+    "model": "gemma3:4b",
+    "generation_seconds": 1.4541369,
+    "question": "According to the 2026-27 bulletin, how many course credits does a Trinity undergraduate need to graduate?",
+    "retrieved_chunks": [
+      "catalog-p0047-s01:0000",
+      "catalog-p0019-s00:0002",
+      "catalog-p0023-s01:0000"
+    ],
+    "retrieved_passages": [
+      {
+        "score": 0.7622510383287064,
+        "chunk_id": "catalog-p0047-s01:0000",
+        "source_id": "catalog-p0047-s01",
+        "title": "2026-27 Undergraduate Bulletin: C.4.a. Entrance Credit (PDF page 47)",
+        "url": "https://undergraduate.bulletins.duke.edu/",
+        "accessed_at": "2026-11-27",
+        "text": "2026-27 Undergraduate Bulletin: C.4.a. Entrance Credit (PDF page 47) C.4.a. Entrance Credit Types of Credits and Limits A limited amount of course credit may be awarded in Trinity College of Arts & Sciences on the basis of precollege examination and/or credits earned of the following three types: Advanced Placement (AP), international placement credit (IPC), and prematriculation college credit (PMC). Trinity College will record on students’ permanent Duke records courses of these three types completed prior to their matriculation at Duke. The three types of precollege work are regarded as equivalent and may be used for placement into higher-level coursework and to satisfy departmental major and minor requirements in Trinity to the extent allowed by the individual departments. Trinity College students",
+        "academic_year": "2026-2027",
+        "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+        "pdf_page": 47,
+        "catalog_kind": "policy",
+        "catalog_heading": "C.4.a. Entrance Credit"
+      },
+      {
+        "score": 0.7442658219538661,
+        "chunk_id": "catalog-p0019-s00:0002",
+        "source_id": "catalog-p0019-s00",
+        "title": "2026-27 Undergraduate Bulletin: B.3. Trinity College of Arts & Sciences Degree Requirements (PDF page 19)",
+        "url": "https://undergraduate.bulletins.duke.edu/",
+        "accessed_at": "2026-11-27",
+        "text": "education requirements and the major requirements. Trinity students must complete 34.0 course credits to meet these requirements. Requirements of the curriculum are listed and explained more fully in the following sections. B.3. Trinity College Degree Requirements",
+        "academic_year": "2026-2027",
+        "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+        "pdf_page": 19,
+        "catalog_kind": "policy",
+        "catalog_heading": "B.3. Trinity College of Arts & Sciences Degree Requirements"
+      },
+      {
+        "score": 0.741432483520175,
+        "chunk_id": "catalog-p0023-s01:0000",
+        "source_id": "catalog-p0023-s01",
+        "title": "2026-27 Undergraduate Bulletin: B.3.d. Residence Requirement for Trinity (PDF page 23)",
+        "url": "https://undergraduate.bulletins.duke.edu/",
+        "accessed_at": "2026-11-27",
+        "text": "2026-27 Undergraduate Bulletin: B.3.d. Residence Requirement for Trinity (PDF page 23) B.3.d. Residence Requirement for Trinity Undergraduates in Trinity are expected to complete either the bachelor of arts (AB) or the bachelor of science (BS) degree in eight semesters of enrollment. This period may be extended for one semester by a student’s academic dean in exceptional circumstances. Very rarely, a student will be granted a tenth semester of study by an academic dean. Students are not permitted to complete more than ten undergraduate semesters at Duke. For purposes of establishing the length of residence of a student admitted in transfer, the semesters completed at the institution previously attended are counted as semesters of residence at Duke. For the minimum residence",
+        "academic_year": "2026-2027",
+        "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+        "pdf_page": 23,
+        "catalog_kind": "policy",
+        "catalog_heading": "B.3.d. Residence Requirement for Trinity"
+      }
+    ],
+    "total_seconds": 7.316
+  },
+  {
+    "answer": "You should use the ECE Undergraduate Handbook (2026-2027 Academic Year, Fall) [2].",
+    "status": "answered",
+    "sources": [
+      {
+        "citation": 2,
+        "score": 0.841325919388539,
+        "chunk_id": "ece-duke-ece-ugrad-handbook-newest-p001:0000",
+        "source_id": "ece-duke-ece-ugrad-handbook-newest-p001",
+        "title": "ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 1)",
+        "url": "https://ece.duke.edu/students/bse-degree-planning/",
+        "accessed_at": "2026-11-27",
+        "text": "ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 1) Undergraduate Program Handbook For Students Matriculating Fall 2025 or Later v1.1 Academic Year 2026–2027 Published 10/19/2026 The handbook is updated at least once per year. Students and faculty should always use the latest version of the handbook. Students matriculating Summer 2025 or earlier should use the updated version of the Undergraduate Program Handbook for Students Matriculating Summer 2025 or Before.",
+        "academic_year": "2026-2027",
+        "pdf_url": "https://duke.box.com/v/Duke-ECE-ugrad-handbook-newest",
+        "pdf_page": 1,
+        "cohort": "Students matriculating Fall 2025 or later"
+      }
+    ],
+    "model": "gemma3:4b",
+    "generation_seconds": 1.452364,
+    "question": "I matriculated in Fall 2026. Which ECE undergraduate handbook should I use?",
+    "retrieved_chunks": [
+      "ece-ece-ugradh-f25-pref25-p001:0000",
+      "ece-duke-ece-ugrad-handbook-newest-p001:0000",
+      "ece-degree-planning:0008"
+    ],
+    "retrieved_passages": [
+      {
+        "score": 0.8579491581423113,
+        "chunk_id": "ece-ece-ugradh-f25-pref25-p001:0000",
+        "source_id": "ece-ece-ugradh-f25-pref25-p001",
+        "title": "ECE Undergraduate Handbook v1.0 (2025-26, earlier entrants) - Students matriculating Summer 2025 or before (PDF page 1)",
+        "url": "https://ece.duke.edu/students/bse-degree-planning/",
+        "accessed_at": "2026-11-27",
+        "text": "ECE Undergraduate Handbook v1.0 (2025-26, earlier entrants) - Students matriculating Summer 2025 or before (PDF page 1) Undergraduate Program Handbook For Students Matriculating Summer 2025 or Before v1.0 2025-2026 Academic Year The handbook is updated every year. Students and faculty should always use the latest version of the handbook.",
+        "academic_year": "2025-2026",
+        "pdf_url": "https://duke.box.com/v/ECE-ugradh-F25-preF25",
+        "pdf_page": 1,
+        "cohort": "Students matriculating Summer 2025 or before"
+      },
+      {
+        "score": 0.841325919388539,
+        "chunk_id": "ece-duke-ece-ugrad-handbook-newest-p001:0000",
+        "source_id": "ece-duke-ece-ugrad-handbook-newest-p001",
+        "title": "ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 1)",
+        "url": "https://ece.duke.edu/students/bse-degree-planning/",
+        "accessed_at": "2026-11-27",
+        "text": "ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 1) Undergraduate Program Handbook For Students Matriculating Fall 2025 or Later v1.1 Academic Year 2026–2027 Published 10/19/2026 The handbook is updated at least once per year. Students and faculty should always use the latest version of the handbook. Students matriculating Summer 2025 or earlier should use the updated version of the Undergraduate Program Handbook for Students Matriculating Summer 2025 or Before.",
+        "academic_year": "2026-2027",
+        "pdf_url": "https://duke.box.com/v/Duke-ECE-ugrad-handbook-newest",
+        "pdf_page": 1,
+        "cohort": "Students matriculating Fall 2025 or later"
+      },
+      {
+        "score": 0.7753632818352938,
+        "chunk_id": "ece-degree-planning:0008",
+        "source_id": "ece-degree-planning",
+        "title": "Duke ECE: BSE Degree Planning, Handbooks and Checksheets",
+        "url": "https://ece.duke.edu/students/bse-degree-planning/",
+        "accessed_at": "2026-11-27",
+        "text": "of four years and a Master’s degree at the end of a fifth year. Interested students should work with the Director of Undergraduate Studies and the Director of Graduate Studies to develop an appropriate academic plan. More about 4+1 » 2021-2026 Handbook Archives Students matriculating Fall of 2025 or after: Fall 2026: ECE Undergraduate Handbook (2026-2027 Academic Year, Fall) Fall 2025: ECE Undergraduate Handbook (2025-2026 Academic Year, Fall) Students matriculating Summer of 2025 or earlier: Fall 2026: ECE Undergraduate Handbook (2026-2027 Academic Year, Fall) for students matriculating Summer 2025 or Earlier (TBA) Fall 2025: ECE Undergraduate Handbook (2025-2026 Academic Year, Fall) for students matriculating Summer 2025 or Earlier Fall 2024: ECE Undergraduate Handbook (2024-2025 Academic Year, Fall) Fall 2023: ECE",
+        "scope_note": "ECE requirements, sample plans, and document links. Distinguish Fall 2025 onward from Summer 2025 and earlier matriculants; sample plans are illustrative."
+      }
+    ],
+    "total_seconds": 7.311
+  },
+  {
+    "answer": "You can get help practicing a class presentation at the ARC VOICE Lab [1]. This lab offers communication and presentation support, and you can book a session online where you will practice, reflect, and refine your talk with guidance from trained peer coaches [1].",
+    "status": "answered",
+    "sources": [
+      {
+        "citation": 1,
+        "score": 0.5739415239502702,
+        "chunk_id": "arc-voice-lab:0001",
+        "source_id": "arc-voice-lab",
+        "title": "ARC VOICE Lab: Communication Support",
+        "url": "https://arc.duke.edu/voice-lab/",
+        "accessed_at": "2026-11-27",
+        "text": "and public speaking Who It's For If you are an undergrad who: Is preparing a class presentation Practicing for a conference talk, poster presentation, or pitch Wants to grow as a communicator Make An Appointment How It Works 1. Book a session online 2. Bring your talk, slides, or ideas — we’ll meet you where you are 3. Practice, reflect, and refine with guidance from our trained peer coaches Inside the VOICE Lab See what happens in a VOICE Lab session from a student's perspective.",
+        "scope_note": "Communication and presentation support."
+      }
+    ],
+    "model": "gemma3:4b",
+    "generation_seconds": 1.9074462,
+    "question": "Where can I get help practicing a class presentation?",
+    "retrieved_chunks": [
+      "arc-voice-lab:0001",
+      "program-guide-fdd71812d49a599f:0018",
+      "program-guide-cfece1827e6cabe4-p001:0002"
+    ],
+    "retrieved_passages": [
+      {
+        "score": 0.5739415239502702,
+        "chunk_id": "arc-voice-lab:0001",
+        "source_id": "arc-voice-lab",
+        "title": "ARC VOICE Lab: Communication Support",
+        "url": "https://arc.duke.edu/voice-lab/",
+        "accessed_at": "2026-11-27",
+        "text": "and public speaking Who It's For If you are an undergrad who: Is preparing a class presentation Practicing for a conference talk, poster presentation, or pitch Wants to grow as a communicator Make An Appointment How It Works 1. Book a session online 2. Bring your talk, slides, or ideas — we’ll meet you where you are 3. Practice, reflect, and refine with guidance from our trained peer coaches Inside the VOICE Lab See what happens in a VOICE Lab session from a student's perspective.",
+        "scope_note": "Communication and presentation support."
+      },
+      {
+        "score": 0.5139930062878812,
+        "chunk_id": "program-guide-fdd71812d49a599f:0018",
+        "source_id": "program-guide-fdd71812d49a599f",
+        "title": "Graduation with Distinction (cs.duke.edu; applicability unverified)",
+        "url": "https://cs.duke.edu/undergraduate/research/distinction",
+        "accessed_at": "2026-11-27",
+        "text": "area, they may attend and participate in your session virtually. take place no later than one week before the last day of classes. the portion where you talk , ideally last ONLY 40 minutes, but no more than 50 minutes. You will need to allow adequate time for your committee to also comment and ask questions about your research after your presentation. The total duration should be approximately 60 minutes, including both the presentation and the question & answer portion of the session. Preparing for Your Defense Work with your faculty project advisor to prepare your presentation. You should consult with them about how to best organize your research and condense your findings for your talk. Need help with public",
+        "cohort": "Not manually verified; do not assume current cohort applicability",
+        "scope_note": "Departmental source; edition and entry-year applicability not yet manually verified. Preserve school, degree, and cohort distinctions."
+      },
+      {
+        "score": 0.49338318844566376,
+        "chunk_id": "program-guide-cfece1827e6cabe4-p001:0002",
+        "source_id": "program-guide-cfece1827e6cabe4-p001",
+        "title": "Download Graduation with Distinction Checklist (cs.duke.edu; applicability unverified) (PDF page 1)",
+        "url": "https://cs.duke.edu/sites/cs.duke.edu/files/documents/GWD_checklist_Jan2026.pdf",
+        "accessed_at": "2026-11-27",
+        "text": "total for your presentation and questions from your committee. Your presentation should ideally only last 40 minutes, but no more than 50 minutes. You will need to allow adequate time for your committee to comment and ask questions about your research after your presentation. Keep this in mind when choosing the start time of your session. * Do you have a room reserved for your presentation? What is the building and room number? It’s recommended that you reach out to Mrs. Pam Spencer (pspencer@duke.edu) to request assistance in making a room reservation. 1. Keep in mind any technology and/or A/V needs you may have. At the bare minimum, you will need a room with a projector and screen. If anyone",
+        "pdf_url": "https://cs.duke.edu/sites/cs.duke.edu/files/documents/GWD_checklist_Jan2026.pdf",
+        "pdf_page": 1,
+        "cohort": "Not manually verified; do not assume current cohort applicability",
+        "scope_note": "Departmental source; edition and entry-year applicability not yet manually verified. Preserve school, degree, and cohort distinctions."
+      }
+    ],
+    "total_seconds": 8.0
+  },
+  {
+    "answer": "No appointment is necessary. Students are invited to drop by help rooms whenever they are open [1].",
+    "status": "answered",
+    "sources": [
+      {
+        "citation": 1,
+        "score": 0.6007891127242466,
+        "chunk_id": "math-help-rooms:0000",
+        "source_id": "math-help-rooms",
+        "title": "Duke Mathematics: Math Help Rooms",
+        "url": "https://math.duke.edu/undergraduate/help-tutoring/help-rooms",
+        "accessed_at": "2026-11-27",
+        "text": "Duke Mathematics: Math Help Rooms Math Help Rooms The Math Department operates the Lab Calculus, Multivariable Calculus and Linear Algebra, and Probability Help Rooms to provide assistance to students in these courses. Students are invited to drop by help rooms whenever they are open; no appointment is necessary. The help rooms are staffed by undergraduate Teaching Assistants hired by the Math department. Interested in being a Math TA? Check this page to apply. Lab Calculus Schedule: Lab Calc HR schedule Tutoring available for: Calc I (105L, 106L, 111L) and Calc II (112L and 122L) Locations: Calc I: 105, 106, 111 in 132 Classroom bldg Calc II: 122 in 137 Classroom bldg Calc II: 112 in 047 Physics bldg Multivariable Calculus",
+        "scope_note": "Drop-in math support and course coverage. Hours, locations, and closures are dated snapshot information."
+      }
+    ],
+    "model": "gemma3:4b",
+    "generation_seconds": 1.5402936,
+    "question": "Do I need an appointment to use the Math Help Rooms?",
+    "retrieved_chunks": [
+      "math-help-rooms:0000",
+      "math-help-rooms:0003",
+      "math-help-rooms:0004"
+    ],
+    "retrieved_passages": [
+      {
+        "score": 0.6007891127242466,
+        "chunk_id": "math-help-rooms:0000",
+        "source_id": "math-help-rooms",
+        "title": "Duke Mathematics: Math Help Rooms",
+        "url": "https://math.duke.edu/undergraduate/help-tutoring/help-rooms",
+        "accessed_at": "2026-11-27",
+        "text": "Duke Mathematics: Math Help Rooms Math Help Rooms The Math Department operates the Lab Calculus, Multivariable Calculus and Linear Algebra, and Probability Help Rooms to provide assistance to students in these courses. Students are invited to drop by help rooms whenever they are open; no appointment is necessary. The help rooms are staffed by undergraduate Teaching Assistants hired by the Math department. Interested in being a Math TA? Check this page to apply. Lab Calculus Schedule: Lab Calc HR schedule Tutoring available for: Calc I (105L, 106L, 111L) and Calc II (112L and 122L) Locations: Calc I: 105, 106, 111 in 132 Classroom bldg Calc II: 122 in 137 Classroom bldg Calc II: 112 in 047 Physics bldg Multivariable Calculus",
+        "scope_note": "Drop-in math support and course coverage. Hours, locations, and closures are dated snapshot information."
+      },
+      {
+        "score": 0.5949023868145356,
+        "chunk_id": "math-help-rooms:0003",
+        "source_id": "math-help-rooms",
+        "title": "Duke Mathematics: Math Help Rooms",
+        "url": "https://math.duke.edu/undergraduate/help-tutoring/help-rooms",
+        "accessed_at": "2026-11-27",
+        "text": "hours or less of Help Room operations that day, those remaining Help Room hours are also cancelled. Feedback We welcome your feedback and ideas about classes, instructors, TAs, seminars, help rooms, anything related to the Math department. We know that for us to grow we need your input about what's happening in the department. This form is anonymous. You can add your contact information if you want to be contacted. Math feedback form Operational Policies The Fire Marshal limit on attendance in Classroom 132 is 20 and 137 is 35. It is rare to have that many students in the room at once, but if attendance is at that level when you arrive, please wait in the area in the",
+        "scope_note": "Drop-in math support and course coverage. Hours, locations, and closures are dated snapshot information."
+      },
+      {
+        "score": 0.5301598885325699,
+        "chunk_id": "math-help-rooms:0004",
+        "source_id": "math-help-rooms",
+        "title": "Duke Mathematics: Math Help Rooms",
+        "url": "https://math.duke.edu/undergraduate/help-tutoring/help-rooms",
+        "accessed_at": "2026-11-27",
+        "text": "many students in the room at once, but if attendance is at that level when you arrive, please wait in the area in the hall until attendance has reduced. TAs are asked to make sure that the number of people in the room stays within the required limits. Please do not take chairs from nearby rooms. There should already be sufficient seating in the Help Room, which meets the Fire Marshal limit.",
+        "scope_note": "Drop-in math support and course coverage. Hours, locations, and closures are dated snapshot information."
+      }
+    ],
+    "total_seconds": 7.565
+  },
+  {
+    "answer": "To determine your current GPA, you should click \"PGPA\" [1] to see a list of the courses being used to calculate your GPA in the major [1]. The Office of the University Registrar’s site can provide additional information about calculating GPA [1].",
+    "status": "answered",
+    "sources": [
+      {
+        "citation": 1,
+        "score": 0.6199871871092958,
+        "chunk_id": "program-guide-4271d2a550a84568:0006",
+        "source_id": "program-guide-4271d2a550a84568",
+        "title": "Graduation with Distinction (nicholas.duke.edu; applicability unverified)",
+        "url": "https://nicholas.duke.edu/academics/undergraduate-programs/graduation-distinction",
+        "accessed_at": "2026-11-27",
+        "text": "GPA in the major. Click \"PGPA\" and you will see a list of the courses being used to determine your GPA. Grades for co-requisite courses or research independent study should not be included, so you may remove those courses when calculating your GPA in the major. Additional information about calculating GPA can be found on the Office of the University Registrar’s site . If you need help checking your major GPA, please write the NSOE Undergrad Office at nicholas-undergrad@duke.edu. Apply Now Contact Us Undergraduate Program Office Nicholas School of the Environment Box 90328 Durham, NC 27708 LSRC A101D (919) 613-8060 nicholas-undergrad@duke.edu",
+        "cohort": "Not manually verified; do not assume current cohort applicability",
+        "scope_note": "Departmental source; edition and entry-year applicability not yet manually verified. Preserve school, degree, and cohort distinctions."
+      }
+    ],
+    "model": "gemma3:4b",
+    "generation_seconds": 1.989974,
+    "question": "What is my current GPA?",
+    "retrieved_chunks": [
+      "program-guide-4271d2a550a84568:0006",
+      "catalog-p0046-s00:0000",
+      "program-guide-4271d2a550a84568:0005"
+    ],
+    "retrieved_passages": [
+      {
+        "score": 0.6199871871092958,
+        "chunk_id": "program-guide-4271d2a550a84568:0006",
+        "source_id": "program-guide-4271d2a550a84568",
+        "title": "Graduation with Distinction (nicholas.duke.edu; applicability unverified)",
+        "url": "https://nicholas.duke.edu/academics/undergraduate-programs/graduation-distinction",
+        "accessed_at": "2026-11-27",
+        "text": "GPA in the major. Click \"PGPA\" and you will see a list of the courses being used to determine your GPA. Grades for co-requisite courses or research independent study should not be included, so you may remove those courses when calculating your GPA in the major. Additional information about calculating GPA can be found on the Office of the University Registrar’s site . If you need help checking your major GPA, please write the NSOE Undergrad Office at nicholas-undergrad@duke.edu. Apply Now Contact Us Undergraduate Program Office Nicholas School of the Environment Box 90328 Durham, NC 27708 LSRC A101D (919) 613-8060 nicholas-undergrad@duke.edu",
+        "cohort": "Not manually verified; do not assume current cohort applicability",
+        "scope_note": "Departmental source; edition and entry-year applicability not yet manually verified. Preserve school, degree, and cohort distinctions."
+      },
+      {
+        "score": 0.5748555621155421,
+        "chunk_id": "catalog-p0046-s00:0000",
+        "source_id": "catalog-p0046-s00",
+        "title": "2026-27 Undergraduate Bulletin: C.3.a. Grades (PDF page 46)",
+        "url": "https://undergraduate.bulletins.duke.edu/",
+        "accessed_at": "2026-11-27",
+        "text": "2026-27 Undergraduate Bulletin: C.3.a. Grades (PDF page 46) Students who, via accommodation by the Student Disabilities Access Office (SDAO), register for 3.0 course credits per semester may take a maximum of one S/U course per semester. Grade Point Average (GPA) The grade point average is based on grades earned in courses offering credit at Duke and may be calculated based on the following numerical equivalencies to the grading system: A+ 4.0 C+ 2.3 A 4.0 C 2.0 A- 3.7 C- 1.7 B+ 3.3 D+ 1.3 B 3.0 D 1.0 B- 2.7 D- 1.0 F 0 With S/U courses, neither S nor U are calculated into the grade point average. The semester and cumulative grade point averages are determined at the",
+        "academic_year": "2026-2027",
+        "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+        "pdf_page": 46,
+        "catalog_kind": "policy",
+        "catalog_heading": "C.3.a. Grades"
+      },
+      {
+        "score": 0.5635643967704395,
+        "chunk_id": "program-guide-4271d2a550a84568:0005",
+        "source_id": "program-guide-4271d2a550a84568",
+        "title": "Graduation with Distinction (nicholas.duke.edu; applicability unverified)",
+        "url": "https://nicholas.duke.edu/academics/undergraduate-programs/graduation-distinction",
+        "accessed_at": "2026-11-27",
+        "text": "deadlines shown above. GWD Outside the Major applies if: 1) you are a Nicholas School major doing GWD with faculty outside the Nicholas School or 2) If you are a non-Nicholas School major and you are completing GWD with a Nicholas School faculty member). The Nicholas School wants to know if you are completing GWD Outside the Major, so you will need to apply by clicking the button below AND via GWD Outside the Major through Trinity College of Arts & Sciences. Please visit the Trinity GWD web page for details. Stellic can help determine your GPA in the major. Click \"PGPA\" and you will see a list of the courses being used to determine your GPA. Grades for co-requisite",
+        "cohort": "Not manually verified; do not assume current cohort applicability",
+        "scope_note": "Departmental source; edition and entry-year applicability not yet manually verified. Preserve school, degree, and cohort distinctions."
+      }
+    ],
+    "total_seconds": 7.714
+  }
+]

@@ -1,0 +1,16 @@
+2026-27 Undergraduate Bulletin: COMPSCI116 - Foundations of Data Science (PDF page 798)
+
+COMPSCI116 - Foundations of Data Science
+Course Description
+Introduction to computer programming and statistical inference in the process of conducting analysis of real-world datasets, including economic data,
+document collections, geographical data, and social networks. Exploration of data via visualization and descriptive statistics. Creating predictions with
+techniques from machine learning and optimization.Testing hypotheses and making statistical inferences. Learn basic Python programming skills to organize
+and manipulate data in tables, and to visualize data effectively. Discussion of social issues surrounding data analysis such as privacy and bias. No prior
+programming experience or statistics is required.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall Only
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+STS - (STS) Science, Technology, and Society, QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

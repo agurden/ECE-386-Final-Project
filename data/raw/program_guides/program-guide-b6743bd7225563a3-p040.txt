@@ -1,0 +1,33 @@
+ECE Undergraduate Handbook (2025-2026 Academic Year, Fall) (duke.app.box.com; applicability unverified) (PDF page 40)
+
+C.3. Solid-State Devices and Integrated Circuits
+This area is concerned with the properties and manufacture of building-block devices (diodes,
+transistors, lasers) used in integrated circuits to build electronic and photonic systems. Exam-
+ple applications include: digital computer components (CPUs, RAM, GPUs), telecommunications
+equipment components (parts essential for cell phones, digital switches, wifi routers), and displays,
+which underlie a large array of consumer products (televisions, tablets, touch-screen systems).  It
+also encompasses the burgeoning field of microelectromechanical, micromechanical and microfluidic
+devices made possible by the fabrication techniques underlying integrated circuit manufacture.
+
+
+       Table C.3: Approved Solid-State Devices and Integrated Circuits Area Courses
+   • ECE 330L Microelectronic Devices [ECE 230L]
+   • ECE 331L Fundamentals of Microelectronic Circuits [ECE 230L]
+   • ECE 431 Power Electronic Circuits for Energy Conversion [ECE 230L or EGR 224L]
+   • ECE 461/461A Ocean Engineering [ECE 230L or ECE 250D or ECE 270DL or ECE 280L]
+   • ECE 511 Foundations of Nanoscale Science & Technology [Physics 152L & Chem 101DL]
+   • ECE 512 Emerging Nanoelectronic Devices [ECE 230L]
+   • ECE 516 Thin-Film Photovoltaic Technology [Recommended: ECE 230]
+   • ECE 524 Introduction to Solid State Physics [ECE 521 or Phys 264L]
+   • ECE 526 Devices for Integrated Circuit [ECE 230L]
+   • ECE 527 Analog Integrated Circuits [ECE 526]
+   • ECE 528 Nanoscale Integrated Circuit Chip Technology [ECE 230L and Chem 101DL]
+   • ECE 529 Digital Integrated Circuits [ECE 331L]
+   • ECE 532 Analog Integrated Circuit Design [ECE 330L or ECE 331L]
+   • ECE 539 Full Custom VLSI Design [ECE 350L and ECE 331L]
+
+
+
+
+
+Duke ECE Undergraduate Handbook 2025-2026 v2.0 for Fall 2025 Matriculants and After     40

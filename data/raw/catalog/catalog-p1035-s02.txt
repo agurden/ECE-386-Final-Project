@@ -1,0 +1,15 @@
+2026-27 Undergraduate Bulletin: ECE383L - Introduction to Robotics and Automation (PDF page 1035)
+
+ECE383L - Introduction to Robotics and Automation
+Course Description
+Fundamental notions in robotics, basic configurations of manipulator arm design, coordinate transformations, control functions, and robot programming.
+Applications of artificial intelligence, machine vision, force/torque, touch and other sensory subsystems. Design for automatic assembly concepts, tools, and
+techniques. Application of automated and robotic assembly costs, benefits, and economic justification. Selected laboratory and programming assignments.
+Prerequisites: ECE 280L or EGR 224L.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall Only
+Units
+Min Units:                               Max Units:
+1                                                               1
+Crosslisted Courses
+ME442L INTRO ROBOTICS/AUTOMATION

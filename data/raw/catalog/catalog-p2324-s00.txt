@@ -1,0 +1,15 @@
+2026-27 Undergraduate Bulletin: MATH361S - Mathematical Numerical Analysis (PDF page 2324)
+
+MATH361S - Mathematical Numerical Analysis
+Course Description
+Development of numerical techniques for accurate, efficient solution of problems in science, engineering, and mathematics through the use of computers.
+Linear systems, nonlinear equations, optimization, numerical integration, differential equations, simulation of dynamical systems, error analysis. Research
+project and paper required. Not open to students who have had Computer Science 220 or 520. Prerequisites: Mathematics 212 and 221 and basic knowledge of
+a programming language (at the level of Computer Science 101), or consent of instructor.
+Grading Basis                                 Course Typically Offered
+Graded                                                                 Spring Only
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+R - (R) Research, QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

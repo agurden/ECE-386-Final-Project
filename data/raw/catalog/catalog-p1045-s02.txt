@@ -1,0 +1,12 @@
+2026-27 Undergraduate Bulletin: ECE280L9 - Signals and Systems - Lab (PDF page 1045)
+
+ECE280L9 - Signals and Systems - Lab
+Course Description
+Continuous and discrete signal representation and classification; system classification and response; transfer functions. Fourier series; Fourier, Laplace, and z
+transforms. Applications to Integrated Sensing and Information Processing; networks, modulation, sampling, filtering, and digital signal processing.
+Laboratory projects using digital signal processing hardware and microcontrollers. Computational solutions of problems using Matlab and Maple.
+Grading Basis                                 Course Typically Offered
+Unattached Labs                                                                 Fall and/or Spring
+Units
+Min Units:                               Max Units:
+0                                                               0

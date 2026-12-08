@@ -1,0 +1,19 @@
+2026-27 Undergraduate Bulletin: Statistical Science Minor (PDF page 169)
+
+Academic Requirements
+At least 5 units total to complete the minor. At least 34 units total to earn a degree.
+•  Prerequisites (3 units)
+◦  Calculus I: MATH 21, or MATH 105L & 106L, or MATH 111L
+◦  Calculus II: MATH 22, or MATH 112L, or MATH 122L
+◦  Multivariable calculus: MATH 202, or MATH 212, or MATH 219, or MATH 222
+•  Core Courses (3 units)
+◦  STA 210L, or STA 221L
+◦  STA 240L, or STA 230, or STA230S, or STA 231, or MATH 231
+◦  STA 332, or STA 402L
+•  Electives (2 units)
+◦  At most 1 100-level STA course
+◦  At least 1 STA course numbered 200-level and above
+Policies
+•  Up to one independent study in statistical science may count toward the minor with the prior approval of the Director of Undergraduate Studies.
+•  Transfer credit for up to one core or two elective courses can be used toward the minor.
+• A maximum of two grades of D+, D, or D- can be counted toward the degree.

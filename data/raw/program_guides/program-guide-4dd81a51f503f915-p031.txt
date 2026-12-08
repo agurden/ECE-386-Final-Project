@@ -1,0 +1,72 @@
+Download handbook (Fall 2025 version for Summer 2025 Matriculants and earler) (duke.app.box.com; applicability unverified) (PDF page 31)
+
+Electrical & Computer Engineering                       ________________________________
+ECE Major with Concentration in ML (2021<=matric<=F2025)    Name
+
+
+                                                        Semester Taken    Grade    Notes
+        Writing
+     1.  Writing 101
+
+       Mathematics and Natural Science
+     2.  MATH 111L [or AP credit for Math 21]
+     3.  MATH 112L [or AP credit for Math 22]
+     4.  MATH 218D-2
+     5.  MATH 219
+     6.  MATH 353
+     7.   Statistics elective  ________                                                                        Approved options: Stat 240L or Math 230, 231, 340 or
+                                                                                        EGR 238L or ECE 380 or ECE 555
+     8.  CHEM 101DL [or AP credit for Chem 20 or 21]
+     9.  PHY 151L [or AP credit for Physics 25]
+   10.  PHY 152L [or AP credit for Physics 26 + approved PHY course]1
+
+      ECE Foundation Courses
+    11.  EGR 101L
+   12.  EGR 103L or EGR 105L2
+   13.  COMPSCI 201
+   14.  ECE 110L
+   15.  ECE 230L
+   16.  ECE 250D
+   17.  ECE 270DL
+   18.  ECE 280L
+
+      ECE Concentration & Application Electives
+   19.  ECE Area Elective 1/ML1  ECE 480
+   20.  ECE Area Elective 2/ML2  ECE 580
+   21.  ECE Area Elective 3/ML3  ________                                                ECE 588, 661, 662, 663, 682D, 684, 685D, 687D, or
+                                                                                             ECE 590 Area Elective on ML (w/ approval)
+   22.  ECE Area Elective 43      ________
+   23.  ECE Extension Elective/ML5       _________                                       ECE 588, 661, 662, 663, 682D, 684, 685D, 687D, 689,
+                                                                                                                                            or ECE 495/496/590 Special Topic w/ ML focus (w/
+                                                                                                                                             approval); CS 371, 527; Math 412, 465; ME 555, Stat
+                                                                                                                                     340, 360.
+   24.  ECE Elective/ML4               ________                                        ECE 588, 661, 662, 663, 682D, 684, 685D, 687D, 689,
+                                                                                                                                            or 495/496/590 Special Topics course on ML (w/
+                                                                                                                                              approval).
+
+   25.  ECE Design Elective             _________                                        ECE 449, 458, 459, 469, 487, 489, 532, 539, or 559
+
+        Humanities and Social Sciences4                              Area
+   26.  __________
+   27.  __________
+   28.  __________
+   29.  __________
+   30.  __________
+
+         Electives
+   31.  __________
+   32.  __________
+   33.  __________
+   34.  __________
+
+
+              1.  Students must take (or have AP credit for) PHY 151L and 152L, and at least one physics course must be taken post-matriculation. If a student
+               has AP credit for both 25 & 26, then one of PHY 153L, 163D, 264, 361, or 362 must be taken. Alternatively, AP credit for 26 can be waived by
+                taking 152L.
+              2.  Students who place into CompSci 201 are not required to take EGR 103L or EGR 105L.
+              3.  To ensure breadth, course must be selected from an area of concentration such that at least one of CE#3 and CE#4 is not from SPC&C area.
+              4.  Five required. At least one SS and 2 from remaining areas of knowledge (FL, CZ, ALP). For depth, two must be from the same approved department or
+              program – and one course must be at the 200-level or above. See Pratt Policies & Procedures for detailed list of approved departments and programs
+                (http://www.pratt.duke.edu/undergrad/policies/3505#humanities).
+
+Version F24.2 10.25.2024                                                                   31

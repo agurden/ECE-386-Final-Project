@@ -1,0 +1,25 @@
+{
+  "answer": "Undergraduate students at Duke can get free tutoring at the Academic Resource Center [1].",
+  "status": "answered",
+  "sources": [
+    {
+      "citation": 1,
+      "score": 0.3413150951655821,
+      "chunk_id": "academic-resources:0000",
+      "source_id": "academic-resources",
+      "title": "Academic Resources",
+      "url": "https://students.duke.edu/get-assistance/resources/academic-support/",
+      "accessed_at": "2026-11-27",
+      "text": "Academic Resources Resources and support for your academic success. Duke offers a wide variety of resources to help you manage your academics and excel during your time at Duke. Academic Advising The advising system at Duke is designed to support students from the time they are first accepted at the university until graduation day. Find out about pre-major advising, academic deans, peer success leaders, pre-professional advising, and more. Visit the Advising website Academic Resource Center The ARC provides services and resources to support undergraduate students at any point during their academic career. Services are free and available to any Duke undergrad, in any year, studying in any discipline. The ARC offers learning consultations, peer tutoring, and more. Visit the ARC website Pratt School of Engineering The Pratt School of Engineering can provide you with assistance related to academic resources for undergraduate and graduate students and offers general academic assistance for engineering students in need of ongoing support. Visit the Pratt directory Trinity College Trinity College of Arts & Sciences is Duke's liberal arts undergraduate college. Students will find advising information for both undecided and declared students, information regarding requirements (T-Reqs) and academic programs, and a listing of academic deans and"
+    }
+  ],
+  "model": "gemma3:4b",
+  "generation_seconds": 11.6421173,
+  "question": "Where can I get free tutoring?",
+  "retrieved_chunks": [
+    "academic-resources:0000",
+    "academic-resources:0001",
+    "ece110l:0000"
+  ],
+  "total_seconds": 30.298
+}

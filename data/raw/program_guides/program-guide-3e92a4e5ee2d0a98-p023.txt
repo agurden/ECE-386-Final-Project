@@ -1,0 +1,61 @@
+ECE Undergraduate Handbook (2024-2025 Academic Year, Fall) (duke.app.box.com; applicability unverified) (PDF page 23)
+
+Table A.4
+
+              ECE with Physics Second Major (matric ≥ 2021)
+
+                                           First Year
+Fall Semester                                       Spring Semester
+EGR 101L Engineering Design & Communication       ECE 110L Fundamentals of ECE
+Math 111L Introductory Calculus I                    Math 112L Introductory Calculus II
+EGR 103L Computational Methods in Engineering or
+EGR 105L Computing for Engineers or CS 201 Data      Chem 101DL Core Concepts in Chemistry / Writing 101
+Structures & Algorithms1
+Writing 101 / Chem 101DL Core Concepts in Chemistry2    Physics 151L Introductory Mechanics
+                                                        Physics 164L Introductory Experimental Physics I
+
+                              Sophomore Year
+Fall Semester                                       Spring Semester
+ECE 280L Signals and Systems                   ECE 230L / ECE 250D / ECE 270DL
+COMPSCI 201 Data Structures and Algorithms (if not
+                                       ECE 230L / ECE 250D / ECE 270DL
+already taken to replace EGR 103L or EGR 105L)
+Math 218D-2 Matrices and Vectors                    Math 219 Multivariable Calculus
+Physics 152L Intro Electricity, Magnetism, Optics          Physics 361 Intermediate Mechanics
+Physics 165L Introductory Experimental Physics II          Social Science or Humanities Elective 1
+
+                                     Junior Year
+Fall Semester                                       Spring Semester
+ECE 230L / ECE 250D / ECE 270DL               ECE Concentration Elective 1 / Physics Elective 13
+Math 353 Ordinary & Partial Differential Equations          Statistics Elective4
+Physics 264L Optics and Modern Physics            ECE Concentration Elective 2
+Physics 362 Electricity & Magnetism                      Physics 363 Thermal Physics5
+Social Science or Humanities Elective 2                    Social Science or Humanities Elective 3
+
+                                      Senior Year
+Fall Semester                                       Spring Semester
+Approved ECE Design Elective6 / Social Science or         Social Science or Humanities Elective 4 / Approved ECE
+Humanities Elective 4                                 Design Elective
+ECE Concentration Elective 3                    ECE Concentration Elective 4 / Physics Elective 23
+Physics 464 Quantum Mechanics I                 ECE Elective7
+Physics 417S Advanced Physics Lab & Seminar            Social Science or Humanities Elective 5
+
+
+
+       1.   Students who place into CompSci 201 are not required to take EGR 103L or EGR 105L.
+       2.  AP credit for Chem 20 or 21 is also acceptable.
+       3.    If two ECE Concentration Electives are taken from ECE 340L, 523, 621, or 623 (EP area), then these courses will also
+            satisfy two Physics Electives (because they are crosslisted). If different ECE courses are chosen for these two ECE
+           Concentration Electives, then additional Physics elective courses (one 200+, one 300+-level) must be taken to fulfill the
+           Physics requirements. Of the remaining ECE Concentration Electives, at least one must be from an area other than
+          Engineering Physics in order to satisfy the breadth requirement. See Appendix D: Approved ECE Concentration
+           Elective Areas and Courses for a complete course listing.
+       4.   Statistics Elective selected from the list of approved Statistics electives, found in Appendix E.
+       5.   Physics 363 satisfies the ECE Extension Elective requirement.
+       6.   Approved ECE Design Elective: Approved Electrical & Computer Engineering Design Elective taken after meeting all
+          Math, Science, and ECE Core curriculum requirements. In addition, each approved design elective has one or more pre-
+            requisite upper-level ECE courses. The elected design course may not simultaneously also count as an ECE Concentration
+            Elective, ECE Extension Elective, or ECE Elective. See Appendix E for a list of all currently approved Design courses
+       7.  ECE Elective: Any ECE course at the 300-level or above.
+
+ Version F24.2 10.25.2024                                                       23

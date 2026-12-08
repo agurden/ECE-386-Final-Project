@@ -1,0 +1,590 @@
+{
+  "date": "2026-12-06",
+  "tool": "OpenAI Codex",
+  "scope": "First-party application, tests, interface assets, local helpers, model configs and prompts; snapshots verified unchanged.",
+  "application_test_ui_files": [
+    {
+      "path": "src/analyze_preprocessing.py",
+      "line": 2,
+      "comment": "# AI-generated with OpenAI Codex; see ATTRIBUTION.md, December 6 submission preparation.",
+      "sha256": "083e9e681650700079fa29beac7741de91d9d8762d92135a280905f3d49eed85"
+    },
+    {
+      "path": "src/answer.py",
+      "line": 3,
+      "comment": "# AI-generated with OpenAI Codex; see ATTRIBUTION.md, local Gemma RAG step.",
+      "sha256": "1fd47be0c427ec11563df8cc251e84d57a4d70e2414a2b436f68f0d834e923d8"
+    },
+    {
+      "path": "src/audit_coverage.py",
+      "line": 3,
+      "comment": "# AI-generated with OpenAI Codex; see ATTRIBUTION.md, full catalog expansion step.",
+      "sha256": "8026f423cbe97090b1022767740f98f9aed9be1d6e3715387e6520b72ea60afe"
+    },
+    {
+      "path": "src/chat.py",
+      "line": 2,
+      "comment": "# AI-generated with OpenAI Codex; see ATTRIBUTION.md, terminal conversation.",
+      "sha256": "6ccf8e5ead730c477491ce30878cf4a16e74cc8a81d8d729e4a9acb7fb7ffe0e"
+    },
+    {
+      "path": "src/check_campus_resources.py",
+      "line": 2,
+      "comment": "# AI-generated with OpenAI Codex; see ATTRIBUTION.md, campus resources expansion.",
+      "sha256": "9f67d7ca2530ba2b59cf804abe2a5cd336a4ddd7e455ae77f047797996d4ccfb"
+    },
+    {
+      "path": "src/check_catalog_answers.py",
+      "line": 3,
+      "comment": "# AI-generated with OpenAI Codex; see ATTRIBUTION.md, program guide discovery step.",
+      "sha256": "78edbcb8d88d6b43ef19890b1eca233208883e442ee1f37fa5f59ae225293f82"
+    },
+    {
+      "path": "src/check_rendered.py",
+      "line": 2,
+      "comment": "# AI-generated with OpenAI Codex; see ATTRIBUTION.md, deterministic rule rendering.",
+      "sha256": "b56cb68177e015139215071016a0a6de034139e9ce5680d31ef631b0ea6c3343"
+    },
+    {
+      "path": "src/check_structured.py",
+      "line": 2,
+      "comment": "# AI-generated with OpenAI Codex; see ATTRIBUTION.md, structured evidence pilot.",
+      "sha256": "c324dc4b686af816fd54272529067c62c1737cd1a81ceb23cd53480e93e8cb3b"
+    },
+    {
+      "path": "src/collect_bulletin.py",
+      "line": 3,
+      "comment": "# AI-generated with OpenAI Codex; see ATTRIBUTION.md, bulletin expansion step.",
+      "sha256": "452141cccb16eed2082124076afd6ef5e4f91d5f97a2c0cbeaadf24bf742192f"
+    },
+    {
+      "path": "src/collect_catalog.py",
+      "line": 3,
+      "comment": "# AI-generated with OpenAI Codex; see ATTRIBUTION.md, full catalog expansion step.",
+      "sha256": "e7987ed4df4dd5fdec8c01834033e55367d70909cdd2302d801eb6aba5e41a99"
+    },
+    {
+      "path": "src/collect_departmental.py",
+      "line": 3,
+      "comment": "# AI-generated with OpenAI Codex; see ATTRIBUTION.md, departmental resources step.",
+      "sha256": "46b9652f74bc65ebb3f3de1ac1dd48cf92c0e7d79264b8b47648e652927359ab"
+    },
+    {
+      "path": "src/collect_program_guides.py",
+      "line": 7,
+      "comment": "# AI-generated with OpenAI Codex; see ATTRIBUTION.md, program guide discovery step.",
+      "sha256": "4cef5753323203ddadea5b90f68d88bbd166a7bffc0a9406d6de6d1cbf38123b"
+    },
+    {
+      "path": "src/collect_resources.py",
+      "line": 3,
+      "comment": "# AI-generated with OpenAI Codex; see ATTRIBUTION.md, resource expansion step.",
+      "sha256": "657ea96b44b2f7ecd86b060609346fe0adb30c38e5dd3f8ef141c9e45d007dfa"
+    },
+    {
+      "path": "src/collect_sources.ps1",
+      "line": 1,
+      "comment": "# AI-generated with OpenAI Codex; see ATTRIBUTION.md, source collection step.",
+      "sha256": "a1d6d5fd6a4655ade9dd2587d11094609edfe0a491c24b399781aae82a1918bb"
+    },
+    {
+      "path": "src/context_layout.py",
+      "line": 2,
+      "comment": "# AI-generated with OpenAI Codex; see ATTRIBUTION.md, ECE overview and active-server fix.",
+      "sha256": "f8937b16a53f259e14a22d20203a445c2d7f581d29a60f96f57eedcacdb84108"
+    },
+    {
+      "path": "src/evaluate.py",
+      "line": 2,
+      "comment": "# AI-generated with OpenAI Codex; see ATTRIBUTION.md, evaluation setup.",
+      "sha256": "9405a04266ef2d1e8fba7899e179d443600d3c6405b872fc4bf49ef06d362c09"
+    },
+    {
+      "path": "src/evaluate_chat.py",
+      "line": 2,
+      "comment": "# AI-generated with OpenAI Codex; see ATTRIBUTION.md, terminal conversation.",
+      "sha256": "18410ed9ba6636fd0a8f4b622bbd5c8991d1fa6ef5d9f3ded0267707e5448fa1"
+    },
+    {
+      "path": "src/evaluate_prompt.py",
+      "line": 2,
+      "comment": "# AI-generated with OpenAI Codex; see ATTRIBUTION.md, answer-instruction experiment.",
+      "sha256": "891777496e50e140c969c8683795765816fbc4197ac5ca410c63218a4f3058c0"
+    },
+    {
+      "path": "src/ingest.py",
+      "line": 3,
+      "comment": "# AI-generated with OpenAI Codex; see ATTRIBUTION.md, implementation step 1.",
+      "sha256": "812c47941414a720e09b180e2d2c6464a5374816ff84286e787caf13ea912da0"
+    },
+    {
+      "path": "src/render_rules.py",
+      "line": 2,
+      "comment": "# AI-generated with OpenAI Codex; see ATTRIBUTION.md, deterministic rule rendering.",
+      "sha256": "5291363cdd25283c68f09488b0f60896c2f1a7d80818ac21b4e2137cfd7a09ce"
+    },
+    {
+      "path": "src/retrieve.py",
+      "line": 3,
+      "comment": "# AI-generated with OpenAI Codex; see ATTRIBUTION.md, embedding retrieval step.",
+      "sha256": "58f349ab03e9efbfe4626b120a3608ff3a450879c6261c833c892e3d7e8639ba"
+    },
+    {
+      "path": "src/scope.py",
+      "line": 3,
+      "comment": "# AI-generated with OpenAI Codex; see ATTRIBUTION.md, program guide discovery step.",
+      "sha256": "00848c2bb8b1a3659825f277e032472e5f3caa305d01c7f1623df3470de3f31c"
+    },
+    {
+      "path": "src/structured.py",
+      "line": 6,
+      "comment": "# AI-generated with OpenAI Codex; see ATTRIBUTION.md, structured evidence pilot.",
+      "sha256": "e8a1a1d00077c7f234fa9e4f31b9720dc1c9db57c5dc8423417f865ee3890fe1"
+    },
+    {
+      "path": "src/summarize_evaluation.py",
+      "line": 2,
+      "comment": "# AI-generated with OpenAI Codex; see ATTRIBUTION.md, December 6 submission preparation.",
+      "sha256": "3b13e1d55592a985ec6528e93c1296304a8fcbe07ff7579401ce64a326563f99"
+    },
+    {
+      "path": "src/tune_retrieval.py",
+      "line": 2,
+      "comment": "# AI-generated with OpenAI Codex; see ATTRIBUTION.md, retrieval tuning.",
+      "sha256": "f1e19ac9b0c444141ca78598c7a8fc160857b073c74c4c0e3942df3d5754ccde"
+    },
+    {
+      "path": "src/web.py",
+      "line": 2,
+      "comment": "# AI-generated with OpenAI Codex; see ATTRIBUTION.md, Bluebook web interface.",
+      "sha256": "5304c95e24e99c14eedfb2bcb5fa0a6195fe222aee04b0c45197610174800e1e"
+    },
+    {
+      "path": "tests/browser_web_check.py",
+      "line": 6,
+      "comment": "# AI-generated with OpenAI Codex; see ATTRIBUTION.md, Bluebook web interface.",
+      "sha256": "2c5f4c56d974def6553f2790a773d77eafeb1558caaf5ae4b256ef7ab7372277"
+    },
+    {
+      "path": "tests/test_answer.py",
+      "line": 3,
+      "comment": "# AI-generated with OpenAI Codex; see ATTRIBUTION.md, local Gemma RAG step.",
+      "sha256": "2ad1831123ef208cca30b56684143bf989fe67d959aab43a13264c652d5f6577"
+    },
+    {
+      "path": "tests/test_chat.py",
+      "line": 2,
+      "comment": "# AI-generated with OpenAI Codex; see ATTRIBUTION.md, terminal conversation.",
+      "sha256": "34bf99f225aad083abb0d2abc0cbf9bb07397631fd3461f2f11cae4bddf2420e"
+    },
+    {
+      "path": "tests/test_collect_bulletin.py",
+      "line": 3,
+      "comment": "# AI-generated with OpenAI Codex; see ATTRIBUTION.md, bulletin expansion step.",
+      "sha256": "e8c1fb1fa9ef4274ef67ae68808ad8659e79b108c96e71ae9676a3419cf9a12c"
+    },
+    {
+      "path": "tests/test_collect_catalog.py",
+      "line": 3,
+      "comment": "# AI-generated with OpenAI Codex; see ATTRIBUTION.md, full catalog expansion step.",
+      "sha256": "a0b13c437bc375451fe721fb949f8afa55813e1b3a8c4f45e22dd23ceb823f72"
+    },
+    {
+      "path": "tests/test_collect_resources.py",
+      "line": 3,
+      "comment": "# AI-generated with OpenAI Codex; see ATTRIBUTION.md, resource expansion step.",
+      "sha256": "bb0f6b438b259bf1457445d042d1ad5cfb0ea6157daf62fb248a88a2a39bcbf9"
+    },
+    {
+      "path": "tests/test_context_layout.py",
+      "line": 2,
+      "comment": "# AI-generated with OpenAI Codex; see ATTRIBUTION.md, ECE overview and active-server fix.",
+      "sha256": "f9e7f7d9d05fa3befe00ce3e85769564e16bd1d507327dacfd570d444ffe1d7e"
+    },
+    {
+      "path": "tests/test_evaluate.py",
+      "line": 2,
+      "comment": "# AI-generated with OpenAI Codex; see ATTRIBUTION.md, evaluation setup.",
+      "sha256": "8769a559acaa24ebb7bae38743f167c422b06efaf3411f58be64e2d4e50329f8"
+    },
+    {
+      "path": "tests/test_evaluate_prompt.py",
+      "line": 2,
+      "comment": "# AI-generated with OpenAI Codex; see ATTRIBUTION.md, answer-instruction experiment.",
+      "sha256": "9a82e7a6eccb1f696b7b3f64e6cbb0c5bf8d02d11075405539d16203e171f0fc"
+    },
+    {
+      "path": "tests/test_ingest.py",
+      "line": 3,
+      "comment": "# AI-generated with OpenAI Codex; see ATTRIBUTION.md, implementation step 1.",
+      "sha256": "06044ac603fe5e9bb2e05b0e1805590c105465d61cfe60d63cdb3a9abe915661"
+    },
+    {
+      "path": "tests/test_program_guides.py",
+      "line": 3,
+      "comment": "# AI-generated with OpenAI Codex; see ATTRIBUTION.md, program guide discovery step.",
+      "sha256": "92a4612fc9bec90aa561b3c707e9c7bff3faed135500b369c1c911c7ce3e6675"
+    },
+    {
+      "path": "tests/test_render_rules.py",
+      "line": 2,
+      "comment": "# AI-generated with OpenAI Codex; see ATTRIBUTION.md, deterministic rule rendering.",
+      "sha256": "3251dfbc1f2529f4c86e6d86c3ed14d27686dc5a75e3cbe4b5b761a82e50ae07"
+    },
+    {
+      "path": "tests/test_retrieve.py",
+      "line": 3,
+      "comment": "# AI-generated with OpenAI Codex; see ATTRIBUTION.md, embedding retrieval step.",
+      "sha256": "9a0a733ad3c08a8877356c8431bb939edd40057f9d914b0e881d08cdc18d1f4b"
+    },
+    {
+      "path": "tests/test_scope.py",
+      "line": 3,
+      "comment": "# AI-generated with OpenAI Codex; see ATTRIBUTION.md, program guide discovery step.",
+      "sha256": "422a8ba794674acc34d15ce2ac50f5a354d7f7ab62f90867096bce61f8a1c4c9"
+    },
+    {
+      "path": "tests/test_structured.py",
+      "line": 2,
+      "comment": "# AI-generated with OpenAI Codex; see ATTRIBUTION.md, structured evidence pilot.",
+      "sha256": "4391583f0c8868bb59c861f339b8617adc158b83fe69b2e0dc941021c16b2809"
+    },
+    {
+      "path": "tests/test_summarize_evaluation.py",
+      "line": 2,
+      "comment": "# AI-generated with OpenAI Codex; see ATTRIBUTION.md, December 6 submission preparation.",
+      "sha256": "49ccbcacce22bd1937f45347a052a791d2e58ddc0e105c82c96f6a37a62774dc"
+    },
+    {
+      "path": "tests/test_tune_retrieval.py",
+      "line": 2,
+      "comment": "# AI-generated with OpenAI Codex; see ATTRIBUTION.md, retrieval tuning.",
+      "sha256": "f98e32527454e943c64fbdfb9cc0533f52604f074c2aad173a838cf37ac67a14"
+    },
+    {
+      "path": "tests/test_web.py",
+      "line": 2,
+      "comment": "# AI-generated with OpenAI Codex; see ATTRIBUTION.md, Bluebook web interface.",
+      "sha256": "bc36bd6c02ef1438133653e0defb7b166d486325c58a99c86775ba6b88ac00c4"
+    },
+    {
+      "path": "web/static/app.css",
+      "line": 1,
+      "comment": "/* AI-generated with OpenAI Codex; see ATTRIBUTION.md, Bluebook web interface. */",
+      "sha256": "3f10ba2eacffd8c66d6ca440cedc9bb09659cb648ca61b52e7e9b5ede14778cd"
+    },
+    {
+      "path": "web/static/app.js",
+      "line": 1,
+      "comment": "// AI-generated with OpenAI Codex; see ATTRIBUTION.md, Bluebook web interface.",
+      "sha256": "df4ec972e53da9b24b5f8dcfdca698219bc6a9ee97fd4aa7c596e365129e7de8"
+    },
+    {
+      "path": "web/static/duke-chapel.svg",
+      "line": 1,
+      "comment": "<!-- Original SVG, AI-generated with OpenAI Codex; see ATTRIBUTION.md, Duke Chapel illustration. -->",
+      "sha256": "eddaa08681aab37dc2500c722b9bf445875ddb7625afd1d4ee996b8ea38a7843"
+    },
+    {
+      "path": "web/static/favicon.svg",
+      "line": 1,
+      "comment": "<!-- AI-generated with OpenAI Codex; see ATTRIBUTION.md, Bluebook web interface. -->",
+      "sha256": "75957bd6178c060a15440bcb917a5be918e8b49bfdb75ef8703db86267929cf1"
+    },
+    {
+      "path": "web/static/icons.svg",
+      "line": 1,
+      "comment": "<!-- AI-generated with OpenAI Codex; see ATTRIBUTION.md, Bluebook web interface. -->",
+      "sha256": "92a0b17e8a1cbebe232bc0ea3e91128bf61745e8db33c3d552185e765184dc7d"
+    },
+    {
+      "path": "web/templates/index.html",
+      "line": 2,
+      "comment": "<!-- AI-generated with OpenAI Codex; see ATTRIBUTION.md, Bluebook web interface. -->",
+      "sha256": "ea2de971454d89bc472c3c6906c771b139cb44148ef2e1ff0704d6ed2a2b0524"
+    }
+  ],
+  "local_helper_files": [
+    {
+      "path": "tmp/check_degree_compact.py",
+      "line": 1,
+      "comment": "# AI-generated by OpenAI Codex; post-hoc prompt diagnosis, see ATTRIBUTION.md.",
+      "sha256": "99707a47f663ca824830b664410d612faedc2a74962e2d8f73bc6cb2d32d5392"
+    },
+    {
+      "path": "tmp/check_degree_html.py",
+      "line": 1,
+      "comment": "# AI-generated by OpenAI Codex; source formatting diagnostic, see ATTRIBUTION.md.",
+      "sha256": "4496a1a3c5b7740a56191a6e86c2a867375e5dfbd2b5b813be766f4d55e942d5"
+    },
+    {
+      "path": "tmp/check_degree_layout.py",
+      "line": 1,
+      "comment": "# AI-generated by OpenAI Codex; diagnostic only, see ATTRIBUTION.md.",
+      "sha256": "036b3cd90608d46f18e331c7d57172b5d9023b81bd9c5a27d990dd8922b105a2"
+    },
+    {
+      "path": "tmp/check_degree_overview.py",
+      "line": 1,
+      "comment": "# AI-generated by OpenAI Codex; diagnostic only, see ATTRIBUTION.md.",
+      "sha256": "a44a9757f9525d0d10916b8c31b244bdf0691db669ad76efa5bc54e8e5582626"
+    },
+    {
+      "path": "tmp/check_degree_review.py",
+      "line": 1,
+      "comment": "# AI-generated with OpenAI Codex; see ATTRIBUTION.md, final attribution audit.",
+      "sha256": "f638521309d543448cca0701c5db9fbcc4dc117f64315719a723c3bdddd1c3fc"
+    },
+    {
+      "path": "tmp/check_ece_larger_style.py",
+      "line": 1,
+      "comment": "# AI-generated with OpenAI Codex; same-evidence generator comparison, see ATTRIBUTION.md.",
+      "sha256": "50dc0a71bb763a89a3287793edeb4183951d56b37db17358c167fe6746b1adaa"
+    },
+    {
+      "path": "tmp/check_ece_list_outline.py",
+      "line": 1,
+      "comment": "# AI-generated with OpenAI Codex; see ATTRIBUTION.md, final attribution audit.",
+      "sha256": "73e57cfed163a1ada1d66c81f89a810fd11301d626fd8cdd8439c36df2e5ee5e"
+    },
+    {
+      "path": "tmp/check_ece_overview_style.py",
+      "line": 1,
+      "comment": "# AI-generated with OpenAI Codex; see ATTRIBUTION.md, final attribution audit.",
+      "sha256": "cfc14a8d566d63a2d391506f4f8b9a77dbec302cb566ea3ce03f81cadc1566a1"
+    },
+    {
+      "path": "tmp/check_ece_primary_12b.py",
+      "line": 1,
+      "comment": "# AI-generated with OpenAI Codex; see ATTRIBUTION.md, final attribution audit.",
+      "sha256": "c536335d649b6b3229e4df97eea8f58881ce9f24e48b3bd3c13d7482727d3b80"
+    },
+    {
+      "path": "tmp/check_ece_verified_layout.py",
+      "line": 1,
+      "comment": "# AI-generated with OpenAI Codex; see ATTRIBUTION.md, final attribution audit.",
+      "sha256": "18b81ebd3b06008cff0ed7ee188e681ae840e5f8ca21c3bb1fcc2e997ba9597a"
+    },
+    {
+      "path": "tmp/check_ece_web_live.py",
+      "line": 1,
+      "comment": "# AI-generated with OpenAI Codex; see ATTRIBUTION.md, final attribution audit.",
+      "sha256": "4c8fd5eb7e5f4f516f69bb37e08580b502628eee08ce9c5c9d98fb786804fe5a"
+    },
+    {
+      "path": "tmp/check_requirement_sections.py",
+      "line": 1,
+      "comment": "# AI-generated with OpenAI Codex; see ATTRIBUTION.md, final attribution audit.",
+      "sha256": "c089d5feaaea7d2e161f16c2d37f644bb9f5d329bc0dbf5468d1f0d17eb694b3"
+    },
+    {
+      "path": "tmp/final_cleanup.py",
+      "line": 2,
+      "comment": "# AI-generated with OpenAI Codex; see ATTRIBUTION.md, final codebase cleanup.",
+      "sha256": "8c48138a47c73c0f3bc8aac642857d3fd1b19e8d8433336517b7d7d5b9ea858f"
+    },
+    {
+      "path": "tmp/refresh_campus_chunks.py",
+      "line": 2,
+      "comment": "# AI-generated with OpenAI Codex; see ATTRIBUTION.md, campus resources expansion.",
+      "sha256": "3713cce03eaec30b7c634bf7ade8a5e41f76d9119e44490b7aed377fa49acbd5"
+    },
+    {
+      "path": "tmp/review_attribution.py",
+      "line": 2,
+      "comment": "# AI-generated with OpenAI Codex; see ATTRIBUTION.md, final attribution audit.",
+      "sha256": "7d184278c14936956d32cda94772e03a92e9d7c0a6b8bedad1bbd95004980d80"
+    },
+    {
+      "path": "tmp/submission/build_assessment.py",
+      "line": 2,
+      "comment": "# AI-generated with OpenAI Codex; internal authoring helper, see ATTRIBUTION.md.",
+      "sha256": "aaebe57774a6427db387184ecabda2f5e9f612cd4e7c068ac8bbab528dfd09cc"
+    },
+    {
+      "path": "tmp/submission/render_with_word.ps1",
+      "line": 1,
+      "comment": "# AI-generated with OpenAI Codex; internal document QA, see ATTRIBUTION.md.",
+      "sha256": "15a96c7da602b9d9d73c292ca6d5020174523bcb820709336edcfa76b4746816"
+    },
+    {
+      "path": "tmp/submission/review_final_run.py",
+      "line": 1,
+      "comment": "# AI-generated with OpenAI Codex; see ATTRIBUTION.md, final attribution audit.",
+      "sha256": "be50a9ea22a28b524dbb682d2a47ce9d2262d9b0afe2820b09a963da12b9e7b0"
+    },
+    {
+      "path": "tmp/update_cleanup_docs.py",
+      "line": 2,
+      "comment": "# AI-generated with OpenAI Codex; see ATTRIBUTION.md, final codebase cleanup.",
+      "sha256": "dee5ff107b78d00edf30e6098d3b10730bed9885a3647575c10b018bf2a66520"
+    },
+    {
+      "path": "tmp/verify_cleanup.py",
+      "line": 2,
+      "comment": "# AI-generated with OpenAI Codex; see ATTRIBUTION.md, final codebase cleanup.",
+      "sha256": "c40a35af5ef086581394c58217cba5588fe6965981ebe4597ad8a0788782d192"
+    }
+  ],
+  "configurations_and_prompts": [
+    {
+      "path": "models/gemma3-12b.json",
+      "sha256": "c259e482c2b7b57dac332500659350e7633903a5e1296c20f481cd7ab7d977bd",
+      "attribution": "ATTRIBUTION.md file index; models/README.md"
+    },
+    {
+      "path": "models/gemma3-4b.json",
+      "sha256": "1cee119a581f4b4ab484dc38b744cea03138e1cc95f4bdb49d9385bb378d7516",
+      "attribution": "ATTRIBUTION.md file index; models/README.md"
+    },
+    {
+      "path": "models/gemma3-overview.json",
+      "sha256": "0e3d3c6062c5945dbc6610659ce09611beb92d334518a82770107d630c0b5216",
+      "attribution": "ATTRIBUTION.md file index; models/README.md"
+    },
+    {
+      "path": "models/gemma3-rag.json",
+      "sha256": "73cd10cd20218b62f4308f99655d4b58e15ced21424554380bc1c704746c1d08",
+      "attribution": "ATTRIBUTION.md file index; models/README.md"
+    },
+    {
+      "path": "models/gemma3-structured-rag.json",
+      "sha256": "6cb31e62f7da2081c32b34284f2b01f458ac71ad9c6eab051b24a491b0a917a9",
+      "attribution": "ATTRIBUTION.md file index; models/README.md"
+    },
+    {
+      "path": "models/gemma3-structured.json",
+      "sha256": "e288677723087ab56c6accd45942b4b2b4c878434ca05e545ccf38d16a2cb1db",
+      "attribution": "ATTRIBUTION.md file index; models/README.md"
+    },
+    {
+      "path": "models/gemma3.json",
+      "sha256": "0e3d3c6062c5945dbc6610659ce09611beb92d334518a82770107d630c0b5216",
+      "attribution": "ATTRIBUTION.md file index; models/README.md"
+    },
+    {
+      "path": "models/prompts/baseline.txt",
+      "sha256": "af1e8814e7aa0e8edd208875b73b063dba695ae8adf5e0ac6a03aa25e682745e",
+      "attribution": "ATTRIBUTION.md file index; models/README.md"
+    },
+    {
+      "path": "models/prompts/requirements-v1.txt",
+      "sha256": "0388796b204fd697127d7057af430d8dd1257e8359152cd42005ae4e24e1b476",
+      "attribution": "ATTRIBUTION.md file index; models/README.md"
+    },
+    {
+      "path": "models/prompts/requirements-v2.txt",
+      "sha256": "5194388c7f20d2b6efd1e937e1945f8ff0d88f76902229657930a2a252e398cf",
+      "attribution": "ATTRIBUTION.md file index; models/README.md"
+    }
+  ],
+  "historical_code_snapshots": [
+    {
+      "path": "results/archive/development/chat_implicit_followup_v1_chat.py.txt",
+      "sha256": "f99c33255af2277b27e5eda667d2e0ccc676cd549baa391119e1d873088881f5",
+      "header_attribution_present": true
+    },
+    {
+      "path": "results/archive/development/chat_rewrite_regression_v2_chat.py.txt",
+      "sha256": "03002bb65bc08ee5b37b0eca27ec3ea090f66c15823b149997e5d41032105dea",
+      "header_attribution_present": true
+    },
+    {
+      "path": "results/archive/development/chat_smoke_v1_chat.py.txt",
+      "sha256": "12eb66254f6e1152b2ea6b2d4499e4c92e836bf57bf17b5cd234ba0ee8786913",
+      "header_attribution_present": true
+    },
+    {
+      "path": "results/archive/development/chat_smoke_v1_evaluate_chat.py.txt",
+      "sha256": "393745df9adc1cf80ef6c15f122195e885c23604521dfb7ec8002285bccbd459",
+      "header_attribution_present": true
+    },
+    {
+      "path": "results/archive/development/chat_smoke_v2_chat.py.txt",
+      "sha256": "e2f1021a39cdb8e5c0e037aa3d5d9e5c219834676dabe092412851dcb8a9f0d0",
+      "header_attribution_present": true
+    },
+    {
+      "path": "results/archive/development/degree-breakdown-before-answer.py.txt",
+      "sha256": "1e7602f38a7790613fb9538e2ee296f0868fbd77ca60b5382f00e200f912e864",
+      "header_attribution_present": true
+    },
+    {
+      "path": "results/archive/development/degree-breakdown-before-chat.py.txt",
+      "sha256": "e1188598ca234eb53eeb4c5f5c771e17d674e9f74d2a38b4af7a3e6cd535dbc3",
+      "header_attribution_present": true
+    },
+    {
+      "path": "results/archive/development/degree-breakdown-before-retrieve.py.txt",
+      "sha256": "cf63ebb5ffaad4c4d99be8d8fd35417ed31a84ced64a13541dad6a1342d24ed5",
+      "header_attribution_present": true
+    },
+    {
+      "path": "results/archive/development/degree-breakdown-policy-trial-retrieve.py.txt",
+      "sha256": "5ab50777caa0ee1dd3003db5a64327dcc19af194086c7828c45dc7d18a69ce2b",
+      "header_attribution_present": true
+    },
+    {
+      "path": "results/archive/development/degree-breakdown-v1-answer.py.txt",
+      "sha256": "12a7ab061e80db5326d072191d81c0936f108d446bc88449bb392499d47b0bc6",
+      "header_attribution_present": true
+    },
+    {
+      "path": "results/archive/development/degree-breakdown-v1-retrieve.py.txt",
+      "sha256": "79e5b19e3696c8035ce5c1ada6cc3dac05309f58b56bd544592bad1ef23f34ec",
+      "header_attribution_present": true
+    },
+    {
+      "path": "results/archive/development/degree-breakdown-v2-answer.py.txt",
+      "sha256": "4945a5e5e2e0db858405cbd3edd0a3682db86ccdc30052e262088c7da2218d2c",
+      "header_attribution_present": true
+    },
+    {
+      "path": "results/archive/development/tutoring_dense_retrieve.py.txt",
+      "sha256": "6ff9e2c949ed60a7150d4af3ba970ba15913bb00e6ce09d517a72f769a132b09",
+      "header_attribution_present": true
+    },
+    {
+      "path": "results/documentation_code_baseline/answer.py.txt",
+      "sha256": "ec4c4f12e7b35280c4d56e7b9999dbbf04816ac994acb7e24049014ea27411f7",
+      "header_attribution_present": true
+    },
+    {
+      "path": "results/documentation_code_baseline/chat.py.txt",
+      "sha256": "38ee7cf04774939f2ae8223851445c4ef6b505c34e639f09cec533668d395ff1",
+      "header_attribution_present": true
+    },
+    {
+      "path": "results/documentation_code_baseline/ingest.py.txt",
+      "sha256": "30a253af27343616634967629c183debb3dbba6549f7e5720b1a784b0db0e745",
+      "header_attribution_present": true
+    },
+    {
+      "path": "results/documentation_code_baseline/retrieve.py.txt",
+      "sha256": "2cfdd56c578efbf9b7243389b9e96b0311bfcae36fc1e8a5cf637ff23dfaa5d6",
+      "header_attribution_present": true
+    }
+  ],
+  "missing_file_comments": [],
+  "production_code_configuration_prompt_snapshot_bytes_unchanged": true,
+  "local_helper_header_pointers_added": [
+    "tmp/check_degree_review.py",
+    "tmp/check_ece_list_outline.py",
+    "tmp/check_ece_overview_style.py",
+    "tmp/check_ece_primary_12b.py",
+    "tmp/check_ece_verified_layout.py",
+    "tmp/check_ece_web_live.py",
+    "tmp/check_requirement_sections.py",
+    "tmp/submission/review_final_run.py"
+  ],
+  "verification": "Header comment syntax/location checked; no executable changes, so no model/evaluation rerun.",
+  "excluded_external_material": [
+    ".venv/",
+    "tmp/web-qa/",
+    "downloaded Duke source text and HTML/PDF",
+    "pretrained model caches"
+  ],
+  "attribution_sha256": "7deb4c6a449ec352463028d1bd2e99b1b6f97c48c8e3c01ba66da14fa2f0655a",
+  "previous_cleanup_frozen_inputs_reverified": 22,
+  "all_indexed_files_exist_and_match_hashes": true
+}

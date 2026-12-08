@@ -1,0 +1,29 @@
+2026-27 Undergraduate Bulletin: Linguistics and Computer Science, Interdepartmental (AB) (PDF page 110)
+
+We expect student interests to be diverse, some interested more in computer science, while others may be more interested in theoretical linguistics,
+neurolinguistics, or sociolinguistics. There is no one-size-fit-all. The requirements below accommodate all of these interests. We have also annotated specific
+courses with their relevance to different tracks, and developed example semester-by-semester course plans for these tracks. Because of the rapid developments
+in the field, course offerings related to this IDM will likely continue to evolve in the coming years. We will continue to revise the course plan to reflect any such
+changes.
+Go to Programs by Department to view all related programs.
+Academic Requirements
+At least 14 units total to complete the major. At least 34 units total to earn a degree.
+•  Prerequisites (3 units)
+◦  Computer Science: COMPSCI 101L, or COMPSCI 103L, or COMPSCI 116
+◦  Math 1: MATH 21, or MATH 111L
+◦  Math 2: MATH 22, or MATH 112L, or any 100-level STA course
+•  Required Courses (10 units)
+◦  COMPSCI 201
+◦  COMPSCI 230, or COMPSCI 231D, or COMPSCI 232
+◦  COMPSCI 330, or COMPSCI 334
+◦  COMPSCI 210D, or COMPSCI 250D, or COMPSCI 310, or COMPSCI 316, or COMPSCI 351, or COMPSCI 356
+◦  COMPSCI 370D, or COMPSCI 371, or COMPSCI 372
+◦  LINGUIST 201, or LINGUIST 203
+◦  LINGUIST 202
+◦  LINGUIST 305S, or LINGUIST 306S, or LINGUIST 337S, or LINGUIST 396S, or LINGUIST 409S, or LINGUIST 451, or
+LINGUIST 480S
+◦  LINGUIST 216FS, or LINGUIST 216S, or LINGUIST 336S, or LINGUIST 473S, or LINGUIST 510, or LINGUIST 595
+◦  LINGUIST 450S, or LINGUIST 595
+•  Electives (4 units)
+◦  Must include at least 2 COMPSCI courses 200-level and above
+◦  Must include at least 2 LINGUIST courses 200-level and above

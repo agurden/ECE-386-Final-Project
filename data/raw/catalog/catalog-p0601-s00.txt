@@ -1,0 +1,14 @@
+2026-27 Undergraduate Bulletin: BME305L - Molecular Engineering (PDF page 601)
+
+BME305L - Molecular Engineering
+Course Description
+In this course, students will explore topics in physical and chemical biology as it pertains to the engineering of biomolecules, from DNA, RNA, to proteins. In
+the lab, students will integrate state-of-the-art computational methods, from structure-based modeling to deep learning, with experimental bioengineering
+methodologies to design novel biomolecules with useful properties.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall Only
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+NW - (NW) Investigating Natural World: A&S Curriculum, NS - (NS) Natural Sciences

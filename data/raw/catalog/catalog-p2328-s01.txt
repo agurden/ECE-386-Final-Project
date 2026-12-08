@@ -1,0 +1,14 @@
+2026-27 Undergraduate Bulletin: MATH411 - Topology (PDF page 2328)
+
+MATH411 - Topology
+Course Description
+This course is an introduction to both point-set and algebraic topology, which aim to classify the shapes of spaces up to continuous deformation. Topics
+include: Basic properties of topological spaces and continuous maps, compactness and connectedness, homotopy, fundamental group, classification of
+surfaces. Prerequisite: MATH 221. Recommended prerequisite: MATH 431 or 531 (which may be taken concurrently).
+Grading Basis                                 Course Typically Offered
+Graded                                                                 Spring Only
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

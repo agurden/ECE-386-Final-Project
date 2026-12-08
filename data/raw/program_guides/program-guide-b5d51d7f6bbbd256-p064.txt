@@ -1,0 +1,42 @@
+Download Handbook (duke.app.box.com; applicability unverified) (PDF page 64)
+
+Table 9: BME Required Courses That Are Prerequisites for Other BME Courses
+
+  EGR         Computational Methods
+  103L/105L      in Engineering/           BME 244L, BME 577
+  or CS 201     Computing for Engineers
+               Fundamentals of Electrical
+  ECE 110L or                       BME 271D, BME 301L, BME 354L, BME 515              and Computer Engineering
+  BME253L                 or Biomedical Electronic
+              Measurements
+               Mechanics of Solids  EGR 201L                         BME 221L, BME 526, BME 530, BME 531
+                 Biomaterials  BME 221L                         BME 302L, BME 571L
+                  Quantitative Physiology      BME 260L*, BME 301L, BME 302L, BME
+  BME 244L     with Biostatistical             303L, BME 307, BME 354L, BME 562, BME
+                 Applications                580
+                Modeling Cellular and       BME 301L, BME 306L, BME 307, BME 390L
+  BME 260L                Molecular Systems            (305L) BME 560, BME 570L, BME 574
+                  Signals and Systems        BME 303L, BME 354L, BME 544, BME 545,
+  BME 271D                                 BME 547
+                  Introduction to           BME 436L, BME 460L, BME 464L, BME
+  BME 354L     Medical                      473L*, BME 502, BME 506, BME 543L BME
+                 Instrumentation             550
+                   Bioelectricity            BME 503, BME 504L, BME 505L, BME 506,
+  BME 301L                         BME 507, BME 511L, BME 512L, BME 513,
+                                 BME 515, BME 517
+               Fundamentals of          BME 432L, BME 507, BME 521, BME 522,
+  BME 302L     Biomaterials and          BME 523, BME 524, BME 525, BME 527, BME
+               Biomechanics                530, BME 535, BME 578
+              Modern Diagnostic  BME 303L                         BME 542, BME 546, BME 548L, BME 550                Imaging Systems
+                 Transport Phenomena in  BME 307 or                       BME 507, BME 521, BME 524, BME 527, BME
+                  Biological Systems or
+  BME 306L or                               528, BME 563, BME 563, BME 566, BME 568,                  Cellular Engineering or
+  BME 305L                        BME 569, BME 577, BME 578                Molecular Engineering
+
+             * May be taken as a co-requisite
+
+
+
+
+
+Version 2026-2027                                                                      63

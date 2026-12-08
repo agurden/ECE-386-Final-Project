@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-06",
+  "software_tests_passed": 109,
+  "runtime_behavior_note": "Four core modules differ from the preceding demo only in comments; AST identity verified separately. Configuration and source/index data remain frozen.",
+  "frozen_evaluation_inputs_unchanged": {
+    "evaluation/final_reserved_references.json": true,
+    "evaluation/questions.json": true,
+    "models/gemma3.json": true,
+    "src/answer.py": true,
+    "src/retrieve.py": true,
+    "src/ingest.py": true,
+    "src/context_layout.py": true,
+    "src/chat.py": true,
+    "src/evaluate.py": true,
+    "data/sources.json": true,
+    "data/processed/chunks.jsonl": true,
+    "data/indexes/embeddings.json": true,
+    "data/raw/ece-degree-planning.html": true
+  },
+  "summary_recomputed": true,
+  "preprocessing_analysis_hashes_match": true,
+  "active_health": {
+    "backend_revision": "5894a23df6c7",
+    "model": "gemma3:12b",
+    "ready": true
+  },
+  "template_reference_unchanged": true,
+  "docx_changed_parts": [
+    "word/document.xml"
+  ],
+  "docx_rendered_pages": 5,
+  "all_pages_visually_inspected": true,
+  "official_template_ml_claim_rows_filled": 14,
+  "video_claims_pending": true,
+  "renderer": "Read-only native Word export, bundled Poppler rasterization; original DOCX unchanged.",
+  "scoring_note": "Source-based AI review; not independently student-scored. No population accuracy or grade guarantee.",
+  "outputs_sha256": {
+    "SELF_ASSESSMENT_DRAFT.docx": "8d64072ac2866fba5316a73010b02693dcbf08d93254cd7919bb9613683a6cfd",
+    "docs/model_explanation.md": "cd76638675ab3e0873860915888cca443255133d84d5d472c8f9abd5846adcdd",
+    "results/final_evaluation.md": "6f322ab5871be0cd8885027cc743ef5529925499b87841e5f22101a548e1f7ba",
+    "docs/student_reflection.md": "270dea113febb0cb39b8e6c41a42d66a2b872d3d773f9f5cf4771e171e7cdf27",
+    "docs/self_assessment_review.md": "61e8e31144bf4234ca1f9d3d593194ef908f37e5fe6dd7b2449af827c296578c",
+    "docs/preprocessing_impact.md": "23e0cc07f7245042dbecf86581832430a11b7bf0240a05f545aa0880a56c59a7",
+    "docs/edge_cases.md": "2afa3ff8118bc0f7faedbf838f263d14a42e96a9d8bad3ed1db8ad6706514228",
+    "docs/submission_plan.md": "c5b2539f33f0cefdecab6d20e69bb3375c7ccc2dbf0d5ff8ad1412f78d1cf885",
+    "ATTRIBUTION.md": "4b8a5b3f9704790ed80b0a7aeff080ead079e7dfda12f98474f7f50e46cdd1e4"
+  }
+}

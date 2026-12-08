@@ -1,0 +1,48 @@
+Download (cee.duke.edu; applicability unverified) (PDF page 147)
+
+CE-S/M + ENRENV Certificate
+
+Matriculation: F18, F19, F20
+
+
+                        Fall Semester                                       Spring Semester
+  First Year
+ MATH 111L Differential Calculus                 MATH 112L Integral Calculus
+ CHEM 101DL Core Concepts in Chemistry           PHYSICS 151L Mechanics
+ WRITING 101 or EGR 103L                   EGR 103L or WRITING 101
+ EGR 101L, Engr Design & Communication          CEE 132L Engineering the Planet
+ Sophomore Year
+ MATH 212 Multivariable Calculus                MATH 216 Linear Algebra and Differential Eqns
+ PHYSICS 152L Electricity, Magnetism, & Optics      EGR 244L Dynamics
+ EGR 201L Mechanics of Solids                  CEE 201L Uncertainty, Design & Optimization
+ ENVIRON 231 Energy and the Environment              Elective
+ Elective                                                   Elective
+ Junior Year
+ MATH 353 Ordinary and Partial Differential Eqns      CEE 302L Soil Mechanics
+ CEE 301L Fluid Mechanics                    CEE 422L Reinforced Concrete Design
+ CEE 421L Structural Analysis                    STA 130 Probability & Statistics
+ EGR 305 Systems Optimization & Economics       ME 331L Thermodynamics
+ Senior Year
+ CEE 423L Structural Steel Design                CEE 429 Integrated Structural Design
+ ME 461 Energy Engr and the Environment          EGR 424L Energy & Environment Design
+ ENERGY 395-1 Conn in Energy [0.5 unit]                 Elective
+ Elective                                                   Elective
+ Elective
+
+NOTES
+(1) Schedule, consisting of 35.5 units, assumes no AP credit
+(2) Course subject codes and numbers in bold font are typically only offered once a year—during the semester
+    indicated.
+(3) Electives are (a) 5 SS/H (see notes 4 & 5, below), (b) 1 NS, (c) 2 Upper-level CEE (see notes 5 & 6, below)
+(4) ENRENV: Utilize 1 SS/H elective to satisfy the “Markets and Policy” elective; Most likely an SS course.
+(5) ENRENV: Need the “additional elective course” for ENRENV. Options include (a) use an additional SS/H course
+    for a second “Markets and Policy” course, (b) take CEE 315 which satisfies a upper-level CEE elective for CE, or
+    (c) utilize an additional (36th) course.
+(6) ENRENV: Environment elective = CEE 461L or CEE 462L which satisfies an upper-level CEE elective for CE;
+   Energy Science and Technology elective = ME 461L.
+(7) CE: E&AS elective = ME 331L
+(8) Double counted courses: One of the Upper-level CEE courses (i.e., CEE 315 or (CEE 461L or CEE 462L))
+
+
+
+2025-26 Edition v1                Sample Schedule                                 131

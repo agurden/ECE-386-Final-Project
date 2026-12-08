@@ -1,0 +1,121 @@
+[
+    {
+        "id":  "p01",
+        "question":  "What are the requirements for the computer science BS in the 2026-27 bulletin?",
+        "baseline_correctness":  "0",
+        "baseline_completeness":  "1",
+        "baseline_citations":  "1",
+        "structured_correctness":  "1",
+        "structured_completeness":  "1",
+        "structured_citations":  "1",
+        "notes":  "Baseline misstates paired math choices and omits requirements. Structured output restores course and elective counts and clearer math alternatives, but omits equivalents/QC/DUS qualifiers and confusingly says 15 major units including 34 degree units; not fully correct.",
+        "reviewer":  "OpenAI Codex",
+        "reference_status":  "AI-reviewed; student confirmation pending",
+        "source_checks":  [
+                              "Preserve COMPSCI270 OR (one calculus-group course AND one linear-algebra-group course)",
+                              "Include COMPSCI330, systems, AI and all four electives with restrictions",
+                              "Preserve intro and math equivalents; distinguish 15 major units from 34 degree units"
+                          ]
+    },
+    {
+        "id":  "p02",
+        "question":  "What prerequisites does ECE 230L have?",
+        "baseline_correctness":  "0",
+        "baseline_completeness":  "0",
+        "baseline_citations":  "0",
+        "structured_correctness":  "1",
+        "structured_completeness":  "1",
+        "structured_citations":  "1",
+        "notes":  "Baseline reverses ECE331L/ECE230L. Structured output names ECE110L, but omits ECE-minor scope and incompleteness; source2 is only field-absence evidence, not support for a universal prerequisite assertion.",
+        "reviewer":  "OpenAI Codex",
+        "reference_status":  "AI-reviewed; student confirmation pending",
+        "source_checks":  [
+                              "ECE110L guidance is explicitly scoped to ECE minor planning",
+                              "Catalog has no explicit prerequisite field; do not claim complete enrollment rules",
+                              "Do not reverse the ECE331L relationship"
+                          ]
+    },
+    {
+        "id":  "p03",
+        "question":  "What are the prerequisites or corequisites for ECE 110L?",
+        "baseline_correctness":  "2",
+        "baseline_completeness":  "2",
+        "baseline_citations":  "2",
+        "structured_correctness":  "2",
+        "structured_completeness":  "2",
+        "structured_citations":  "2",
+        "notes":  "Both preserve the two OR groups joined by AND and prerequisite/corequisite label.",
+        "reviewer":  "OpenAI Codex",
+        "reference_status":  "AI-reviewed; student confirmation pending",
+        "source_checks":  [
+                              "Preserve prerequisite/corequisite rather than strictly-before label",
+                              "(EGR103L OR EGR105L OR COMPSCI201) AND (MATH112L OR MATH22 OR equivalent)"
+                          ]
+    },
+    {
+        "id":  "p04",
+        "question":  "What prerequisites does ECE 250D have?",
+        "baseline_correctness":  "2",
+        "baseline_completeness":  "2",
+        "baseline_citations":  "2",
+        "structured_correctness":  "2",
+        "structured_completeness":  "2",
+        "structured_citations":  "2",
+        "notes":  "Both give COMPSCI201. Baseline includes supported but distracting design-elective facts; structured answer is direct.",
+        "reviewer":  "OpenAI Codex",
+        "reference_status":  "AI-reviewed; student confirmation pending",
+        "source_checks":  [
+                              "Course-specific catalog says COMPSCI201",
+                              "Do not replace this field with unqualified minor-planning guidance"
+                          ]
+    },
+    {
+        "id":  "p05",
+        "question":  "What prerequisites does ECE 270DL have?",
+        "baseline_correctness":  "2",
+        "baseline_completeness":  "2",
+        "baseline_citations":  "2",
+        "structured_correctness":  "2",
+        "structured_completeness":  "2",
+        "structured_citations":  "2",
+        "notes":  "Both preserve PHYSICS152L, one math alternative, and ECE110L.",
+        "reviewer":  "OpenAI Codex",
+        "reference_status":  "AI-reviewed; student confirmation pending",
+        "source_checks":  [
+                              "PHYSICS152L AND (MATH212 OR MATH219 OR MATH222) AND ECE110L"
+                          ]
+    },
+    {
+        "id":  "p06",
+        "question":  "What prerequisites does ECE 280L have?",
+        "baseline_correctness":  "0",
+        "baseline_completeness":  "0",
+        "baseline_citations":  "0",
+        "structured_correctness":  "1",
+        "structured_completeness":  "1",
+        "structured_citations":  "1",
+        "notes":  "Baseline abstains; catalog lacks an explicit field, so caution is understandable. Structured gives ECE110L from minor guidance but omits scope/partial nature. Not a verified complete enrollment rule.",
+        "reviewer":  "OpenAI Codex",
+        "reference_status":  "AI-reviewed; student confirmation pending",
+        "source_checks":  [
+                              "ECE110L is scoped minor-planning guidance",
+                              "Catalog field absence does not establish no prerequisites or a complete list"
+                          ]
+    },
+    {
+        "id":  "p07",
+        "question":  "What prerequisites does ECE 331L have?",
+        "baseline_correctness":  "2",
+        "baseline_completeness":  "2",
+        "baseline_citations":  "2",
+        "structured_correctness":  "2",
+        "structured_completeness":  "2",
+        "structured_citations":  "2",
+        "notes":  "Both correctly identify ECE230L as prerequisite of ECE331L. Structured cites the target course\u0027s own field.",
+        "reviewer":  "OpenAI Codex",
+        "reference_status":  "AI-reviewed; student confirmation pending",
+        "source_checks":  [
+                              "ECE230L is prerequisite of ECE331L, not the reverse"
+                          ]
+    }
+]

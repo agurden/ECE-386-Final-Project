@@ -1,0 +1,19 @@
+2026-27 Undergraduate Bulletin: SCISOC170FS - You, Me, and the Machine: Philosophy and the Idea of AI (PDF page 3176)
+
+SCISOC170FS - You, Me, and the Machine: Philosophy and the Idea of AI
+Course Description
+The idea of AI raises epistemological questions about the nature of mind. What does it mean to claim that a machine thinks and understands? In better
+understanding some epistemological puzzles about AI, we will better understand puzzles about our knowledge of others, and ultimately knowledge of
+ourselves. Topics may include: symbolic and connectionist AI, the computational theory of mind, intentionality, mental content, embodied cognition,
+functionalism, behaviorism, consciousness, and self-knowledge. Authors may include: Turing, Searle, Putnam, Nagel, Dreyfus, Kant, Heidegger, and
+Wittgenstein. Students will gain familiarity and practice with philosophy as an activity by interpreting, evaluating, and constructing arguments. No background
+in computer science is required.
+Grading Basis                                 Course Typically Offered
+Graded                                                                   Occasionally
+Units
+Min Units:                               Max Units:
+1                                                               1
+Crosslisted Courses
+PHIL170FS YOU, ME, AND THE MACHINE, GERMAN170FS YOU, ME, AND THE MACHINE
+General Education Curriculum Codes
+HI - (HI) Humanistic Inquiry: A&S Curriculum, CZ - (CZ) Civilizations

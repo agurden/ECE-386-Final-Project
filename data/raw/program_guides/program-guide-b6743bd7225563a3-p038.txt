@@ -1,0 +1,58 @@
+ECE Undergraduate Handbook (2025-2026 Academic Year, Fall) (duke.app.box.com; applicability unverified) (PDF page 38)
+
+Appendix C ECE Approved Curricular Area Elective
+            Courses
+C.1. Computer Engineering and Digital Systems
+The discipline concerned with the operation and design of computers and computer-based systems.
+Although analog computers, in which electrical signals directly represent physical quantities, were
+historically important in the development of modern computers (and continue to be used in some
+systems), digital computers are predominant and are the primary focus of the computer engineer-
+ing in the ECE department in the Pratt School. The Computer Engineering and Digital Systems
+curriculum begins with a core course in computer architecture (ECE 250D). Students can then
+study logic design, computer networking, VLSI chip design, and other advanced topics. Com-
+puter engineering interfaces strongly with many other areas of electrical engineering (electronics,
+electromagnetics, signal processing, and control theory) as well as with computer science.
+
+
+       Table C.1: Approved Computer Engineering and Digital Systems Area Courses
+    • ECE 350L Digital Systems [ECE 250D & COMPSCI 201]
+    • ECE 351 Software Engineering [ECE 250D & COMPSCI 201] (ECE 495/496 version before Fall of 2025 also
+      counts)
+    • ECE 353 Intro to Operating Systems (C/L COMPSCI 310) [ECE 250D or COMPSCI 250D]
+    • ECE 356 Computer Network Architecture [ECE 250D or COMPSCI 250D]
+    • ECE 459 Introduction to Embedded System [ECE 330L or ECE 331L or ECE 350L]
+    • ECE 536 Synthesis & Verification of VLSI Systems [ECE 350L]
+    • ECE 539 Full Custom VLSI Design [ECE 350L and ECE 331L]
+    • ECE 552 Advanced Computer Architecture I [ECE 250D or COMPSCI 250D]
+    • ECE 553 Compiler Construction [ECE 250D or COMPSCI 250D]
+    • ECE 554 Fault-Tolerant and Testable Computer Systems [ECE 250D or COMPSCI 250D]
+    • ECE 556 Wireless Networking and Mobile Computing [ECE 356 or COMPSCI 310]
+    • ECE 557 Computer Architecture and Hardware Acceleration [(COMPSCI 250D/ECE 250 or COMPSCI
+     550/ECE 552) and (COMPSCI 350/ECE 350 or ECE 550)]
+    • ECE 558 Computer Networks and Distributed Systems (C/L COMPSCI 514)
+    • ECE 560 Computer & Information Security [COMPSCI 310/ECE 353]
+    • ECE 564 Mobile Application Development [COMPSCI 307D or COMPSCI 308 or ECE 651]
+    • ECE 565 Performance Optimization and Parallelism [ECE 250D and COMPSCI 310 and ECE 552]
+    • ECE 566 Enterprise Storage Architecture [COMPSCI 310/ECE 353]
+    • ECE 567 Cyberphysical System Design [ECE 350L and ECE 353/COMPSCI 310]
+    • ECE 590 Cyberphysical System Formal Methods (S17) [ECE 350L and ECE 353/COMPSCI 310]
+    • ECE 590 Emerging Memory and Computer Architecture (F17, S19) [ECE 250D]
+    • ECE 590 Cross-Platform Mobile App. Programming (F24,F25) [CS 307D or CS 308 or ECE 651]
+    • ECE 590 Conventional & Emerging Memory Systems (S20)
+    • ECE 652 Advanced Computer Architecture II [ECE 552 or COMPSCI 550]
+    • ECE 653 Human-Centered Computing (F) [COMPSCI 307D or COMPSCI 308 or ECE 651]
+    • ECE 654 Edge Computing [ECE/CS 350L or ECE/CS 356 or CS 310/ECE 353]
+    • ECE 655 Full-Stack IoT Systems [ECE 250D or COMPSCI 250D] (ECE 495/496/590 version before Spring
+       of 2025 also counts)
+    • ECE 657 Usable Security and Privacy [Recommended: COMPSCI 201]
+    • ECE 661 Computer Engineering Machine Learning and Deep Neural Networks [CS 201]
+    • ECE 663 Machine Learning in Adversarial Settings [ECE 580 or ECE 687D or COMPSCI 371]
+
+
+’
+
+
+
+
+
+Duke ECE Undergraduate Handbook 2025-2026 v2.0 for Fall 2025 Matriculants and After     38

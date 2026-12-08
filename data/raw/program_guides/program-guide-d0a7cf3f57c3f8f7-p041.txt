@@ -1,0 +1,56 @@
+Download (cee.duke.edu; applicability unverified) (PDF page 41)
+
+EnvE Requirements
+
+BSE Common Core
+
+All EnvE majors must complete the BSE common core courses specified above.
+
+EnvE Intro
+
+All EnvE majors must take the following course
+
+CEE 132L     Engineering the Planet
+
+Substitution: CEE 132L may be replaced with an upper-level CEE course (1.0 unit) and CEE 205
+(0.5 unit), for a total of 1.5 units. If not taken in the first- or sophomore-year then CEE 132L
+must be replaced.
+
+EnvE Core
+
+All EnvE majors must take the following courses:
+
+Matriculation in Fall 2024, or later:
+EGR 101L           Engineering Design and Communication
+EGR 201L          Mechanics of Solids
+EGR 244L          Dynamics
+CEE 251L            Uncertainty, Design, and Optimization (or CEE 201L, Spring 2023 or 2024)
+CEE 301L             Fluid Mechanics
+CEE 351             Engr. Economics, Risk, and Decision-Making       (or EGR 305, Fall 2023)
+CEE 461L           Environmental Aquatic Chemistry
+CEE 462L             Biological Principles in Environmental Engineering
+CEE 463L          Water Resources Engineering
+CEE 469             Integrated Environmental Design
+CEE 560            Environmental Transport Phenomena                (see CEE 560 note)
+ME 331L           Thermodynamics                                   (see ME 331L note)
+
+
+EGR 101L: If EGR 101L is not taken in the first-year then it must be replaced with an upper-level
+environmental course.
+
+CEE 560: It is recommended to have completed CEE 301L (fluids) and MATH 353 (diff eqns) before
+taking this course, however, it is not required. There is a benefit to taking this course before CEE
+462L, but it is not required. Each student should consult with their adviser to determine the
+optimal sequence for them.
+
+ME 331L: ME 331L may be replaced with an approved thermodynamics course.
+
+Matriculation prior to Fall 2024:
+EGR 101L           Engineering Design and Communication
+EGR 201L          Mechanics of Solids
+EGR 244L          Dynamics
+CEE 301L             Fluid Mechanics
+CEE 461L           Environmental Aquatic Chemistry
+
+
+2025-26 Edition v1                                                               25

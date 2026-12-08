@@ -1,0 +1,52 @@
+ECE Undergraduate Handbook (2025-2026 Academic Year, Fall) (duke.app.box.com; applicability unverified) (PDF page 3)
+
+Highlights of Important Changes from F24 Version
+
+   • The Trinity College of Arts and Sciences has approved a new curriculum, which
+     includes new curricular codes.  Students who matriculate in Fall 2025 or later should
+     use the new codes and the new Pratt policy regarding liberal arts courses.  Students who
+     matriculated before Fall 2025 should use the old codes and the old policy (and the updated
+      version of the old handbook).
+   • The Physics Department strongly recommends MATH 219 as a pre-requisite or co-requisite
+      for PHYSICS 152; this is reflected in sample course plans for students matriculating in Fall
+     2025 or after.
+   • The ECE Department has approved a Transcripted Concentration in Software Engineering
+     and a Minor in Software Engineering.
+   • Previously, the terms “ECE Concentration Elective” and “ECE Concentration Course” were
+     used to describe four courses that needed to be selected from specific lists among the five
+      curricular groups in ECE. Now that ECE has two transcripted concentrations, the terms
+    “ECE Approved Curricular Area Elective” and “ECE Approved Curricular Area Course” will
+     be used. These terms may show up in their shortened forms of “ECE Area Elective” and
+    “ECE Area Course.”
+   • Speaking of which, several new ECE Area Electives have been approved:
+      ◦Computer Engineering and Digital Systems:
+             • ECE 495 Software Development and Engineering
+             • ECE 557 Computer Architecture and Hardware Acceleration
+             • ECE 590 Cross-Platform Mobile Application Programming
+             • ECE 564 Mobile Application Programming
+             • ECE 657 Usable Security and Privacy
+             • ECE 653 Human-Centered Computing
+       ◦Engineering Physics:
+             • ECE 522 Quantum Engineering with Atoms
+        ◦Solid-State Devices and Integrated Circuits:
+             • ECE 431 Power Electronic Circuits for Energy Conversion
+             • ECE 516 (c/l ME 516) Thin-Film Photovoltaic Technology
+       ◦Signal Processing, Communications, and Controls:
+             • ECE 590 Neural Network Based Large Language Models
+             • ECE 661 Computer Engineering Machine Learning and Deep Neural Networks
+   • The Computer Engineering & Digital Systems (CEDS) area no longer has a foundation
+      course. Students wishing to take multiple courses in CEDS are no longer required to take
+    ECE 350L for more than one CEDS course to count as an area course.
+   • ECE 590 Neural Network Based Large Language Models has been approved as an Option
+     3/4/5 course for the Transcripted Concentration and Minor in Machine Learning & AI.
+   • ECE 351 Software Engineering has been given a permanent number. It will be included as an
+      alternative prerequisite for any ECE course currently listing COMPSCI 307D or COMPSCI
+     308 as prerequisites.
+   • ECE 522 Quantum Engineering with Atoms has been given a permanent number.
+   • PHYSICS 385 is now cross-listed as ECE 332.
+
+
+
+
+
+Duke ECE Undergraduate Handbook 2025-2026 v2.0 for Fall 2025 Matriculants and After      3

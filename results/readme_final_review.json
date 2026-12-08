@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-07",
+  "required_section_order": [
+    "What it Does",
+    "Quick Start",
+    "Video Links",
+    "Evaluation"
+  ],
+  "what_it_does_paragraphs": 1,
+  "broken_local_links": [],
+  "source_records": 8600,
+  "chunks": 17480,
+  "selected_model": "gemma3:12b",
+  "example_verified_against": "results/cleanup_web_smoke.json",
+  "demo_access": "Student confirmed other viewers could play it.",
+  "pending_readme_updates": [
+    "Technical walkthrough viewing link",
+    "Repository publication/final submission status",
+    "Student review label if scores are independently reviewed"
+  ],
+  "readme_sha256": "abd6b591b115e8985f38c343522756fe2fe6feb977e2cc589dc49a516a49181c",
+  "runtime_changes": false
+}

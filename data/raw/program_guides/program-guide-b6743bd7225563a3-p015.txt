@@ -1,0 +1,52 @@
+ECE Undergraduate Handbook (2025-2026 Academic Year, Fall) (duke.app.box.com; applicability unverified) (PDF page 15)
+
+6.1. Transcripted Concentration in Machine Learning
+Notes:
+
+   • Starting Fall of 2026, COMPSCI 372 / ECE 386 will satisfy Option 1.
+
+    Requirements (5 courses):
+      1. Introduction [ECE Area Elective #1 - SPCC] -
+          • COMPSCI 372 / ECE 386 Introduction to Applied Machine Learning (starting Fall
+               of 2026)
+          • ECE 480: Applied Probability for Statistical Learning
+      2. ECE 580: Introduction to Machine Learning [ECE Area Elective #2 - SPCC]
+      3. One of the following [ECE Area Elective #3 – any area, including SPCC]:
+          • ECE 588: Image & Video Processing
+          • ECE 661: Computer Engineering Machine Learning & Deep Neural Networks
+          • ECE 662: Machine Learning Acceleration & Neuromorphic Computing
+          • ECE 663: Machine Learning in Adversarial Settings
+          • ECE 682D/CS 571/STA 561: Probabilistic Machine Learning
+          • ECE 684: Natural Language Processing
+          • ECE 685D: Introduction to Deep Learning
+          • ECE 687D/CS 671D/STA 671D: Theory & Algorithms for Machine Learning
+          • ECE 495/496/590: Special Topic courses on ML that are approved area electives
+             (with DUS approval)
+         ◦ECE 495 Introduction to Natural Language Processing
+         ◦ECE 590 Neural Network Based Large Language Models
+      4. One of the following [ECE Free Elective]:
+          • Any course not already taken from Requirement #3 (above)
+          • ECE 689/CS 676: Advanced Topics in Deep Learning
+          • ECE 495/496/590: Special Topic courses on Machine Learning (with DUS approval)
+        ◦ME 555 / ECE 590: Robot Learning (if taken as ECE 590)
+         ◦ECE 590: Brain Computer Interfaces
+      5. One of the following [ECE Extension Elective]:
+          • Any course not already taken from Requirements #3 and #4 (above)
+          • COMPSCI 371: Elements of Machine Learning
+          • COMPSCI 372: Introduction to Applied Machine Learning (Spring 2025 and earlier)
+          • COMPSCI 527: Computer Vision
+          • MATH 412 / COMPSCI 434: Topological Data Analysis
+          • MATH 465 / COMPSCI 445: Introduction to High Dimensional Data Analysis
+          • STA 340: Introduction to Statistical Decision Analysis
+          • STA 360: Bayesian Inference and Modern Statistical Methods
+          • Non-ECE Special Topics courses on ML (with DUS approval)
+        ◦BME 590: Machine Learning in Pharmacology (F23)
+          ◦COMPSCI 590: Generative Models: Foundations and Applications
+        ◦ME 555: Data-Driven Dynamic Systems
+        ◦ME 555: Robot Learning (F23)
+
+
+
+
+
+Duke ECE Undergraduate Handbook 2025-2026 v2.0 for Fall 2025 Matriculants and After     15

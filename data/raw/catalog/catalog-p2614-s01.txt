@@ -1,0 +1,15 @@
+2026-27 Undergraduate Bulletin: PHYSICS123CN - Science of and with Neural Networks (PDF page 2614)
+
+PHYSICS123CN - Science of and with Neural Networks
+Course Description
+An introductory undergraduate course surveying the building blocks of artificial networks, their basic structure and learning algorithms, from the perceptron to
+modern deep learning networks and exploring the applications of neural networks in a variety of scientific disciplines, their impact in how we acquire and
+apply scientific insights, and ethical/philosophical questions that are raised by their use. The course will be primarily structured in modules that feature an
+overview by the instructor and moderated student presentations.
+Grading Basis                                 Course Typically Offered
+Graded                                                                   Occasionally
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+QC - (QC) Quant & Comp Reasoning: A&S Curriculum

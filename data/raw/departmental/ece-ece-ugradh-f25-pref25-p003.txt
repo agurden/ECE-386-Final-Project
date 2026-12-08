@@ -1,0 +1,39 @@
+ECE Undergraduate Handbook v1.0 (2025-26, earlier entrants) - Students matriculating Summer 2025 or before (PDF page 3)
+
+•  ECE 590 Neural Network Based Large Language Models has been approved as an
+      Option 3/4/5 course for the Transcripted Concentration and Minor in Machine Learning
+    & AI.
+   •  ECE 351 Software Engineering has been given a permanent number. It will be included
+       as an alternative prerequisite for any ECE course currently listing COMPSCI 307D or
+     COMPSCI 308 as prerequisites.
+   •  ECE 522 Quantum Engineering with Atoms has been given a permanent number.
+   •  PHYSICS 385 is now cross-listed as ECE 332.
+   •  The following courses have been removed from the system:
+        o ECE 486 Wireless Communication Systems
+        o ECE 525 Semiconductor Physics
+        o ECE 562 Energy-Efficient Computer Systems
+        o ECE 578 Inverse Problems in Electromagnetics and Acoustics
+        o ECE 584 Acoustics and Hearing
+        o ECE 611 Nanoscale and Molecular Scale Computing
+        o ECE 676 Lens Design
+   •  The following courses, while still in the system, are considered dormant and will not be
+       included in this handbook:
+        o ECE 488 Digital Image and Multidimensional Processing
+        o ECE 489 Advanced Robot System Design
+        o ECE 496 Wireless Technology and Wave Propagation
+        o  ECE 561 Datacenter Architecture
+        o ECE 563 Cloud Computing
+        o ECE 573 Optical Communication Systems
+        o ECE 577 Computational Electromagnetics
+        o ECE 582 Digital Signal Processing
+        o ECE 631 Analog and RF Integrated Circuit Design, Fab and Test
+        o ECE 662 Machine Learning Acceleration and Neuromorphic Computing
+        o ECE 681 Pattern Classification and Recognition Technology
+        o ECE 683 Digital Communication Systems
+        o ECE 686 Adaptive Filters
+
+
+
+
+
+Version F25.1 10.15.2025                                                        3

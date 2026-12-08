@@ -1,0 +1,14 @@
+2026-27 Undergraduate Bulletin: MATH451S - Nonlinear Dynamics and Chaos (PDF page 2330)
+
+MATH451S - Nonlinear Dynamics and Chaos
+Course Description
+Theory and applications of systems of nonlinear ordinary differential equations. Topics may include qualitative behavior, numerical experiments, oscillations,
+bifurcations, deterministic chaos, fractal dimension of attracting sets, delay differential equations, and applications to the biological and physical sciences.
+Research project and paper required. Prerequisite: Mathematics 216 or 356 or consent of instructor.
+Grading Basis                                 Course Typically Offered
+Graded                                                                 Spring Only
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+R - (R) Research, QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

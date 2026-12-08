@@ -1,0 +1,50 @@
+ECE Undergraduate Handbook (2025-2026 Academic Year, Fall) (duke.app.box.com; applicability unverified) (PDF page 24)
+
+8.3. Requirements for a Minor in Software Engineering
+A minor in software engineering provides Duke undergraduates with a creditable exposure to this
+critically important field in a way that complements the program of study in their first major. It
+is designed to provide students with the foundations of software engineering while providing the
+opportunity to explore advanced topics tailored to a student’s specific interests.
+
+The minor in software engineering requires a minimum of five technical courses.  Three courses
+provide the foundations of software engineering and two must be upper-level courses.
+
+     • Fundamental courses (3): Complete the following coursesa:
+         ◦Software Engineering Foundation
+               • ECE 351 Software Engineering
+        ◦Human-Computer Interaction (HCI) and User Experience (UX) (choose one):
+               • ECE 653/CS 653 Human-Centered Computing
+               • ECE 657/CS 586 Usable Security and Privacy
+               • ECE 590 Cross Platform Mobile Application Development
+               • ECE 490/495/496/590 Special Topic courses on HCI/UX (DUS approved)
+         ◦Systems (choose one):
+               • ECE 353/CS 310: Introduction to Operating Systems
+               • ECE 356/CS 356: Computer Network Architecture
+               • ECE 553/CS 553: Compiler Construction
+               • ECE 560: Computer and Information Security
+               • ECE 566: Enterprise Storage Architecture
+     • Upper-level courses (2): Two courses at or above the 300-level:
+      ◦Any courses not already taken from the HCI/UX list above
+      ◦Any courses not already taken from the Systems list above
+      ◦ECE 458: Engineering Software for Maintainability
+      ◦ECE 568: Engineering Robust Server Software
+      ◦ECE 661: Computer Engineering Machine Learning and Deep Neural Nets
+      ◦ECE 490/495/496/590: Special Topic courses on Software Engineering (with DUS
+            approval)
+         ◦Either COMPSCI 307D: Software Design and Implementation or COMPSCI 308:
+          Advanced Software Design and Implementation (only one of these can count towards
+            the five courses; neither is required)
+      ◦COMPSCI 316: Introduction to Database Systems
+      ◦COMPSCI 330: Introduction to the Design and Analysis of Algorithms
+      ◦COMPSCI 333: Algorithms in the Real World
+      ◦COMPSCI 351: Introduction to Computer Security (only if ECE 560 is not taken)
+      ◦COMPSCI 408: Delivering Software: From Concept to Client
+
+   aStudents with credit for any of these courses (e.g., exact or equivalent course taken to satisfy a requirement of
+      their major(s)) may substitute additional upper-level courses. The ECE DUS must approve such exceptions.
+
+
+
+
+
+Duke ECE Undergraduate Handbook 2025-2026 v2.0 for Fall 2025 Matriculants and After     24

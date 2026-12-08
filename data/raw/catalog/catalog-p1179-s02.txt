@@ -1,0 +1,12 @@
+2026-27 Undergraduate Bulletin: EGR201L - Mechanics of Solids (PDF page 1179)
+
+EGR201L - Mechanics of Solids
+Course Description
+Analysis of force systems and their equilibria as applied to engineering systems. Stresses and strains in deformable bodies; mechanical behavior of materials;
+applications of principles to static problems of beams, torsion members, and columns. Selected laboratory work. Prerequisites: Mathematics 112 and Physics
+151L.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall and/or Spring
+Units
+Min Units:                               Max Units:
+1                                                               1

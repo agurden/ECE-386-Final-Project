@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-07",
+  "student": "Abigail Gurden",
+  "netid": "asg66",
+  "student_statement": "OK i have reviewed the avaluation, i approve fo recleftion",
+  "evaluation_review_reported": true,
+  "reflection_explicitly_approved": true,
+  "score_changes_requested": false,
+  "original_scorer": "OpenAI Codex",
+  "independent_student_rescoring_claimed": false,
+  "frozen_evaluation_artifacts_verified_unchanged": {
+    "results/evaluation/final-reserved-20261206/ai_review.json": "2244b12c4ac596371a5a2dd74c1104248c35357f301c83d31ed21cde675ec754",
+    "results/evaluation/final-reserved-20261206/ai_reviewed_scores.csv": "a5dca9cdfb2603fd6d69113686af753efdf58372986b665013f098820b3a5106",
+    "results/evaluation/final-reserved-20261206/answers.csv": "7ea45f8b0fe7307cfec696a3ae50b89f8c43631bd313c095357f2ef5ee39319b",
+    "results/evaluation/final-reserved-20261206/answers.json": "6cee675cc7aeccdd215f98ef37e2bce12791309b063464717099133db38cda0c",
+    "results/evaluation/final-reserved-20261206/metadata.json": "6d1c944f431d664d18060f43a3829397ccfda2b46b6e7e62e22b614f1dee5cc9",
+    "results/evaluation/final-reserved-20261206/summary.json": "fd2a6ec4bee62cbf189694fc055a37c6e88a0d9aff9b2cf762dd1a136d4173ae",
+    "results/final_evaluation_manifest.json": "7af318ed326f402c9c36326a331edc1835eacc7505e0ac4954478fcc1231f55a"
+  },
+  "approved_reflection_sha256": "8ea7cebadcdbe0a8d56a4cae0383f472ef38f913bdde4b8dce843e6b1c6af509",
+  "docx_status": "Previously populated with this reflection wording; currently open/locked, so not reopened or modified in this step.",
+  "technical_video_status": "Recorded; export/upload pending. Final link, duration and mechanism timestamps not yet supplied."
+}

@@ -1,0 +1,43 @@
+ECE Undergraduate Handbook (2024-2025 Academic Year, Fall) (duke.app.box.com; applicability unverified) (PDF page 2)
+
+Additional Changes in F24 Version 2
+•   v1->v2: Table A.6 (ECE Major with Junior Fall semester at the Marine Lab (matric ≥ 2021))
+    renamed A.6a; Table A.6b (ECE Major with Junior Spring semester at the Marine Lab
+     (matric ≥ 2021) created
+
+•   v1->v2: Recommendations for students who have AP credit for Physics have changed based
+    on discussions with the Physics Department.
+   Highlights of Important Changes from the F23 Version
+
+•   Physics 161L and Physics 162L have been replaced by two courses each: Physics 161D &
+    Physics 164L and Physics 162D & Physics 165L. Students who take these classes instead of
+    Physics 151L and/or Physics 152 will need to take the relevant discussion and lab courses.
+    Note that the discussion courses are 1 credit each and the lab courses are ½ credit each.
+    (F24)
+
+•  MTH 412 / CS 434: Topological Data Analysis has been approved as a possible fifth course
+     for the Concentration in Machine Learning. (F24)
+
+•  ECE Major with Computer Science second major checksheet and sample plan have been
+    updated. (S24)
+
+•  ECE Major with Concentration in Machine Learning and Computer Science second major
+    checksheet and sample plan have been updated. (S24)
+
+•  EGR 105L: Computing for Engineers has been approved as an alternative to EGR 103L to
+     satisfy the Engineering Computation requirement and will be offered in lieu of EGR 103L
+    from Fall 2024. (S24)
+
+•   Math 231: Algorithmic Introduction to Probability has been approved to fulfill the ECE
+     Probability/Statistics requirement. (S24)
+
+•  ECE 655: Full-Stack IoT Systems has been approved as a concentration elective in
+    Computer Engineering & Digital Systems. (S24)
+
+•  ECE 544: Nonlinear Optics has been given a permanent number.
+
+
+
+
+
+Version F24.2 10.25.2024                                                        2

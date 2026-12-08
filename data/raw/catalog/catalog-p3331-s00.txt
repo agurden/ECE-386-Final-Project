@@ -1,0 +1,16 @@
+2026-27 Undergraduate Bulletin: STA230 - Probability (PDF page 3331)
+
+STA230 - Probability
+Course Description
+Probability models, random variables with discrete and continuous distributions. Independence, joint distributions, conditional distributions. Expectations,
+functions of random variables, central limit theorem. Prerequisite: Calculus II (Mathematics 22, 112L, 122, or 122L) OR credit for multivariable calculus
+(Mathematics 202, 212, 219, or 222) OR graduate student standing. Not open to students who have credit for Mathematics 340.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall and/or Spring
+Units
+Min Units:                               Max Units:
+1                                                               1
+Crosslisted Courses
+MATH230 PROBABILITY
+General Education Curriculum Codes
+QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

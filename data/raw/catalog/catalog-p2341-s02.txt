@@ -1,0 +1,13 @@
+2026-27 Undergraduate Bulletin: ME438 - Constructal Theory and Design (PDF page 2341)
+
+ME438 - Constructal Theory and Design
+Course Description
+Flow configuration in nature and engineering emerges from the constructal law of increase of flow access in time, when the flow system is endowed with
+freedom to morph. The course brings together the basic principles of fluid mechanics, heat transfer and thermodynamics, and teaches how to generate (to
+'discover') shape and structure for energy flow systems. The course teaches design as science, and presents a paradigm that is applicable across the board, from
+engineering to biology, geophysics and social dynamics.
+Grading Basis                                 Course Typically Offered
+Graded                                                                 Spring Only
+Units
+Min Units:                               Max Units:
+1                                                               1

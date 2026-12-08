@@ -1,0 +1,16 @@
+2026-27 Undergraduate Bulletin: EDUC171CN - Learning how to Learn with AI (PDF page 1140)
+
+EDUC171CN - Learning how to Learn with AI
+Course Description
+This course will explore how we can learn with generative AI (GenAI). GenAI is a general tool and, therefore, could be used to support learning. However, it
+may also hinder learning if used ineffectively. This course will explore these ideas by learning how humans learn and how GenAI works while applying that
+understanding by practicing learning.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall and/or Spring
+Units
+Min Units:                               Max Units:
+1                                                               1
+Crosslisted Courses
+COMPSCI171CN LEARNING WITH AI
+General Education Curriculum Codes
+SB - (SB) Social & Behavioral Analysis: A&S Curriculum

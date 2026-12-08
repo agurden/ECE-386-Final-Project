@@ -1,0 +1,43 @@
+Download handbook (Fall 2026 version for Fall 2025 Matriculants and later) (duke.app.box.com; applicability unverified) (PDF page 24)
+
+Sample Programs of Study
+Appendix A
+               (Fall 2025 Matriculants and After)
+Notes:
+
+   • The sample programs below assume zero prematirculation or placement credits.  Students,
+      especially those entering with some college credits, can rearrange courses so long as prerequisite
+      conditions are met.
+
+       ◦Students with AP or pre-matriculation credit in mathematics should consult the Depart-
+         ment of Mathematics’ Placement Guidelines and Math Advanced Placement Tests pages
+           to determine which courses to take. Students with extraordinary circumstances should
+           consult with the DUS. Having credit for mathematics courses will not only move math-
+          ematics courses earlier but may also move physics courses earlier since MATH 112L (or
+         122L) is a co-requisite for PHYSICS 151L and MATH 219 is a co-requisite for PHYSICS
+          152L. Taking PHYSICS 152L earlier will allow a student to take ECE 270DL earlier.
+
+       ◦Students with AP credit for COMPSCI 101 or who self-place into COMPSCI 201 can
+           replace EGR 105L with a free elective - see the Department of Computer Science’s
+           Starting in Computer Sciences page for more information. Also, taking COMPSCI 201
+            earlier will allow a student to take ECE 250D earlier.
+
+   • An ECE Design Elective can only be taken after all the core (including CHEM 101, PHYSICS
+     151 and 152 or approved equivalent sequences, MATH 111 / 112 / 218D-2 / 219 / 353 or ap-
+     proved equivalent sequences, approved elective in statistics, and ECE 110L / 230L / 250D
+     / 270DL / 280) and any design class-specific additional prerequisites are completed. For
+      current ECE Design Electives and their pre-requisites, consult Appendix D.
+   • The core (ECE 230L, 250D, 270DL, 280L) can be taken in any order as long as prerequisites
+      are met. For some sample programs, a core course may be a prerequisite for other required
+      courses and thus may need to be taken relatively earlier. Students who want to pursue courses
+      in particular Curricular Areas (see Appendix C) of ECE should take the core for those areas
+       first.
+   • Some programs require more than 34 courses:
+     ◦ECE with BME second major
+     ◦ECE major with Energy Engineering minor
+
+
+
+
+
+Duke ECE Undergraduate Handbook 2026-2027 v1.1 for Fall 2025 Matriculants and After     24

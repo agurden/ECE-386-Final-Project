@@ -1,0 +1,1871 @@
+[
+  {
+    "case": {
+      "id": "p01",
+      "baseline_id": "q01",
+      "question": "What are the requirements for the computer science BS in the 2026-27 bulletin?",
+      "checks": [
+        "Preserve COMPSCI270 OR (one calculus-group course AND one linear-algebra-group course)",
+        "Include COMPSCI330, systems, AI and all four electives with restrictions",
+        "Preserve intro and math equivalents; distinguish 15 major units from 34 degree units"
+      ],
+      "reference_status": "AI-reviewed source facts; student confirmation pending"
+    },
+    "baseline": {
+      "answer": "To complete the Computer Science BS major in the 2026-27 bulletin, students must complete at least 15 units total and at least 34 units for a degree [1]. Prerequisites include COMPSCI 101L, COMPSCI 102L, or COMPSCI 116, MATH 111L & 112L, and one of MATH 230, MATH 230S, MATH 231, MATH 340, or STA 240L [1]. Required courses include COMPSCI 201, COMPSCI 230, COMPSCI 231D, or COMPSCI 232 [1], COMPSCI 210D, or COMPSCI 250D [1], COMPSCI 270, or two of MATH 202, MATH 212, or MATH 219 [1], and one of COMPSCI 310 or 510, COMPSCI 316 or 516, COMPSCI 345, COMPSCI 350L or 550, COMPSCI 351 or 581, or COMPSCI 356 or 514 [1], or COMPSCI 512 [1]. Students must also complete an Artificial Intelligence core course, choosing from COMPSCI 370 or 570, COMPSCI 371 or 671, COMPSCI 376, COMPSCI 526, COMPSCI 527, or COMPSCI 575 [1]. Electives require 3 COMPSCI courses at the 200-level or higher, with one potentially being an independent study course [1]. [1]",
+      "status": "answered",
+      "sources": [
+        {
+          "citation": 1,
+          "chunk_id": "catalog-p0082-s01:0000",
+          "source_id": "catalog-p0082-s01",
+          "title": "2026-27 Undergraduate Bulletin: Computer Science (BS) (PDF page 82)",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "accessed_at": "2026-11-27",
+          "text": "2026-27 Undergraduate Bulletin: Computer Science (BS) (PDF page 82) Computer Science (BS) Program Code: U-CPS-BS Degree Designation: Bachelor of Science Department: Computer Science Department Website: cs.duke.edu/undergrad/bs Program Summary The Department of Computer Science provides courses on the concepts of computing and computers, their capabilities, and uses, including with Artificial Intelligence and Machine Learning. In most courses students make extensive use of the available computing facilities. Students who wish to take a single introductory course as part of their general education usually elect Computer Science 94, 101, 102 or 116. Go to Programs by Department to view all related programs. Academic Requirements At least 15 units total to complete the major. At least 34 units total to earn a degree. • Prerequisites (4 units) ◦ Intro Course: COMPSCI 101L, or COMPSCI 102L, or COMPSCI 116 (COMPSCI 201 may also count) ◦ Math: MATH 111L & 112L (MATH 21 & 22 and other equivalents may also count) ◦ Math/Statistics: MATH 230, or MATH 230S, or MATH 231, or MATH 340, or STA 240L • Required Courses (5 units) ◦ COMPSCI 201 ◦ COMPSCI 230, or COMPSCI 231D, or COMPSCI 232 (see substitutions) ◦ COMPSCI 210D, or COMPSCI 250D ◦ COMPSCI 270, or two of the following courses: ▪ one of MATH 202, MATH 212, or MATH 219 ▪ one of MATH 216, MATH 218, or MATH 221 ◦ COMPSCI 330 • Systems (1 unit) ◦ COMPSCI 310 or 510 ◦ COMPSCI 316 or 516 ◦ COMPSCI 345 ◦ COMPSCI 350L or 550 ◦ COMPSCI 351 or 581 ◦ COMPSCI 356 or 514 ◦ COMPSCI 512 2026-27 Undergraduate Bulletin: Computer Science (BS) (PDF page 83) • Artificial Intelligence Core Course (1 unit) ◦ One of the following: ▪ COMPSCI 370 or 570 ▪ COMPSCI 371 or 671 ▪ COMPSCI 376 ▪ COMPSCI 526 ▪ COMPSCI 527 ▪ COMPSCI 575 • Electives (4 units) ◦ 3 COMPSCI courses - 200-level or higher with the QC code, one of which may be a COMPSCI independent study course ◦ 1 COMPSCI course - 200-level or higher and may be an independent study course that has a substantial emphasis on computer science topics within any department approved by the Director of Undergraduate Studies (DUS). (This course could be a social and policy oriented computing course.) ◦ A comprehensive list of elective courses is available to students in the degree audit system. Areas of Concentration Students may elect to complete requirements in specified areas of concentration. Currently, available areas of concentration for the computer science BS major are software systems, data science, artificial intelligence and machine learning, and software engineering and design. Departmental Graduation with Distinction A program for Graduation with Distinction in computer science is available. Candidates for a degree with Distinction, High Distinction, or Highest Distinction must apply to the director of undergraduate studies and meet the following criteria. Candidates for Graduation with Distinction must have a grade point average of 3.0 or higher in computer science courses numbered above 200. Candidates must complete a substantial project related to computing, representing at least one year’s work and including at least one independent study, under the guidance of a faculty member in computer science (or with approval from the DUS, a faculty member in another department) who oversees and endorses the project. The project should represent a significant intellectual endeavor including the writing of a report. A presentation of the project must be made to a committee of three faculty members, two of whom will normally be from computer science although for interdisciplinary projects this restriction can be relaxed. Graduation with High or Highest Distinction is awarded at the discretion of the faculty committee in consultation with the director of undergraduate studies. Graduation with High or Highest Distinction is typically awarded for projects that are of publishable quality. In addition, candidates for a degree with high or highest distinction should have a grade point average of 3.5 or higher in those computer science courses related to the area of research; these courses must include at least one course at the 500 level.",
+          "academic_year": "2026-2027",
+          "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+          "pdf_page": 82,
+          "catalog_kind": "program",
+          "catalog_heading": "Computer Science (BS)",
+          "score": 0.6787109830515207,
+          "seed_chunk_id": "catalog-p0082-s01:0000",
+          "evidence_parts": [
+            {
+              "chunk_id": "catalog-p0082-s01:0000",
+              "source_id": "catalog-p0082-s01",
+              "title": "2026-27 Undergraduate Bulletin: Computer Science (BS) (PDF page 82)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 82
+            },
+            {
+              "chunk_id": "catalog-p0082-s01:0001",
+              "source_id": "catalog-p0082-s01",
+              "title": "2026-27 Undergraduate Bulletin: Computer Science (BS) (PDF page 82)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 82
+            },
+            {
+              "chunk_id": "catalog-p0082-s01:0002",
+              "source_id": "catalog-p0082-s01",
+              "title": "2026-27 Undergraduate Bulletin: Computer Science (BS) (PDF page 82)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 82
+            },
+            {
+              "chunk_id": "catalog-p0083-s00:0000",
+              "source_id": "catalog-p0083-s00",
+              "title": "2026-27 Undergraduate Bulletin: Computer Science (BS) (PDF page 83)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 83
+            },
+            {
+              "chunk_id": "catalog-p0083-s00:0001",
+              "source_id": "catalog-p0083-s00",
+              "title": "2026-27 Undergraduate Bulletin: Computer Science (BS) (PDF page 83)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 83
+            },
+            {
+              "chunk_id": "catalog-p0083-s00:0002",
+              "source_id": "catalog-p0083-s00",
+              "title": "2026-27 Undergraduate Bulletin: Computer Science (BS) (PDF page 83)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 83
+            },
+            {
+              "chunk_id": "catalog-p0083-s00:0003",
+              "source_id": "catalog-p0083-s00",
+              "title": "2026-27 Undergraduate Bulletin: Computer Science (BS) (PDF page 83)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 83
+            },
+            {
+              "chunk_id": "catalog-p0083-s00:0004",
+              "source_id": "catalog-p0083-s00",
+              "title": "2026-27 Undergraduate Bulletin: Computer Science (BS) (PDF page 83)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 83
+            }
+          ],
+          "context_expanded": true,
+          "context_incomplete": false,
+          "retrieval_method": "entity_priority_then_cosine"
+        }
+      ],
+      "model": "gemma3:4b",
+      "generation_seconds": 9.2305003,
+      "question": "What are the requirements for the computer science BS in the 2026-27 bulletin?",
+      "retrieved_chunks": [
+        "catalog-p0082-s01:0000",
+        "catalog-p0824-s00:0000",
+        "catalog-p0801-s02:0000"
+      ],
+      "retrieved_passages": [
+        {
+          "chunk_id": "catalog-p0082-s01:0000",
+          "source_id": "catalog-p0082-s01",
+          "title": "2026-27 Undergraduate Bulletin: Computer Science (BS) (PDF page 82)",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "accessed_at": "2026-11-27",
+          "text": "2026-27 Undergraduate Bulletin: Computer Science (BS) (PDF page 82) Computer Science (BS) Program Code: U-CPS-BS Degree Designation: Bachelor of Science Department: Computer Science Department Website: cs.duke.edu/undergrad/bs Program Summary The Department of Computer Science provides courses on the concepts of computing and computers, their capabilities, and uses, including with Artificial Intelligence and Machine Learning. In most courses students make extensive use of the available computing facilities. Students who wish to take a single introductory course as part of their general education usually elect Computer Science 94, 101, 102 or 116. Go to Programs by Department to view all related programs. Academic Requirements At least 15 units total to complete the major. At least 34 units total to earn a degree. • Prerequisites (4 units) ◦ Intro Course: COMPSCI 101L, or COMPSCI 102L, or COMPSCI 116 (COMPSCI 201 may also count) ◦ Math: MATH 111L & 112L (MATH 21 & 22 and other equivalents may also count) ◦ Math/Statistics: MATH 230, or MATH 230S, or MATH 231, or MATH 340, or STA 240L • Required Courses (5 units) ◦ COMPSCI 201 ◦ COMPSCI 230, or COMPSCI 231D, or COMPSCI 232 (see substitutions) ◦ COMPSCI 210D, or COMPSCI 250D ◦ COMPSCI 270, or two of the following courses: ▪ one of MATH 202, MATH 212, or MATH 219 ▪ one of MATH 216, MATH 218, or MATH 221 ◦ COMPSCI 330 • Systems (1 unit) ◦ COMPSCI 310 or 510 ◦ COMPSCI 316 or 516 ◦ COMPSCI 345 ◦ COMPSCI 350L or 550 ◦ COMPSCI 351 or 581 ◦ COMPSCI 356 or 514 ◦ COMPSCI 512 2026-27 Undergraduate Bulletin: Computer Science (BS) (PDF page 83) • Artificial Intelligence Core Course (1 unit) ◦ One of the following: ▪ COMPSCI 370 or 570 ▪ COMPSCI 371 or 671 ▪ COMPSCI 376 ▪ COMPSCI 526 ▪ COMPSCI 527 ▪ COMPSCI 575 • Electives (4 units) ◦ 3 COMPSCI courses - 200-level or higher with the QC code, one of which may be a COMPSCI independent study course ◦ 1 COMPSCI course - 200-level or higher and may be an independent study course that has a substantial emphasis on computer science topics within any department approved by the Director of Undergraduate Studies (DUS). (This course could be a social and policy oriented computing course.) ◦ A comprehensive list of elective courses is available to students in the degree audit system. Areas of Concentration Students may elect to complete requirements in specified areas of concentration. Currently, available areas of concentration for the computer science BS major are software systems, data science, artificial intelligence and machine learning, and software engineering and design. Departmental Graduation with Distinction A program for Graduation with Distinction in computer science is available. Candidates for a degree with Distinction, High Distinction, or Highest Distinction must apply to the director of undergraduate studies and meet the following criteria. Candidates for Graduation with Distinction must have a grade point average of 3.0 or higher in computer science courses numbered above 200. Candidates must complete a substantial project related to computing, representing at least one year’s work and including at least one independent study, under the guidance of a faculty member in computer science (or with approval from the DUS, a faculty member in another department) who oversees and endorses the project. The project should represent a significant intellectual endeavor including the writing of a report. A presentation of the project must be made to a committee of three faculty members, two of whom will normally be from computer science although for interdisciplinary projects this restriction can be relaxed. Graduation with High or Highest Distinction is awarded at the discretion of the faculty committee in consultation with the director of undergraduate studies. Graduation with High or Highest Distinction is typically awarded for projects that are of publishable quality. In addition, candidates for a degree with high or highest distinction should have a grade point average of 3.5 or higher in those computer science courses related to the area of research; these courses must include at least one course at the 500 level.",
+          "academic_year": "2026-2027",
+          "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+          "pdf_page": 82,
+          "catalog_kind": "program",
+          "catalog_heading": "Computer Science (BS)",
+          "score": 0.6787109830515207,
+          "seed_chunk_id": "catalog-p0082-s01:0000",
+          "evidence_parts": [
+            {
+              "chunk_id": "catalog-p0082-s01:0000",
+              "source_id": "catalog-p0082-s01",
+              "title": "2026-27 Undergraduate Bulletin: Computer Science (BS) (PDF page 82)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 82
+            },
+            {
+              "chunk_id": "catalog-p0082-s01:0001",
+              "source_id": "catalog-p0082-s01",
+              "title": "2026-27 Undergraduate Bulletin: Computer Science (BS) (PDF page 82)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 82
+            },
+            {
+              "chunk_id": "catalog-p0082-s01:0002",
+              "source_id": "catalog-p0082-s01",
+              "title": "2026-27 Undergraduate Bulletin: Computer Science (BS) (PDF page 82)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 82
+            },
+            {
+              "chunk_id": "catalog-p0083-s00:0000",
+              "source_id": "catalog-p0083-s00",
+              "title": "2026-27 Undergraduate Bulletin: Computer Science (BS) (PDF page 83)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 83
+            },
+            {
+              "chunk_id": "catalog-p0083-s00:0001",
+              "source_id": "catalog-p0083-s00",
+              "title": "2026-27 Undergraduate Bulletin: Computer Science (BS) (PDF page 83)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 83
+            },
+            {
+              "chunk_id": "catalog-p0083-s00:0002",
+              "source_id": "catalog-p0083-s00",
+              "title": "2026-27 Undergraduate Bulletin: Computer Science (BS) (PDF page 83)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 83
+            },
+            {
+              "chunk_id": "catalog-p0083-s00:0003",
+              "source_id": "catalog-p0083-s00",
+              "title": "2026-27 Undergraduate Bulletin: Computer Science (BS) (PDF page 83)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 83
+            },
+            {
+              "chunk_id": "catalog-p0083-s00:0004",
+              "source_id": "catalog-p0083-s00",
+              "title": "2026-27 Undergraduate Bulletin: Computer Science (BS) (PDF page 83)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 83
+            }
+          ],
+          "context_expanded": true,
+          "context_incomplete": false,
+          "retrieval_method": "entity_priority_then_cosine"
+        },
+        {
+          "chunk_id": "catalog-p0824-s00:0000",
+          "source_id": "catalog-p0824-s00",
+          "title": "2026-27 Undergraduate Bulletin: COMPSCI390 - Topics in Computer Science (PDF page 824)",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "accessed_at": "2026-11-27",
+          "text": "2026-27 Undergraduate Bulletin: COMPSCI390 - Topics in Computer Science (PDF page 824) COMPSCI390 - Topics in Computer Science Course Description Topics from various areas of computer science, changing each year. Includes research intensive work exposing the student to computer science research methodology and resulting in a major document or project. Prerequisite: Computer Science 201. Grading Basis Graded Units Min Units: Max Units: 1 1",
+          "academic_year": "2026-2027",
+          "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+          "pdf_page": 824,
+          "catalog_kind": "course",
+          "catalog_heading": "COMPSCI390 - Topics in Computer Science",
+          "score": 0.6993589264707728,
+          "seed_chunk_id": "catalog-p0824-s00:0000",
+          "evidence_parts": [
+            {
+              "chunk_id": "catalog-p0824-s00:0000",
+              "source_id": "catalog-p0824-s00",
+              "title": "2026-27 Undergraduate Bulletin: COMPSCI390 - Topics in Computer Science (PDF page 824)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 824
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "retrieval_method": "entity_priority_then_cosine"
+        },
+        {
+          "chunk_id": "catalog-p0801-s02:0000",
+          "source_id": "catalog-p0801-s02",
+          "title": "2026-27 Undergraduate Bulletin: COMPSCI190S - Topics in Computer Science (PDF page 801)",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "accessed_at": "2026-11-27",
+          "text": "2026-27 Undergraduate Bulletin: COMPSCI190S - Topics in Computer Science (PDF page 801) COMPSCI190S - Topics in Computer Science Course Description Seminar version of Computer Science 190, topics from various areas of computer science, changing each year. Grading Basis Course Typically Offered Graded Occasionally Units Min Units: Max Units: 1 1",
+          "academic_year": "2026-2027",
+          "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+          "pdf_page": 801,
+          "catalog_kind": "course",
+          "catalog_heading": "COMPSCI190S - Topics in Computer Science",
+          "score": 0.6831105337195121,
+          "seed_chunk_id": "catalog-p0801-s02:0000",
+          "evidence_parts": [
+            {
+              "chunk_id": "catalog-p0801-s02:0000",
+              "source_id": "catalog-p0801-s02",
+              "title": "2026-27 Undergraduate Bulletin: COMPSCI190S - Topics in Computer Science (PDF page 801)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 801
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "retrieval_method": "entity_priority_then_cosine"
+        }
+      ],
+      "total_seconds": 43.253,
+      "evaluation_mode": "reused_pilot_baseline"
+    },
+    "structured": {
+      "answer": "To complete the Computer Science (BS) major in the 2026-27 bulletin, a student must complete at least 15 units total, including at least 34 units for the degree [1]. The requirements include 4 units of prerequisites, which can be fulfilled by COMPSCI 101L, COMPSCI 102L, or COMPSCI 116, along with MATH 111L & 112L, and one of MATH 230, MATH 230S, MATH 231, MATH 340, or STA 240L [1]. Additionally, the student must complete 5 units of required courses, including COMPSCI 201, COMPSCI 230, COMPSCI 231D, or COMPSCI 232, COMPSCI 210D, or COMPSCI 250D, and either COMPSCI 270 or one of MATH 202, MATH 212, or MATH 219, and one of MATH 216, MATH 218, or MATH 221, and COMPSCI 330 [2]. Furthermore, the student must choose one system course from COMPSCI 310 or 510, COMPSCI 316 or 516, COMPSCI 345, COMPSCI 350L or 550, COMPSCI 351 or 581, COMPSCI 356 or 514, or COMPSCI 512 [3]. Finally, the student must select one Artificial Intelligence Core Course from COMPSCI 370 or 570, COMPSCI 371 or 671, COMPSCI 376, COMPSCI 526, COMPSCI 527, or COMPSCI 575 [4]. The student must also complete 4 units of electives, consisting of 3 COMPSCI courses at the 200-level or higher, and one additional COMPSCI course, which may be an independent study [5].",
+      "status": "answered",
+      "sources": [
+        {
+          "citation": 1,
+          "source_id": "catalog-p0082-s01",
+          "title": "2026-27 Undergraduate Bulletin: Computer Science (BS) (PDF page 82)",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "accessed_at": "2026-11-27",
+          "file": "catalog/catalog-p0082-s01.txt",
+          "academic_year": "2026-2027",
+          "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+          "pdf_page": 82,
+          "catalog_kind": "program",
+          "catalog_heading": "Computer Science (BS)",
+          "collector": "bulletin-full-v1",
+          "text_sha256": "13c83f908de51c30bd5d7f8a7185fc1dac757a3ded1610889a06805fb70a3f24",
+          "chunk_id": "structured:csbs:0",
+          "text": "Computer Science (BS), 2026-27 bulletin requirement section.\nAt least 15 units total to complete the major. At least 34 units total to earn a degree.\n- Prerequisites (4 units) [ALL child rows]\n  - Intro Course: COMPSCI 101L, or COMPSCI 102L, or COMPSCI 116 (COMPSCI 201 may also count)\n  - Math: MATH 111L & 112L (MATH 21 & 22 and other equivalents may also count)\n  - Math/Statistics: MATH 230, or MATH 230S, or MATH 231, or MATH 340, or STA 240L",
+          "scope_note": "2026-27 bulletin only; not an entering-year equivalence or personal audit. Department page used only to verify group operators, not to substitute different AI elective lists.",
+          "context_incomplete": false,
+          "retrieval_method": "structured_source_pilot",
+          "evidence_parts": [
+            {
+              "source_id": "catalog-p0082-s01",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 82
+            }
+          ]
+        },
+        {
+          "citation": 2,
+          "source_id": "catalog-p0082-s01",
+          "title": "2026-27 Undergraduate Bulletin: Computer Science (BS) (PDF page 82)",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "accessed_at": "2026-11-27",
+          "file": "catalog/catalog-p0082-s01.txt",
+          "academic_year": "2026-2027",
+          "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+          "pdf_page": 82,
+          "catalog_kind": "program",
+          "catalog_heading": "Computer Science (BS)",
+          "collector": "bulletin-full-v1",
+          "text_sha256": "13c83f908de51c30bd5d7f8a7185fc1dac757a3ded1610889a06805fb70a3f24",
+          "chunk_id": "structured:csbs:1",
+          "text": "Computer Science (BS), 2026-27 bulletin requirement section.\n- Required Courses (5 units) [ALL child rows]\n  - COMPSCI 201\n  - COMPSCI 230, or COMPSCI 231D, or COMPSCI 232 (see substitutions)\n  - COMPSCI 210D, or COMPSCI 250D\n  - EITHER COMPSCI 270 OR BOTH: (one of MATH 202, MATH 212, or MATH 219) AND (one of MATH 216, MATH 218, or MATH 221)\n  - COMPSCI 330",
+          "scope_note": "2026-27 bulletin only; not an entering-year equivalence or personal audit. Department page used only to verify group operators, not to substitute different AI elective lists.",
+          "context_incomplete": false,
+          "retrieval_method": "structured_source_pilot",
+          "evidence_parts": [
+            {
+              "source_id": "catalog-p0082-s01",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 82
+            }
+          ]
+        },
+        {
+          "citation": 3,
+          "source_id": "catalog-p0082-s01",
+          "title": "2026-27 Undergraduate Bulletin: Computer Science (BS) (PDF page 82)",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "accessed_at": "2026-11-27",
+          "file": "catalog/catalog-p0082-s01.txt",
+          "academic_year": "2026-2027",
+          "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+          "pdf_page": 82,
+          "catalog_kind": "program",
+          "catalog_heading": "Computer Science (BS)",
+          "collector": "bulletin-full-v1",
+          "text_sha256": "13c83f908de51c30bd5d7f8a7185fc1dac757a3ded1610889a06805fb70a3f24",
+          "chunk_id": "structured:csbs:2",
+          "text": "Computer Science (BS), 2026-27 bulletin requirement section.\n- Systems (1 unit) [CHOOSE ONE child rows]\n  - COMPSCI 310 or 510\n  - COMPSCI 316 or 516\n  - COMPSCI 345\n  - COMPSCI 350L or 550\n  - COMPSCI 351 or 581\n  - COMPSCI 356 or 514\n  - COMPSCI 512",
+          "scope_note": "2026-27 bulletin only; not an entering-year equivalence or personal audit. Department page used only to verify group operators, not to substitute different AI elective lists.",
+          "context_incomplete": false,
+          "retrieval_method": "structured_source_pilot",
+          "evidence_parts": [
+            {
+              "source_id": "catalog-p0082-s01",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 82
+            }
+          ]
+        },
+        {
+          "citation": 4,
+          "source_id": "catalog-p0083-s00",
+          "title": "2026-27 Undergraduate Bulletin: Computer Science (BS) (PDF page 83)",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "accessed_at": "2026-11-27",
+          "file": "catalog/catalog-p0083-s00.txt",
+          "academic_year": "2026-2027",
+          "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+          "pdf_page": 83,
+          "catalog_kind": "program",
+          "catalog_heading": "Computer Science (BS)",
+          "collector": "bulletin-full-v1",
+          "text_sha256": "3fe4a801ec5e029b14715acdd5af48cebd145415b550081ce8a92dd0e21c98aa",
+          "chunk_id": "structured:csbs:3",
+          "text": "Computer Science (BS), 2026-27 bulletin requirement section.\n- Artificial Intelligence Core Course (1 unit) [ALL child rows]\n  - One of the following: [CHOOSE ONE child rows]\n    - COMPSCI 370 or 570\n    - COMPSCI 371 or 671\n    - COMPSCI 376\n    - COMPSCI 526\n    - COMPSCI 527\n    - COMPSCI 575",
+          "scope_note": "2026-27 bulletin only; not an entering-year equivalence or personal audit. Department page used only to verify group operators, not to substitute different AI elective lists.",
+          "context_incomplete": false,
+          "retrieval_method": "structured_source_pilot",
+          "evidence_parts": [
+            {
+              "source_id": "catalog-p0083-s00",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 83
+            }
+          ]
+        },
+        {
+          "citation": 5,
+          "source_id": "catalog-p0083-s00",
+          "title": "2026-27 Undergraduate Bulletin: Computer Science (BS) (PDF page 83)",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "accessed_at": "2026-11-27",
+          "file": "catalog/catalog-p0083-s00.txt",
+          "academic_year": "2026-2027",
+          "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+          "pdf_page": 83,
+          "catalog_kind": "program",
+          "catalog_heading": "Computer Science (BS)",
+          "collector": "bulletin-full-v1",
+          "text_sha256": "3fe4a801ec5e029b14715acdd5af48cebd145415b550081ce8a92dd0e21c98aa",
+          "chunk_id": "structured:csbs:4",
+          "text": "Computer Science (BS), 2026-27 bulletin requirement section.\n- Electives (4 units) [ALL child rows]\n  - 3 COMPSCI courses - 200-level or higher with the QC code, one of which may be a COMPSCI independent study course\n  - 1 COMPSCI course - 200-level or higher and may be an independent study course that has a substantial emphasis on computer science topics within any department approved by the Director of Undergraduate Studies (DUS). (This course could be a social and policy oriented computing course.)\n  - A comprehensive list of elective courses is available to students in the degree audit system.",
+          "scope_note": "2026-27 bulletin only; not an entering-year equivalence or personal audit. Department page used only to verify group operators, not to substitute different AI elective lists.",
+          "context_incomplete": false,
+          "retrieval_method": "structured_source_pilot",
+          "evidence_parts": [
+            {
+              "source_id": "catalog-p0083-s00",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 83
+            }
+          ]
+        }
+      ],
+      "model": "gemma3:4b",
+      "generation_seconds": 10.6284628,
+      "question": "What are the requirements for the computer science BS in the 2026-27 bulletin?",
+      "retrieved_passages": [
+        {
+          "source_id": "catalog-p0082-s01",
+          "title": "2026-27 Undergraduate Bulletin: Computer Science (BS) (PDF page 82)",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "accessed_at": "2026-11-27",
+          "file": "catalog/catalog-p0082-s01.txt",
+          "academic_year": "2026-2027",
+          "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+          "pdf_page": 82,
+          "catalog_kind": "program",
+          "catalog_heading": "Computer Science (BS)",
+          "collector": "bulletin-full-v1",
+          "text_sha256": "13c83f908de51c30bd5d7f8a7185fc1dac757a3ded1610889a06805fb70a3f24",
+          "chunk_id": "structured:csbs:0",
+          "text": "Computer Science (BS), 2026-27 bulletin requirement section.\nAt least 15 units total to complete the major. At least 34 units total to earn a degree.\n- Prerequisites (4 units) [ALL child rows]\n  - Intro Course: COMPSCI 101L, or COMPSCI 102L, or COMPSCI 116 (COMPSCI 201 may also count)\n  - Math: MATH 111L & 112L (MATH 21 & 22 and other equivalents may also count)\n  - Math/Statistics: MATH 230, or MATH 230S, or MATH 231, or MATH 340, or STA 240L",
+          "scope_note": "2026-27 bulletin only; not an entering-year equivalence or personal audit. Department page used only to verify group operators, not to substitute different AI elective lists.",
+          "context_incomplete": false,
+          "retrieval_method": "structured_source_pilot",
+          "evidence_parts": [
+            {
+              "source_id": "catalog-p0082-s01",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 82
+            }
+          ]
+        },
+        {
+          "source_id": "catalog-p0082-s01",
+          "title": "2026-27 Undergraduate Bulletin: Computer Science (BS) (PDF page 82)",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "accessed_at": "2026-11-27",
+          "file": "catalog/catalog-p0082-s01.txt",
+          "academic_year": "2026-2027",
+          "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+          "pdf_page": 82,
+          "catalog_kind": "program",
+          "catalog_heading": "Computer Science (BS)",
+          "collector": "bulletin-full-v1",
+          "text_sha256": "13c83f908de51c30bd5d7f8a7185fc1dac757a3ded1610889a06805fb70a3f24",
+          "chunk_id": "structured:csbs:1",
+          "text": "Computer Science (BS), 2026-27 bulletin requirement section.\n- Required Courses (5 units) [ALL child rows]\n  - COMPSCI 201\n  - COMPSCI 230, or COMPSCI 231D, or COMPSCI 232 (see substitutions)\n  - COMPSCI 210D, or COMPSCI 250D\n  - EITHER COMPSCI 270 OR BOTH: (one of MATH 202, MATH 212, or MATH 219) AND (one of MATH 216, MATH 218, or MATH 221)\n  - COMPSCI 330",
+          "scope_note": "2026-27 bulletin only; not an entering-year equivalence or personal audit. Department page used only to verify group operators, not to substitute different AI elective lists.",
+          "context_incomplete": false,
+          "retrieval_method": "structured_source_pilot",
+          "evidence_parts": [
+            {
+              "source_id": "catalog-p0082-s01",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 82
+            }
+          ]
+        },
+        {
+          "source_id": "catalog-p0082-s01",
+          "title": "2026-27 Undergraduate Bulletin: Computer Science (BS) (PDF page 82)",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "accessed_at": "2026-11-27",
+          "file": "catalog/catalog-p0082-s01.txt",
+          "academic_year": "2026-2027",
+          "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+          "pdf_page": 82,
+          "catalog_kind": "program",
+          "catalog_heading": "Computer Science (BS)",
+          "collector": "bulletin-full-v1",
+          "text_sha256": "13c83f908de51c30bd5d7f8a7185fc1dac757a3ded1610889a06805fb70a3f24",
+          "chunk_id": "structured:csbs:2",
+          "text": "Computer Science (BS), 2026-27 bulletin requirement section.\n- Systems (1 unit) [CHOOSE ONE child rows]\n  - COMPSCI 310 or 510\n  - COMPSCI 316 or 516\n  - COMPSCI 345\n  - COMPSCI 350L or 550\n  - COMPSCI 351 or 581\n  - COMPSCI 356 or 514\n  - COMPSCI 512",
+          "scope_note": "2026-27 bulletin only; not an entering-year equivalence or personal audit. Department page used only to verify group operators, not to substitute different AI elective lists.",
+          "context_incomplete": false,
+          "retrieval_method": "structured_source_pilot",
+          "evidence_parts": [
+            {
+              "source_id": "catalog-p0082-s01",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 82
+            }
+          ]
+        },
+        {
+          "source_id": "catalog-p0083-s00",
+          "title": "2026-27 Undergraduate Bulletin: Computer Science (BS) (PDF page 83)",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "accessed_at": "2026-11-27",
+          "file": "catalog/catalog-p0083-s00.txt",
+          "academic_year": "2026-2027",
+          "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+          "pdf_page": 83,
+          "catalog_kind": "program",
+          "catalog_heading": "Computer Science (BS)",
+          "collector": "bulletin-full-v1",
+          "text_sha256": "3fe4a801ec5e029b14715acdd5af48cebd145415b550081ce8a92dd0e21c98aa",
+          "chunk_id": "structured:csbs:3",
+          "text": "Computer Science (BS), 2026-27 bulletin requirement section.\n- Artificial Intelligence Core Course (1 unit) [ALL child rows]\n  - One of the following: [CHOOSE ONE child rows]\n    - COMPSCI 370 or 570\n    - COMPSCI 371 or 671\n    - COMPSCI 376\n    - COMPSCI 526\n    - COMPSCI 527\n    - COMPSCI 575",
+          "scope_note": "2026-27 bulletin only; not an entering-year equivalence or personal audit. Department page used only to verify group operators, not to substitute different AI elective lists.",
+          "context_incomplete": false,
+          "retrieval_method": "structured_source_pilot",
+          "evidence_parts": [
+            {
+              "source_id": "catalog-p0083-s00",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 83
+            }
+          ]
+        },
+        {
+          "source_id": "catalog-p0083-s00",
+          "title": "2026-27 Undergraduate Bulletin: Computer Science (BS) (PDF page 83)",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "accessed_at": "2026-11-27",
+          "file": "catalog/catalog-p0083-s00.txt",
+          "academic_year": "2026-2027",
+          "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+          "pdf_page": 83,
+          "catalog_kind": "program",
+          "catalog_heading": "Computer Science (BS)",
+          "collector": "bulletin-full-v1",
+          "text_sha256": "3fe4a801ec5e029b14715acdd5af48cebd145415b550081ce8a92dd0e21c98aa",
+          "chunk_id": "structured:csbs:4",
+          "text": "Computer Science (BS), 2026-27 bulletin requirement section.\n- Electives (4 units) [ALL child rows]\n  - 3 COMPSCI courses - 200-level or higher with the QC code, one of which may be a COMPSCI independent study course\n  - 1 COMPSCI course - 200-level or higher and may be an independent study course that has a substantial emphasis on computer science topics within any department approved by the Director of Undergraduate Studies (DUS). (This course could be a social and policy oriented computing course.)\n  - A comprehensive list of elective courses is available to students in the degree audit system.",
+          "scope_note": "2026-27 bulletin only; not an entering-year equivalence or personal audit. Department page used only to verify group operators, not to substitute different AI elective lists.",
+          "context_incomplete": false,
+          "retrieval_method": "structured_source_pilot",
+          "evidence_parts": [
+            {
+              "source_id": "catalog-p0083-s00",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 83
+            }
+          ]
+        }
+      ],
+      "retrieved_chunks": [
+        "structured:csbs:0",
+        "structured:csbs:1",
+        "structured:csbs:2",
+        "structured:csbs:3",
+        "structured:csbs:4"
+      ],
+      "generation_only_seconds": 10.681
+    }
+  },
+  {
+    "case": {
+      "id": "p02",
+      "baseline_id": "q08",
+      "question": "What prerequisites does ECE 230L have?",
+      "checks": [
+        "ECE110L guidance is explicitly scoped to ECE minor planning",
+        "Catalog has no explicit prerequisite field; do not claim complete enrollment rules",
+        "Do not reverse the ECE331L relationship"
+      ],
+      "reference_status": "AI-reviewed source facts; student confirmation pending"
+    },
+    "baseline": {
+      "answer": "ECE230L has ECE 331L as a pre-requisite [2].",
+      "status": "answered",
+      "sources": [
+        {
+          "citation": 2,
+          "chunk_id": "ece-duke-ece-ugrad-handbook-newest-p002:0001",
+          "source_id": "ece-duke-ece-ugrad-handbook-newest-p002",
+          "title": "ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 2)",
+          "url": "https://ece.duke.edu/students/bse-degree-planning/",
+          "accessed_at": "2026-11-27",
+          "text": "forward. Students interested in courses having ECE 331L as a pre-requisite, especially the ECE Design Electives with ECE 331L as a pre-requisite (see Appendix D) should plan accordingly. ECE 331L has ECE 230L as a pre-requisite. • ECE 655L Full Stack IoT Systems will be divided into an undergraduate (ECE 355L) and graduate (ECE 755L) version. The administration of this change is not yet in place. Students in the course will be informed when they should move. ECE 355L will count in exactly the same way as ECE 655L did for the undergraduate curriculum. Note: This change will likely start for the Spring 2027 offering. • ECE 480 and ECE 580 are dormant. ECE 386 (cross-listed as COMPSCI 372) has",
+          "academic_year": "2026-2027",
+          "pdf_url": "https://duke.box.com/v/Duke-ECE-ugrad-handbook-newest",
+          "pdf_page": 2,
+          "cohort": "Students matriculating Fall 2025 or later",
+          "score": 0.6898824902073049,
+          "seed_chunk_id": "ece-duke-ece-ugrad-handbook-newest-p002:0001",
+          "evidence_parts": [
+            {
+              "chunk_id": "ece-duke-ece-ugrad-handbook-newest-p002:0001",
+              "source_id": "ece-duke-ece-ugrad-handbook-newest-p002",
+              "title": "ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 2)",
+              "url": "https://ece.duke.edu/students/bse-degree-planning/",
+              "pdf_url": "https://duke.box.com/v/Duke-ECE-ugrad-handbook-newest",
+              "pdf_page": 2
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "retrieval_method": "entity_priority_then_cosine"
+        }
+      ],
+      "model": "gemma3:4b",
+      "generation_seconds": 1.5322831,
+      "question": "What prerequisites does ECE 230L have?",
+      "retrieved_chunks": [
+        "ece230l:0000",
+        "ece-duke-ece-ugrad-handbook-newest-p002:0001",
+        "ece-minors:0002"
+      ],
+      "retrieved_passages": [
+        {
+          "chunk_id": "ece230l:0000",
+          "source_id": "ece230l",
+          "title": "ECE230L - Introduction to Microelectronic Devices and Circuits (2026-27)",
+          "url": "https://undergraduate.bulletins.duke.edu/courses/0174281",
+          "accessed_at": "2026-11-27",
+          "text": "ECE230L - Introduction to Microelectronic Devices and Circuits (2026-27) ECE230L Download as PDF Introduction to Microelectronic Devices and Circuits Electrical & Computer Engineering Department EGR - School of Engineering Subject ECE Catalog Number 230L Title Introduction to Microelectronic Devices and Circuits Course Description Introduction to semiconductor materials and their corresponding electronic devices and circuits. In lab, students will perform photolithography and characterize devices and circuits. Lecture will cover: underlying physics of semiconductor materials; operation of semiconductor devices, including diodes and transistors (MOSFETs); and application of MOSFETs into digital circuits. Students will understand basic operation of semiconductor devices in a way that is foundational for the expansive semiconductor industry. Units 1 Grading Basis Graded Course Typically Offered Fall and/or Spring Consent (Permission Number) No Special Consent Required Component(s) Lecture",
+          "score": 0.40357677273961257,
+          "seed_chunk_id": "ece230l:0000",
+          "evidence_parts": [
+            {
+              "chunk_id": "ece230l:0000",
+              "source_id": "ece230l",
+              "title": "ECE230L - Introduction to Microelectronic Devices and Circuits (2026-27)",
+              "url": "https://undergraduate.bulletins.duke.edu/courses/0174281"
+            },
+            {
+              "chunk_id": "ece230l:0001",
+              "source_id": "ece230l",
+              "title": "ECE230L - Introduction to Microelectronic Devices and Circuits (2026-27)",
+              "url": "https://undergraduate.bulletins.duke.edu/courses/0174281"
+            }
+          ],
+          "context_expanded": true,
+          "context_incomplete": false,
+          "retrieval_method": "entity_priority_then_cosine"
+        },
+        {
+          "chunk_id": "ece-duke-ece-ugrad-handbook-newest-p002:0001",
+          "source_id": "ece-duke-ece-ugrad-handbook-newest-p002",
+          "title": "ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 2)",
+          "url": "https://ece.duke.edu/students/bse-degree-planning/",
+          "accessed_at": "2026-11-27",
+          "text": "forward. Students interested in courses having ECE 331L as a pre-requisite, especially the ECE Design Electives with ECE 331L as a pre-requisite (see Appendix D) should plan accordingly. ECE 331L has ECE 230L as a pre-requisite. • ECE 655L Full Stack IoT Systems will be divided into an undergraduate (ECE 355L) and graduate (ECE 755L) version. The administration of this change is not yet in place. Students in the course will be informed when they should move. ECE 355L will count in exactly the same way as ECE 655L did for the undergraduate curriculum. Note: This change will likely start for the Spring 2027 offering. • ECE 480 and ECE 580 are dormant. ECE 386 (cross-listed as COMPSCI 372) has",
+          "academic_year": "2026-2027",
+          "pdf_url": "https://duke.box.com/v/Duke-ECE-ugrad-handbook-newest",
+          "pdf_page": 2,
+          "cohort": "Students matriculating Fall 2025 or later",
+          "score": 0.6898824902073049,
+          "seed_chunk_id": "ece-duke-ece-ugrad-handbook-newest-p002:0001",
+          "evidence_parts": [
+            {
+              "chunk_id": "ece-duke-ece-ugrad-handbook-newest-p002:0001",
+              "source_id": "ece-duke-ece-ugrad-handbook-newest-p002",
+              "title": "ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 2)",
+              "url": "https://ece.duke.edu/students/bse-degree-planning/",
+              "pdf_url": "https://duke.box.com/v/Duke-ECE-ugrad-handbook-newest",
+              "pdf_page": 2
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "retrieval_method": "entity_priority_then_cosine"
+        },
+        {
+          "chunk_id": "ece-minors:0002",
+          "source_id": "ece-minors",
+          "title": "Duke ECE: Minors and Secondary Credentials",
+          "url": "https://ece.duke.edu/academics/undergrad/minors/",
+          "accessed_at": "2026-11-27",
+          "text": "110L Fundamentals of ECE ECE 230L Microelectronic Devices & Circuits 250D Computer Architecture 270DL Fields & Waves 280L Signals & Systems Important Notes ECE 110L is a prerequisite for the other core courses Students with credit for any of these courses (e.g., exact or equivalent course taken to satisfy a requirement of their major(s)) may substitute additional upper-level ECE courses. The ECE Director of Undergraduate Studies must approve such exceptions. Upper-Level Courses Choose two ECE courses at or above the 300-level. At most, one ECE Independent Study (supervised by an ECE faculty member) can be used toward satisfying this requirement At most, one 300-level (or above) course cross-listed between ECE and the major department can be used toward satisfying this",
+          "scope_note": "Eligibility and requirements for minors described by ECE; distinguish the ECE minor from a major or concentration.",
+          "score": 0.6776338818404448,
+          "seed_chunk_id": "ece-minors:0002",
+          "evidence_parts": [
+            {
+              "chunk_id": "ece-minors:0002",
+              "source_id": "ece-minors",
+              "title": "Duke ECE: Minors and Secondary Credentials",
+              "url": "https://ece.duke.edu/academics/undergrad/minors/"
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "retrieval_method": "entity_priority_then_cosine"
+        }
+      ],
+      "total_seconds": 9.861,
+      "evaluation_mode": "reused_pilot_baseline"
+    },
+    "structured": {
+      "answer": "ECE 110L is a prerequisite for ECE 230L [1, 2].",
+      "status": "answered",
+      "sources": [
+        {
+          "citation": 1,
+          "source_id": "ece-minors",
+          "title": "Duke ECE: Minors and Secondary Credentials",
+          "url": "https://ece.duke.edu/academics/undergrad/minors/",
+          "accessed_at": "2026-11-27",
+          "file": "ece-minors.txt",
+          "scope_note": "ECE minor guidance only; do not generalize to a complete prerequisite list.",
+          "collector": "resource-html-v1",
+          "text_sha256": "bad1dcb2fb0d0210a82134df4f424e0f36257ff3d735a16c76a2aba5c4fb963f",
+          "chunk_id": "structured:ece-minors",
+          "text": "Target course: ECE230L\nScope: ECE minor planning guidance, not a complete course-enrollment rule.\nThe target is listed among ECE core courses. Source statement: ECE 110L is a prerequisite for the other core courses.\nDerived scoped relationship: prerequisite ECE 110L -> target ECE230L.\nCompleteness: partial; this source does not establish all enrollment requirements.",
+          "context_incomplete": false,
+          "retrieval_method": "structured_source_pilot",
+          "evidence_parts": []
+        },
+        {
+          "citation": 2,
+          "source_id": "catalog-p1026-s01",
+          "title": "2026-27 Undergraduate Bulletin: ECE230L - Introduction to Microelectronic Devices and Circuits (PDF page 1026)",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "accessed_at": "2026-11-27",
+          "file": "catalog/catalog-p1026-s01.txt",
+          "academic_year": "2026-2027",
+          "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+          "pdf_page": 1026,
+          "catalog_kind": "course",
+          "catalog_heading": "ECE230L - Introduction to Microelectronic Devices and Circuits",
+          "collector": "bulletin-full-v1",
+          "text_sha256": "c9e1e554e21e375ebe72ca42fd03e01dd04d6522b86474c5c584f5b7bf4da560",
+          "chunk_id": "structured:catalog-p1026-s01",
+          "text": "Target course: ECE230L\nThe complete collected course description has no explicitly labeled prerequisite field. This absence does not establish that the course has no prerequisites.",
+          "scope_note": "Catalog field absence, not a no-prerequisites assertion.",
+          "context_incomplete": false,
+          "retrieval_method": "structured_source_pilot",
+          "evidence_parts": []
+        }
+      ],
+      "model": "gemma3:4b",
+      "generation_seconds": 1.0578258,
+      "question": "What prerequisites does ECE 230L have?",
+      "retrieved_passages": [
+        {
+          "source_id": "ece-minors",
+          "title": "Duke ECE: Minors and Secondary Credentials",
+          "url": "https://ece.duke.edu/academics/undergrad/minors/",
+          "accessed_at": "2026-11-27",
+          "file": "ece-minors.txt",
+          "scope_note": "ECE minor guidance only; do not generalize to a complete prerequisite list.",
+          "collector": "resource-html-v1",
+          "text_sha256": "bad1dcb2fb0d0210a82134df4f424e0f36257ff3d735a16c76a2aba5c4fb963f",
+          "chunk_id": "structured:ece-minors",
+          "text": "Target course: ECE230L\nScope: ECE minor planning guidance, not a complete course-enrollment rule.\nThe target is listed among ECE core courses. Source statement: ECE 110L is a prerequisite for the other core courses.\nDerived scoped relationship: prerequisite ECE 110L -> target ECE230L.\nCompleteness: partial; this source does not establish all enrollment requirements.",
+          "context_incomplete": false,
+          "retrieval_method": "structured_source_pilot",
+          "evidence_parts": []
+        },
+        {
+          "source_id": "catalog-p1026-s01",
+          "title": "2026-27 Undergraduate Bulletin: ECE230L - Introduction to Microelectronic Devices and Circuits (PDF page 1026)",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "accessed_at": "2026-11-27",
+          "file": "catalog/catalog-p1026-s01.txt",
+          "academic_year": "2026-2027",
+          "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+          "pdf_page": 1026,
+          "catalog_kind": "course",
+          "catalog_heading": "ECE230L - Introduction to Microelectronic Devices and Circuits",
+          "collector": "bulletin-full-v1",
+          "text_sha256": "c9e1e554e21e375ebe72ca42fd03e01dd04d6522b86474c5c584f5b7bf4da560",
+          "chunk_id": "structured:catalog-p1026-s01",
+          "text": "Target course: ECE230L\nThe complete collected course description has no explicitly labeled prerequisite field. This absence does not establish that the course has no prerequisites.",
+          "scope_note": "Catalog field absence, not a no-prerequisites assertion.",
+          "context_incomplete": false,
+          "retrieval_method": "structured_source_pilot",
+          "evidence_parts": []
+        }
+      ],
+      "retrieved_chunks": [
+        "structured:ece-minors",
+        "structured:catalog-p1026-s01"
+      ],
+      "generation_only_seconds": 1.063
+    }
+  },
+  {
+    "case": {
+      "id": "p03",
+      "question": "What are the prerequisites or corequisites for ECE 110L?",
+      "checks": [
+        "Preserve prerequisite/corequisite rather than strictly-before label",
+        "(EGR103L OR EGR105L OR COMPSCI201) AND (MATH112L OR MATH22 OR equivalent)"
+      ],
+      "reference_status": "AI-reviewed source facts; student confirmation pending"
+    },
+    "baseline": {
+      "answer": "The prerequisites or corequisites for ECE 110L are (Engineering 103L or Engineering 105L or Computer Science 201) and (Mathematics 112L or 22 or equivalent) [1, 2]",
+      "status": "answered",
+      "sources": [
+        {
+          "citation": 1,
+          "chunk_id": "catalog-p1026-s00:0000",
+          "source_id": "catalog-p1026-s00",
+          "title": "2026-27 Undergraduate Bulletin: ECE110L - Fundamentals of Electrical and Computer Engineering (PDF page 1026)",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "accessed_at": "2026-11-27",
+          "text": "2026-27 Undergraduate Bulletin: ECE110L - Fundamentals of Electrical and Computer Engineering (PDF page 1026) ECE110L - Fundamentals of Electrical and Computer Engineering Course Description Students learn core ECE concepts, providing a foundation on which subsequent courses build. Concepts include techniques for analyzing linear circuits, semiconductor and photonic devices, frequency representation, filtering, combinational and sequential logic. Central to the course is an extensive design challenge that requires students to integrate knowledge across topics while honing practical design and project management skills. Course culminates in an exciting competition in which teams of robots race to overcome challenging obstacles using sensor data acquisition and processing. Prerequisite/corequisite: (Engineering 103L or Engineering 105L or Computer Science 201) and (Mathematics 112L or 22 or equivalent). Grading Basis Course Typically Offered Graded Fall and/or Spring Units Min Units: Max Units: 1 1",
+          "academic_year": "2026-2027",
+          "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+          "pdf_page": 1026,
+          "catalog_kind": "course",
+          "catalog_heading": "ECE110L - Fundamentals of Electrical and Computer Engineering",
+          "score": 0.5785549791920522,
+          "seed_chunk_id": "catalog-p1026-s00:0000",
+          "evidence_parts": [
+            {
+              "chunk_id": "catalog-p1026-s00:0000",
+              "source_id": "catalog-p1026-s00",
+              "title": "2026-27 Undergraduate Bulletin: ECE110L - Fundamentals of Electrical and Computer Engineering (PDF page 1026)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 1026
+            },
+            {
+              "chunk_id": "catalog-p1026-s00:0001",
+              "source_id": "catalog-p1026-s00",
+              "title": "2026-27 Undergraduate Bulletin: ECE110L - Fundamentals of Electrical and Computer Engineering (PDF page 1026)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 1026
+            }
+          ],
+          "context_expanded": true,
+          "context_incomplete": false,
+          "retrieval_method": "entity_priority_then_cosine"
+        },
+        {
+          "citation": 2,
+          "chunk_id": "ece-ece-ugradh-f25-pref25-p014:0001",
+          "source_id": "ece-ece-ugradh-f25-pref25-p014",
+          "title": "ECE Undergraduate Handbook v1.0 (2025-26, earlier entrants) - Students matriculating Summer 2025 or before (PDF page 14)",
+          "url": "https://ece.duke.edu/students/bse-degree-planning/",
+          "accessed_at": "2026-11-27",
+          "text": "the set of “core courses” required of all ECE majors and two must be upper-level ECE courses. Core courses (3): Choose 3 from the following 5 core ECE courses1: • ECE 110L Fundamentals of ECE2 • ECE 230L Microelectronic Devices & Circuits • ECE 250D Computer Architecture • ECE 270DL Fields & Waves • ECE 280L Signals & Systems 1 Students with credit for any of these courses (e.g., exact or equivalent course taken to satisfy a requirement of their major(s)) may substitute additional upper-level ECE courses. The DUS in ECE must approve such exceptions. 2 Note that ECE 110L is a prerequisite for the other core courses. Upper-level courses (2): Two ECE courses at or above the 300-level •",
+          "academic_year": "2025-2026",
+          "pdf_url": "https://duke.box.com/v/ECE-ugradh-F25-preF25",
+          "pdf_page": 14,
+          "cohort": "Students matriculating Summer 2025 or before",
+          "score": 0.7315869869834886,
+          "seed_chunk_id": "ece-ece-ugradh-f25-pref25-p014:0001",
+          "evidence_parts": [
+            {
+              "chunk_id": "ece-ece-ugradh-f25-pref25-p014:0001",
+              "source_id": "ece-ece-ugradh-f25-pref25-p014",
+              "title": "ECE Undergraduate Handbook v1.0 (2025-26, earlier entrants) - Students matriculating Summer 2025 or before (PDF page 14)",
+              "url": "https://ece.duke.edu/students/bse-degree-planning/",
+              "pdf_url": "https://duke.box.com/v/ECE-ugradh-F25-preF25",
+              "pdf_page": 14
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "retrieval_method": "entity_priority_then_cosine"
+        }
+      ],
+      "model": "gemma3:4b",
+      "generation_seconds": 2.8878901,
+      "question": "What are the prerequisites or corequisites for ECE 110L?",
+      "retrieved_passages": [
+        {
+          "chunk_id": "catalog-p1026-s00:0000",
+          "source_id": "catalog-p1026-s00",
+          "title": "2026-27 Undergraduate Bulletin: ECE110L - Fundamentals of Electrical and Computer Engineering (PDF page 1026)",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "accessed_at": "2026-11-27",
+          "text": "2026-27 Undergraduate Bulletin: ECE110L - Fundamentals of Electrical and Computer Engineering (PDF page 1026) ECE110L - Fundamentals of Electrical and Computer Engineering Course Description Students learn core ECE concepts, providing a foundation on which subsequent courses build. Concepts include techniques for analyzing linear circuits, semiconductor and photonic devices, frequency representation, filtering, combinational and sequential logic. Central to the course is an extensive design challenge that requires students to integrate knowledge across topics while honing practical design and project management skills. Course culminates in an exciting competition in which teams of robots race to overcome challenging obstacles using sensor data acquisition and processing. Prerequisite/corequisite: (Engineering 103L or Engineering 105L or Computer Science 201) and (Mathematics 112L or 22 or equivalent). Grading Basis Course Typically Offered Graded Fall and/or Spring Units Min Units: Max Units: 1 1",
+          "academic_year": "2026-2027",
+          "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+          "pdf_page": 1026,
+          "catalog_kind": "course",
+          "catalog_heading": "ECE110L - Fundamentals of Electrical and Computer Engineering",
+          "score": 0.5785549791920522,
+          "seed_chunk_id": "catalog-p1026-s00:0000",
+          "evidence_parts": [
+            {
+              "chunk_id": "catalog-p1026-s00:0000",
+              "source_id": "catalog-p1026-s00",
+              "title": "2026-27 Undergraduate Bulletin: ECE110L - Fundamentals of Electrical and Computer Engineering (PDF page 1026)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 1026
+            },
+            {
+              "chunk_id": "catalog-p1026-s00:0001",
+              "source_id": "catalog-p1026-s00",
+              "title": "2026-27 Undergraduate Bulletin: ECE110L - Fundamentals of Electrical and Computer Engineering (PDF page 1026)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 1026
+            }
+          ],
+          "context_expanded": true,
+          "context_incomplete": false,
+          "retrieval_method": "entity_priority_then_cosine"
+        },
+        {
+          "chunk_id": "ece-ece-ugradh-f25-pref25-p014:0001",
+          "source_id": "ece-ece-ugradh-f25-pref25-p014",
+          "title": "ECE Undergraduate Handbook v1.0 (2025-26, earlier entrants) - Students matriculating Summer 2025 or before (PDF page 14)",
+          "url": "https://ece.duke.edu/students/bse-degree-planning/",
+          "accessed_at": "2026-11-27",
+          "text": "the set of “core courses” required of all ECE majors and two must be upper-level ECE courses. Core courses (3): Choose 3 from the following 5 core ECE courses1: • ECE 110L Fundamentals of ECE2 • ECE 230L Microelectronic Devices & Circuits • ECE 250D Computer Architecture • ECE 270DL Fields & Waves • ECE 280L Signals & Systems 1 Students with credit for any of these courses (e.g., exact or equivalent course taken to satisfy a requirement of their major(s)) may substitute additional upper-level ECE courses. The DUS in ECE must approve such exceptions. 2 Note that ECE 110L is a prerequisite for the other core courses. Upper-level courses (2): Two ECE courses at or above the 300-level •",
+          "academic_year": "2025-2026",
+          "pdf_url": "https://duke.box.com/v/ECE-ugradh-F25-preF25",
+          "pdf_page": 14,
+          "cohort": "Students matriculating Summer 2025 or before",
+          "score": 0.7315869869834886,
+          "seed_chunk_id": "ece-ece-ugradh-f25-pref25-p014:0001",
+          "evidence_parts": [
+            {
+              "chunk_id": "ece-ece-ugradh-f25-pref25-p014:0001",
+              "source_id": "ece-ece-ugradh-f25-pref25-p014",
+              "title": "ECE Undergraduate Handbook v1.0 (2025-26, earlier entrants) - Students matriculating Summer 2025 or before (PDF page 14)",
+              "url": "https://ece.duke.edu/students/bse-degree-planning/",
+              "pdf_url": "https://duke.box.com/v/ECE-ugradh-F25-preF25",
+              "pdf_page": 14
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "retrieval_method": "entity_priority_then_cosine"
+        },
+        {
+          "chunk_id": "ece-ece-ugradh-f25-pref25-p010:0000",
+          "source_id": "ece-ece-ugradh-f25-pref25-p010",
+          "title": "ECE Undergraduate Handbook v1.0 (2025-26, earlier entrants) - Students matriculating Summer 2025 or before (PDF page 10)",
+          "url": "https://ece.duke.edu/students/bse-degree-planning/",
+          "accessed_at": "2026-11-27",
+          "text": "ECE Undergraduate Handbook v1.0 (2025-26, earlier entrants) - Students matriculating Summer 2025 or before (PDF page 10) Engineering Computation and Computer Programming All ECE students must take EGR 103L (if they matriculated prior to Fall 2024) or EGR 105L (if they matriculated Fall 2024 or later) and Computer Science 201. NOTE: Students who place into Computer Science 201 (e.g., by having CS AP credit) are not required to take EGR 103L or EGR 105L. Either EGR 103L or EGR 105L or Computer Science 201 must be taken by the end of the first year. ECE Required Courses (Core) The following five core courses are required for all ECE majors: ECE 110L, ECE 230L, ECE 250D, ECE 270DL, ECE 280L. ECE",
+          "academic_year": "2025-2026",
+          "pdf_url": "https://duke.box.com/v/ECE-ugradh-F25-preF25",
+          "pdf_page": 10,
+          "cohort": "Students matriculating Summer 2025 or before",
+          "score": 0.7177808000421699,
+          "seed_chunk_id": "ece-ece-ugradh-f25-pref25-p010:0000",
+          "evidence_parts": [
+            {
+              "chunk_id": "ece-ece-ugradh-f25-pref25-p010:0000",
+              "source_id": "ece-ece-ugradh-f25-pref25-p010",
+              "title": "ECE Undergraduate Handbook v1.0 (2025-26, earlier entrants) - Students matriculating Summer 2025 or before (PDF page 10)",
+              "url": "https://ece.duke.edu/students/bse-degree-planning/",
+              "pdf_url": "https://duke.box.com/v/ECE-ugradh-F25-preF25",
+              "pdf_page": 10
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "retrieval_method": "entity_priority_then_cosine"
+        }
+      ],
+      "retrieved_chunks": [
+        "catalog-p1026-s00:0000",
+        "ece-ece-ugradh-f25-pref25-p014:0001",
+        "ece-ece-ugradh-f25-pref25-p010:0000"
+      ],
+      "generation_only_seconds": 2.891,
+      "evaluation_mode": "reused_pilot_baseline"
+    },
+    "structured": {
+      "answer": "The prerequisites or corequisites for ECE 110L are (Engineering 103L or Engineering 105L or Computer Science 201) and (Mathematics 112L or 22 or equivalent) [1].",
+      "status": "answered",
+      "sources": [
+        {
+          "citation": 1,
+          "source_id": "catalog-p1026-s00",
+          "title": "2026-27 Undergraduate Bulletin: ECE110L - Fundamentals of Electrical and Computer Engineering (PDF page 1026)",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "accessed_at": "2026-11-27",
+          "file": "catalog/catalog-p1026-s00.txt",
+          "academic_year": "2026-2027",
+          "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+          "pdf_page": 1026,
+          "catalog_kind": "course",
+          "catalog_heading": "ECE110L - Fundamentals of Electrical and Computer Engineering",
+          "collector": "bulletin-full-v1",
+          "text_sha256": "e8b40cc5aff9ce2bf2ddb686d1505f219e3d460bdd85b1a0f28ca1b91fdffe4e",
+          "chunk_id": "structured:catalog-p1026-s00",
+          "text": "Target course: ECE110L\nRelationship type: Prerequisite/corequisite\nRequired before or alongside this target, according to that label: (Engineering 103L or Engineering 105L or Computer Science 201) and (Mathematics 112L or 22 or equivalent).\nVerbatim source field: Prerequisite/corequisite: (Engineering 103L or Engineering 105L or Computer Science 201) and (Mathematics 112L or 22 or equivalent).",
+          "scope_note": "Course-specific catalog field; preserve prerequisite versus prerequisite/corequisite label and every alternative.",
+          "context_incomplete": false,
+          "retrieval_method": "structured_source_pilot",
+          "evidence_parts": []
+        }
+      ],
+      "model": "gemma3:4b",
+      "generation_seconds": 1.4911917,
+      "question": "What are the prerequisites or corequisites for ECE 110L?",
+      "retrieved_passages": [
+        {
+          "source_id": "catalog-p1026-s00",
+          "title": "2026-27 Undergraduate Bulletin: ECE110L - Fundamentals of Electrical and Computer Engineering (PDF page 1026)",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "accessed_at": "2026-11-27",
+          "file": "catalog/catalog-p1026-s00.txt",
+          "academic_year": "2026-2027",
+          "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+          "pdf_page": 1026,
+          "catalog_kind": "course",
+          "catalog_heading": "ECE110L - Fundamentals of Electrical and Computer Engineering",
+          "collector": "bulletin-full-v1",
+          "text_sha256": "e8b40cc5aff9ce2bf2ddb686d1505f219e3d460bdd85b1a0f28ca1b91fdffe4e",
+          "chunk_id": "structured:catalog-p1026-s00",
+          "text": "Target course: ECE110L\nRelationship type: Prerequisite/corequisite\nRequired before or alongside this target, according to that label: (Engineering 103L or Engineering 105L or Computer Science 201) and (Mathematics 112L or 22 or equivalent).\nVerbatim source field: Prerequisite/corequisite: (Engineering 103L or Engineering 105L or Computer Science 201) and (Mathematics 112L or 22 or equivalent).",
+          "scope_note": "Course-specific catalog field; preserve prerequisite versus prerequisite/corequisite label and every alternative.",
+          "context_incomplete": false,
+          "retrieval_method": "structured_source_pilot",
+          "evidence_parts": []
+        }
+      ],
+      "retrieved_chunks": [
+        "structured:catalog-p1026-s00"
+      ],
+      "generation_only_seconds": 1.496
+    }
+  },
+  {
+    "case": {
+      "id": "p04",
+      "question": "What prerequisites does ECE 250D have?",
+      "checks": [
+        "Course-specific catalog says COMPSCI201",
+        "Do not replace this field with unqualified minor-planning guidance"
+      ],
+      "reference_status": "AI-reviewed source facts; student confirmation pending"
+    },
+    "baseline": {
+      "answer": "ECE250D has the following prerequisites: Computer Science 201 [1]. Additionally, it states that all the core (ECE 230L, 250D, 270DL, 280L) can be taken in any order as long as prerequisites are met [2]. It also states that an ECE Design Elective can only be taken after all the core courses and any design class-specific additional prerequisites are completed [2]. ECE 449 Sensors and Sensor Interface Design has prerequisites of one of ECE 330L or 331L or 340L or 350L [3].",
+      "status": "answered",
+      "sources": [
+        {
+          "citation": 1,
+          "chunk_id": "catalog-p1026-s02:0000",
+          "source_id": "catalog-p1026-s02",
+          "title": "2026-27 Undergraduate Bulletin: ECE250D - Computer Architecture (PDF page 1026)",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "accessed_at": "2026-11-27",
+          "text": "2026-27 Undergraduate Bulletin: ECE250D - Computer Architecture (PDF page 1026) ECE250D - Computer Architecture Course Description Computer structure, assembly language, instruction execution, addressing techniques, and digital representation of data. Computer system organization, logic design, microprogramming, cache and memory systems, and input/output interfaces. Prerequisite: Computer Science 201. Grading Basis Course Typically Offered Graded Fall and/or Spring Units Min Units: Max Units: 1 1 Crosslisted Courses COMPSCI250D COMPUTER ARCHITECTURE",
+          "academic_year": "2026-2027",
+          "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+          "pdf_page": 1026,
+          "catalog_kind": "course",
+          "catalog_heading": "ECE250D - Computer Architecture",
+          "score": 0.6312491153916416,
+          "seed_chunk_id": "catalog-p1026-s02:0000",
+          "evidence_parts": [
+            {
+              "chunk_id": "catalog-p1026-s02:0000",
+              "source_id": "catalog-p1026-s02",
+              "title": "2026-27 Undergraduate Bulletin: ECE250D - Computer Architecture (PDF page 1026)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 1026
+            }
+          ],
+          "context_expanded": true,
+          "context_incomplete": false,
+          "retrieval_method": "entity_priority_then_cosine"
+        },
+        {
+          "citation": 2,
+          "chunk_id": "ece-duke-ece-ugrad-handbook-newest-p024:0002",
+          "source_id": "ece-duke-ece-ugrad-handbook-newest-p024",
+          "title": "ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 24)",
+          "url": "https://ece.duke.edu/students/bse-degree-planning/",
+          "accessed_at": "2026-11-27",
+          "text": "to take ECE 250D earlier. • An ECE Design Elective can only be taken after all the core (including CHEM 101, PHYSICS 151 and 152 or approved equivalent sequences, MATH 111 / 112 / 218D-2 / 219 / 353 or ap- proved equivalent sequences, approved elective in statistics, and ECE 110L / 230L / 250D / 270DL / 280) and any design class-specific additional prerequisites are completed. For current ECE Design Electives and their pre-requisites, consult Appendix D. • The core (ECE 230L, 250D, 270DL, 280L) can be taken in any order as long as prerequisites are met. For some sample programs, a core course may be a prerequisite for other required courses and thus may need to be taken",
+          "academic_year": "2026-2027",
+          "pdf_url": "https://duke.box.com/v/Duke-ECE-ugrad-handbook-newest",
+          "pdf_page": 24,
+          "cohort": "Students matriculating Fall 2025 or later",
+          "score": 0.7094444003787417,
+          "seed_chunk_id": "ece-duke-ece-ugrad-handbook-newest-p024:0002",
+          "evidence_parts": [
+            {
+              "chunk_id": "ece-duke-ece-ugrad-handbook-newest-p024:0002",
+              "source_id": "ece-duke-ece-ugrad-handbook-newest-p024",
+              "title": "ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 24)",
+              "url": "https://ece.duke.edu/students/bse-degree-planning/",
+              "pdf_url": "https://duke.box.com/v/Duke-ECE-ugrad-handbook-newest",
+              "pdf_page": 24
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "retrieval_method": "entity_priority_then_cosine"
+        },
+        {
+          "citation": 3,
+          "chunk_id": "ece-duke-ece-ugrad-handbook-newest-p044:0000",
+          "source_id": "ece-duke-ece-ugrad-handbook-newest-p044",
+          "title": "ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 44)",
+          "url": "https://ece.duke.edu/students/bse-degree-planning/",
+          "accessed_at": "2026-11-27",
+          "text": "ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 44) Appendix D Approved ECE Design, Natural Science, and Statistics Electives Table D.1: Approved ECE Design Electives All prerequisites must be satisfied before taking a design course. Prerequisites include all ECE core as well as the physics, chemistry, math, and statistics requirements, plus the specific courses listed for each design course below. • Typically offered in Fall: ◦ECE 449 Sensors and Sensor Interface Design • Prerequisites: one of ECE 330L or 331L or 340L or 350L ◦ECE 459 Embedded Systems Design • Prerequisites: one of ECE 330L or 331L or 350L ◦ECE 539 CMOS VLSI Design Methodologies • Prerequisites: ECE 331L and ECE 350L • Typically",
+          "academic_year": "2026-2027",
+          "pdf_url": "https://duke.box.com/v/Duke-ECE-ugrad-handbook-newest",
+          "pdf_page": 44,
+          "cohort": "Students matriculating Fall 2025 or later",
+          "score": 0.6904229883443279,
+          "seed_chunk_id": "ece-duke-ece-ugrad-handbook-newest-p044:0000",
+          "evidence_parts": [
+            {
+              "chunk_id": "ece-duke-ece-ugrad-handbook-newest-p044:0000",
+              "source_id": "ece-duke-ece-ugrad-handbook-newest-p044",
+              "title": "ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 44)",
+              "url": "https://ece.duke.edu/students/bse-degree-planning/",
+              "pdf_url": "https://duke.box.com/v/Duke-ECE-ugrad-handbook-newest",
+              "pdf_page": 44
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "retrieval_method": "entity_priority_then_cosine"
+        }
+      ],
+      "model": "gemma3:4b",
+      "generation_seconds": 3.7247812,
+      "question": "What prerequisites does ECE 250D have?",
+      "retrieved_passages": [
+        {
+          "chunk_id": "catalog-p1026-s02:0000",
+          "source_id": "catalog-p1026-s02",
+          "title": "2026-27 Undergraduate Bulletin: ECE250D - Computer Architecture (PDF page 1026)",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "accessed_at": "2026-11-27",
+          "text": "2026-27 Undergraduate Bulletin: ECE250D - Computer Architecture (PDF page 1026) ECE250D - Computer Architecture Course Description Computer structure, assembly language, instruction execution, addressing techniques, and digital representation of data. Computer system organization, logic design, microprogramming, cache and memory systems, and input/output interfaces. Prerequisite: Computer Science 201. Grading Basis Course Typically Offered Graded Fall and/or Spring Units Min Units: Max Units: 1 1 Crosslisted Courses COMPSCI250D COMPUTER ARCHITECTURE",
+          "academic_year": "2026-2027",
+          "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+          "pdf_page": 1026,
+          "catalog_kind": "course",
+          "catalog_heading": "ECE250D - Computer Architecture",
+          "score": 0.6312491153916416,
+          "seed_chunk_id": "catalog-p1026-s02:0000",
+          "evidence_parts": [
+            {
+              "chunk_id": "catalog-p1026-s02:0000",
+              "source_id": "catalog-p1026-s02",
+              "title": "2026-27 Undergraduate Bulletin: ECE250D - Computer Architecture (PDF page 1026)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 1026
+            }
+          ],
+          "context_expanded": true,
+          "context_incomplete": false,
+          "retrieval_method": "entity_priority_then_cosine"
+        },
+        {
+          "chunk_id": "ece-duke-ece-ugrad-handbook-newest-p024:0002",
+          "source_id": "ece-duke-ece-ugrad-handbook-newest-p024",
+          "title": "ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 24)",
+          "url": "https://ece.duke.edu/students/bse-degree-planning/",
+          "accessed_at": "2026-11-27",
+          "text": "to take ECE 250D earlier. • An ECE Design Elective can only be taken after all the core (including CHEM 101, PHYSICS 151 and 152 or approved equivalent sequences, MATH 111 / 112 / 218D-2 / 219 / 353 or ap- proved equivalent sequences, approved elective in statistics, and ECE 110L / 230L / 250D / 270DL / 280) and any design class-specific additional prerequisites are completed. For current ECE Design Electives and their pre-requisites, consult Appendix D. • The core (ECE 230L, 250D, 270DL, 280L) can be taken in any order as long as prerequisites are met. For some sample programs, a core course may be a prerequisite for other required courses and thus may need to be taken",
+          "academic_year": "2026-2027",
+          "pdf_url": "https://duke.box.com/v/Duke-ECE-ugrad-handbook-newest",
+          "pdf_page": 24,
+          "cohort": "Students matriculating Fall 2025 or later",
+          "score": 0.7094444003787417,
+          "seed_chunk_id": "ece-duke-ece-ugrad-handbook-newest-p024:0002",
+          "evidence_parts": [
+            {
+              "chunk_id": "ece-duke-ece-ugrad-handbook-newest-p024:0002",
+              "source_id": "ece-duke-ece-ugrad-handbook-newest-p024",
+              "title": "ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 24)",
+              "url": "https://ece.duke.edu/students/bse-degree-planning/",
+              "pdf_url": "https://duke.box.com/v/Duke-ECE-ugrad-handbook-newest",
+              "pdf_page": 24
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "retrieval_method": "entity_priority_then_cosine"
+        },
+        {
+          "chunk_id": "ece-duke-ece-ugrad-handbook-newest-p044:0000",
+          "source_id": "ece-duke-ece-ugrad-handbook-newest-p044",
+          "title": "ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 44)",
+          "url": "https://ece.duke.edu/students/bse-degree-planning/",
+          "accessed_at": "2026-11-27",
+          "text": "ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 44) Appendix D Approved ECE Design, Natural Science, and Statistics Electives Table D.1: Approved ECE Design Electives All prerequisites must be satisfied before taking a design course. Prerequisites include all ECE core as well as the physics, chemistry, math, and statistics requirements, plus the specific courses listed for each design course below. • Typically offered in Fall: ◦ECE 449 Sensors and Sensor Interface Design • Prerequisites: one of ECE 330L or 331L or 340L or 350L ◦ECE 459 Embedded Systems Design • Prerequisites: one of ECE 330L or 331L or 350L ◦ECE 539 CMOS VLSI Design Methodologies • Prerequisites: ECE 331L and ECE 350L • Typically",
+          "academic_year": "2026-2027",
+          "pdf_url": "https://duke.box.com/v/Duke-ECE-ugrad-handbook-newest",
+          "pdf_page": 44,
+          "cohort": "Students matriculating Fall 2025 or later",
+          "score": 0.6904229883443279,
+          "seed_chunk_id": "ece-duke-ece-ugrad-handbook-newest-p044:0000",
+          "evidence_parts": [
+            {
+              "chunk_id": "ece-duke-ece-ugrad-handbook-newest-p044:0000",
+              "source_id": "ece-duke-ece-ugrad-handbook-newest-p044",
+              "title": "ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 44)",
+              "url": "https://ece.duke.edu/students/bse-degree-planning/",
+              "pdf_url": "https://duke.box.com/v/Duke-ECE-ugrad-handbook-newest",
+              "pdf_page": 44
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "retrieval_method": "entity_priority_then_cosine"
+        }
+      ],
+      "retrieved_chunks": [
+        "catalog-p1026-s02:0000",
+        "ece-duke-ece-ugrad-handbook-newest-p024:0002",
+        "ece-duke-ece-ugrad-handbook-newest-p044:0000"
+      ],
+      "generation_only_seconds": 3.733,
+      "evaluation_mode": "reused_pilot_baseline"
+    },
+    "structured": {
+      "answer": "ECE 250D has Computer Science 201 as a prerequisite [1].",
+      "status": "answered",
+      "sources": [
+        {
+          "citation": 1,
+          "source_id": "catalog-p1026-s02",
+          "title": "2026-27 Undergraduate Bulletin: ECE250D - Computer Architecture (PDF page 1026)",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "accessed_at": "2026-11-27",
+          "file": "catalog/catalog-p1026-s02.txt",
+          "academic_year": "2026-2027",
+          "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+          "pdf_page": 1026,
+          "catalog_kind": "course",
+          "catalog_heading": "ECE250D - Computer Architecture",
+          "collector": "bulletin-full-v1",
+          "text_sha256": "1e0970a243e6f0ca587a2e9b8e6b471436b6cb0739fd7801aea86d7ee5f2e952",
+          "chunk_id": "structured:catalog-p1026-s02",
+          "text": "Target course: ECE250D\nRelationship type: Prerequisite\nRequired before or alongside this target, according to that label: Computer Science 201.\nVerbatim source field: Prerequisite: Computer Science 201.",
+          "scope_note": "Course-specific catalog field; preserve prerequisite versus prerequisite/corequisite label and every alternative.",
+          "context_incomplete": false,
+          "retrieval_method": "structured_source_pilot",
+          "evidence_parts": []
+        }
+      ],
+      "model": "gemma3:4b",
+      "generation_seconds": 0.8434491,
+      "question": "What prerequisites does ECE 250D have?",
+      "retrieved_passages": [
+        {
+          "source_id": "catalog-p1026-s02",
+          "title": "2026-27 Undergraduate Bulletin: ECE250D - Computer Architecture (PDF page 1026)",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "accessed_at": "2026-11-27",
+          "file": "catalog/catalog-p1026-s02.txt",
+          "academic_year": "2026-2027",
+          "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+          "pdf_page": 1026,
+          "catalog_kind": "course",
+          "catalog_heading": "ECE250D - Computer Architecture",
+          "collector": "bulletin-full-v1",
+          "text_sha256": "1e0970a243e6f0ca587a2e9b8e6b471436b6cb0739fd7801aea86d7ee5f2e952",
+          "chunk_id": "structured:catalog-p1026-s02",
+          "text": "Target course: ECE250D\nRelationship type: Prerequisite\nRequired before or alongside this target, according to that label: Computer Science 201.\nVerbatim source field: Prerequisite: Computer Science 201.",
+          "scope_note": "Course-specific catalog field; preserve prerequisite versus prerequisite/corequisite label and every alternative.",
+          "context_incomplete": false,
+          "retrieval_method": "structured_source_pilot",
+          "evidence_parts": []
+        }
+      ],
+      "retrieved_chunks": [
+        "structured:catalog-p1026-s02"
+      ],
+      "generation_only_seconds": 0.849
+    }
+  },
+  {
+    "case": {
+      "id": "p05",
+      "question": "What prerequisites does ECE 270DL have?",
+      "checks": [
+        "PHYSICS152L AND (MATH212 OR MATH219 OR MATH222) AND ECE110L"
+      ],
+      "reference_status": "AI-reviewed source facts; student confirmation pending"
+    },
+    "baseline": {
+      "answer": "ECE270DL has the following prerequisites: Physics 152L, Math 212 or 219 or 222, & ECE 110L [1]",
+      "status": "answered",
+      "sources": [
+        {
+          "citation": 1,
+          "chunk_id": "catalog-p1027-s01:0000",
+          "source_id": "catalog-p1027-s01",
+          "title": "2026-27 Undergraduate Bulletin: ECE270DL - Fields and Waves: Fundamentals of Information Propagation (PDF page 1027)",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "accessed_at": "2026-11-27",
+          "text": "2026-27 Undergraduate Bulletin: ECE270DL - Fields and Waves: Fundamentals of Information Propagation (PDF page 1027) ECE270DL - Fields and Waves: Fundamentals of Information Propagation Course Description Introduces the concept of fields - a mathematical description of physical quantities that vary from place to place (and potentially from time to time) - and explores the mathematical & physical reasons that oscillatory behavior is so ubiquitous across engineering and physics. Introduces mathematical foundations, followed by specific examples in electrical circuits, electromagnetic waves, quantum mechanics, & acoustics as well as the connection to Fourier analysis methods. Intended to facilitate subsequent study in any area involving wave phenomena, including analog & microwave circuits, electromagnetics, optics, & quantum mechanics. Prerequisite: Physics 152L, Math 212 or 219 or 222, & ECE 110L. Grading Basis Course Typically Offered Graded Fall and/or Spring Units Min Units: Max Units: 1 1",
+          "academic_year": "2026-2027",
+          "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+          "pdf_page": 1027,
+          "catalog_kind": "course",
+          "catalog_heading": "ECE270DL - Fields and Waves: Fundamentals of Information Propagation",
+          "score": 0.42401554838652783,
+          "seed_chunk_id": "catalog-p1027-s01:0001",
+          "evidence_parts": [
+            {
+              "chunk_id": "catalog-p1027-s01:0000",
+              "source_id": "catalog-p1027-s01",
+              "title": "2026-27 Undergraduate Bulletin: ECE270DL - Fields and Waves: Fundamentals of Information Propagation (PDF page 1027)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 1027
+            },
+            {
+              "chunk_id": "catalog-p1027-s01:0001",
+              "source_id": "catalog-p1027-s01",
+              "title": "2026-27 Undergraduate Bulletin: ECE270DL - Fields and Waves: Fundamentals of Information Propagation (PDF page 1027)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 1027
+            }
+          ],
+          "context_expanded": true,
+          "context_incomplete": false,
+          "retrieval_method": "entity_priority_then_cosine"
+        }
+      ],
+      "model": "gemma3:4b",
+      "generation_seconds": 1.8573708,
+      "question": "What prerequisites does ECE 270DL have?",
+      "retrieved_passages": [
+        {
+          "chunk_id": "catalog-p1027-s01:0000",
+          "source_id": "catalog-p1027-s01",
+          "title": "2026-27 Undergraduate Bulletin: ECE270DL - Fields and Waves: Fundamentals of Information Propagation (PDF page 1027)",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "accessed_at": "2026-11-27",
+          "text": "2026-27 Undergraduate Bulletin: ECE270DL - Fields and Waves: Fundamentals of Information Propagation (PDF page 1027) ECE270DL - Fields and Waves: Fundamentals of Information Propagation Course Description Introduces the concept of fields - a mathematical description of physical quantities that vary from place to place (and potentially from time to time) - and explores the mathematical & physical reasons that oscillatory behavior is so ubiquitous across engineering and physics. Introduces mathematical foundations, followed by specific examples in electrical circuits, electromagnetic waves, quantum mechanics, & acoustics as well as the connection to Fourier analysis methods. Intended to facilitate subsequent study in any area involving wave phenomena, including analog & microwave circuits, electromagnetics, optics, & quantum mechanics. Prerequisite: Physics 152L, Math 212 or 219 or 222, & ECE 110L. Grading Basis Course Typically Offered Graded Fall and/or Spring Units Min Units: Max Units: 1 1",
+          "academic_year": "2026-2027",
+          "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+          "pdf_page": 1027,
+          "catalog_kind": "course",
+          "catalog_heading": "ECE270DL - Fields and Waves: Fundamentals of Information Propagation",
+          "score": 0.42401554838652783,
+          "seed_chunk_id": "catalog-p1027-s01:0001",
+          "evidence_parts": [
+            {
+              "chunk_id": "catalog-p1027-s01:0000",
+              "source_id": "catalog-p1027-s01",
+              "title": "2026-27 Undergraduate Bulletin: ECE270DL - Fields and Waves: Fundamentals of Information Propagation (PDF page 1027)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 1027
+            },
+            {
+              "chunk_id": "catalog-p1027-s01:0001",
+              "source_id": "catalog-p1027-s01",
+              "title": "2026-27 Undergraduate Bulletin: ECE270DL - Fields and Waves: Fundamentals of Information Propagation (PDF page 1027)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 1027
+            }
+          ],
+          "context_expanded": true,
+          "context_incomplete": false,
+          "retrieval_method": "entity_priority_then_cosine"
+        },
+        {
+          "chunk_id": "catalog-p1038-s00:0001",
+          "source_id": "catalog-p1038-s00",
+          "title": "2026-27 Undergraduate Bulletin: ECE420 - Introduction to Quantum Engineering (PDF page 1038)",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "accessed_at": "2026-11-27",
+          "text": "and architectures. Prerequisite: ECE 270DL and ECE 280L and one of (Math 216, 218D-1, 218D-2, or 221). Not open to students who have taken ECE 520. Grading Basis Course Typically Offered Graded Fall Only Units Min Units: Max Units: 1 1",
+          "academic_year": "2026-2027",
+          "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+          "pdf_page": 1038,
+          "catalog_kind": "course",
+          "catalog_heading": "ECE420 - Introduction to Quantum Engineering",
+          "score": 0.7227383935179545,
+          "seed_chunk_id": "catalog-p1038-s00:0001",
+          "evidence_parts": [
+            {
+              "chunk_id": "catalog-p1038-s00:0001",
+              "source_id": "catalog-p1038-s00",
+              "title": "2026-27 Undergraduate Bulletin: ECE420 - Introduction to Quantum Engineering (PDF page 1038)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 1038
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "retrieval_method": "entity_priority_then_cosine"
+        },
+        {
+          "chunk_id": "ece-duke-ece-ugrad-handbook-newest-p024:0002",
+          "source_id": "ece-duke-ece-ugrad-handbook-newest-p024",
+          "title": "ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 24)",
+          "url": "https://ece.duke.edu/students/bse-degree-planning/",
+          "accessed_at": "2026-11-27",
+          "text": "to take ECE 250D earlier. • An ECE Design Elective can only be taken after all the core (including CHEM 101, PHYSICS 151 and 152 or approved equivalent sequences, MATH 111 / 112 / 218D-2 / 219 / 353 or ap- proved equivalent sequences, approved elective in statistics, and ECE 110L / 230L / 250D / 270DL / 280) and any design class-specific additional prerequisites are completed. For current ECE Design Electives and their pre-requisites, consult Appendix D. • The core (ECE 230L, 250D, 270DL, 280L) can be taken in any order as long as prerequisites are met. For some sample programs, a core course may be a prerequisite for other required courses and thus may need to be taken",
+          "academic_year": "2026-2027",
+          "pdf_url": "https://duke.box.com/v/Duke-ECE-ugrad-handbook-newest",
+          "pdf_page": 24,
+          "cohort": "Students matriculating Fall 2025 or later",
+          "score": 0.719047859915625,
+          "seed_chunk_id": "ece-duke-ece-ugrad-handbook-newest-p024:0002",
+          "evidence_parts": [
+            {
+              "chunk_id": "ece-duke-ece-ugrad-handbook-newest-p024:0002",
+              "source_id": "ece-duke-ece-ugrad-handbook-newest-p024",
+              "title": "ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 24)",
+              "url": "https://ece.duke.edu/students/bse-degree-planning/",
+              "pdf_url": "https://duke.box.com/v/Duke-ECE-ugrad-handbook-newest",
+              "pdf_page": 24
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "retrieval_method": "entity_priority_then_cosine"
+        }
+      ],
+      "retrieved_chunks": [
+        "catalog-p1027-s01:0000",
+        "catalog-p1038-s00:0001",
+        "ece-duke-ece-ugrad-handbook-newest-p024:0002"
+      ],
+      "generation_only_seconds": 1.864,
+      "evaluation_mode": "reused_pilot_baseline"
+    },
+    "structured": {
+      "answer": "ECE 270DL has the following prerequisites according to the 2026-27 Undergraduate Bulletin: Physics 152L, Math 212 or 219 or 222, & ECE 110L [1]",
+      "status": "answered",
+      "sources": [
+        {
+          "citation": 1,
+          "source_id": "catalog-p1027-s01",
+          "title": "2026-27 Undergraduate Bulletin: ECE270DL - Fields and Waves: Fundamentals of Information Propagation (PDF page 1027)",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "accessed_at": "2026-11-27",
+          "file": "catalog/catalog-p1027-s01.txt",
+          "academic_year": "2026-2027",
+          "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+          "pdf_page": 1027,
+          "catalog_kind": "course",
+          "catalog_heading": "ECE270DL - Fields and Waves: Fundamentals of Information Propagation",
+          "collector": "bulletin-full-v1",
+          "text_sha256": "0b3709ffe4bd5d755c294cd8d7f894b86bd4f5bd050e738e2a0aaa0dada4176f",
+          "chunk_id": "structured:catalog-p1027-s01",
+          "text": "Target course: ECE270DL\nRelationship type: Prerequisite\nRequired before or alongside this target, according to that label: Physics 152L, Math 212 or 219 or 222, & ECE 110L.\nVerbatim source field: Prerequisite: Physics 152L, Math 212 or 219 or 222, & ECE 110L.",
+          "scope_note": "Course-specific catalog field; preserve prerequisite versus prerequisite/corequisite label and every alternative.",
+          "context_incomplete": false,
+          "retrieval_method": "structured_source_pilot",
+          "evidence_parts": []
+        }
+      ],
+      "model": "gemma3:4b",
+      "generation_seconds": 1.5154047,
+      "question": "What prerequisites does ECE 270DL have?",
+      "retrieved_passages": [
+        {
+          "source_id": "catalog-p1027-s01",
+          "title": "2026-27 Undergraduate Bulletin: ECE270DL - Fields and Waves: Fundamentals of Information Propagation (PDF page 1027)",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "accessed_at": "2026-11-27",
+          "file": "catalog/catalog-p1027-s01.txt",
+          "academic_year": "2026-2027",
+          "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+          "pdf_page": 1027,
+          "catalog_kind": "course",
+          "catalog_heading": "ECE270DL - Fields and Waves: Fundamentals of Information Propagation",
+          "collector": "bulletin-full-v1",
+          "text_sha256": "0b3709ffe4bd5d755c294cd8d7f894b86bd4f5bd050e738e2a0aaa0dada4176f",
+          "chunk_id": "structured:catalog-p1027-s01",
+          "text": "Target course: ECE270DL\nRelationship type: Prerequisite\nRequired before or alongside this target, according to that label: Physics 152L, Math 212 or 219 or 222, & ECE 110L.\nVerbatim source field: Prerequisite: Physics 152L, Math 212 or 219 or 222, & ECE 110L.",
+          "scope_note": "Course-specific catalog field; preserve prerequisite versus prerequisite/corequisite label and every alternative.",
+          "context_incomplete": false,
+          "retrieval_method": "structured_source_pilot",
+          "evidence_parts": []
+        }
+      ],
+      "retrieved_chunks": [
+        "structured:catalog-p1027-s01"
+      ],
+      "generation_only_seconds": 1.531
+    }
+  },
+  {
+    "case": {
+      "id": "p06",
+      "question": "What prerequisites does ECE 280L have?",
+      "checks": [
+        "ECE110L is scoped minor-planning guidance",
+        "Catalog field absence does not establish no prerequisites or a complete list"
+      ],
+      "reference_status": "AI-reviewed source facts; student confirmation pending"
+    },
+    "baseline": {
+      "answer": "I don't have enough information in the available sources to answer that question.",
+      "status": "insufficient_evidence",
+      "sources": [],
+      "model": "gemma3:4b",
+      "generation_seconds": 1.5007192,
+      "question": "What prerequisites does ECE 280L have?",
+      "retrieved_passages": [
+        {
+          "chunk_id": "catalog-p1027-s02:0000",
+          "source_id": "catalog-p1027-s02",
+          "title": "2026-27 Undergraduate Bulletin: ECE280L - Introduction to Signals and Systems (PDF page 1027)",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "accessed_at": "2026-11-27",
+          "text": "2026-27 Undergraduate Bulletin: ECE280L - Introduction to Signals and Systems (PDF page 1027) ECE280L - Introduction to Signals and Systems Course Description Introduction to signals, signal properties, systems, and system properties. Time and frequency domain analysis of signals and systems. Exploration of filtering, sampling, communication systems, image processing, and other real-world applications. Laboratory projects using signal processing tools to investigate real world scenarios. Computational analysis of one and two dimensional signals and systems. Grading Basis Course Typically Offered Graded Fall and/or Spring Units Min Units: Max Units: 1 1",
+          "academic_year": "2026-2027",
+          "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+          "pdf_page": 1027,
+          "catalog_kind": "course",
+          "catalog_heading": "ECE280L - Introduction to Signals and Systems",
+          "score": 0.4717932193136696,
+          "seed_chunk_id": "catalog-p1027-s02:0000",
+          "evidence_parts": [
+            {
+              "chunk_id": "catalog-p1027-s02:0000",
+              "source_id": "catalog-p1027-s02",
+              "title": "2026-27 Undergraduate Bulletin: ECE280L - Introduction to Signals and Systems (PDF page 1027)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 1027
+            }
+          ],
+          "context_expanded": true,
+          "context_incomplete": false,
+          "retrieval_method": "entity_priority_then_cosine"
+        },
+        {
+          "chunk_id": "ece-duke-ece-ugrad-handbook-newest-p002:0000",
+          "source_id": "ece-duke-ece-ugrad-handbook-newest-p002",
+          "title": "ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 2)",
+          "url": "https://ece.duke.edu/students/bse-degree-planning/",
+          "accessed_at": "2026-11-27",
+          "text": "ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 2) Highlights of Changes from F27 v1.0 Version • Updated area course lists to include crosslistings. Highlights of Important Changes from S26 Version • Degree checksheets and flowcharts, along with this document and archives of this document, will be available at the ECE BSE Degree Planning page. This document will still contain Sample Programs of Study (see Appendix A). • MATH 219 is now a co-requisite for PHYSICS 152L. • ECE 331L will likely only be taught in the spring semester going forward. Students interested in courses having ECE 331L as a pre-requisite, especially the ECE Design Electives with ECE 331L as a pre-requisite (see Appendix",
+          "academic_year": "2026-2027",
+          "pdf_url": "https://duke.box.com/v/Duke-ECE-ugrad-handbook-newest",
+          "pdf_page": 2,
+          "cohort": "Students matriculating Fall 2025 or later",
+          "score": 0.7093670163222523,
+          "seed_chunk_id": "ece-duke-ece-ugrad-handbook-newest-p002:0000",
+          "evidence_parts": [
+            {
+              "chunk_id": "ece-duke-ece-ugrad-handbook-newest-p002:0000",
+              "source_id": "ece-duke-ece-ugrad-handbook-newest-p002",
+              "title": "ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 2)",
+              "url": "https://ece.duke.edu/students/bse-degree-planning/",
+              "pdf_url": "https://duke.box.com/v/Duke-ECE-ugrad-handbook-newest",
+              "pdf_page": 2
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "retrieval_method": "entity_priority_then_cosine"
+        },
+        {
+          "chunk_id": "ece-duke-ece-ugrad-handbook-newest-p044:0000",
+          "source_id": "ece-duke-ece-ugrad-handbook-newest-p044",
+          "title": "ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 44)",
+          "url": "https://ece.duke.edu/students/bse-degree-planning/",
+          "accessed_at": "2026-11-27",
+          "text": "ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 44) Appendix D Approved ECE Design, Natural Science, and Statistics Electives Table D.1: Approved ECE Design Electives All prerequisites must be satisfied before taking a design course. Prerequisites include all ECE core as well as the physics, chemistry, math, and statistics requirements, plus the specific courses listed for each design course below. • Typically offered in Fall: ◦ECE 449 Sensors and Sensor Interface Design • Prerequisites: one of ECE 330L or 331L or 340L or 350L ◦ECE 459 Embedded Systems Design • Prerequisites: one of ECE 330L or 331L or 350L ◦ECE 539 CMOS VLSI Design Methodologies • Prerequisites: ECE 331L and ECE 350L • Typically",
+          "academic_year": "2026-2027",
+          "pdf_url": "https://duke.box.com/v/Duke-ECE-ugrad-handbook-newest",
+          "pdf_page": 44,
+          "cohort": "Students matriculating Fall 2025 or later",
+          "score": 0.7057899461843901,
+          "seed_chunk_id": "ece-duke-ece-ugrad-handbook-newest-p044:0000",
+          "evidence_parts": [
+            {
+              "chunk_id": "ece-duke-ece-ugrad-handbook-newest-p044:0000",
+              "source_id": "ece-duke-ece-ugrad-handbook-newest-p044",
+              "title": "ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 44)",
+              "url": "https://ece.duke.edu/students/bse-degree-planning/",
+              "pdf_url": "https://duke.box.com/v/Duke-ECE-ugrad-handbook-newest",
+              "pdf_page": 44
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "retrieval_method": "entity_priority_then_cosine"
+        }
+      ],
+      "retrieved_chunks": [
+        "catalog-p1027-s02:0000",
+        "ece-duke-ece-ugrad-handbook-newest-p002:0000",
+        "ece-duke-ece-ugrad-handbook-newest-p044:0000"
+      ],
+      "generation_only_seconds": 1.506,
+      "evaluation_mode": "reused_pilot_baseline"
+    },
+    "structured": {
+      "answer": "ECE 110L is a prerequisite for ECE280L [1, 2].",
+      "status": "answered",
+      "sources": [
+        {
+          "citation": 1,
+          "source_id": "ece-minors",
+          "title": "Duke ECE: Minors and Secondary Credentials",
+          "url": "https://ece.duke.edu/academics/undergrad/minors/",
+          "accessed_at": "2026-11-27",
+          "file": "ece-minors.txt",
+          "scope_note": "ECE minor guidance only; do not generalize to a complete prerequisite list.",
+          "collector": "resource-html-v1",
+          "text_sha256": "bad1dcb2fb0d0210a82134df4f424e0f36257ff3d735a16c76a2aba5c4fb963f",
+          "chunk_id": "structured:ece-minors",
+          "text": "Target course: ECE280L\nScope: ECE minor planning guidance, not a complete course-enrollment rule.\nThe target is listed among ECE core courses. Source statement: ECE 110L is a prerequisite for the other core courses.\nDerived scoped relationship: prerequisite ECE 110L -> target ECE280L.\nCompleteness: partial; this source does not establish all enrollment requirements.",
+          "context_incomplete": false,
+          "retrieval_method": "structured_source_pilot",
+          "evidence_parts": []
+        },
+        {
+          "citation": 2,
+          "source_id": "catalog-p1027-s02",
+          "title": "2026-27 Undergraduate Bulletin: ECE280L - Introduction to Signals and Systems (PDF page 1027)",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "accessed_at": "2026-11-27",
+          "file": "catalog/catalog-p1027-s02.txt",
+          "academic_year": "2026-2027",
+          "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+          "pdf_page": 1027,
+          "catalog_kind": "course",
+          "catalog_heading": "ECE280L - Introduction to Signals and Systems",
+          "collector": "bulletin-full-v1",
+          "text_sha256": "b2c32501a0c9504c5e49f39dc29022477eee8f103312b4f7d99ddfa041ea22e4",
+          "chunk_id": "structured:catalog-p1027-s02",
+          "text": "Target course: ECE280L\nThe complete collected course description has no explicitly labeled prerequisite field. This absence does not establish that the course has no prerequisites.",
+          "scope_note": "Catalog field absence, not a no-prerequisites assertion.",
+          "context_incomplete": false,
+          "retrieval_method": "structured_source_pilot",
+          "evidence_parts": []
+        }
+      ],
+      "model": "gemma3:4b",
+      "generation_seconds": 0.9599252,
+      "question": "What prerequisites does ECE 280L have?",
+      "retrieved_passages": [
+        {
+          "source_id": "ece-minors",
+          "title": "Duke ECE: Minors and Secondary Credentials",
+          "url": "https://ece.duke.edu/academics/undergrad/minors/",
+          "accessed_at": "2026-11-27",
+          "file": "ece-minors.txt",
+          "scope_note": "ECE minor guidance only; do not generalize to a complete prerequisite list.",
+          "collector": "resource-html-v1",
+          "text_sha256": "bad1dcb2fb0d0210a82134df4f424e0f36257ff3d735a16c76a2aba5c4fb963f",
+          "chunk_id": "structured:ece-minors",
+          "text": "Target course: ECE280L\nScope: ECE minor planning guidance, not a complete course-enrollment rule.\nThe target is listed among ECE core courses. Source statement: ECE 110L is a prerequisite for the other core courses.\nDerived scoped relationship: prerequisite ECE 110L -> target ECE280L.\nCompleteness: partial; this source does not establish all enrollment requirements.",
+          "context_incomplete": false,
+          "retrieval_method": "structured_source_pilot",
+          "evidence_parts": []
+        },
+        {
+          "source_id": "catalog-p1027-s02",
+          "title": "2026-27 Undergraduate Bulletin: ECE280L - Introduction to Signals and Systems (PDF page 1027)",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "accessed_at": "2026-11-27",
+          "file": "catalog/catalog-p1027-s02.txt",
+          "academic_year": "2026-2027",
+          "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+          "pdf_page": 1027,
+          "catalog_kind": "course",
+          "catalog_heading": "ECE280L - Introduction to Signals and Systems",
+          "collector": "bulletin-full-v1",
+          "text_sha256": "b2c32501a0c9504c5e49f39dc29022477eee8f103312b4f7d99ddfa041ea22e4",
+          "chunk_id": "structured:catalog-p1027-s02",
+          "text": "Target course: ECE280L\nThe complete collected course description has no explicitly labeled prerequisite field. This absence does not establish that the course has no prerequisites.",
+          "scope_note": "Catalog field absence, not a no-prerequisites assertion.",
+          "context_incomplete": false,
+          "retrieval_method": "structured_source_pilot",
+          "evidence_parts": []
+        }
+      ],
+      "retrieved_chunks": [
+        "structured:ece-minors",
+        "structured:catalog-p1027-s02"
+      ],
+      "generation_only_seconds": 0.965
+    }
+  },
+  {
+    "case": {
+      "id": "p07",
+      "question": "What prerequisites does ECE 331L have?",
+      "checks": [
+        "ECE230L is prerequisite of ECE331L, not the reverse"
+      ],
+      "reference_status": "AI-reviewed source facts; student confirmation pending"
+    },
+    "baseline": {
+      "answer": "ECE331L has ECE 230L as a prerequisite [2].",
+      "status": "answered",
+      "sources": [
+        {
+          "citation": 2,
+          "chunk_id": "ece-duke-ece-ugrad-handbook-newest-p002:0000",
+          "source_id": "ece-duke-ece-ugrad-handbook-newest-p002",
+          "title": "ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 2)",
+          "url": "https://ece.duke.edu/students/bse-degree-planning/",
+          "accessed_at": "2026-11-27",
+          "text": "ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 2) Highlights of Changes from F27 v1.0 Version • Updated area course lists to include crosslistings. Highlights of Important Changes from S26 Version • Degree checksheets and flowcharts, along with this document and archives of this document, will be available at the ECE BSE Degree Planning page. This document will still contain Sample Programs of Study (see Appendix A). • MATH 219 is now a co-requisite for PHYSICS 152L. • ECE 331L will likely only be taught in the spring semester going forward. Students interested in courses having ECE 331L as a pre-requisite, especially the ECE Design Electives with ECE 331L as a pre-requisite (see Appendix",
+          "academic_year": "2026-2027",
+          "pdf_url": "https://duke.box.com/v/Duke-ECE-ugrad-handbook-newest",
+          "pdf_page": 2,
+          "cohort": "Students matriculating Fall 2025 or later",
+          "score": 0.7695466568244574,
+          "seed_chunk_id": "ece-duke-ece-ugrad-handbook-newest-p002:0000",
+          "evidence_parts": [
+            {
+              "chunk_id": "ece-duke-ece-ugrad-handbook-newest-p002:0000",
+              "source_id": "ece-duke-ece-ugrad-handbook-newest-p002",
+              "title": "ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 2)",
+              "url": "https://ece.duke.edu/students/bse-degree-planning/",
+              "pdf_url": "https://duke.box.com/v/Duke-ECE-ugrad-handbook-newest",
+              "pdf_page": 2
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "retrieval_method": "entity_priority_then_cosine"
+        }
+      ],
+      "model": "gemma3:4b",
+      "generation_seconds": 1.5176643,
+      "question": "What prerequisites does ECE 331L have?",
+      "retrieved_passages": [
+        {
+          "chunk_id": "catalog-p1029-s02:0000",
+          "source_id": "catalog-p1029-s02",
+          "title": "2026-27 Undergraduate Bulletin: ECE331L - Fundamentals of Microelectronic Circuits (PDF page 1029)",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "accessed_at": "2026-11-27",
+          "text": "2026-27 Undergraduate Bulletin: ECE331L - Fundamentals of Microelectronic Circuits (PDF page 1029) ECE331L - Fundamentals of Microelectronic Circuits Course Description Analysis and design of electronic circuits in bipolar and MOS technologies, with emphasis on both large-signal and small-signal methods. Circuits for logic gates, latches, and memories. Single-stage and multistage amplifiers and op amps. Circuits with feedback, including stability and frequency response considerations. Analog and mixed analog/digital circuit applications. Extensive use of SPICE for circuit simulation. Prerequisite: Electrical and Computer Engineering 230L. Grading Basis Course Typically Offered Graded Fall and/or Spring Units Min Units: Max Units: 1 1",
+          "academic_year": "2026-2027",
+          "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+          "pdf_page": 1029,
+          "catalog_kind": "course",
+          "catalog_heading": "ECE331L - Fundamentals of Microelectronic Circuits",
+          "score": 0.5244953761227473,
+          "seed_chunk_id": "catalog-p1029-s02:0000",
+          "evidence_parts": [
+            {
+              "chunk_id": "catalog-p1029-s02:0000",
+              "source_id": "catalog-p1029-s02",
+              "title": "2026-27 Undergraduate Bulletin: ECE331L - Fundamentals of Microelectronic Circuits (PDF page 1029)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 1029
+            }
+          ],
+          "context_expanded": true,
+          "context_incomplete": false,
+          "retrieval_method": "entity_priority_then_cosine"
+        },
+        {
+          "chunk_id": "ece-duke-ece-ugrad-handbook-newest-p002:0000",
+          "source_id": "ece-duke-ece-ugrad-handbook-newest-p002",
+          "title": "ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 2)",
+          "url": "https://ece.duke.edu/students/bse-degree-planning/",
+          "accessed_at": "2026-11-27",
+          "text": "ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 2) Highlights of Changes from F27 v1.0 Version • Updated area course lists to include crosslistings. Highlights of Important Changes from S26 Version • Degree checksheets and flowcharts, along with this document and archives of this document, will be available at the ECE BSE Degree Planning page. This document will still contain Sample Programs of Study (see Appendix A). • MATH 219 is now a co-requisite for PHYSICS 152L. • ECE 331L will likely only be taught in the spring semester going forward. Students interested in courses having ECE 331L as a pre-requisite, especially the ECE Design Electives with ECE 331L as a pre-requisite (see Appendix",
+          "academic_year": "2026-2027",
+          "pdf_url": "https://duke.box.com/v/Duke-ECE-ugrad-handbook-newest",
+          "pdf_page": 2,
+          "cohort": "Students matriculating Fall 2025 or later",
+          "score": 0.7695466568244574,
+          "seed_chunk_id": "ece-duke-ece-ugrad-handbook-newest-p002:0000",
+          "evidence_parts": [
+            {
+              "chunk_id": "ece-duke-ece-ugrad-handbook-newest-p002:0000",
+              "source_id": "ece-duke-ece-ugrad-handbook-newest-p002",
+              "title": "ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 2)",
+              "url": "https://ece.duke.edu/students/bse-degree-planning/",
+              "pdf_url": "https://duke.box.com/v/Duke-ECE-ugrad-handbook-newest",
+              "pdf_page": 2
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "retrieval_method": "entity_priority_then_cosine"
+        },
+        {
+          "chunk_id": "ece-duke-ece-ugrad-handbook-newest-p002:0001",
+          "source_id": "ece-duke-ece-ugrad-handbook-newest-p002",
+          "title": "ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 2)",
+          "url": "https://ece.duke.edu/students/bse-degree-planning/",
+          "accessed_at": "2026-11-27",
+          "text": "forward. Students interested in courses having ECE 331L as a pre-requisite, especially the ECE Design Electives with ECE 331L as a pre-requisite (see Appendix D) should plan accordingly. ECE 331L has ECE 230L as a pre-requisite. • ECE 655L Full Stack IoT Systems will be divided into an undergraduate (ECE 355L) and graduate (ECE 755L) version. The administration of this change is not yet in place. Students in the course will be informed when they should move. ECE 355L will count in exactly the same way as ECE 655L did for the undergraduate curriculum. Note: This change will likely start for the Spring 2027 offering. • ECE 480 and ECE 580 are dormant. ECE 386 (cross-listed as COMPSCI 372) has",
+          "academic_year": "2026-2027",
+          "pdf_url": "https://duke.box.com/v/Duke-ECE-ugrad-handbook-newest",
+          "pdf_page": 2,
+          "cohort": "Students matriculating Fall 2025 or later",
+          "score": 0.7165878912120176,
+          "seed_chunk_id": "ece-duke-ece-ugrad-handbook-newest-p002:0001",
+          "evidence_parts": [
+            {
+              "chunk_id": "ece-duke-ece-ugrad-handbook-newest-p002:0001",
+              "source_id": "ece-duke-ece-ugrad-handbook-newest-p002",
+              "title": "ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 2)",
+              "url": "https://ece.duke.edu/students/bse-degree-planning/",
+              "pdf_url": "https://duke.box.com/v/Duke-ECE-ugrad-handbook-newest",
+              "pdf_page": 2
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "retrieval_method": "entity_priority_then_cosine"
+        }
+      ],
+      "retrieved_chunks": [
+        "catalog-p1029-s02:0000",
+        "ece-duke-ece-ugrad-handbook-newest-p002:0000",
+        "ece-duke-ece-ugrad-handbook-newest-p002:0001"
+      ],
+      "generation_only_seconds": 1.523,
+      "evaluation_mode": "reused_pilot_baseline"
+    },
+    "structured": {
+      "answer": "ECE 331L has Electrical and Computer Engineering 230L as a prerequisite [1].",
+      "status": "answered",
+      "sources": [
+        {
+          "citation": 1,
+          "source_id": "catalog-p1029-s02",
+          "title": "2026-27 Undergraduate Bulletin: ECE331L - Fundamentals of Microelectronic Circuits (PDF page 1029)",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "accessed_at": "2026-11-27",
+          "file": "catalog/catalog-p1029-s02.txt",
+          "academic_year": "2026-2027",
+          "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+          "pdf_page": 1029,
+          "catalog_kind": "course",
+          "catalog_heading": "ECE331L - Fundamentals of Microelectronic Circuits",
+          "collector": "bulletin-full-v1",
+          "text_sha256": "7a663525ddac53583c55773245864a61f2333211962952365f19f3a65e915891",
+          "chunk_id": "structured:catalog-p1029-s02",
+          "text": "Target course: ECE331L\nRelationship type: Prerequisite\nRequired before or alongside this target, according to that label: Electrical and Computer Engineering 230L.\nVerbatim source field: Prerequisite: Electrical and Computer Engineering 230L.",
+          "scope_note": "Course-specific catalog field; preserve prerequisite versus prerequisite/corequisite label and every alternative.",
+          "context_incomplete": false,
+          "retrieval_method": "structured_source_pilot",
+          "evidence_parts": []
+        }
+      ],
+      "model": "gemma3:4b",
+      "generation_seconds": 0.9384991,
+      "question": "What prerequisites does ECE 331L have?",
+      "retrieved_passages": [
+        {
+          "source_id": "catalog-p1029-s02",
+          "title": "2026-27 Undergraduate Bulletin: ECE331L - Fundamentals of Microelectronic Circuits (PDF page 1029)",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "accessed_at": "2026-11-27",
+          "file": "catalog/catalog-p1029-s02.txt",
+          "academic_year": "2026-2027",
+          "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+          "pdf_page": 1029,
+          "catalog_kind": "course",
+          "catalog_heading": "ECE331L - Fundamentals of Microelectronic Circuits",
+          "collector": "bulletin-full-v1",
+          "text_sha256": "7a663525ddac53583c55773245864a61f2333211962952365f19f3a65e915891",
+          "chunk_id": "structured:catalog-p1029-s02",
+          "text": "Target course: ECE331L\nRelationship type: Prerequisite\nRequired before or alongside this target, according to that label: Electrical and Computer Engineering 230L.\nVerbatim source field: Prerequisite: Electrical and Computer Engineering 230L.",
+          "scope_note": "Course-specific catalog field; preserve prerequisite versus prerequisite/corequisite label and every alternative.",
+          "context_incomplete": false,
+          "retrieval_method": "structured_source_pilot",
+          "evidence_parts": []
+        }
+      ],
+      "retrieved_chunks": [
+        "structured:catalog-p1029-s02"
+      ],
+      "generation_only_seconds": 0.944
+    }
+  }
+]

@@ -1,0 +1,17 @@
+2026-27 Undergraduate Bulletin: COMPSCI321 - Graph Analysis with Matrix Computation (PDF page 814)
+
+COMPSCI321 - Graph Analysis with Matrix Computation
+Course Description
+Undergraduate Level. Introduction to analysis of real-world networks and generated graphs via matrix representation, connection and computation. Graphs and
+networks are characterized, analyzed and categorized by combinatorial, algebraic and probabilistic measures of connectivity and centrality. Probabilistic graph
+categories include the small-world network model, the scale-free network model as well as the traditional Erdos–Rényi model. Prerequisites: Math 212 or
+equivalent; Math 216, 218D or 221 or equivalent; CompSci 101L or equivalent.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall Only
+Units
+Min Units:                               Max Units:
+1                                                               1
+Crosslisted Courses
+MATH462 GRAPH-MATRIX ANALYSIS
+General Education Curriculum Codes
+QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

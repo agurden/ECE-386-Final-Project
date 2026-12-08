@@ -1,0 +1,18 @@
+2026-27 Undergraduate Bulletin: COMPSCI231D - Discrete Math with Functional Programming and Proofs: A Mathematical Intro to Computer Science (PDF page 805)
+
+COMPSCI231D - Discrete Math with Functional Programming and Proofs: A
+Mathematical Intro to Computer Science
+Course Description
+Intro to mathematical computer science. Use the lens of functional programming to learn discrete math and to write mathematical proofs. Topics include:
+Computation From a Mathematical Viewpoint; Functional Abstraction; Substitution Model; Iteration, Recursion and Induction; Number theory, RSA/
+Cryptography; Graph Theory; Set theory, Types & Functions; Analysis of Algorithms, Algorithmic Complexity; Lists, Trees, hierarchical data: Mathematical
+Proofs; Structural Induction; Streams; MapReduce; Computability & the Halting Theorem; Countability, and Equinumerosity; Computational Geometry ;
+Turing Reductions; Probability; Hidden Markov Models; Lower bounds; Motion Planning for Robotics. Recommended prerequiste: Math 111 or equivalent,
+Computer Science 101 or equivalent. Cannot take if taken Computer Science 230 or 232.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall Only
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

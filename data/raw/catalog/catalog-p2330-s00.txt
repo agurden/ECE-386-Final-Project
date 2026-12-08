@@ -1,0 +1,15 @@
+2026-27 Undergraduate Bulletin: MATH431 - Introduction to Real Analysis (PDF page 2330)
+
+MATH431 - Introduction to Real Analysis
+Course Description
+Algebraic and topological structure of the real number system; rigorous development of one-variable calculus including continuous, differentiable, and
+Riemann integrable functions and the Fundamental Theorem of Calculus; uniform convergence of a sequence of functions; contributions of Newton, Leibniz,
+Cauchy, Riemann, and Weierstrass. Students intending to continue studying mathematics at a graduate level are encouraged to take Math 531 instead of this
+class. Not open to students who have taken Mathematics 531. Recommended prerequisite: Mathematics 202, 212, or 222.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall and/or Spring
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+W - (W) Writing, QC - (QC) Quant & Comp Reasoning: A&S Curriculum, WR - (WR) Writing: A&S Curriculum, QS - (QS) Quantitative Studies

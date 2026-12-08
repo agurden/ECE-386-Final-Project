@@ -1,0 +1,17 @@
+2026-27 Undergraduate Bulletin: ISS294L - Interactive Graphics: Critical Code (PDF page 1987)
+
+ISS294L - Interactive Graphics: Critical Code
+Course Description
+Introduction to creative computation. Learn how algorithms and computational systems generate interactive digital artwork through computer code. Explore
+key concepts in geometry, trigonometry, and linear algebra and their relation to the creation of form, pattern, and movement in pixel-based, object-oriented
+computation. Through a set of weekly technical and aesthetic prompts, students develop iterative designs in response to constructive critique, culminating in
+an end-of-semester exhibition of student work. No previous programming experience or prerequisites required.
+Grading Basis                                 Course Typically Offered
+Graded                                                                   Occasionally
+Units
+Min Units:                               Max Units:
+1                                                               1
+Crosslisted Courses
+VMS397L INTERACTIVE GRAPHICS, ARTSVIS242L INTERACTIVE GRAPHICS, CMAC397L INTERACTIVE GRAPHICS
+General Education Curriculum Codes
+CE - (CE) Creating & Engaging with Art: A&S Curriculum, ALP - (ALP) Arts, Literature & Performance, QS - (QS) Quantitative Studies

@@ -1,0 +1,16 @@
+2026-27 Undergraduate Bulletin: ECE311D - Thermal Physics (PDF page 1029)
+
+ECE311D - Thermal Physics
+Course Description
+Thermal properties of matter treated using the basic concepts of entropy, temperature, chemical potential, partition function, and free energy. Topics include
+the laws of thermodynamics, ideal gases, thermal radiation and electrical noise, heat engines, Fermi-Dirac and Bose-Einstein distributions, semiconductor
+statistics, kinetic theory, and phase transformations. Prerequisite: Physics 264L.
+Grading Basis                                 Course Typically Offered
+Graded                                                                 Spring Only
+Units
+Min Units:                               Max Units:
+1                                                               1
+Crosslisted Courses
+PHYSICS363D THERMAL PHYSICS
+General Education Curriculum Codes
+NW - (NW) Investigating Natural World: A&S Curriculum, NS - (NS) Natural Sciences, QS - (QS) Quantitative Studies

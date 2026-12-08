@@ -1,0 +1,17 @@
+2026-27 Undergraduate Bulletin: COMPSCI344 - Computer Graphics (PDF page 817)
+
+COMPSCI344 - Computer Graphics
+Course Description
+Overview, motivation, and history; Graphic software and APIs; coordinate systems and geometric transforms; drawing routines, antialiasing, supersampling;
+3d object representation, spatial data structures, constructive solid geometry; hidden-surface-removal algorithms, z-buffer, A-buffer; illumination and shading
+models, surface details, radiosity; achromatic light, color specification, colorimetry, different color models; graphics pipeline; animation, levels of detail.
+Prerequisites: Computer Science 201.
+Grading Basis                                 Course Typically Offered
+Graded                                                                 Spring Only
+Units
+Min Units:                               Max Units:
+1                                                               1
+Crosslisted Courses
+VMS241 COMPUTER GRAPHICS
+General Education Curriculum Codes
+QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

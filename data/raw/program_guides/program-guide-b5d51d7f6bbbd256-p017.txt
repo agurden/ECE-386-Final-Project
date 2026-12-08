@@ -1,0 +1,41 @@
+Download Handbook (duke.app.box.com; applicability unverified) (PDF page 17)
+
+BME Major Requirements
+
+ Required Courses for a BME major. If you choose to pursue a 2nd major, there will be additional
+  required courses. Consult the 2nd major templates (Tables 2-5) or 2nd major departmental website
+  for additional required courses.
+
+
+     REQUIRED COURSE     COURSE NOTE
+     EGR 201L
+     BME 221L                     •   2nd majors in ME must take BME 221L.
+     BME 244L
+     BME 260L
+     BME 253L/290L                •  BME majors who matriculated before Fall 2026 may
+                                              satisfy this requirement with either BME 253L/290L
+                                         or ECE 110L.
+                                     •  BME majors who matriculate in Fall 2026 or later
+                                 must complete BME 253L/290L.
+                                     •  Students pursuing an ECE second major or ECE
+                                    minor must complete ECE 110L, regardless of BME
+                                     major requirements.
+     BME 271D                     •   2nd majors in ECE must take ECE 280, not BME 271.
+                                                              It is also recommended to take ECE 381 as an ECE
+                                           elective to cover the content of BME 271D.
+                                     •  BME majors must take BME 271.
+     BME 354L
+     BME Area Core Courses*       •  Two Area Core Courses required. See next table
+     BME Design Course*           •  Multiple options to choose from.
+     BME Electives*
+
+     NOTE: 2nd majors in ECE, ME, CEE, and Computer Science should consult Tables 2-5
+     For specific requirements.
+
+     *     ,      , and  see pages 17 & 18 for more detail on these requirements.
+
+
+
+
+
+Version 2026-2027                                                                    16

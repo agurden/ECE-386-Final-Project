@@ -1,0 +1,15 @@
+2026-27 Undergraduate Bulletin: ECS359 - Fundamentals of GIS and Geospatial Analysis (PDF page 1122)
+
+ECS359 - Fundamentals of GIS and Geospatial Analysis
+Course Description
+Fundamental aspects of geographic information systems and satellite remote sensing for environmental applications. Concepts of geographic data
+development, cartography, image processing, and spatial analysis. Consent of instructor is required.
+Grading Basis                                 Course Typically Offered
+Graded                                                                 Spring Only
+Units
+Min Units:                               Max Units:
+1                                                               1
+Crosslisted Courses
+ENVIRON359 GIS AND GEOSPATIAL ANALYSIS
+General Education Curriculum Codes
+NS - (NS) Natural Sciences, QS - (QS) Quantitative Studies

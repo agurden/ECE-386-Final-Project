@@ -1,0 +1,64 @@
+ECE Undergraduate Handbook (2023-2024 Academic Year, Fall) (duke.app.box.com; applicability unverified) (PDF page 31)
+
+Table A.6b
+       ECE Major with Junior Fall semester at the Marine Lab (matric ≥ 2021)
+
+                                            First Year
+Fall Semester                                       Spring Semester
+EGR 101L Engineering Design & Communication       ECE 110L Fundamentals of ECE
+Math 111L Introductory Calculus I                    Math 112L Introductory Calculus II
+EGR 103L Computational Methods in Engineering1         Physics 151L Introductory Mechanics3
+Writing 101 / Chem 101DL Core Concepts in Chemistry2   Chem 101DL Core Concepts in Chemistry / Writing 101
+
+                              Sophomore Year
+Fall Semester                                       Spring Semester
+ECE 280L Signals and Systems                   ECE 230L / ECE 250D / ECE 270DL
+COMPSCI 201 Data Structures and Algorithms         ECE 230L / ECE 250D / ECE 270DL
+Math 218D-2 Matrices and Vectors                    Math 219 Multivariable Calculus
+Physics 152L Intro Electricity, Magnetism, Optics3          Social Science or Humanities Elective 2
+Social Science or Humanities Elective 1
+
+                                     Junior Year
+Fall Semester (at the Marine Lab)                     Spring Semester
+ECE Elective4 [ECE 391 Independent Study]          ECE 230L / ECE 250D / ECE 270DL
+ECE Extension Elective5                       ECE Concentration Elective 16
+Math 353 Ordinary & Partial Differential Equations           Statistics Elective7
+Social Science or Humanities Elective 3                    Social Science or Humanities Elective 4
+
+                                      Senior Year
+Fall Semester                                       Spring Semester
+Approved ECE Design Elective8 / ECE Concentration     ECE Concentration Elective 2 / Approved ECE Design
+Elective 2                                                  Elective
+ECE Concentration Elective 3                    ECE Concentration Elective 4
+Social Science or Humanities Elective 5                   Free Elective
+Free Elective                                           Free Elective
+Free Elective
+
+
+
+       1.   Students who place into CompSci 201 are not required to take EGR 103L.
+
+       2.  AP credit for Chem 20 or 21 is also acceptable.
+
+       3.   See also the Physics requirements.
+
+       4.  ECE Elective: Any ECE course at the 300 level or above.
+
+       5.  ECE Extension Elective: A 300-level course from the departments of Bio, Chem, CompSci, EvAnth, Math, Physics,
+          Psych & Neuro, or Stats that has an NS or QS code (and does not have an SS code); or a 300-level course from ECE,
+        BME, MEMS, or CEE; or DUS-approved 200-level course (found in Appendix E). AP credits and non-ECE Indep
+         Study courses cannot be used to satisfy this requirement. See ECE Extension Elective for complete description.
+
+       6.  ECE Concentration Electives: Four courses selected from the set approved for the ECE program. Courses must be
+            selected from at least two areas, and at least two courses must be from the same area. See Appendix D: Approved ECE
+          Concentration Elective Areas and Courses for a complete course listing.
+
+       7.   Statistics Elective selected from the list of approved Statistics electives, found in Appendix E.
+
+       8.  Approved ECE Design Elective: Approved Electrical & Computer Engineering Design Elective taken after meeting all
+          Math, Science, and ECE Core curriculum requirements. In addition, each approved design elective has one or more pre-
+            requisite upper-level ECE courses. The elected design course may not simultaneously also count as an ECE Concentration
+            Elective, ECE Extension Elective, or ECE Elective. See Appendix E for a list of all currently approved Design courses.
+
+
+ Version F23 10.25.2023                                                         31

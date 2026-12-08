@@ -1,0 +1,14 @@
+2026-27 Undergraduate Bulletin: STA345 - Statistical Methods for Sports Analytics (PDF page 3337)
+
+STA345 - Statistical Methods for Sports Analytics
+Course Description
+Statistical methods for analyzing data related to sports. Analytic approaches may include statistical modeling, machine learning, causal inference, computer
+simulation, data visualization, and data management. Applications across a variety of professional and collegiate sports. Course work emphasizes data analysis
+projects and readings of scholarly works in sports analytics. Corequisite: STA 323L, and Prerequisite: STA 221L, 325L, or 521L
+Grading Basis                                 Course Typically Offered
+Graded                                                                 Spring Only
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

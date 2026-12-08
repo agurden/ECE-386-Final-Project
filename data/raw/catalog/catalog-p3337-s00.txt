@@ -1,0 +1,14 @@
+2026-27 Undergraduate Bulletin: STA340 - Introduction to Statistical Decision Analysis (PDF page 3337)
+
+STA340 - Introduction to Statistical Decision Analysis
+Course Description
+Quantitative methods for decision making under uncertainty. Probability theory, personal probabilities and utilities, decision trees, ROC curves, sensitivity
+analysis, dominant strategies, Bayesian networks and influence diagrams, Markov models and time discounting, cost-effectiveness analysis, multi-agent
+decision making, game theory. Prerequisite: Statistical Science 230, 231, or 240L.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall Only
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

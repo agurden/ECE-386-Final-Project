@@ -1,0 +1,53 @@
+Download Handbook (duke.app.box.com; applicability unverified) (PDF page 65)
+
+Table 10: Complete List of BME and Relevant Courses and Course Titles
+
+   Required:
+  BME 221L     Biomaterials
+  BME 244L     Quantitative Physiology with Biostatistical Applications
+  BME 253L    Biomedical Electronic Measurements
+  BME 260L    Modeling Cellular and Molecular Systems
+  BME 271D     Signals and Systems (or BME 271A offered in summer)
+  BME 354L     Introduction to Medical Instrumentation
+
+   Area Core:
+  BME 301L     Bioelectricity
+  BME 302L    Fundamentals of Biomaterials and Biomechanics
+  BME 303L    Modern Diagnostic Imaging Systems
+  BME 305L    Molecular Engineering (previously taught as BME 390L)
+  BME 306L     Cellular Engineering
+  BME 307      Transport Phenomena in Biological Systems
+  BME 390L   BME Data Science (offered first time Fall 2024)
+
+    Design:
+  BME 406L     Biotech Design II
+  BME 432L    Biomechanics and Vehicle Safety Engineering
+  BME 436L     Biophotonic Instrumentation
+  BME 462L    Design for the Developing World
+  BME 464L    Medical Instrumentation Design
+  BME 474L    Medical Device Design II
+
+   Area Electives:
+  BME 405L     Biotech Design I
+  BME 473L    Medical Device Design I (first course of 2-semester design sequence; counts as
+              IM Advanced Elective)
+  BME 502     Connectomic Neuromodulation
+  BME 503      Computational Neuroengineering
+  BME 504      Fundamentals of Electrical Stimulation of the Nervous System
+  BME 505L      Biopotential Amplifiers and Implant Devices
+  BME 506     Measurement and Control of Cardiac Electrical Events
+  BME 507      Cardiovascular Systems Engineering, Disease and Therapy
+  BME 510      Bayesian Analysis in Biomedical Engineering
+  BME 511L     Intermediate Bioelectricity
+  BME 512L     Cardiac Bioelectricity
+  BME 513      Introduction to Neurodynamics
+  BME 515      Neural Prosthetic Systems Bioelectricity
+   BME 512L     Cardiac Bioelectricity
+   BME 513      Introduction to Neurodynamics
+   BME 515      Neural Prosthetic Systems
+   BME 517      Neuronal Control of Movement
+   BME 521      Biomaterials: Interfaces between Materials and Biology
+   BME 522     Advanced Biomaterials
+
+
+Version 2026-2027                                                                      64

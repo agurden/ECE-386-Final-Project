@@ -1,0 +1,14 @@
+2026-27 Undergraduate Bulletin: MATH219 - Multivariable Calculus (PDF page 2311)
+
+MATH219 - Multivariable Calculus
+Course Description
+Partial differentiation, multiple integrals, and topics in differential and integral vector calculus, including Green's theorem, the divergence theorem, and
+Stokes's theorem. Intended for students who have had a course in linear algebra. Not open to students who have taken Mathematics 202, 212, or 222.
+Prerequisite: Mathematics 218-2, 216, 218, or 221.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall and/or Spring
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

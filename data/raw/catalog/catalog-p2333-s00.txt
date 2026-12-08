@@ -1,0 +1,15 @@
+2026-27 Undergraduate Bulletin: MATH487 - Introduction to Mathematical Logic (PDF page 2333)
+
+MATH487 - Introduction to Mathematical Logic
+Course Description
+An introduction to mathematical logic focusing on first-order logic and the relationship between truth and provability. Topics include Peano arithmetic,
+Gödel's completeness and incompleteness theorems, and some elementary model theory. Recommended prerequisite: Mathematics 216, 218, or 221.
+Grading Basis                                 Course Typically Offered
+Graded                                                                   Occasionally
+Units
+Min Units:                               Max Units:
+1                                                               1
+Crosslisted Courses
+COMPSCI487 INTRO TO MATHEMATICAL LOGIC
+General Education Curriculum Codes
+QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

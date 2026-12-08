@@ -1,0 +1,28 @@
+ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 20)
+
+Section 8 Minors
+The Department of Electrical and Computer Engineering offers three minors:
+
+   • Minor in Electrical and Computer Engineering
+   • Minor in Machine Learning and Artificial Intelligence
+   • Minor in Software Engineering
+
+Courses that are used to fulfill the student’s major(s) or other minor(s) may not be
+double-counted toward a minor offered by ECE. In addition, courses with content substan-
+tially equivalent to courses in the student’s major(s) may not be counted toward a minor offered
+by ECE. Students majoring in ECE who are interested in machine learning or software engineering
+should pursue a concentration, rather than a minor, in those areas.
+
+It is expected that a student pursuing a minor will satisfy all pre-requisites for each
+course selected for their minor program. This will potentially involve completion of courses in
+math, statistics, physics, computer science, and ECE that are pre-requisites for many of the required
+and elective courses. See Appendix B for major-specific course and pre-requisite equivalents.
+
+Students interested in pursuing any of the minors below are advised to discuss their plan of study
+with the ECE DUS.
+
+
+
+
+
+Duke ECE Undergraduate Handbook 2026-2027 v1.1 for Fall 2025 Matriculants and After     20

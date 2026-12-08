@@ -1,0 +1,16 @@
+2026-27 Undergraduate Bulletin: COMPSCI372 - Introduction to Applied Machine Learning (PDF page 822)
+
+COMPSCI372 - Introduction to Applied Machine Learning
+Course Description
+Introduction to machine learning with software and applications. Tabular data, computer vision, human language, reinforcement learning, deep learning with
+artificial neural networks, generative artificial intelligence such as large language models and image generation models. Prerequisite: Computer Science 201.
+Recommend prerequisite: Math 111L or equivalent.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall and/or Spring
+Units
+Min Units:                               Max Units:
+1                                                               1
+Crosslisted Courses
+ECE386 INTRO APPLIED MACHINE LEARNING
+General Education Curriculum Codes
+QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

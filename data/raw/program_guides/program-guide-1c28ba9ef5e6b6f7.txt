@@ -1,0 +1,245 @@
+Digital Intelligence Certificate (scienceandsociety.duke.edu; applicability unverified)
+
+Loading...
+Who is responsible when AI makes decisions? How should emerging technologies be governed?
+The Digital Intelligence Certificate explores these questions and more!
+Digital Intelligence Certificate
+Skip to content
+The undergraduate Digital Intelligence Certificate teaches you how technology changes the world, who influences the direction it takes, and how to think clearly and critically about its social, political, and ethical impact.
+Quick Links
+Loading...
+Enrollment
+Instructions
+Loading...
+Courses
+Elective Areas
+Loading...
+Capstone
+SCISOC 498S
+Unprecedented access to data, computing, and technology is transforming our world and our concept of a liberal arts education. Regardless of undergraduate discipline, all Duke University students’ futures will be influenced by the interrelationship between computation, data, technology, industry, governments, and society. The Digital Intelligence Certificate is an interdisciplinary program that prepares students for this complex future.
+Program Overview
+The certificate is targeted at all Duke students. To complete the certificate students must take six courses in all:
+The core course (“Computing and Ethics”, SciSoc 256)
+A capstone course (“Digital Intelligence Capstone,” SciSoc 498S)
+Four elective courses
+Together, the core and electives will provide students with a broad understanding of emerging computational and data technology as well as the policy and ethics issues they raise. The capstone course will provide students a way to integrate what they have learned across the different core and elective areas, with a culminating project and a course that helps them learn to present the findings in a compelling and accessible way.
+Before enrolling in the Capstone course, students must participate in a substantial, summer-long or semester-long experiential research project, also known as their Capstone Project. This can be accomplished either through participation in existing Duke programs such as Applied Ethics+, Data+, DOmath, Code+, CS+, or through a substantial independent project, equivalent to a semester in length, developed in consultation with Certificate faculty and supervised by a faculty mentor.
+Connect with the DQ Team
+Enrollment Requirements and Instructions
+If you are a Trinity first-year student
+, you can indicate to us your intention to enroll in the Certificate next year through
+this form
+, and we can welcome you informally into the DQ Certificate community.
+If you have completed your first year at Trinity
+and have not yet declared a major, you will be able to enroll in this program via Duke Hub
+when you declare your major
+with your advisor. (There are two certificates housed within Science & Society – make sure to clarify that you wish to enroll in the Digital Intelligence Certificate, use code U-DQ-C.)
+If you are a declared Trinity sophomore
+, you may add our Certificate via the Academic Plan Change form in
+DukeHub
+.
+If you are a declared Trinity junior,
+you may still be able to complete the certificate, but please
+contact us
+directly to discuss whether you are able to meet the requirements for the Certificate before graduation. This will be considered on a case-by-case basis.
+If you are a Pratt student
+, you may add our Certificate via the Academic Plan Change form in
+DukeHub
+.
+IDM and Program II students
+: student-originated IDM and Program II plans require plan changes to be submitted via an
+administrative form
+.
+(Please note, these forms cannot be filled out in the period between when shopping carts open through to the start of Drop/Add. See the
+current academic calendar
+for specific dates.)
+†
+There are two certificates housed within Science & Society – make sure to clarify that you wish to enroll in the Digital Intelligence Certificate, code U-DQ-C.
+Loading...
+Course Highlight
+SCISOC 256
+Computing and Ethics
+The Digital Intelligence Core course provides students with the tools to understand the impact of emerging technologies through an applied ethical lens. In a flipped-classroom format, students will watch asynchronous videos on a weekly basis featuring leading technology, ethics, and policy experts as they discuss topics such as algorithmic bias, misinformation, privacy, and human flourishing in the age of AI. Students will meet weekly to work through case studies using an applied ethics approach to the topics presented in the video and additional assigned material.
+Eligible Courses
+The following lists the recommended courses for each elective area. These lists will be updated regularly, and other courses may be considered by sending a copy of the course syllabus to the Certificate Director. Students may also satisfy some of their requirements by engaging in co-curricular activities.
+Please note: The program directors can, at their discretion, approve a second elective from other elective areas.
+Courses noted with a “†” are First Year Focus courses. Although Certificate students would not be able to enroll in those outside of the Duke Focus Program, students who take those in their first year may count them toward their Certificate coursework.
+Courses noted with an “††” are open to undergraduates by permission of the instructor.
+Courses by Elective Area
+Computational Thinking
+Advanced Linear Algebra (MATH 403)
+Applied Computational Analysis (MATH 563)
+Applied Probability for Statistical Learning (ECE 480)
+Artificial Intelligence (COMPSCI 570)
+Bayesian Inference and Modern Statistical Methods (LINGUIST 301 / SPAN 302 / STA 360L)
+Computational Methods in Engineering (EGR 103L)
+Computer Architecture (COMPSCI 250D / ECE 250D)
+Computer Network Architecture (COMPSCI 356 / ECE 356)
+Computing for Engineers (EGR 105L)
+Fundamentals of Data Analysis and Decision Science (EGR 238L / MATH 238)
+Data Structures and Algorithms (COMPSCI 201)
+Digital Systems (COMPSCI 350L / COMPSCI 350L / ECE 350L)
+Discrete Math for Computer Science (COMPSCI 230)
+Everything Data (COMPSCI 216)
+Fundamentals of Computer Systems and Engineering (ECE 550D)
+Statistical Foundations of Econometrics and Data Science (ECON 104D)
+Fundamentals of Electrical and Computer Engineering (ECE 110L)
+Graphics Software Architecture (COMPSCI 345 / COMPSCI 345)
+Introduction to Algorithms (COMPSCI 531D)
+Introduction to Applied Machine Learning (COMPSCI 372)
+Introduction to Applied Mathematics: Modeling, Equations and Proofs (MATH 240)
+Introduction to Computer Science (COMPSCI 101L)
+Introduction to Computer Systems (COMPSCI 210D)
+Introduction to Data Science and Statistical Thinking (STA 199CCL)
+Introduction to Database Systems (COMPSCI 316)
+Introduction to High Dimensional Data Analysis (COMPSCI 445 / MATH 465 / STA 465)
+Introduction to Linear Programming and Game Theory (MATH 375)
+Introduction to Machine Learning (ECE 580)
+Introduction to Machine Learning and Text as Data (DECSCI 538 / POLSCI 538)
+Introduction to Operating Systems (COMPSCI 310 / ECE 353)
+Introduction to Programming and User Interface Design in Unity 3D (CMAC 326 / ISS 320 / VMS 326)
+Introduction to Signals and Systems (ECE 280L)
+Introduction to the Design and Analysis of Algorithms (COMPSCI 330 / CULANTH 372S / LINGUIST 372S / SOCIOL 372S)
+Logic and Its Applications (COMPSCI 288 / MATH 388 / PHIL 350)
+Machine Learning and Data Mining (GSF 383S / LIT 383S / PSY 283S / STA 325L)
+Mathematical Numerical Analysis (MATH 361S)
+Mathematics of Machine Learning (CINE 301S / MATH 466 / VMS 261S)
+Numerical Data Analysis and Methods (COMPSCI 320D)
+Numerical Analysis (MATH 565D)
+Numerical Linear Algebra, Optimization and Monte Carlo Simulation (CEE 561L / ENVIRON 542L / MATH 561)
+Physical Computing (ARTSVIS 564S / CMAC 564S / ISS 555S / VMS 564S)
+Predictive Modeling and Statistical Learning (STA 521L)
+Probabilistic Machine Learning (COMPSCI 571D / ECE 682D / STA 561D)
+Probability (MATH 230)
+Programming, Data Structures, Algorithms in C++ (ECE 551D)
+Python Programming in Mathematics (MATH 260)
+Social Movements and Social Media (AAAS 247S / AMES 318S / ICS 320S / ISS 323S / ISS 323S / LATAMER 320S / LIT 320S / RIGHTS 323S / VMS 323S)
+Software Design and Implementation (COMPSCI 307)
+Symbolic Logic (LINGUIST 250 / PHIL 250)
+Theory and Algorithms for Machine Learning (COMPSCI 671D / COMPSCI 671D / ECE 687D / STA 671D)
+Topological Data Analysis (COMPSCI 434 / MATH 412)
+Computation in Practice
+Advanced Blockchain - Smart Contacts and Solidity Coding (FINTECH 565)
+Advanced Data Visualization (ISS 313L / STA 313L)
+AI, Creativity and The Creation of Art (CMAC 130CNS / ISS 130CNS / VMS 129CNS)
+Algorithmic Trading - Financial Data and Modeling (MATH 585)
+Algorithms in the Real World (COMPSCI 333)
+Applying Machine Learning to Advance Cybersecurity (CYBERSEC 520)
+Archiving and Visualizing Asia/America: Politics and Poetics of Knowledge Production (AADS 476S / AMES 476S / DOCST 476S / HISTORY 448S / ICS 411S / LIT 476S / VMS 476S)
+Blockchain (FINTECH 564)
+Computational Approaches to Human Language (COMPSCI 376 / LINGUIST 399)
+Computational Microeconomics (COMPSCI 323 / ECON 336)
+Computational Neuroengineering (BME 503 / NEUROSCI 503)
+Computer and Information Security (ECE 560)
+Computer Security (COMPSCI 581)
+Introduction to Computer Security (COMPSCI 351)
+Constructing Immersive Virtual Worlds (CMAC 270S / ISS 270S / VMS 270S)
+Creative Cartography: Art and Science, Culture and Nature (ARTHIST 306S / ISS 306S)
+Critical Approaches to Computational Media Practice (ARTHIST 581S / VMS 581S / ISS 581S / CMAC 581S)
+Cryptography (COMPSCI 582 / ECE 656)
+Cybersecurity and Health Data Policy (PUBPOL 552S / SCISOC 552S)
+Cybersecurity Risk Management (CYBERSEC 503)
+Data Analytics and Visualization for Business (SOCIOL 223)
+Studying Society with AI (SOCIOL 367S)
+Design and Testing of Algorithmic Trading Systems (FINTECH 533)
+Digital Durham (EDUC 356S / HISTORY 382S / ISS 356S / VMS 358S)
+Digital Imaging (ARTVIS 206 / CMAC 206 / DOCST 207 / ISS 206 / VMS 206)
+Drones in Marine Biology, Ecology, and Conservation (BIOLOGY 335 / ENVIRON 335 / MARSCI 335)
+Econometrics and Data Science (ECON 204D)
+Edge Computing (COMPSCI 564 / ECE 654)
+Engineering Design and Communication (EGR 101L)
+Engineering Software for Maintainability (ECE 458)
+Everything Data (COMPSCI 216)
+Experimental Interface Design (ARTVIS 198 / CMAC 198 / ISS 198 / VMS 198)
+Financial Derivatives (ECON 674 / MATH 582)
+Foundations of Blockchains (COMPSCI 354)
+Foundations of Game Design (CMAC 125S / ISS 125S / VMS 125S)
+Fundamentals of Digital Signal Processing (ECE 381)
+Games and Culture: Gateway to the Study of Games (AMES 188FS / ICS 186FS / ISS 188FS / LIT 188FS / POLSCI 186FS / VMS 188FS)
+Genetic Engineering and Biotechnology (BIOLOGY 417S / SCISOC 417S)
+Genome Tools and Technologies (CBB 520)
+Graphic Design in Multimedia: Theory and Practice (ARTSVIS 223 / ISS 396 / VMS 396)
+Integrated Assessment Modeling—Examining Strategies for Meeting Energy and Environmental Goals (ECS 568S / ENVIRON 568S)
+Interactive Graphics: Critical Code (ARTVIS 242L / ISS 294L / VMS 397L / CMAC 397L)
+Interdisciplinary Digital Humanities (ARTHIST 580 / CMAC 580S / HCVIS 580S / ISS 580S / VMS 580S)
+Introduction to Machine Learning and Computational Models in the Social Sciences (DECSCI 189FS / POLSCI 189FS)
+Introduction to Mobile Application Development in iOS (COMPSCI 207)
+Introduction to Computational Genomics (COMPSCI 260)
+Introduction to Computational Imaging (COMPSCI 362)
+Introduction to Computational Linguistics (LINGUIST 211)
+Introduction to Digital Archaeology (ARTHIST 547L / CLST 544L / ISS 544L)
+Introduction to Digital Communication Systems (ECE 483)
+Introduction to Embedded Systems (ECE 459)
+Introduction to Global Health Data Science (GLHLTH 198CNL / STA 198CNL)
+Introduction to Robotics and Automation (ECE 383L / ME 442L)
+Introduction to the Finite Element Method (CEE 530 / ECON 530 / ENERGY 520 / ENVIRON 520 / ME 524 / PUBPOL 576)
+Mapping History with Geographic Information Systems (ARTHIST 315 / CMAC 315 / ISS 315 / VMS 304)
+Mathematical Finance (ECON 673 / MATH 581)
+Quantitative Analysis of Sociological Data (SOCIOL 333)
+Regression Analysis (STA 210L)
+Robo-Advising: the Future of Investing? (FINTECH 536)
+Security Incident Detection, Response and Resilience (CYBERSEC 510)
+Software Engineering for FinTech (FINTECH 512)
+System Design for Machine Learning and Signal Processing (ECE 487)
+The Human Element in Cybersecurity (CYBERSEC 531)
+Topological Data Analysis (COMPSCI 434 / MATH 412)
+User Experience and User Interface Design and Development (ARTVIS 307 / CMAC 317 / ISS 317 / VMS 307)
+Video Game Design and Critique (CMAC 155S / ISS 155S / VMS 155S)
+Virtual Museums: Theories and Methods of Twenty-First-Century Museums (ARTHIST 305L / CLST 240L / ISS 305L / VMS 332L)
+Visualizing Cities: Representing Urban Landscapes, Cultures, and Environments (ARTHIST 382 / CMAC 380 / HISTORY 406 / ISS 380 / VMS 380)
+Wearable and Ubiquitous Computing Systems Design (ECE 469)
+Wireless Networking and Mobile Computing (COMPSCI 515 / ECE 556)
+Digital Representations, Translation & Communication
+Introduction to Digital Humanities (CMAC 222D / ISS 222D / VMS 203D)
+Art Activism and Everyday Technology (DANCE 301)
+Artificial Intelligence in Literature and Film (ENGLISH 358S / SCISOC 358S)
+Building Global Audiences (I&E 250 / ISS 250 / VMS 249)
+Communicating Science Policy (BIOETHIC 606)
+Comparative Media Studies (AMES 627S / ISS 615S / LIT 625S / VMS 625S)
+Contemporary Documentary Film: Filmmakers and the Full Frame Documentary Film Festival (ARTS&SCI 206 / CINE 205 / DOCST270 / POLSCI 276 / PUBPOL 374 / VMS264)
+Delivering Software: From Concept to Client (COMPSCI 408)
+Designing Transformative Learning (EDUC 262 / I&E 262 / ISS 262)
+Fundamentals of Web-based Multimedia Communications (CMAC 240S / ISS 240S / VMS 288S)
+Games, Play, and Selfhood: Immersive Media and Extended Realities (AMES 660S / CMAC 660S / GSF 660S / ISS 660S / VMS 660S)
+Ghostly Statistics: Revenge Tragedies and Natural Language Processing (CMAC520S / ISS 520S / MEDREN 600S)
+Global Stories, Local Issues (CULANTH 223S / DOCST 223S / ICS 260S)
+Hashtags Memes, Digital Tribes (AMES 402S / GSF 320S / ISS 302S / LIT 320S / VMS 349S)
+Intro to Digital Culture: Media Theory, Politics, Aesthetics (CMAC 110S / LIT 110S / VMS 110S)
+Media Philosophy: Systems, Information, Capital (CMAC 623S / LIT 615S / VMS 623S)
+Media Theory (CINE 204S / ISS 214S / LIT 317S / VMS 328S)
+News as a Moral Battleground (DOCST 371 / ETHICS 259 / JAM 371 / POLSCI 375 / PUBPOL 371 / RIGHTS 371)
+Political Communication in a Changing Media Environment (POLSCI 239S)
+Public Speaking and Global Civil Discourse (PUBPOL 384 / WRITING 384)
+Sample & Remix: Contemporary Cultural Production Across Arts & Media (ISS 321 / LIT 321 / MUSIC 321 / ROMST 322 / VMS 324)
+Science Fiction Film (ARTHIST 238 / ENGLISH 386)
+Understanding Mediation (CINE 289S / DOCST 358S / ENG 480S / GSF 325S / LIT 325S / THEATRST 249S / VMS 316S)
+Video Game Design and Critique (CMAC 155FS / ISS 155FS / VMS 155FS)
+Virtual Realities: Collective Dreams from Plato to Cyberspace (GERMAN 266 / LIT 265 / ROMST 266)
+Digital Ethics and Policy
+Archives As Data: Structuring Information for Humanities Scholarship (CMAC 310S / ISS 310S / VMS 310S)
+Business Ethics: The Debate Over Corporate Social Responsibility (ETHICS 270 / ICS 271 / PHIL 270)
+Chinese Media and Popular Culture: Politics, Ideology, and Social Change (AMES 435S / ISS 435S / POLSCI 435S)
+Cyber Law: Law, Language and Computers (LINGUIST 498)
+Cybersecurity and Interdisciplinary Law/Ethics/Policy/Privacy Considerations (CYBERSEC 502)
+Digital Feminism (CMAC 265S / COMPSCI 265S / GSF 265S / I&E 265S / ISS 265S / SOCIOL 217S / VMS 286S)
+Digital Storytelling and Interactive Narrative (CMAC 187FS / ISS 187FS / VMS 187FS)
+From Siri to Skynet: Our Complex Relationships with Technology (SCISOC 197FS)
+Global Apple: Life and Death and the Digital Revolution (AMES 360S / CULANTH 360S / ICS 369S / LIT 361S / PUBPOL 358S / SOCIOL 360S)
+Information, Society & Culture: Bass Connections Gateway (COMPSCI 110 / ISS 110 / PHIL 110 / PUBPOL 110 / PUBPOL 110)
+Intro to Cyber Policy (COMPSCI 255 / PUBPOL 255)
+Introduction to Cybersecurity Perspectives (CYBERSEC 500)
+Introduction to Digital Culture: Media Theory, Politics, Aesthetics (ISS 304S / LIT 304S)
+Neuroethics (ETHICS 269 / NEUROSCI 267 / PHIL 353 / PSY 278)
+Privacy and Ethical Decision-Making in Our Digital Era (SCISOC 614)
+Privacy: Concepts and Culture Informing Law and Policy (SCISOC 615S)
+Race, Gender, Class and Computing (AAAS 244 / COMPSCI 240 / GSF 242)
+Social Movements and Social Media (AMES 318S / ICS 320S / ISS 323S / LATAMER 320S / LIT 320S / RIGHTS 323S / VMS 323S)
+Technical and Social Analysis of Information and the Internet (COMPSCI 342)
+Technology and Society in Chinese (CHINESE 307)
+The Anthropology of Design and User Experience (UX) Research (CMAC 172 / CULANTH 172 / I&E 172 / ISS 172 / SOCIOL 172)
+The Googlization of Knowledge: Information, Ethics and Technology (CMAC 112 / CULANTH 112 / ISS 112 / JAM 112 / VMS 112)
+User Research Methods in Human-Centered Computing (COMPSCI 226 / ECE 253 / ISS 266)
+You, Me, and the Machine: Philosophy and the Idea of AI (GERMAN 170FS / PHIL 170FS / SCISOC 170FS)
+Note: If you identify another course that you think should count as one of the electives, please reach out to Erica McFarland (erica.mcfarland@duke.edu).
+Capstone
+This required capstone course will be taken during certificate students’ junior or senior year, following the completion of their Capstone Project (see below). SciSoc 498S-02 will bring students back together as a cohort to discuss their research projects with their peers and learn the skills required to develop a robust presentation of their research findings. These include presentation skills, data visualization and/or science communication skills, public speaking fluency, and the ability to translate complex scientific or technical concepts to a broader audience. Students will develop and deliver a final presentation on their research projects for their peers and a broader public audience.

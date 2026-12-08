@@ -1,0 +1,11 @@
+{
+  "model": "gemma3:12b",
+  "base_url": "http://127.0.0.1:11434",
+  "timeout_seconds": 600,
+  "options": {
+    "temperature": 0,
+    "seed": 42,
+    "num_ctx": 4096,
+    "num_predict": 1024
+  }
+}

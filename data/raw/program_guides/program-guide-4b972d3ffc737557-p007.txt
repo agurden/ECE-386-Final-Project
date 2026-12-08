@@ -1,0 +1,54 @@
+Download handbook (Fall 2026 version for Fall 2025 Matriculants and later) (duke.app.box.com; applicability unverified) (PDF page 7)
+
+Section 5 BSE Degree and ECE Major Requirements
+As a program accredited by the Engineering Accreditation Commission of ABET (ABET Website),
+the ECE curriculum must satisfy minimum requirements in mathematics, sciences, and engineering.
+In addition, the Pratt School of Engineering has requirements for all engineering students. To meet
+these constraints, the Department of Electrical and Computer Engineering has developed specific
+requirements for undergraduate students. Samples of programs for students with different ECE-
+related major choices are provided in Appendix A for students matriculating in Fall 2025 or later.
+Students matriculating in Summer 2025 or before should consult the updated version of the previous
+handbook.
+
+
+5.1. General BSE Requirements
+The following courses are part of the Pratt School of Engineering requirements for earning a Bachelor
+of Science in Engineering.
+
+➢One Undergraduate Writing Course
+
+WRITING 120 is required for students matriculating Fall of 2025 or later.
+
+➢Five Mathematics Courses
+
+All ECE majors must take MATH 111L (or have AP credit for MATH 21), 112L or 122L (or have
+AP credit for MATH 22), 218D-2, 219, and 353. Common questions about math placement are
+answered on the Department of Mathematics Placement Guideline website.  Transfer credits are
+examined on an individual basis. Here are math options for the first two courses:
+
+
+   AP Credit            Course 1                           Course 2
+    None             MATH 111L                   MATH 112L
+   MATH 21 only       MATH 122L (Fall) or MATH 112L (Spring) MATH 218D-2
+   MATH 21 and MATH 22 MATH 218D-2                  MATH 219
+
+
+   If a student is advised by the Department of Mathematics to skip any courses in the math
+  sequence listed above, those courses must be replaced with additional math or natural science
+  courses approved by the ECE DUS. The replacements will not simultaneously satisfy any other
+ ECE major requirement (e.g. ECE Extension Elective).
+
+Special Note for students with a second major in math: Students wishing to complete a
+second major in math will need to take MATH 111L, 112L, 221, 222, and 356. Additional math
+courses are required to complete the math major – check with the MATH DUS for details.
+
+➢One Chemistry Course
+
+This requirement may be satisfied by taking CHEM 101DL. AP credit in CHEM [20 or 21] can be
+used to satisfy this requirement.
+
+
+
+
+
+Duke ECE Undergraduate Handbook 2026-2027 v1.1 for Fall 2025 Matriculants and After      7

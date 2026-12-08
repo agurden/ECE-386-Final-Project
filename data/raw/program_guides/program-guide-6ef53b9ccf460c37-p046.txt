@@ -1,0 +1,50 @@
+ECE Undergraduate Handbook (2023-2024 Academic Year, Fall) (duke.app.box.com; applicability unverified) (PDF page 46)
+
+Appendix C: Major-specific Requirements for the Minor in ECE
+
+The basic requirements for a minor in ECE (described in detail on p. 10) include three courses at
+the foundational/core level and two upper-level courses. Below are major-specific modifications
+(e.g., courses that are disallowed for the Minor in ECE because students are required to taken
+essentially equivalent courses for their major).
+
+
+Majors in Pratt
+
+ME Major/ECE Minor: Path #1
+If an ME major has taken EGR224L, then
+   Core courses (choose at least one, and up to three)1:
+       o ECE 230L Microelectronic Devices & Circuits,
+       o ECE 250D Computer Architecture,
+       o ECE 270DL Fields & Waves.
+    Upper-level courses: Take a minimum of two upper-level courses2. Student may choose to
+       replace up to two (of three) ECE core courses with additional upper-level ECE courses to
+      meet the minimum requirement of 5 ECE courses.
+
+1 An ME major cannot take ECE 110L or ECE 280L, however, EGR 224L will satisfy prerequisites in lieu of ECE 110L and ECE
+ 280L.
+2 Because the ME major requires courses essentially equivalent to ECE 110L and ECE 280L, a student majoring in ME can
+ choose to reduce the number of ECE core courses taken to fulfill Minor requirements to as few as one, and take additional
+ upper-level courses to meet the minimum requirement of 5 ECE courses.
+
+
+ME Major/ECE Minor: Path #2
+If an ME major has taken ECE 110L, then
+    Student should take ECE 280L in lieu of EGR 224L to satisfy ME major requirement, but
+     ECE 280L will not count toward the ECE minor.
+   Core courses (choose at least two, and up to three):
+       o ECE 110L Fundamentals of ECE
+       o ECE 230L Microelectronic Devices & Circuits,
+       o ECE 250D Computer Architecture,
+       o ECE 270DL Fields & Waves.
+    Upper-level courses: Take a minimum of two upper-level courses1. Student may choose
+        to replace one (of three) ECE core courses with an additional upper-level ECE course to
+      meet the minimum requirement of 5 ECE courses.
+
+1 Because the ME major requires course essentially equivalent to ECE 280L, a student majoring in ME can choose to reduce the
+ number of ECE core courses taken to fulfill Minor requirements to as few as two, and take additional upper-level courses to
+ meet the minimum requirement of 5 ECE courses.
+
+
+
+
+Version F23 10.25.2023                                                         46

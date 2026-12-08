@@ -1,0 +1,2192 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en-US" itemtype="https://schema.org/WebPage" itemscope>
+<head>
+	<meta charset="UTF-8">
+	<link rel="profile" href="https://gmpg.org/xfn/11">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<script>(function(html){html.className = html.className.replace(/\bno-js\b/,'js')})(document.documentElement);</script>
+<title>Getting Started &#8211; Academic Resource Center</title>
+<meta name='robots' content='max-image-preview:large' />
+<link rel='dns-prefetch' href='//arc.duke.edu' />
+<link rel='dns-prefetch' href='//cdnjs.cloudflare.com' />
+<link rel='dns-prefetch' href='//alertbar.oit.duke.edu' />
+<link rel='dns-prefetch' href='//fonts.googleapis.com' />
+<link rel='preconnect' href='https://fonts.gstatic.com' crossorigin />
+<link rel="alternate" type="application/rss+xml" title="Academic Resource Center &raquo; Feed" href="https://arc.duke.edu/feed/" />
+<link rel="alternate" type="application/rss+xml" title="Academic Resource Center &raquo; Comments Feed" href="https://arc.duke.edu/comments/feed/" />
+		<!-- This site uses the Google Analytics by ExactMetrics plugin v10.3.0 - Using Analytics tracking - https://www.exactmetrics.com/ -->
+							<script src="//www.googletagmanager.com/gtag/js?id=G-B2P0RWYM0M"  data-cfasync="false" data-wpfc-render="false" type="text/javascript" async></script>
+			<script data-cfasync="false" data-wpfc-render="false" type="text/javascript">
+				var em_version = '10.3.0';
+				var em_track_user = true;
+				var em_no_track_reason = '';
+								var ExactMetricsDefaultLocations = {"page_location":"https:\/\/arc.duke.edu\/peer-education\/getting-started\/"};
+								if ( typeof ExactMetricsPrivacyGuardFilter === 'function' ) {
+					var ExactMetricsLocations = (typeof ExactMetricsExcludeQuery === 'object') ? ExactMetricsPrivacyGuardFilter( ExactMetricsExcludeQuery ) : ExactMetricsPrivacyGuardFilter( ExactMetricsDefaultLocations );
+				} else {
+					var ExactMetricsLocations = (typeof ExactMetricsExcludeQuery === 'object') ? ExactMetricsExcludeQuery : ExactMetricsDefaultLocations;
+				}
+
+								var disableStrs = [
+										'ga-disable-G-B2P0RWYM0M',
+									];
+
+				/* Function to detect opted out users */
+				function __gtagTrackerIsOptedOut() {
+					for (var index = 0; index < disableStrs.length; index++) {
+						if (document.cookie.indexOf(disableStrs[index] + '=true') > -1) {
+							return true;
+						}
+					}
+
+					return false;
+				}
+
+				/* Disable tracking if the opt-out cookie exists. */
+				if (__gtagTrackerIsOptedOut()) {
+					for (var index = 0; index < disableStrs.length; index++) {
+						window[disableStrs[index]] = true;
+					}
+				}
+
+				/* Opt-out function */
+				function __gtagTrackerOptout() {
+					for (var index = 0; index < disableStrs.length; index++) {
+						document.cookie = disableStrs[index] + '=true; expires=Thu, 31 Dec 2099 23:59:59 UTC; path=/';
+						window[disableStrs[index]] = true;
+					}
+				}
+
+				if ('undefined' === typeof gaOptout) {
+					function gaOptout() {
+						__gtagTrackerOptout();
+					}
+				}
+								window.dataLayer = window.dataLayer || [];
+
+				window.ExactMetricsDualTracker = {
+					helpers: {},
+					trackers: {},
+				};
+				if (em_track_user) {
+					function __gtagDataLayer() {
+						dataLayer.push(arguments);
+					}
+
+					function __gtagTracker(type, name, parameters) {
+						if (!parameters) {
+							parameters = {};
+						}
+
+						if (parameters.send_to) {
+							__gtagDataLayer.apply(null, arguments);
+							return;
+						}
+
+						if (type === 'event') {
+														parameters.send_to = exactmetrics_frontend.v4_id;
+							var hookName = name;
+							if (typeof parameters['event_category'] !== 'undefined') {
+								hookName = parameters['event_category'] + ':' + name;
+							}
+
+							if (typeof ExactMetricsDualTracker.trackers[hookName] !== 'undefined') {
+								ExactMetricsDualTracker.trackers[hookName](parameters);
+							} else {
+								__gtagDataLayer('event', name, parameters);
+							}
+							
+						} else {
+							__gtagDataLayer.apply(null, arguments);
+						}
+					}
+
+					__gtagTracker('js', new Date());
+					__gtagTracker('set', {
+						'developer_id.dNDMyYj': true,
+											});
+					if ( ExactMetricsLocations.page_location ) {
+						__gtagTracker('set', ExactMetricsLocations);
+					}
+										__gtagTracker('config', 'G-B2P0RWYM0M', {"forceSSL":"true","link_attribution":"true"} );
+										window.gtag = __gtagTracker;										(function () {
+						/* https://developers.google.com/analytics/devguides/collection/analyticsjs/ */
+						/* ga and __gaTracker compatibility shim. */
+						var noopfn = function () {
+							return null;
+						};
+						var newtracker = function () {
+							return new Tracker();
+						};
+						var Tracker = function () {
+							return null;
+						};
+						var p = Tracker.prototype;
+						p.get = noopfn;
+						p.set = noopfn;
+						p.send = function () {
+							var args = Array.prototype.slice.call(arguments);
+							args.unshift('send');
+							__gaTracker.apply(null, args);
+						};
+						var __gaTracker = function () {
+							var len = arguments.length;
+							if (len === 0) {
+								return;
+							}
+							var f = arguments[len - 1];
+							if (typeof f !== 'object' || f === null || typeof f.hitCallback !== 'function') {
+								if ('send' === arguments[0]) {
+									var hitConverted, hitObject = false, action;
+									if ('event' === arguments[1]) {
+										if ('undefined' !== typeof arguments[3]) {
+											hitObject = {
+												'eventAction': arguments[3],
+												'eventCategory': arguments[2],
+												'eventLabel': arguments[4],
+												'value': arguments[5] ? arguments[5] : 1,
+											}
+										}
+									}
+									if ('pageview' === arguments[1]) {
+										if ('undefined' !== typeof arguments[2]) {
+											hitObject = {
+												'eventAction': 'page_view',
+												'page_path': arguments[2],
+											}
+										}
+									}
+									if (typeof arguments[2] === 'object') {
+										hitObject = arguments[2];
+									}
+									if (typeof arguments[5] === 'object') {
+										Object.assign(hitObject, arguments[5]);
+									}
+									if ('undefined' !== typeof arguments[1].hitType) {
+										hitObject = arguments[1];
+										if ('pageview' === hitObject.hitType) {
+											hitObject.eventAction = 'page_view';
+										}
+									}
+									if (hitObject) {
+										action = 'timing' === arguments[1].hitType ? 'timing_complete' : hitObject.eventAction;
+										hitConverted = mapArgs(hitObject);
+										__gtagTracker('event', action, hitConverted);
+									}
+								}
+								return;
+							}
+
+							function mapArgs(args) {
+								var arg, hit = {};
+								var gaMap = {
+									'eventCategory': 'event_category',
+									'eventAction': 'event_action',
+									'eventLabel': 'event_label',
+									'eventValue': 'event_value',
+									'nonInteraction': 'non_interaction',
+									'timingCategory': 'event_category',
+									'timingVar': 'name',
+									'timingValue': 'value',
+									'timingLabel': 'event_label',
+									'page': 'page_path',
+									'location': 'page_location',
+									'title': 'page_title',
+									'referrer' : 'page_referrer',
+								};
+								for (arg in args) {
+																		if (!(!args.hasOwnProperty(arg) || !gaMap.hasOwnProperty(arg))) {
+										hit[gaMap[arg]] = args[arg];
+									} else {
+										hit[arg] = args[arg];
+									}
+								}
+								return hit;
+							}
+
+							try {
+								f.hitCallback();
+							} catch (ex) {
+							}
+						};
+						__gaTracker.create = newtracker;
+						__gaTracker.getByName = newtracker;
+						__gaTracker.getAll = function () {
+							return [];
+						};
+						__gaTracker.remove = noopfn;
+						__gaTracker.loaded = true;
+						window['__gaTracker'] = __gaTracker;
+					})();
+									} else {
+										console.log("");
+					(function () {
+						function __gtagTracker() {
+							return null;
+						}
+
+						window['__gtagTracker'] = __gtagTracker;
+						window['gtag'] = __gtagTracker;
+					})();
+									}
+			</script>
+							<!-- / Google Analytics by ExactMetrics -->
+		<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+/*# sourceURL=wp-img-auto-sizes-contain-inline-css */
+</style>
+<link rel='stylesheet' id='embedpress-css-css' href='https://arc.duke.edu/wp-content/plugins/embedpress/assets/css/embedpress.css?ver=1796315914' media='all' />
+<link rel='stylesheet' id='embedpress-blocks-style-css' href='https://arc.duke.edu/wp-content/plugins/embedpress/assets/css/blocks.build.css?ver=1796315914' media='all' />
+<style id="wp-emoji-styles-inline-css">
+
+	img.wp-smiley, img.emoji {
+		display: inline !important;
+		border: none !important;
+		box-shadow: none !important;
+		height: 1em !important;
+		width: 1em !important;
+		margin: 0 0.07em !important;
+		vertical-align: -0.1em !important;
+		background: none !important;
+		padding: 0 !important;
+	}
+/*# sourceURL=wp-emoji-styles-inline-css */
+</style>
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{word-wrap:normal!important;border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;word-break:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style^=border-color],[style*=";border-color"],[style*="; border-color"]){border-style:solid}html :where([style^=border-top-color],[style*=";border-top-color"],[style*="; border-top-color"]){border-top-style:solid}html :where([style^=border-right-color],[style*=";border-right-color"],[style*="; border-right-color"]){border-right-style:solid}html :where([style^=border-bottom-color],[style*=";border-bottom-color"],[style*="; border-bottom-color"]){border-bottom-style:solid}html :where([style^=border-left-color],[style*=";border-left-color"],[style*="; border-left-color"]){border-left-style:solid}html :where([style^=border-width],[style*=";border-width"],[style*="; border-width"]){border-style:solid}html :where([style^=border-top-width],[style*=";border-top-width"],[style*="; border-top-width"]){border-top-style:solid}html :where([style^=border-right-width],[style*=";border-right-width"],[style*="; border-right-width"]){border-right-style:solid}html :where([style^=border-bottom-width],[style*=";border-bottom-width"],[style*="; border-bottom-width"]){border-bottom-style:solid}html :where([style^=border-left-width],[style*=";border-left-width"],[style*="; border-left-width"]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}
+
+/*# sourceURL=/wp-includes/css/dist/block-library/common.min.css */
+</style>
+<style id="wp-block-image-inline-css">
+.wp-block-image>a,.wp-block-image>figure>a{display:inline-block}.wp-block-image img{box-sizing:border-box;height:auto;max-width:100%;vertical-align:bottom}@media not (prefers-reduced-motion){.wp-block-image img.hide{visibility:hidden}.wp-block-image img.show{animation:show-content-image .4s}}.wp-block-image[style*=border-radius] img,.wp-block-image[style*=border-radius]>a{border-radius:inherit}.wp-block-image.has-custom-border img{box-sizing:border-box}.wp-block-image.aligncenter{text-align:center}.wp-block-image.alignfull>a,.wp-block-image.alignwide>a{width:100%}.wp-block-image.alignfull img,.wp-block-image.alignwide img{height:auto;width:100%}.wp-block-image .aligncenter,.wp-block-image .alignleft,.wp-block-image .alignright,.wp-block-image.aligncenter,.wp-block-image.alignleft,.wp-block-image.alignright{display:table}.wp-block-image .aligncenter>figcaption,.wp-block-image .alignleft>figcaption,.wp-block-image .alignright>figcaption,.wp-block-image.aligncenter>figcaption,.wp-block-image.alignleft>figcaption,.wp-block-image.alignright>figcaption{caption-side:bottom;display:table-caption}.wp-block-image .alignleft{float:left;margin:.5em 1em .5em 0}.wp-block-image .alignright{float:right;margin:.5em 0 .5em 1em}.wp-block-image .aligncenter{margin-left:auto;margin-right:auto}.wp-block-image :where(figcaption){margin-bottom:1em;margin-top:.5em}.wp-block-image.is-style-circle-mask img{border-radius:9999px}@supports ((-webkit-mask-image:none) or (mask-image:none)) or (-webkit-mask-image:none){.wp-block-image.is-style-circle-mask img{border-radius:0;-webkit-mask-image:url('data:image/svg+xml;utf8,<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><circle cx="50" cy="50" r="50"/></svg>');mask-image:url('data:image/svg+xml;utf8,<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><circle cx="50" cy="50" r="50"/></svg>');mask-mode:alpha;-webkit-mask-position:center;mask-position:center;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-size:contain;mask-size:contain}}:root :where(.wp-block-image.is-style-rounded img,.wp-block-image .is-style-rounded img){border-radius:9999px}.wp-block-image figure{margin:0}.wp-lightbox-container{display:flex;flex-direction:column;position:relative}.wp-lightbox-container img{cursor:zoom-in}.wp-lightbox-container img:hover+button{opacity:1}.wp-lightbox-container button{align-items:center;backdrop-filter:blur(16px) saturate(180%);background-color:rgba(90,90,90,.25);border:none;border-radius:4px;cursor:zoom-in;display:flex;height:20px;justify-content:center;opacity:0;padding:0;position:absolute;right:16px;text-align:center;top:16px;width:20px;z-index:100}@media not (prefers-reduced-motion){.wp-lightbox-container button{transition:opacity .2s ease}}.wp-lightbox-container button:focus-visible{outline:3px auto rgba(90,90,90,.25);outline:3px auto -webkit-focus-ring-color;outline-offset:3px}.wp-lightbox-container button:hover{cursor:pointer;opacity:1}.wp-lightbox-container button:focus{opacity:1}.wp-lightbox-container button:focus,.wp-lightbox-container button:hover,.wp-lightbox-container button:not(:hover):not(:active):not(.has-background){background-color:rgba(90,90,90,.25);border:none}.wp-lightbox-overlay{box-sizing:border-box;cursor:zoom-out;height:100vh;left:0;overflow:hidden;position:fixed;top:0;visibility:hidden;width:100%;z-index:100000}.wp-lightbox-overlay .wp-lightbox-close-button{align-items:center;cursor:pointer;display:flex;font-family:inherit;gap:8px;justify-content:center;line-height:1;min-height:40px;min-width:40px;padding:0 4px;position:absolute;right:calc(env(safe-area-inset-right) + 16px);top:calc(env(safe-area-inset-top) + 16px);z-index:5000000}.wp-lightbox-overlay .wp-lightbox-close-button:focus,.wp-lightbox-overlay .wp-lightbox-close-button:hover,.wp-lightbox-overlay .wp-lightbox-close-button:not(:hover):not(:active):not(.has-background){background:none;border:none}.wp-lightbox-overlay .wp-lightbox-close-button:has(.wp-lightbox-close-text:not([hidden])) .wp-lightbox-close-icon svg{height:1em;width:1em}.wp-lightbox-overlay .wp-lightbox-close-icon svg{display:block}.wp-lightbox-overlay .wp-lightbox-navigation-button-next,.wp-lightbox-overlay .wp-lightbox-navigation-button-prev{align-items:center;bottom:16px;cursor:pointer;display:flex;font-family:inherit;gap:4px;justify-content:center;line-height:1;min-height:40px;min-width:40px;padding:0 8px;position:absolute;z-index:2000002}.wp-lightbox-overlay .wp-lightbox-navigation-button-next[hidden],.wp-lightbox-overlay .wp-lightbox-navigation-button-prev[hidden]{display:none}@media (min-width:960px){.wp-lightbox-overlay .wp-lightbox-navigation-button-next,.wp-lightbox-overlay .wp-lightbox-navigation-button-prev{bottom:50%;transform:translateY(-50%)}}.wp-lightbox-overlay .wp-lightbox-navigation-button-next:focus,.wp-lightbox-overlay .wp-lightbox-navigation-button-next:hover,.wp-lightbox-overlay .wp-lightbox-navigation-button-next:not(:hover):not(:active):not(.has-background),.wp-lightbox-overlay .wp-lightbox-navigation-button-prev:focus,.wp-lightbox-overlay .wp-lightbox-navigation-button-prev:hover,.wp-lightbox-overlay .wp-lightbox-navigation-button-prev:not(:hover):not(:active):not(.has-background){background:none;border:none;padding:0 8px}.wp-lightbox-overlay .wp-lightbox-navigation-button-next:has(.wp-lightbox-navigation-text:not([hidden])) .wp-lightbox-navigation-icon svg,.wp-lightbox-overlay .wp-lightbox-navigation-button-prev:has(.wp-lightbox-navigation-text:not([hidden])) .wp-lightbox-navigation-icon svg{display:block;height:1.5em;width:1.5em}.wp-lightbox-overlay .wp-lightbox-navigation-button-prev{left:calc(env(safe-area-inset-left) + 16px)}.wp-lightbox-overlay .wp-lightbox-navigation-button-next{right:calc(env(safe-area-inset-right) + 16px)}.wp-lightbox-overlay .wp-lightbox-navigation-icon svg{vertical-align:middle}.wp-lightbox-overlay .lightbox-image-container{height:var(--wp--lightbox-container-height);left:50%;overflow:hidden;position:absolute;top:50%;transform:translate(-50%,-50%);transform-origin:top left;width:var(--wp--lightbox-container-width);z-index:2000001}.wp-lightbox-overlay .wp-block-image{align-items:center;box-sizing:border-box;display:flex;height:100%;justify-content:center;margin:0;position:relative;transform-origin:0 0;width:100%;z-index:3000000}.wp-lightbox-overlay .wp-block-image img{height:var(--wp--lightbox-image-height);min-height:var(--wp--lightbox-image-height);min-width:var(--wp--lightbox-image-width);width:var(--wp--lightbox-image-width)}.wp-lightbox-overlay .wp-block-image figcaption{display:none}.wp-lightbox-overlay button{background:none;border:none}.wp-lightbox-overlay .scrim{background-color:#fff;height:100%;opacity:.9;position:absolute;width:100%;z-index:2000000}.wp-lightbox-overlay.active{visibility:visible}@media not (prefers-reduced-motion){.wp-lightbox-overlay.active{animation:turn-on-visibility .25s both}.wp-lightbox-overlay.active img{animation:turn-on-visibility .35s both}.wp-lightbox-overlay.show-closing-animation:not(.active){animation:turn-off-visibility .35s both}.wp-lightbox-overlay.show-closing-animation:not(.active) img{animation:turn-off-visibility .25s both}.wp-lightbox-overlay.zoom.active{animation:none;opacity:1;visibility:visible}.wp-lightbox-overlay.zoom.active .lightbox-image-container{animation:lightbox-zoom-in .4s}.wp-lightbox-overlay.zoom.active .lightbox-image-container img{animation:none}.wp-lightbox-overlay.zoom.active .scrim{animation:turn-on-visibility .4s forwards}.wp-lightbox-overlay.zoom.show-closing-animation:not(.active){animation:none}.wp-lightbox-overlay.zoom.show-closing-animation:not(.active) .lightbox-image-container{animation:lightbox-zoom-out .4s}.wp-lightbox-overlay.zoom.show-closing-animation:not(.active) .lightbox-image-container img{animation:none}.wp-lightbox-overlay.zoom.show-closing-animation:not(.active) .scrim{animation:turn-off-visibility .4s forwards}}@keyframes show-content-image{0%{visibility:hidden}99%{visibility:hidden}to{visibility:visible}}@keyframes turn-on-visibility{0%{opacity:0}to{opacity:1}}@keyframes turn-off-visibility{0%{opacity:1;visibility:visible}99%{opacity:0;visibility:visible}to{opacity:0;visibility:hidden}}@keyframes lightbox-zoom-in{0%{transform:translate(calc((-100vw + var(--wp--lightbox-scrollbar-width))/2 + var(--wp--lightbox-initial-left-position)),calc(-50vh + var(--wp--lightbox-initial-top-position))) scale(var(--wp--lightbox-scale))}to{transform:translate(-50%,-50%) scale(1)}}@keyframes lightbox-zoom-out{0%{transform:translate(-50%,-50%) scale(1);visibility:visible}99%{visibility:visible}to{transform:translate(calc((-100vw + var(--wp--lightbox-scrollbar-width))/2 + var(--wp--lightbox-initial-left-position)),calc(-50vh + var(--wp--lightbox-initial-top-position))) scale(var(--wp--lightbox-scale));visibility:hidden}}
+/*# sourceURL=https://arc.duke.edu/wp-includes/blocks/image/style.min.css */
+</style>
+<style id="wp-block-paragraph-inline-css">
+.is-small-text{font-size:.875em}.is-regular-text{font-size:1em}.is-large-text{font-size:2.25em}.is-larger-text{font-size:3em}.has-drop-cap:not(:focus):first-letter{float:left;font-size:8.4em;font-style:normal;font-weight:100;line-height:.68;margin:.05em .1em 0 0;text-transform:uppercase}body.rtl .has-drop-cap:not(:focus):first-letter{float:none;margin-left:.1em}p.has-drop-cap.has-background{overflow:hidden}:root :where(p.has-background){padding:1.25em 2.375em}:where(p.has-text-color:not(.has-link-color)) a{color:inherit}p.has-text-align-left[style*="writing-mode:vertical-lr"],p.has-text-align-right[style*="writing-mode:vertical-rl"]{rotate:180deg}
+/*# sourceURL=https://arc.duke.edu/wp-includes/blocks/paragraph/style.min.css */
+</style>
+<style id="wp-block-social-links-inline-css">
+.wp-block-social-links{background:none;box-sizing:border-box;margin-left:0;padding-left:0;padding-right:0;text-indent:0}.wp-block-social-links .wp-social-link a,.wp-block-social-links .wp-social-link a:hover{border-bottom:0;box-shadow:none;text-decoration:none}.wp-block-social-links .wp-social-link svg{height:1em;width:1em}.wp-block-social-links .wp-social-link span:not(.screen-reader-text){font-size:.65em;margin-left:.5em;margin-right:.5em}.wp-block-social-links.has-small-icon-size{font-size:16px}.wp-block-social-links,.wp-block-social-links.has-normal-icon-size{font-size:24px}.wp-block-social-links.has-large-icon-size{font-size:36px}.wp-block-social-links.has-huge-icon-size{font-size:48px}.wp-block-social-links.aligncenter{display:flex;justify-content:center}.wp-block-social-links.alignright{justify-content:flex-end}.wp-block-social-link{border-radius:9999px;display:block}@media not (prefers-reduced-motion){.wp-block-social-link{transition:transform .1s ease}}.wp-block-social-link{height:auto}.wp-block-social-link a{align-items:center;display:flex;line-height:0}.wp-block-social-link:hover{transform:scale(1.1)}.wp-block-social-links .wp-block-social-link.wp-social-link{display:inline-block;margin:0;padding:0}.wp-block-social-links .wp-block-social-link.wp-social-link .wp-block-social-link-anchor,.wp-block-social-links .wp-block-social-link.wp-social-link .wp-block-social-link-anchor svg,.wp-block-social-links .wp-block-social-link.wp-social-link .wp-block-social-link-anchor:active,.wp-block-social-links .wp-block-social-link.wp-social-link .wp-block-social-link-anchor:hover,.wp-block-social-links .wp-block-social-link.wp-social-link .wp-block-social-link-anchor:visited{fill:currentColor;color:currentColor}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link{background-color:#f0f0f0;color:#444}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-amazon{background-color:#f90;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-bandcamp{background-color:#1ea0c3;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-behance{background-color:#0757fe;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-bluesky{background-color:#0a7aff;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-codepen{background-color:#1e1f26;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-deviantart{background-color:#02e49b;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-discord{background-color:#5865f2;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-dribbble{background-color:#e94c89;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-dropbox{background-color:#4280ff;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-etsy{background-color:#f45800;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-facebook{background-color:#0866ff;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-fivehundredpx{background-color:#000;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-flickr{background-color:#0461dd;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-foursquare{background-color:#e65678;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-github{background-color:#24292d;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-goodreads{background-color:#eceadd;color:#382110}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-google{background-color:#ea4434;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-gravatar{background-color:#1d4fc4;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-instagram{background-color:#f00075;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-lastfm{background-color:#e21b24;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-linkedin{background-color:#0d66c2;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-mastodon{background-color:#3288d4;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-medium{background-color:#000;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-meetup{background-color:#f6405f;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-patreon{background-color:#000;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-pinterest{background-color:#e60122;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-pocket{background-color:#ef4155;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-reddit{background-color:#ff4500;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-skype{background-color:#0478d7;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-snapchat{stroke:#000;background-color:#fefc00;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-soundcloud{background-color:#ff5600;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-spotify{background-color:#1bd760;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-telegram{background-color:#2aabee;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-threads{background-color:#000;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-tiktok{background-color:#000;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-tumblr{background-color:#011835;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-twitch{background-color:#6440a4;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-twitter{background-color:#1da1f2;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-vimeo{background-color:#1eb7ea;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-vk{background-color:#4680c2;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-wordpress{background-color:#3499cd;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-whatsapp{background-color:#25d366;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-x{background-color:#000;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-yelp{background-color:#d32422;color:#fff}:where(.wp-block-social-links:not(.is-style-logos-only)) .wp-social-link-youtube{background-color:red;color:#fff}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link{background:none}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link svg{height:1.25em;width:1.25em}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-amazon{color:#f90}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-bandcamp{color:#1ea0c3}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-behance{color:#0757fe}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-bluesky{color:#0a7aff}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-codepen{color:#1e1f26}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-deviantart{color:#02e49b}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-discord{color:#5865f2}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-dribbble{color:#e94c89}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-dropbox{color:#4280ff}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-etsy{color:#f45800}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-facebook{color:#0866ff}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-fivehundredpx{color:#000}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-flickr{color:#0461dd}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-foursquare{color:#e65678}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-github{color:#24292d}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-goodreads{color:#382110}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-google{color:#ea4434}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-gravatar{color:#1d4fc4}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-instagram{color:#f00075}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-lastfm{color:#e21b24}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-linkedin{color:#0d66c2}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-mastodon{color:#3288d4}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-medium{color:#000}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-meetup{color:#f6405f}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-patreon{color:#000}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-pinterest{color:#e60122}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-pocket{color:#ef4155}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-reddit{color:#ff4500}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-skype{color:#0478d7}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-snapchat{stroke:#000;color:#fff}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-soundcloud{color:#ff5600}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-spotify{color:#1bd760}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-telegram{color:#2aabee}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-threads{color:#000}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-tiktok{color:#000}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-tumblr{color:#011835}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-twitch{color:#6440a4}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-twitter{color:#1da1f2}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-vimeo{color:#1eb7ea}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-vk{color:#4680c2}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-whatsapp{color:#25d366}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-wordpress{color:#3499cd}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-x{color:#000}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-yelp{color:#d32422}:where(.wp-block-social-links.is-style-logos-only) .wp-social-link-youtube{color:red}.wp-block-social-links.is-style-pill-shape .wp-social-link{width:auto}:root :where(.wp-block-social-links .wp-social-link a){padding:.25em}:root :where(.wp-block-social-links.is-style-logos-only .wp-social-link a){padding:0}:root :where(.wp-block-social-links.is-style-pill-shape .wp-social-link a){padding-left:.6666666667em;padding-right:.6666666667em}.wp-block-social-links:not(.has-icon-color):not(.has-icon-background-color) .wp-social-link-snapchat .wp-block-social-link-label{color:#000}
+/*# sourceURL=https://arc.duke.edu/wp-includes/blocks/social-links/style.min.css */
+</style>
+<style id="wp-block-spacer-inline-css">
+.wp-block-spacer{clear:both}
+/*# sourceURL=https://arc.duke.edu/wp-includes/blocks/spacer/style.min.css */
+</style>
+
+<style id="classic-theme-styles-inline-css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+/*# sourceURL=/wp-includes/css/classic-themes.min.css */
+</style>
+
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #fff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--color--ascend-primary: #0577B1;--wp--preset--color--ascend-primary-light: #198bc5;--wp--preset--color--very-light-gray: #eee;--wp--preset--color--very-dark-gray: #444;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:where(body) { margin: 0; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-ascend-primary-color{color: var(--wp--preset--color--ascend-primary) !important;}.has-ascend-primary-light-color{color: var(--wp--preset--color--ascend-primary-light) !important;}.has-very-light-gray-color{color: var(--wp--preset--color--very-light-gray) !important;}.has-very-dark-gray-color{color: var(--wp--preset--color--very-dark-gray) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-ascend-primary-background-color{background-color: var(--wp--preset--color--ascend-primary) !important;}.has-ascend-primary-light-background-color{background-color: var(--wp--preset--color--ascend-primary-light) !important;}.has-very-light-gray-background-color{background-color: var(--wp--preset--color--very-light-gray) !important;}.has-very-dark-gray-background-color{background-color: var(--wp--preset--color--very-dark-gray) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-ascend-primary-border-color{border-color: var(--wp--preset--color--ascend-primary) !important;}.has-ascend-primary-light-border-color{border-color: var(--wp--preset--color--ascend-primary-light) !important;}.has-very-light-gray-border-color{border-color: var(--wp--preset--color--very-light-gray) !important;}.has-very-dark-gray-border-color{border-color: var(--wp--preset--color--very-dark-gray) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+/*# sourceURL=global-styles-inline-css */
+</style>
+
+<link rel='stylesheet' id='duke-alertbar-css' href='https://arc.duke.edu/wp-content/plugins/duke-alertbar/public/css/duke-alertbar-public.css?ver=1.0.0' media='all' />
+<link rel='stylesheet' id='duke-alertbar-styles-css' href='https://alertbar.oit.duke.edu/sites/all/themes/blackwell/css/alert.css?ver=1.0.0' media='screen' />
+<link rel='stylesheet' id='events-manager-css' href='https://arc.duke.edu/wp-content/plugins/events-manager/includes/css/events-manager.min.css?ver=7.8' media='all' />
+<link rel='stylesheet' id='siteorigin-panels-front-css' href='https://arc.duke.edu/wp-content/plugins/siteorigin-panels/css/front-flex.min.css?ver=2.39.0' media='all' />
+<link rel='stylesheet' id='sow-button-grid-default-6899e00767df-css' href='https://arc.duke.edu/files/siteorigin-widgets/sow-button-grid-default-6899e00767df.css?ver=7.1.5' media='all' />
+<link rel='stylesheet' id='sow-button-grid-default-39eaf796e747-css' href='https://arc.duke.edu/files/siteorigin-widgets/sow-button-grid-default-39eaf796e747.css?ver=7.1.5' media='all' />
+<link rel='stylesheet' id='sow-accordion-default-cbe1f43fc80a-css' href='https://arc.duke.edu/files/siteorigin-widgets/sow-accordion-default-cbe1f43fc80a.css?ver=7.1.5' media='all' />
+<link rel='stylesheet' id='sow-accordion-default-2d70ef25e249-669-css' href='https://arc.duke.edu/files/siteorigin-widgets/sow-accordion-default-2d70ef25e249-669.css?ver=7.1.5' media='all' />
+<link rel='stylesheet' id='ascend_ie_fallback-css' href='https://arc.duke.edu/wp-content/themes/ascend/assets/css/ie_fallback.css?ver=1.4.22' media='all' />
+<link rel='stylesheet' id='wpdreams-asl-basic-css' href='https://arc.duke.edu/wp-content/plugins/ajax-search-lite/css/style.basic.css?ver=4.14.9' media='all' />
+<style id="wpdreams-asl-basic-inline-css">
+
+					div[id*='ajaxsearchlitesettings'].searchsettings .asl_option_inner label {
+						font-size: 0px !important;
+						color: rgba(0, 0, 0, 0);
+					}
+					div[id*='ajaxsearchlitesettings'].searchsettings .asl_option_inner label:after {
+						font-size: 11px !important;
+						position: absolute;
+						top: 0;
+						left: 0;
+						z-index: 1;
+					}
+					.asl_w_container {
+						width: 100%;
+						margin: 50px 0px 0px 0px;
+						min-width: 200px;
+					}
+					div[id*='ajaxsearchlite'].asl_m {
+						width: 100%;
+					}
+					div[id*='ajaxsearchliteres'].wpdreams_asl_results div.resdrg span.highlighted {
+						font-weight: bold;
+						color: rgb(0, 0, 0);
+						background-color: rgba(237, 243, 28, 0.63);
+					}
+					div[id*='ajaxsearchliteres'].wpdreams_asl_results .results img.asl_image {
+						width: 70px;
+						height: 70px;
+						object-fit: cover;
+					}
+					div[id*='ajaxsearchlite'].asl_r .results {
+						max-height: none;
+					}
+					div[id*='ajaxsearchlite'].asl_r {
+						position: absolute;
+					}
+				
+							.asl_w, .asl_w * {font-family:&quot;Roboto&quot; !important;}
+							.asl_m input[type=search]::placeholder{font-family:&quot;Roboto&quot; !important;}
+							.asl_m input[type=search]::-webkit-input-placeholder{font-family:&quot;Roboto&quot; !important;}
+							.asl_m input[type=search]::-moz-placeholder{font-family:&quot;Roboto&quot; !important;}
+							.asl_m input[type=search]:-ms-input-placeholder{font-family:&quot;Roboto&quot; !important;}
+						
+						div.asl_m.asl_w {
+							border:1px solid rgba(242, 242, 242, 1) !important;border-radius:0px 0px 0px 0px !important;
+							box-shadow: none !important;
+						}
+						div.asl_m.asl_w .probox {border: none !important;}
+					
+						.asl_r.asl_w {
+							background-color: rgba(255, 255, 255, 1) !important;
+							background-image: none !important;
+							-webkit-background-image: none !important;
+							-ms-background-image: none !important;
+						}
+					
+						.asl_r.asl_w .item {
+							background-color: rgba(255, 255, 255, 1) !important;
+							background-image: none !important;
+							-webkit-background-image: none !important;
+							-ms-background-image: none !important;
+						}
+					
+						div.asl_r.asl_w {
+							border:1px none rgb(0, 0, 0) !important;border-radius:0px 0px 0px 0px !important;
+							box-shadow: none !important;
+						}
+					
+						div.asl_r.asl_w.vertical .results .item::after {
+							display: block;
+							position: absolute;
+							bottom: 0;
+							content: '';
+							height: 1px;
+							width: 100%;
+							background: #D8D8D8;
+						}
+						div.asl_r.asl_w.vertical .results .item.asl_last_item::after {
+							display: none;
+						}
+					
+/*# sourceURL=wpdreams-asl-basic-inline-css */
+</style>
+<link rel='stylesheet' id='wpdreams-asl-instance-css' href='https://arc.duke.edu/wp-content/plugins/ajax-search-lite/css/style-curvy-blue.css?ver=4.14.9' media='all' />
+<link rel='stylesheet' id='taxopress-frontend-css-css' href='https://arc.duke.edu/wp-content/plugins/simple-tags/assets/frontend/css/frontend.css?ver=4.0.4' media='all' />
+<link rel='stylesheet' id='tablepress-default-css' href='https://arc.duke.edu/wp-content/plugins/tablepress/css/build/default.css?ver=3.5' media='all' />
+<link rel='stylesheet' id='ascend_main-css' href='https://arc.duke.edu/wp-content/themes/ascend/assets/css/ascend.css?ver=1.4.22' media='all' />
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css?family=Source%20Sans%20Pro%7CRoboto:700,400%7CRoboto%20Slab:400%7COpen%20Sans:300,400,500,600,700,800,300italic,400italic,500italic,600italic,700italic,800italic&#038;subset=latin&#038;display=swap&#038;ver=1796338387" /><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source%20Sans%20Pro%7CRoboto:700,400%7CRoboto%20Slab:400%7COpen%20Sans:300,400,500,600,700,800,300italic,400italic,500italic,600italic,700italic,800italic&#038;subset=latin&#038;display=swap&#038;ver=1796338387" media="print" onload="this.media='all'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Source%20Sans%20Pro%7CRoboto:700,400%7CRoboto%20Slab:400%7COpen%20Sans:300,400,500,600,700,800,300italic,400italic,500italic,600italic,700italic,800italic&#038;subset=latin&#038;display=swap&#038;ver=1796338387" /></noscript><script async data-wp-strategy="async" id="exactmetrics-frontend-script-js" src="https://arc.duke.edu/wp-content/plugins/google-analytics-dashboard-for-wp/assets/js/frontend-gtag.min.js?ver=10.3.0"></script>
+<script data-cfasync="false" data-wpfc-render="false" type="text/javascript" id='exactmetrics-frontend-script-js-extra'>/* <![CDATA[ */
+var exactmetrics_frontend = {"js_events_tracking":"true","download_extensions":"doc,pdf,ppt,zip,xls,docx,pptx,xlsx","inbound_paths":"[]","home_url":"https:\/\/arc.duke.edu","hash_tracking":"false","v4_id":"G-B2P0RWYM0M"};/* ]]> */
+</script>
+<script id="jquery-core-js" src="https://arc.duke.edu/wp-includes/js/jquery/jquery.min.js?ver=3.7.1"></script>
+<script id="jquery-migrate-js" src="https://arc.duke.edu/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1"></script>
+<script id="duke-alertbar-js" src="https://arc.duke.edu/wp-content/plugins/duke-alertbar/public/js/duke-alertbar-public.js?ver=1.0.0"></script>
+<script id="jquery-ui-core-js-before">
+jQuery.uiBackCompat = true;
+//# sourceURL=jquery-ui-core-js-before
+</script>
+<script id="jquery-ui-core-js" src="https://arc.duke.edu/wp-includes/js/jquery/ui/core.min.js?ver=1.14.2"></script>
+<script id="jquery-ui-mouse-js" src="https://arc.duke.edu/wp-includes/js/jquery/ui/mouse.min.js?ver=1.14.2"></script>
+<script id="jquery-ui-sortable-js" src="https://arc.duke.edu/wp-includes/js/jquery/ui/sortable.min.js?ver=1.14.2"></script>
+<script id="jquery-ui-datepicker-js" src="https://arc.duke.edu/wp-includes/js/jquery/ui/datepicker.min.js?ver=1.14.2"></script>
+<script id="jquery-ui-datepicker-js-after">
+jQuery(function(jQuery){jQuery.datepicker.setDefaults({"closeText":"Close","currentText":"Today","monthNames":["January","February","March","April","May","June","July","August","September","October","November","December"],"monthNamesShort":["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"nextText":"Next","prevText":"Previous","dayNames":["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"dayNamesShort":["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],"dayNamesMin":["S","M","T","W","T","F","S"],"dateFormat":"MM d, yy","firstDay":1,"isRTL":false});});
+//# sourceURL=jquery-ui-datepicker-js-after
+</script>
+<script id="jquery-ui-resizable-js" src="https://arc.duke.edu/wp-includes/js/jquery/ui/resizable.min.js?ver=1.14.2"></script>
+<script id="jquery-ui-draggable-js" src="https://arc.duke.edu/wp-includes/js/jquery/ui/draggable.min.js?ver=1.14.2"></script>
+<script id="jquery-ui-controlgroup-js" src="https://arc.duke.edu/wp-includes/js/jquery/ui/controlgroup.min.js?ver=1.14.2"></script>
+<script id="jquery-ui-checkboxradio-js" src="https://arc.duke.edu/wp-includes/js/jquery/ui/checkboxradio.min.js?ver=1.14.2"></script>
+<script id="jquery-ui-button-js" src="https://arc.duke.edu/wp-includes/js/jquery/ui/button.min.js?ver=1.14.2"></script>
+<script id="jquery-ui-dialog-js" src="https://arc.duke.edu/wp-includes/js/jquery/ui/dialog.min.js?ver=1.14.2"></script>
+<script id="events-manager-js-extra">
+var EM = {"ajaxurl":"https://arc.duke.edu/wp-admin/admin-ajax.php","locationajaxurl":"https://arc.duke.edu/wp-admin/admin-ajax.php?action=locations_search","firstDay":"1","locale":"en","dateFormat":"yy-mm-dd","ui_css":"https://arc.duke.edu/wp-content/plugins/events-manager/includes/css/jquery-ui/build.min.css","show24hours":"0","is_ssl":"1","autocomplete_limit":"10","calendar":{"breakpoints":{"small":560,"medium":908,"large":false},"month_format":"M Y"},"phone":"","datepicker":{"format":"Y-m-d"},"search":{"breakpoints":{"small":650,"medium":850,"full":false}},"url":"https://arc.duke.edu/wp-content/plugins/events-manager","assets":{"input.em-uploader":{"js":{"em-uploader":{"url":"https://arc.duke.edu/wp-content/plugins/events-manager/includes/js/em-uploader.js?v=7.8","event":"em_uploader_ready","requires":"filepond"},"filepond-validate-size":"filepond/plugins/filepond-plugin-file-validate-size.js?v=7.8","filepond-validate-type":"filepond/plugins/filepond-plugin-file-validate-type.js?v=7.8","filepond-image-validate-size":"filepond/plugins/filepond-plugin-image-validate-size.js?v=7.8","filepond-exif-orientation":"filepond/plugins/filepond-plugin-image-exif-orientation.js?v=7.8","filepond-get-file":"filepond/plugins/filepond-plugin-get-file.js?v=7.8","filepond-plugin-image-overlay":"filepond/plugins/filepond-plugin-image-overlay.js?v=7.8","filepond-plugin-image-thumbnail":"filepond/plugins/filepond-plugin-image-thumbnail.js?v=7.8","filepond-plugin-pdf-preview-overlay":"filepond/plugins/filepond-plugin-pdf-preview-overlay.js?v=7.8","filepond-plugin-file-icon":"filepond/plugins/filepond-plugin-file-icon.js?v=7.8","filepond":{"url":"filepond/filepond.js?v=7.8","locale":""}},"css":{"em-filepond":"filepond/em-filepond.min.css?v=7.8","filepond-preview":"filepond/plugins/filepond-plugin-image-preview.min.css?v=7.8","filepond-plugin-image-overlay":"filepond/plugins/filepond-plugin-image-overlay.min.css?v=7.8","filepond-get-file":"filepond/plugins/filepond-plugin-get-file.min.css?v=7.8"}},".em-event-editor":{"js":{"event-editor":{"url":"https://arc.duke.edu/wp-content/plugins/events-manager/includes/js/events-manager-event-editor.js?v=7.8","event":"em_event_editor_ready"}},"css":{"event-editor":"https://arc.duke.edu/wp-content/plugins/events-manager/includes/css/events-manager-event-editor.min.css?v=7.8"}},".em-recurrence-sets, .em-timezone":{"js":{"luxon":{"url":"luxon/luxon.js?v=7.8","event":"em_luxon_ready"}}},".em-booking-form, #em-booking-form, .em-booking-recurring, .em-event-booking-form":{"js":{"em-bookings":{"url":"https://arc.duke.edu/wp-content/plugins/events-manager/includes/js/bookingsform.js?v=7.8","event":"em_booking_form_js_loaded"}}},"#em-opt-archetypes":{"js":{"archetypes":"https://arc.duke.edu/wp-content/plugins/events-manager/includes/js/admin-archetype-editor.js?v=7.8","archetypes_ms":"https://arc.duke.edu/wp-content/plugins/events-manager/includes/js/admin-archetypes.js?v=7.8","qs":"qs/qs.js?v=7.8"}},".em-checkout":{"js":{"events-manager-checkout":{"url":"https://arc.duke.edu/wp-content/plugins/events-manager/includes/js/events-manager-checkout.js?v=7.8","event":"em_checkout_js_loaded"}},"css":{"events-manager-checkout":"https://arc.duke.edu/wp-content/plugins/events-manager/includes/css/events-manager-checkout.min.css?v=7.8"}}},"cached":"1","uploads":{"endpoint":"https://arc.duke.edu/wp-json/events-manager/v1/uploads","nonce":"93296d178b","delete_confirm":"Are you sure you want to delete this file? It will be deleted upon submission.","images":{"max_file_size":26214400,"image_max_width":"700","image_max_height":"700","image_min_width":"50","image_min_height":"50"},"files":{"max_file_size":26214400,"types":[]}},"api_nonce":"1bc51c259b","txt_search":"Search","txt_searching":"Searching...","txt_loading":"Loading...","event_detach_warning":"Are you sure you want to detach this event? By doing so, this event will be independent of the recurring set of events.","delete_recurrence_warning":"Are you sure you want to delete all recurrences of this event? All events will be moved to trash.","checkout":{"overlayVar":"em_checkout_overlay","close":"Close","loading":"Loading"}};
+//# sourceURL=events-manager-js-extra
+</script>
+<script id="events-manager-js" src="https://arc.duke.edu/wp-content/plugins/events-manager/includes/js/events-manager.js?ver=7.8"></script>
+<script id="moment-js" src="https://arc.duke.edu/wp-includes/js/dist/vendor/moment.min.js?ver=2.30.1"></script>
+<script id="moment-js-after">
+moment.updateLocale( 'en_US', {"months":["January","February","March","April","May","June","July","August","September","October","November","December"],"monthsShort":["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"],"weekdays":["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"],"weekdaysShort":["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],"week":{"dow":1},"longDateFormat":{"LT":"g:i a","LTS":null,"L":null,"LL":"F j, Y","LLL":"F j, Y g:i a","LLLL":null}} );
+//# sourceURL=moment-js-after
+</script>
+<script id="chart-js-js" src="https://arc.duke.edu/wp-content/plugins/events-manager/includes/external/chartjs/chart.umd.min.js?ver=7.8"></script>
+<script id="sow-accordion-js-extra">
+var sowAccordion = {"scrollto_after_change":"1","scrollto_offset":"90"};
+var sowAccordion = {"scrollto_after_change":"1","scrollto_offset":"90"};
+var sowAccordion = {"scrollto_after_change":"1","scrollto_offset":"90"};
+//# sourceURL=sow-accordion-js-extra
+</script>
+<script id="sow-accordion-js" src="https://arc.duke.edu/wp-content/plugins/so-widgets-bundle/widgets/accordion/js/accordion.min.js?ver=1.77.0"></script>
+<script id="ascend-html5shiv-js" src="https://arc.duke.edu/wp-content/themes/ascend/assets/js/vendor/html5shiv.min.js?ver=1.4.22"></script>
+<script id="ascend-respond-js" src="https://arc.duke.edu/wp-content/themes/ascend/assets/js/vendor/respond.min.js?ver=1.4.22"></script>
+<script id="taxopress-frontend-js-js" src="https://arc.duke.edu/wp-content/plugins/simple-tags/assets/frontend/js/frontend.js?ver=4.0.4"></script>
+<link rel="https://api.w.org/" href="https://arc.duke.edu/wp-json/" /><link rel="alternate" title="JSON" type="application/json" href="https://arc.duke.edu/wp-json/wp/v2/pages/669" /><link rel="EditURI" type="application/rsd+xml" title="RSD" href="https://arc.duke.edu/xmlrpc.php?rsd" />
+<meta name="generator" content="WordPress 7.1.5" />
+<link rel="canonical" href="https://arc.duke.edu/peer-education/getting-started/" />
+<link rel='shortlink' href='https://arc.duke.edu/?p=669' />
+
+ <!-- Custom CSS : http://wpwave.com/ --> 
+		<style type="text/css" media="screen">
+            *:focus-visible {
+  outline: 2px solid blue !important;
+  box-shadow: 0px 0px 5px #fff;
+}
+
+
+.page-id-3293 .blog_item.grid_item .postcontent .entry-content,
+.page-id-1577 .blog_item.grid_item .postcontent .entry-content,
+.page-id-1682 .blog_item.grid_item .postcontent .entry-content,
+.page-id-1689 .blog_item.grid_item .postcontent .entry-content {
+  display: none;
+}
+
+.page-id-3293 .blog_item.grid_item .post-grid-footer-meta,
+.page-id-1577 .blog_item.grid_item .post-grid-footer-meta,
+.page-id-1682 .blog_item.grid_item .post-grid-footer-meta,
+.page-id-1689 .blog_item.grid_item .post-grid-footer-meta {
+  display: none;
+}
+
+.page-id-3293 .entry-title,
+.page-id-1577 .entry-title,
+.page-id-1682 .entry-title,
+.page-id-1689 .entry-title {
+  font-size: 2.0rem;
+  padding: 10px;
+}
+
+
+
+
+
+
+.page-id-15 .blog_item.grid_item .post-grid-footer-meta,
+.page-id-2651 .blog_item.grid_item .post-grid-footer-meta,
+.page-id-407 .blog_item.grid_item .post-grid-footer-meta,
+.page-id-387 .blog_item.grid_item .post-grid-footer-meta {
+  border-top: 2px solid #ffffff;
+}
+
+
+
+
+
+.page-id-4271 .sow-blog .sow-blog-posts article {
+  display: flex;
+  align-items: 
+  flex-center; gap: 0px;
+  margin-bottom: 25px;
+  position: relative;
+  z-index: 2;
+}
+
+.page-id-4271 .sow-blog .sow-blog-posts article img {
+  position: relative;
+  left: 0;
+  top: 0;
+  width: 7.87em;
+  height: 7.87em;
+  object-fit: cover;
+  margin: 0px;
+}
+
+.page-id-4271 .sow-blog .sow-blog-posts article .sow-entry-content {
+  flex: 1;
+}
+
+.page-id-4271 .sow-blog .sow-blog-posts article .sow-blog-content-wrapper {
+  flex: 1;
+  width: 100%;
+  display: block;
+}
+
+
+
+
+
+.blog_photo_item { margin: 10px; }
+
+.blog_photo_item .entry-title {
+  color: #ffffff;
+  background: #000000;
+  opacity: .8
+}
+
+.blog_photo_item .photo-postcontent .photo-postcontent-inner { padding: 0px; }
+
+.post-template-default .outside-second { padding-bottom: 30px; }
+.kt-intrinsic img { top: 40px; }
+
+.blog_photo_item .photo-postcontent .photo-postcontent-inner .entry-title {
+  padding: 10px;
+  line-height: 125%;
+  font-size: 18px;
+  font-color: #C84E00;
+}
+
+
+
+
+
+.tag .titleclass .entry-title {
+  text-align: left;
+  padding-left: 315.5px;
+}
+
+.tag-cloud-link {
+  font-size:15px !important;
+  border: 2px solid #E2E6ED;
+  padding: 4px 4px;
+  margin:0px 10px 10px 0px;
+  background-color: #fff;
+  text-color:#fff;
+}
+
+
+
+
+
+.sow-carousel-item-title {
+  line-height: 25px;
+  font-weight: 700;
+}
+
+
+
+
+
+.page-id-15.entry-title {
+  font-size: 1.2rem;
+  font-weight: 500;
+  color: #012169;
+  margin-bottom: 0.4rem;
+  line-height: 1.2;
+}
+
+.page-id-2651 .postcontent .entry-title {
+  font-size:25px !important;   
+  font-style: bold;
+}
+
+.page-id-387 .postcontent .entry-title {
+  font-size:25px !important;   
+  font-style: bold;
+}
+
+.page-id-407 .postcontent .entry-title {
+  font-size:25px !important;   
+  font-style: bold;
+}
+
+
+
+
+
+.topbarclass .menu-item { text-transform: capitalize; }
+.topbarclass .menu-item:hover { background-color: #0577B1; }
+
+
+
+
+
+.search-results .kt-intrinsic { margin-bottom: 50px; }
+
+
+
+
+
+
+.category .grid_item,
+.sow-blog-layout-grid .sow-blog-posts article {
+  background-color: #ffffff;
+  border: 1px solid #f6f6f6;
+  border-radius: 6px;
+  padding: 1rem;
+  margin: 10px;
+  object-fit: contain;
+  text-align: left;
+  transition: box-shadow 0.3s ease;
+}
+
+.category .grid_item:hover,
+.sow-blog-layout-grid .sow-blog-posts article:hover {
+  box-shadow: 0 2px 8px #0000001A;
+}
+
+.category .grid_item .postimg img,
+.sow-blog-layout-grid .sow-blog-posts article .sow-entry-thumbnail img {
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+  margin-bottom: 0.6rem;
+  display: inline-block;
+}
+
+.category .grid_item .entry-title,
+.sow-blog-layout-grid .sow-blog-posts article .sow-entry-title {
+  font-size: 1.7rem;
+  font-weight: 600;
+  color: #012169;
+  margin-bottom: 0.4rem;
+  line-height: 1.3;
+}
+
+.category .grid_item .postcontent .entry-content,
+.category .grid_item .postcontent .entry-summary {
+  font-size: 0.95rem;
+  color: #444;
+  margin-top: 0.3rem;
+  display: none;
+}
+
+.category .grid_item .post-grid-footer-meta { display: none; }
+
+.category .blog_item.grid_item .post-grid-footer-meta {
+  border-top: 2px solid #ffffff;
+  padding: 3px 5px 0;
+  text-transform: uppercase;
+  font-size: 13px;
+  font-style: bold;
+  letter-spacing:1px;
+}
+
+
+
+
+
+ul li { padding-bottom: 8px; }
+
+
+
+
+
+.tag .blog_item.grid_item .postcontent .entry-content { display: none; }
+
+.tag .blog_item.grid_item .post-grid-footer-meta {
+  border-top: 2px solid #ffffff;
+  padding: 3px 5px 0;
+  text-transform: uppercase;
+  font-size: 13px;
+  font-style: bold;
+  letter-spacing:1px
+}
+
+.tag .grid_item {
+  background-color: #ffffff;
+  border: 1px solid #dddddd;
+  border-radius: 6px;
+  padding: 1rem;
+  margin: 10px;
+  text-align: left;
+  transition: box-shadow 0.3s ease;
+}
+
+.tag .grid_item:hover { box-shadow: 0 2px 8px #0000001A; }
+
+.tag .grid_item .postimg img {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  margin-bottom: 0.6rem;
+  display: inline-block;
+}
+
+.tag .grid_item .entry-title {
+  font-size: 1.7rem;
+  font-weight: 600;
+  color: #012169;
+  margin-bottom: 0.4rem;
+  line-height: 1.3;
+}
+
+.tag .grid_item .postcontent .entry-content,
+.tag .grid_item .postcontent .entry-summary {
+  font-size: 0.95rem;
+  color: #444;
+  margin-top: 0.3rem;
+  display: none;
+}
+
+.tag .grid_item .post-grid-footer-meta { display: none; }
+
+
+
+
+
+
+.above-footer-widgets .widget-title,
+.footer-widget-title,
+.kt-title,
+.sidebar .widget-title,
+form.search-form {
+  position:relative;
+  display: none;
+}
+
+.postcontent .entry-content .kt-excerpt-readmore.more-link { display: none; }
+
+
+
+
+
+.page-template-template-blog .grid_item,
+.sow-blog-layout-grid .sow-blog-posts article {
+  background-color: #ffffff;
+  border: 1px solid #dddddd;
+  border-radius: 6px;
+  padding: 1rem;
+  margin: 10px;
+  object-fit: contain;
+  text-align: left;
+  transition: box-shadow 0.3s ease;
+}
+
+.page-template-template-blog .grid_item:hover { box-shadow: 0 2px 8px #0000001A; }
+
+.page-template-template-blog .grid_item .postimg img,
+.sow-blog-layout-grid .sow-blog-posts article .sow-entry-thumbnail img {
+  object-fit: contain;
+  margin-bottom: 0.6rem;
+  margin-top: 0.6rem;
+  display: inline-block;
+}
+
+.page-template-template-blog .grid_item .entry-title {
+  font-size: 1.7rem;
+  font-weight: 600;
+  color: #012169;
+  margin-bottom: 0.4rem;
+}
+
+.page-template-template-blog .grid_item .postcontent .entry-content,
+.page-template-template-blog .grid_item .postcontent .entry-summary,
+.sow-blog-layout-grid .sow-blog-posts article .sow-entry-content {
+  font-size: 0.95rem;
+  color: #444;
+  margin-top: .3rem;
+  display: none;
+}
+
+.page-template-template-blog .grid_item .post-grid-footer-meta,
+.sow-blog-layout-grid .sow-blog-posts article .sow-entry-meta {
+  display: none;
+}
+
+.page-template-template-blog .blog_item.grid_item .post-grid-footer-meta,
+.sow-blog-layout-grid .sow-blog-posts article .sow-entry-meta {
+  border-top: 2px solid #ffffff;
+  padding: 3px 5px 0;
+  text-transform: uppercase;
+  font-size: 13px;
+  font-style: bold;
+  letter-spacing:1px;
+}
+
+
+
+
+
+.em.em-item.em-item-single .em-item-image img { border-left: none; }
+.em.em-item.em-item-single .em-item-meta h3 { text-transform: capitalize; }
+.editor-styles-wrapper, .entry-content { padding-right:1.7em; }
+.em.em-list .em-item .em-item-info { border: none; }
+.em { --accent-color: #0577B1 !important; }
+.em.em-item .em-item-image, .em.em-list .em-item .em-item-image {
+  min-width: 150px;
+  width: 80%;
+  height: 0%
+  max-width: 300px;
+}
+#em-events-list-1 .em-event.em-item {
+  background-color: #f5f5f5;
+  padding: 20px;        
+  border-radius: 6px;   
+}
+
+
+
+
+
+.arc-accordion details {
+  margin: 0 0 8px 0;
+  border: none;
+  padding: 0;
+}
+
+.arc-accordion summary {
+  list-style: none;                 
+  cursor: pointer;
+  background: #f2f2f2;              
+  color: #4c4c4c;
+  padding: 10px 14px;
+  border-radius: .25em;
+  border: none;
+  font-weight: 500;
+  text-decoration: none;
+  outline: none;
+}
+
+.arc-accordion summary::-webkit-details-marker { display: none; }
+.arc-accordion summary::after { content: "▾"; float: right; opacity: .85; }
+.arc-accordion details[open] &gt; summary::after { content: "▴"; }
+
+.arc-accordion summary:hover,
+.arc-accordion summary:focus {
+  background: #0577B1;
+  color: #FFFFFF;
+}
+
+.arc-accordion details &gt; ul {
+  margin: 6px 0 0 15px;
+  padding: 0;
+  list-style-type: none;
+}
+
+.arc-accordion details &gt; ul &gt; li { margin: 6px 0 0; }
+
+.arc-accordion details &gt; ul &gt; li &gt; a {
+  display: block;
+  background: #3692c0;
+  color: #ffffff;
+  padding: 8px 12px;
+  border-radius: .25em;
+  border: 1px solid #ECECEC;
+  text-decoration: none;
+  font-weight: 500;
+  list-style: none;
+}
+
+.arc-accordion details &gt; ul &gt; li &gt; a:hover,
+.arc-accordion details &gt; ul &gt; li &gt; a:focus {
+  background: #005587;
+  color: #ffffff;
+  border-color: #005587;
+}
+
+
+.arc-accordion.arc-tags .arc-tags-list ul {
+  list-style: none !important;
+  list-style-type: none !important;
+  list-style-image: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+.arc-accordion.arc-tags .arc-tags-list ul ul {
+  margin: 0 !important;
+  padding: 0 !important;
+  list-style: none !important;
+}
+
+.arc-accordion.arc-tags .arc-tags-list {
+  margin: 8px 0 0 15px;
+  padding: 0;
+}
+
+.arc-accordion.arc-tags .arc-tags-list ul {
+  margin: 0 0 0 8px;
+  padding: 0;
+  list-style: none;
+}
+
+.arc-accordion.arc-tags .arc-tags-list li {
+  margin: 4px 0 0 0;
+  padding-left: 16px;
+  text-indent: 0;
+}
+
+.arc-accordion.arc-tags,
+.arc-accordion.arc-tags details,
+.arc-accordion.arc-tags summary,
+.arc-accordion.arc-tags .arc-tags-list {
+  width: 220px;
+  box-sizing: border-box;
+  display: block;
+  margin-left: 0;
+  margin-right: 0;
+}
+
+.arc-accordion.arc-tags .arc-tags-list { margin-top: 8px; }
+.arc-accordion.arc-tags .arc-tags-list ul {
+  margin: 0 0 0 8px;
+  padding: 0;
+}
+
+.arc-accordion.arc-tags .arc-tags-list a {
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.btn-pad-70 a.sowb-button {
+ padding-top: .7em !important; 
+  padding-bottom: .7em !important;  
+}
+
+
+
+
+.blog-widget-resources .sow-blog-layout-grid .sow-blog-posts &gt; article {
+  display: grid !important;
+  grid-template-rows: auto auto;
+  gap: 8px;                     
+  margin: 0 !important;
+
+}
+
+.blog-widget-resources .sow-blog-layout-grid .sow-blog-posts article {
+	border: 1px solid #f6f6f6;
+}
+
+.blog-widget-resources .sow-entry-header {
+  padding: 10px 12px 0 !important;
+}
+
+
+.blog-widget-resources .sow-entry-title, .sow-entry-title a {
+	display: block;
+	font-size: .9em;
+  	font-weight: 500 !important;   
+	text-align: center;
+  	line-height: 1.25;
+	letter-spacing: -0.01em;
+  	background-color: #f6f6f6;   
+  	padding: 6px 10px;
+	border-radius: 4px;
+	margin: 0 !important;
+}
+
+
+.blog-widget-resources .sow-entry-thumbnail img {
+  width: 75%;
+  height: auto;
+  max-height: 160px;             
+  object-fit: contain;           
+  display: block;
+}
+
+
+.blog-widget-resources .sow-blog-content-wrapper {
+	padding:0 !important;
+
+}
+
+
+.blog-widget-resources .sow-entry-meta,
+.blog-widget-resources .sow-entry-content {
+  display: none !important;
+}
+
+
+
+
+
+
+#ktsidebar .arc-menubutton details,
+.kad-sidebar .arc-menubutton details{
+	margin: 0 0 8px 0 !important;
+}
+
+#ktsidebar .arc-menubutton summary,
+.kad-sidebar .arc-menubutton summary{
+	list-style: none !important;
+	display: block !important;
+	background: #f2f2f2 !important;
+	color: #4c4c4c !important;
+	padding: 10px 14px !important;
+	border-radius: .25em !important;
+	border: none !important;
+	text-decoration: none !important;
+	font-weight: 500 !important;
+	box-shadow: none !important;
+	cursor: pointer !important;
+}
+
+
+#ktsidebar .arc-menubutton summary::-webkit-details-marker,
+.kad-sidebar .arc-menubutton summary::-webkit-details-marker{ display:none !important; }
+
+#ktsidebar .arc-menubutton summary::marker,
+.kad-sidebar .arc-menubutton summary::marker{ content:"" !important; }
+
+
+#ktsidebar .arc-menubutton summary &gt; i,
+.kad-sidebar .arc-menubutton summary &gt; i{
+	margin-right: .5em !important;
+}
+
+
+#ktsidebar .arc-menubutton details[open] &gt; summary,
+#ktsidebar .arc-menubutton summary:hover,
+#ktsidebar .arc-menubutton summary:focus,
+.kad-sidebar .arc-menubutton details[open] &gt; summary,
+.kad-sidebar .arc-menubutton summary:hover,
+.kad-sidebar .arc-menubutton summary:focus{
+	background: #005587 !important;
+	color: #ffffff !important;
+	outline: none !important;
+}
+
+
+#ktsidebar .arc-menubutton .arc-menubutton-list,
+.kad-sidebar .arc-menubutton .arc-menubutton-list{
+	margin: 6px 0 0 15px !important;
+	padding: 0 !important;
+}
+
+
+#ktsidebar .arc-menubutton .arc-menubutton-list a,
+.kad-sidebar .arc-menubutton .arc-menubutton-list a{
+	display: block !important;
+	width: 100% !important;
+	box-sizing: border-box !important;
+	background: #f2f2f2 !important;
+	color: #4c4c4c !important;
+	padding: 8px 12px !important;
+	margin: 6px 0 0 !important;
+	border-radius: .25em !important;
+	border: 1px solid #ECECEC !important;
+	text-decoration: none !important;
+	font-weight: 500 !important;
+	font-size: 16px !important;
+}
+
+#ktsidebar .arc-menubutton .arc-menubutton-list a:hover,
+#ktsidebar .arc-menubutton .arc-menubutton-list a:focus,
+.kad-sidebar .arc-menubutton .arc-menubutton-list a:hover,
+.kad-sidebar .arc-menubutton .arc-menubutton-list a:focus{
+	background: #0577B1 !important;
+	color: #ffffff !important;
+}
+
+#ktsidebar .arc-menubutton summary i,
+.kad-sidebar .arc-menubutton summary i{
+	margin-right: .7em !important;
+	display: inline-block !important;
+}
+
+#ktsidebar .arc-menubutton summary:hover,
+.kad-sidebar .arc-menubutton summary:hover{
+	background: #0577B1 !important;
+	color: #ffffff !important;
+}
+
+
+
+
+#ktsidebar .arc-staticbutton,
+.kad-sidebar .arc-staticbutton {
+	margin: 0 0 8px 0 !important;
+}
+#ktsidebar .arc-staticbutton .arc-staticbutton-top,
+.kad-sidebar .arc-staticbutton .arc-staticbutton-top {
+	list-style: none !important;
+	display: block !important;
+	background: #f2f2f2 !important;
+	color: #4c4c4c !important;
+	padding: 10px 14px !important;
+	border-radius: .25em !important;
+	border: none !important;
+	text-decoration: none !important;
+	font-weight: 500 !important;
+	box-shadow: none !important;
+	cursor: pointer !important;
+}
+#ktsidebar .arc-staticbutton .arc-staticbutton-top &gt; i,
+.kad-sidebar .arc-staticbutton .arc-staticbutton-top &gt; i {
+	margin-right: .5em !important;
+}
+#ktsidebar .arc-staticbutton .arc-staticbutton-top:hover,
+#ktsidebar .arc-staticbutton .arc-staticbutton-top:focus,
+.kad-sidebar .arc-staticbutton .arc-staticbutton-top:hover,
+.kad-sidebar .arc-staticbutton .arc-staticbutton-top:focus {
+	background: #0577B1 !important;
+	color: #ffffff !important;
+	outline: none !important;
+	text-decoration: none !important;
+}
+#ktsidebar .arc-staticbutton .arc-menubutton-list,
+.kad-sidebar .arc-staticbutton .arc-menubutton-list {
+	margin: 6px 0 0 15px !important;
+	padding: 0 !important;
+}
+#ktsidebar .arc-staticbutton .arc-menubutton-list a,
+.kad-sidebar .arc-staticbutton .arc-menubutton-list a {
+	display: block !important;
+	width: 100% !important;
+	box-sizing: border-box !important;
+	background: #f2f2f2 !important;
+	color: #4c4c4c !important;
+	padding: 8px 12px !important;
+	margin: 6px 0 0 !important;
+	border-radius: .25em !important;
+	border: 1px solid #ECECEC !important;
+	text-decoration: none !important;
+	font-weight: 500 !important;
+	font-size: 16px !important;
+}
+#ktsidebar .arc-staticbutton .arc-menubutton-list a:hover,
+#ktsidebar .arc-staticbutton .arc-menubutton-list a:focus,
+.kad-sidebar .arc-staticbutton .arc-menubutton-list a:hover,
+.kad-sidebar .arc-staticbutton .arc-menubutton-list a:focus {
+	background: #0577B1 !important;
+	color: #ffffff !important;
+}
+#ktsidebar .arc-staticbutton .arc-staticbutton-top i,
+.kad-sidebar .arc-staticbutton .arc-staticbutton-top i {
+	margin-right: .7em !important;
+	display: inline-block !important;
+}
+        </style>
+	<meta name="generator" content="Redux 4.5.19" /><script type="text/javascript">var light_error = "The image could not be loaded.", light_of = "%curr% of %total%";</script><style type="text/css" id="kt-custom-css">a, .primary-color, .postlist article .entry-content a.more-link:hover,.widget_price_filter .price_slider_amount .button, .product .product_meta a:hover, .star-rating, .above-footer-widgets a:not(.button):hover, .sidebar a:not(.button):hover, .footerclass a:hover, .posttags a:hover, .tagcloud a:hover, .kt_bc_nomargin #kadbreadcrumbs a:hover, #kadbreadcrumbs a:hover, .wp-pagenavi a:hover, .woocommerce-pagination ul.page-numbers li a:hover, .woocommerce-pagination ul.page-numbers li span:hover, .has-ascend-primary-color {color:#0577B1;} .comment-content a:not(.button):hover, .entry-content p a:not(.button):not(.select2-choice):not([data-rel="lightbox"]):hover, .kt_product_toggle_outer .toggle_grid:hover, .kt_product_toggle_outer .toggle_list:hover, .kt_product_toggle_outer .toggle_grid.toggle_active, .kt_product_toggle_outer .toggle_list.toggle_active, .product .product_meta a, .product .woocommerce-tabs .wc-tabs > li.active > a, .product .woocommerce-tabs .wc-tabs > li.active > a:hover, .product .woocommerce-tabs .wc-tabs > li.active > a:focus, #payment ul.wc_payment_methods li.wc_payment_method input[type=radio]:first-child:checked+label, .kt-woo-account-nav .woocommerce-MyAccount-navigation ul li.is-active a, a.added_to_cart, .widget_pages ul li.kt-drop-toggle > .kt-toggle-sub, .widget_categories ul li.kt-drop-toggle > .kt-toggle-sub, .widget_product_categories ul li.kt-drop-toggle > .kt-toggle-sub, .widget_recent_entries ul li a:hover ~ .kt-toggle-sub, .widget_recent_comments ul li a:hover ~ .kt-toggle-sub, .widget_archive ul li a:hover ~ .kt-toggle-sub, .widget_pages ul li a:hover ~ .kt-toggle-sub, .widget_categories ul li a:hover ~ .kt-toggle-sub, .widget_meta ul li a:hover ~ .kt-toggle-sub, .widget_product_categories ul li a:hover ~ .kt-toggle-sub,.kt-tabs.kt-tabs-style2 > li > a:hover, .kt-tabs > li.active > a, .kt-tabs > li.active > a:hover, .kt-tabs > li.active > a:focus, .kt_bc_nomargin #kadbreadcrumbs a:hover, #kadbreadcrumbs a:hover, .footerclass .menu li a:hover, .widget_recent_entries ul li a:hover, .posttags a:hover, .tagcloud a:hover,.widget_recent_comments ul li a:hover, .widget_archive ul li a:hover, .widget_pages ul li a:hover, .widget_categories ul li a:hover, .widget_meta ul li a:hover, .widget_product_categories ul li a:hover, .box-icon-item .icon-container .icon-left-highlight,.box-icon-item .icon-container .icon-right-highlight, .widget_pages ul li.current-cat > a, .widget_categories ul li.current-cat > a, .widget_product_categories ul li.current-cat > a, #payment ul.wc_payment_methods li.wc_payment_method input[type=radio]:first-child:checked + label:before, .wp-pagenavi .current, .wp-pagenavi a:hover, .kt-mobile-header-toggle .header-underscore-icon [class*=kt-icon-], .woocommerce-pagination ul.page-numbers li a.current, .woocommerce-pagination ul.page-numbers li span.current, .woocommerce-pagination ul.page-numbers li a:hover, .woocommerce-pagination ul.page-numbers li span:hover, .widget_layered_nav ul li.chosen a, .widget_layered_nav_filters ul li a, .widget_rating_filter ul li.chosen a, .variations .kad_radio_variations label.selectedValue, .variations .kad_radio_variations label:hover{border-color:#0577B1;} .kt-header-extras span.kt-cart-total, .btn, .button, .submit, button, input[type="submit"], .portfolio-loop-image-container .portfolio-hover-item .portfolio-overlay-color, .kt_product_toggle_outer .toggle_grid.toggle_active, .kt_product_toggle_outer .toggle_list.toggle_active, .product .woocommerce-tabs .wc-tabs > li.active > a, .product .woocommerce-tabs .wc-tabs > li.active > a:hover, .product .woocommerce-tabs .wc-tabs > li.active > a:focus, .product .woocommerce-tabs .wc-tabs:before, .woocommerce-error, .woocommerce-info, .woocommerce-message, .woocommerce-noreviews, p.no-comments, .widget_pages ul li ul li.current-cat > a:before, .widget_categories ul li ul li.current-cat > a:before, .widget_product_categories ul li ul li.current-cat > a:before, .widget_pages ul li ul li a:hover:before, .widget_categories ul li ul li a:hover:before, .widget_product_categories ul li ul li a:hover:before, .kadence_recent_posts a.posts_widget_readmore:hover:before, .kt-accordion > .panel h5:after, .kt-tabs:before, .image_menu_overlay, .kadence_social_widget a:hover, .kt-tabs > li.active > a, .kt-tabs > li.active > a:hover, .kt-tabs > li.active > a:focus, .widget_pages ul li.current-cat > .count, .widget_categories ul li.current-cat > .count, .widget_product_categories ul li.current-cat > .count, .widget_recent_entries ul li a:hover ~ .count, .widget_recent_comments ul li a:hover ~ .count, .widget_archive ul li a:hover ~ .count, .widget_pages ul li a:hover ~ .count, .widget_categories ul li a:hover ~ .count, .widget_meta ul li a:hover ~ .count, .widget_product_categories ul li a:hover ~ .count, #payment ul.wc_payment_methods li.wc_payment_method input[type=radio]:first-child:checked + label:before, .select2-results .select2-highlighted, .wp-pagenavi .current, .kt-header-extras span.kt-cart-total, .kt-mobile-header-toggle span.kt-cart-total, .woocommerce-pagination ul.page-numbers li a.current, .woocommerce-pagination ul.page-numbers li span.current,.widget_price_filter .ui-slider .ui-slider-handle, .widget_layered_nav ul li.chosen span.count, .widget_layered_nav_filters ul li span.count, .variations .kad_radio_variations label.selectedValue, .box-icon-item .menu-icon-read-more .read-more-highlight, p.demo_store, .has-ascend-primary-background-color {background:#0577B1;}@media (max-width: 767px){.filter-set li a.selected {background:#0577B1;}} .has-ascend-primary-light-color {color:#198bc5} .has-ascend-primary-light-background-color{ background-color: #198bc5}.kad-header-height {height:176px;}.kad-mobile-nav li .kad-submenu-accordion {width:100%;text-align:right;}.kad-topbar-height {min-height:34px;}.kad-mobile-header-height {height:60px;}.headerclass, .mobile-headerclass, .kad-fixed-vertical-background-area{background: rgba(255, 255, 255, 1);}.titleclass .entry-title{font-size:55px;}@media (max-width: 768px) {.titleclass .entry-title{font-size:30px;}}.titleclass .subtitle{font-size:40px;}@media (max-width: 768px) {.titleclass .subtitle{font-size:20px;}}.titleclass .page-header  {height:150px;}@media (max-width: 768px) {.titleclass .page-header {height:90px;}}.product_item .product_archive_title {min-height:20px;}.second-navclass .sf-menu>li:after {background:#fff;}.pop-modal-body .kt-woo-account-nav .kad-customer-name h5, .pop-modal-body .kt-woo-account-nav a, .pop-modal-body ul.product_list_widget li a:not(.remove), .pop-modal-body ul.product_list_widget {color:#fff;} .kt-mobile-menu form.search-form input[type="search"]::-webkit-input-placeholder {color:#fff;}.kt-mobile-menu form.search-form input[type="search"]:-ms-input-placeholder {color:#fff;}.kt-mobile-menu form.search-form input[type="search"]::-moz-placeholder {color:#fff;}.kt-header-extras .kadence_social_widget a, .mobile-header-container .kt-mobile-header-toggle button {color:#444;} button.mobile-navigation-toggle .kt-mnt span {background:#444;} .kt-header-extras .kadence_social_widget a:hover{color:#fff;}.page-header {text-align:left;}.kt-header-extras #kad-head-cart-popup ul a:not(.remove), .kt-header-extras #kad-head-cart-popup .woocommerce-mini-cart__empty-message, .kt-header-extras #kad-head-cart-popup ul .quantity, .kt-header-extras #kad-head-cart-popup ul li.empty, .kad-header-menu-inner .kt-header-extras .kt-woo-account-nav h5, .kad-relative-vertical-content .kt-header-extras .kt-woo-account-nav h5 {color:#444;}.titleclass .subtitle {text-transform:uppercase;}.kt-post-author {display:none;}.kt-post-cats {display:none;}.kt-post-comments {display:none;}.kt-post-date {display:none;}																		.second-navclass .sf-menu>li:after {
+display: none;
+}
+/* ---------- Nav Menu widget → button styling with submenu indent ---------- */
+
+.widget_nav_menu .menu,
+.widget_nav_menu .menu ul {
+  list-style: none !important;
+  margin: 0;
+  padding: 0;
+}
+
+.widget_nav_menu .menu > li {
+  margin: 0 0 8px 0;
+}
+
+/* top-level buttons */
+.widget_nav_menu .menu > li > a {
+  display: block;
+  background: #f2f2f2;       /* Gray */
+  color: #4c4c4c;
+  padding: 10px 14px;
+  border-radius: .25em;
+  border: none;
+  text-decoration: none;
+  font-weight: 500;
+  box-shadow: none;
+}
+/* space between icon and text (sidebar nav menu) */
+.widget_nav_menu .menu > li > a > i {
+  margin-right: .5em;
+}
+
+/* hover/current state */
+.widget_nav_menu .menu > li > a:hover,
+.widget_nav_menu .menu > li > a:focus,
+.widget_nav_menu .menu li.current-menu-ancestor > a,
+.widget_nav_menu .menu li.current-menu-item > a {
+  background: #005587;
+  color: #FFFFFF;
+}
+
+/* --- SUBMENU STYLE --- */
+
+/* indent submenu block */
+.widget_nav_menu .menu .sub-menu {
+  margin: 6px 0 0 15px;   /* indent to show hierarchy */
+  padding: 0;
+}
+
+/* submenu items as lighter pills */
+.widget_nav_menu .menu .sub-menu > li {
+  margin: 6px 0 0;
+}
+.widget_nav_menu .menu .sub-menu > li > a {
+  display: block;
+  background: #f2f2f2;
+  color: #4c4c4c;
+  padding: 8px 12px;
+  border-radius: .25em;
+  border: 1px solid #ECECEC;
+  text-decoration: none;
+  font-weight: 500;
+ font-size: 16px;
+}
+
+/* hover on submenu */
+.widget_nav_menu .menu .sub-menu > li > a:hover,
+.widget_nav_menu .menu .sub-menu > li > a:focus {
+  background: #0577B1;
+  color: #ffffff;
+}
+/* --- Keep the active submenu open (and reveal on hover/focus) --- */
+
+/* collapse all submenus by default */
+.widget_nav_menu .menu .sub-menu { 
+  display: none !important;
+}
+
+/* open on hover or keyboard focus */
+.widget_nav_menu .menu li:hover > .sub-menu,
+.widget_nav_menu .menu li:focus-within > .sub-menu {
+  display: block !important;
+}
+
+/* keep open when on this page/section */
+.widget_nav_menu .menu li.current-menu-ancestor > .sub-menu,
+.widget_nav_menu .menu li.current-menu-item > .sub-menu {
+  display: block !important;
+}
+
+/* highlight the exact active submenu link */
+.widget_nav_menu .menu .sub-menu li.current-menu-item > a,
+.widget_nav_menu .menu .sub-menu li.current-menu-ancestor > a {
+  background: #005587 !important;
+  color: #FFFFFF !important;
+  border-color: #0577B1 !important;
+}
+/* Remove right side padding on mobile devices */
+@media (max-width: 768px) {
+  .editor-styles-wrapper,
+  .entry-content {
+    padding-right: 0 !important;
+  }
+
+
+
+
+
+</style>				<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+				<link rel="preload" as="style" href="//fonts.googleapis.com/css?family=Open+Sans&display=swap" />
+								<link rel="stylesheet" href="//fonts.googleapis.com/css?family=Open+Sans&display=swap" media="all" />
+				<style id="custom-background-css">
+body.custom-background { background-color: #ffffff; }
+</style>
+<style media="all" id="siteorigin-panels-layouts-head">/* Layout 669 */ #pgc-669-0-0 , #pgc-669-1-0 , #pgc-669-2-0 , #pgc-669-3-0 , #pgc-669-4-0 { width:100%;width:calc(100% - ( 0 * 30px ) ) } #pg-669-0 , #pg-669-1 , #pg-669-2 , #pg-669-3 , #pl-669 .so-panel { margin-bottom:30px } #pl-669 .so-panel:last-of-type { margin-bottom:0px } #pg-669-0.panel-has-style > .panel-row-style, #pg-669-0.panel-no-style , #pg-669-1.panel-has-style > .panel-row-style, #pg-669-1.panel-no-style , #pg-669-3.panel-has-style > .panel-row-style, #pg-669-3.panel-no-style { -webkit-align-items:flex-start;align-items:flex-start } #pg-669-1> .panel-row-style , #pg-669-3> .panel-row-style { background-color:#f5f5f5 } #panel-669-4-0-2> .panel-widget-style { background-color:#1d6363;padding:30px 30px 30px 30px } @media (max-width:780px){ #pg-669-0.panel-no-style, #pg-669-0.panel-has-style > .panel-row-style, #pg-669-0 , #pg-669-1.panel-no-style, #pg-669-1.panel-has-style > .panel-row-style, #pg-669-1 , #pg-669-2.panel-no-style, #pg-669-2.panel-has-style > .panel-row-style, #pg-669-2 , #pg-669-3.panel-no-style, #pg-669-3.panel-has-style > .panel-row-style, #pg-669-3 , #pg-669-4.panel-no-style, #pg-669-4.panel-has-style > .panel-row-style, #pg-669-4 { -webkit-flex-direction:column;-ms-flex-direction:column;flex-direction:column } #pg-669-0 > .panel-grid-cell , #pg-669-0 > .panel-row-style > .panel-grid-cell , #pg-669-1 > .panel-grid-cell , #pg-669-1 > .panel-row-style > .panel-grid-cell , #pg-669-2 > .panel-grid-cell , #pg-669-2 > .panel-row-style > .panel-grid-cell , #pg-669-3 > .panel-grid-cell , #pg-669-3 > .panel-row-style > .panel-grid-cell , #pg-669-4 > .panel-grid-cell , #pg-669-4 > .panel-row-style > .panel-grid-cell { width:100%;margin-right:0 } #pl-669 .panel-grid-cell { padding:0 } #pg-669-0 .panel-grid-cell-empty , #pg-669-1 .panel-grid-cell-empty , #pg-669-2 .panel-grid-cell-empty , #pg-669-3 .panel-grid-cell-empty , #pg-669-4 .panel-grid-cell-empty { display:none } #pl-669 .panel-grid .panel-grid-cell-mobile-last { margin-bottom:0px }  } </style><style id="ascend-dynamic-css" title="dynamic-css" class="redux-options-output">.topbarclass{font-weight:400;font-size:14px;}body.trans-header div:not(.is-sticky) > .headerclass-outer div:not(.is-sticky) > .kad-header-topbar-primary-outer div:not(.is-sticky) > .headerclass .nav-main ul.sf-menu > li > a, body.trans-header div:not(.is-sticky) > .headerclass-outer div:not(.is-sticky) > .kad-header-topbar-primary-outer div:not(.is-sticky) > .headerclass .kt-header-extras ul.sf-menu > li > a, body.trans-header div:not(.is-sticky) > .headerclass-outer div:not(.is-sticky) > .kad-header-topbar-primary-outer div:not(.is-sticky) > .headerclass .kt-header-extras .kt-extras-label [class*="kt-icon-"], body.trans-header div:not(.is-sticky) > .headerclass-outer div:not(.is-sticky) > .kad-header-topbar-primary-outer div:not(.is-sticky) > .headerclass .kt-header-extras .kadence_social_widget a, body.trans-header div:not(.is-sticky) > .headerclass-outer div:not(.is-sticky) > .second-navclass .sf-menu > li > a, body.trans-header div:not(.is-sticky) > .mobile-headerclass .kt-mobile-header-toggle button{color:#000000;}body.trans-header div:not(.is-sticky) > .headerclass-outer div:not(.is-sticky) > .second-navclass  .sf-menu>li:after, body.trans-header div:not(.is-sticky) > .mobile-headerclass .kt-mnt span{background:#000000;}.titleclass{background-color:#ffffff;}.titleclass h1{color:#3A3A3A;}.titleclass .subtitle{color:#FFFFFF;}.product_item .product_archive_title{font-family:"Source Sans Pro";text-transform:none;line-height:20px;letter-spacing:1.2;font-weight:normal;font-style:600;color:#444444;font-size:15px;}.kad-topbar-flex-item, .kad-topbar-flex-item a, .kad-topbar-flex-item .kadence_social_widget a, .topbarclass .kt-woo-account-nav .kad-customer-name h5, .topbarclass .kt-mini-cart-refreash .total{color:#0577B1;}.kad-topbar-flex-item a:hover{color:#FFD960;}.footerclass a, .footerclass, .footerclass h4, .footerclass h3, .footerclass h5{color:#EEEEEE;}.footerclass a:hover{color:#FFD960;}.footerclass .menu li a:hover{border-color:#FFD960;}.contentclass, .above-footer-widgets .widget-title span, .footer-widget-title span, .kt-title span, .sidebar .widget-title span{background-color:transparent;}.topbarclass, .topbarclass .sf-menu ul {background-color:#ffffff;}.footerclass, .footerclass .footer-widget-title span, body.body-style-bubbled .footerclass .footer-widget-title span{background-color:#0577b1;}.footerbase{background-color:#2e2e2e;}h1, .h1class{font-family:Roboto;line-height:40px;letter-spacing:1.2px;font-weight:700;font-style:normal;color:#444444;font-size:42px;}h2, .h2class{font-family:Roboto;line-height:40px;letter-spacing:1.2px;font-weight:700;font-style:normal;color:#012169;font-size:32px;}h3{font-family:"Roboto Slab";line-height:40px;letter-spacing:1px;font-weight:400;font-style:normal;color:#444444;font-size:26px;}h4{font-family:Roboto;line-height:30px;letter-spacing:1.2px;font-weight:400;font-style:normal;color:#005587;font-size:22px;}h5{font-family:Roboto;line-height:24px;letter-spacing:1.2px;font-weight:normal;font-style:normal;color:#555555;font-size:18px;}.titleclass .subtitle{font-family:Roboto;letter-spacing:1.2px;font-weight:400;font-style:normal;}body{font-family:"Open Sans";line-height:24px;letter-spacing:0px;font-weight:400;font-style:normal;color:#444;font-size:18px;}.nav-main ul.sf-menu > li > a, .kad-header-menu-inner .kt-header-extras ul.sf-menu > li > a, .kad-header-menu-inner .kt-header-extras .kt-extras-label [class*="kt-icon-"], .kt-header-extras .sf-vertical > li > a{font-family:Roboto;line-height:24px;letter-spacing:.2px;font-weight:400;font-style:normal;color:#444;font-size:18px;}.nav-main ul.sf-menu > li > a:hover, .nav-main ul.sf-menu > li.sfHover > a, .nav-main ul.sf-menu > li.current-menu-item > a, .kt-header-extras .sf-vertical > li > a:hover{color:#000000;}.nav-main ul.sf-menu > li > a:hover, .nav-main ul.sf-menu > li.sfHover > a, .nav-main ul.sf-menu > li.current-menu-item > a, .kt-header-extras .sf-vertical > li > a:hover{background:#E6E6E6;}.second-navclass{background-color:#0577b1;}.second-navclass .sf-menu > li > a{font-family:Roboto;line-height:20px;letter-spacing:.2px;font-weight:400;font-style:normal;color:#fff;font-size:18px;}.second-navclass ul.sf-menu > li > a:hover, .second-navclass ul.sf-menu > li.sfHover > a, .second-navclass ul.sf-menu > li.current-menu-item > a{color:#FFE591;}.second-navclass ul.sf-menu > li > a:hover, .second-navclass ul.sf-menu > li.sfHover > a, .second-navclass ul.sf-menu > li.current-menu-item > a{background:#0577B1;}.nav-main ul.sf-menu ul a, .second-navclass ul.sf-menu ul a,  .kad-header-menu-inner .kt-header-extras ul.sf-menu ul, .kad-relative-vertical-content .kt-header-extras ul.sf-menu ul,.second-navclass .sf-menu > li.kt-lgmenu > ul, .nav-main .sf-menu > li.kt-lgmenu > ul{background:#FFFFFF;}.nav-main ul.sf-menu ul a, .second-navclass ul.sf-menu ul a, .kad-header-menu-inner .kt-header-extras .kt-woo-account-nav a, .kad-relative-vertical-content .kt-header-extras .kt-woo-account-nav a{line-height:24px;letter-spacing:.2px;color:#444;font-size:16px;}.nav-main ul.sf-menu ul a:hover, .nav-main ul.sf-menu > li:not(.kt-lgmenu) ul li.sfHover > a, .nav-main ul.sf-menu ul li.current-menu-item > a, .second-navclass ul.sf-menu ul a:hover, .second-navclass ul.sf-menu li:not(.kt-lgmenu) ul li.sfHover > a, .second-navclass ul.sf-menu ul li.current-menu-item > a, .kad-header-menu-inner .kt-header-extras .kt-woo-account-nav a:hover, body.woocommerce-account .kad-header-menu-inner .kt-header-extras .kt-woo-account-nav li.is-active a, .kad-relative-vertical-content  .kt-header-extras .kt-woo-account-nav a:hover, body.woocommerce-account .kad-relative-vertical-content  .kt-header-extras .kt-woo-account-nav li.is-active a{color:#000000;}.nav-main ul.sf-menu ul a:hover, .nav-main ul.sf-menu > li:not(.kt-lgmenu) ul li.sfHover > a, .nav-main ul.sf-menu ul li.current-menu-item > a, .second-navclass ul.sf-menu ul a:hover, .second-navclass ul.sf-menu > li:not(.kt-lgmenu) ul li.sfHover > a, .second-navclass ul.sf-menu ul li.current-menu-item > a, .kad-header-menu-inner .kt-header-extras .kt-woo-account-nav a:hover, body.woocommerce-account .kad-header-menu-inner .kt-header-extras .kt-woo-account-nav li.is-active a, .kad-relative-vertical-content  .kt-header-extras .kt-woo-account-nav a:hover, body.woocommerce-account .kad-relative-vertical-content  .kt-header-extras .kt-woo-account-nav li.is-active a{background:#E5E5E5;}.kad-mobile-nav li a, .kad-mobile-nav li,.kt-mobile-menu form.search-form input[type="search"].search-field, .kt-mobile-menu form.search-form .search-submit,.mfp-slide #kt-mobile-account, .mfp-slide #kt-mobile-cart{font-family:Roboto;line-height:20px;letter-spacing:.2px;font-weight:400;font-style:normal;color:#fff;font-size:16px;}</style><link rel='stylesheet' id='sow-button-flat-bd00ce51706a-css' href='https://arc.duke.edu/files/siteorigin-widgets/sow-button-flat-bd00ce51706a.css?ver=7.1.5' media='all' />
+<link rel='stylesheet' id='sow-button-base-css' href='https://arc.duke.edu/wp-content/plugins/so-widgets-bundle/widgets/button/css/style.css?ver=1.77.0' media='all' />
+<link rel='stylesheet' id='sow-button-flat-3f566e010a63-css' href='https://arc.duke.edu/files/siteorigin-widgets/sow-button-flat-3f566e010a63.css?ver=7.1.5' media='all' />
+<link rel='stylesheet' id='siteorigin-widget-icon-font-ionicons-css' href='https://arc.duke.edu/wp-content/plugins/so-widgets-bundle/icons/ionicons/style.css?ver=1796315917&#038;ver=7.1.5' media='all' />
+<link rel='stylesheet' id='su-icons-css' href='https://arc.duke.edu/wp-content/plugins/shortcodes-ultimate/includes/css/icons.css?ver=1.1.5' media='all' />
+<link rel='stylesheet' id='su-shortcodes-css' href='https://arc.duke.edu/wp-content/plugins/shortcodes-ultimate/includes/css/shortcodes.css?ver=7.9.3' media='all' />
+
+</head>
+<body class="wp-singular page-template-default page page-id-669 page-child parent-pageid-168 custom-background wp-custom-logo wp-theme-ascend siteorigin-panels siteorigin-panels-before-js kad-header-position-above kt-showsub-indicator  body-style-normal none-trans-header">
+		<div id="wrapper" class="container">
+	<header id="kad-header-menu" class="headerclass-outer kt-header-position-above kt-header-layout-lgmenu clearfix" data-sticky="topbar" data-reappear="300" data-shrink="0" data-start-height="176" data-shrink-height="100">
+	<div class="outside-top-headerclass">
+	<div class="kad-header-topbar-primary-outer">
+ 	<div id="topbar" class="topbarclass">
+    <div class="container kad-topbar-height topbar-flex">
+    	<div class="kt-topbar-left">
+	    	        	<div class="kad-topbar-flex-item kad-topbar-menu kad-topbar-item-left">
+             	<ul id="menu-top" class="sf-menu sf-menu-normal"><li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-997 sf-dropdown"><a href="https://arc.duke.edu/sign-up/">Sign Up</a>
+<ul class="sub-menu sf-dropdown-menu dropdown">
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1540"><a href="https://arc.duke.edu/sign-up/#signupsage">SAGE &#8211; STEM Learning Communities</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1541"><a href="https://arc.duke.edu/sign-up/#signuppt">Peer Tutoring</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1542"><a href="https://arc.duke.edu/sign-up/#studyconnectsignup">Study Connect</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2407"><a href="https://arc.duke.edu/sign-up/#schedulelc">Learning Consultation</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3837"><a href="https://arc.duke.edu/voice-lab/">VOICE Lab</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-1543"><a href="https://arc.duke.edu/what-we-do/workshops-outreach/">Request Workshop</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-440"><a href="https://arc.duke.edu/about-arc/contact-us/">Contact Us</a></li>
+</ul>            </div>
+   		    </div>
+	    <div class="kt-topbar-right">
+		    	<div class="kad-topbar-flex-item kad-topbar-widget-area kad-topbar-item-right">
+	<div id="sow-button-grid-7" class="widget-1 widget-first kt-below-lg-widget-area widget_sow-button-grid"><div class="widget-inner"><div
+			
+			class="so-widget-sow-button-grid so-widget-sow-button-grid-default-6899e00767df"
+			
+		>	<div class="sow-buttons-grid">
+		<div
+			
+			class="so-widget-sow-button so-widget-sow-button-flat-bd00ce51706a"
+			
+		><div class="ow-button-base ow-button-align-right"
+>
+			<a
+					href="https://arc.duke.edu/peer-education/peer-education-courses/"
+					class="sowb-button ow-icon-placement-left ow-button-hover" 	>
+		<span>
+			
+			Course Specific		</span>
+			</a>
+	</div>
+</div><div
+			
+			class="so-widget-sow-button so-widget-sow-button-flat-3f566e010a63"
+			
+		><div class="ow-button-base ow-button-align-right"
+>
+			<a
+					href="https://arc.duke.edu/what-we-do/"
+					class="sowb-button ow-icon-placement-left ow-button-hover" 	>
+		<span>
+			
+			What We Do		</span>
+			</a>
+	</div>
+</div><div
+			
+			class="so-widget-sow-button so-widget-sow-button-flat-3f566e010a63"
+			
+		><div class="ow-button-base ow-button-align-right"
+>
+			<a
+					href="https://arc.duke.edu/resources/"
+					class="sowb-button ow-icon-placement-left ow-button-hover" 	>
+		<span>
+			
+			Resources		</span>
+			</a>
+	</div>
+</div>	</div>
+	</div></div></div>	</div>
+		    </div>
+    </div> <!-- Close Container -->
+</div>	<div class="outside-headerclass">
+		<div class="kad-header-menu-outer headerclass">
+		    <div class="kad-header-menu-inner container">
+		    				        <div class="kad-header-flex kad-header-height">
+			        	<div class="kad-left-header kt-header-flex-item">
+			        		<div id="logo" class="logocase kad-header-height"><a class="brand logofont" href="https://arc.duke.edu"><img src="https://arc.duke.edu/files/2023/08/2019-ARCLogo-Transparent-WebDig-400px-200x113.png" width="200" height="113" srcset="https://arc.duke.edu/files/2023/08/2019-ARCLogo-Transparent-WebDig-400px-200x113.png 200w, https://arc.duke.edu/files/2023/08/2019-ARCLogo-Transparent-WebDig-400px-300x168.png 300w, https://arc.duke.edu/files/2023/08/2019-ARCLogo-Transparent-WebDig-400px-100x56.png 100w, https://arc.duke.edu/files/2023/08/2019-ARCLogo-Transparent-WebDig-400px-250x141.png 250w, https://arc.duke.edu/files/2023/08/2019-ARCLogo-Transparent-WebDig-400px-324x182.png 324w, https://arc.duke.edu/files/2023/08/2019-ARCLogo-Transparent-WebDig-400px-224x126.png 224w, https://arc.duke.edu/files/2023/08/2019-ARCLogo-Transparent-WebDig-400px-150x84.png 150w, https://arc.duke.edu/files/2023/08/2019-ARCLogo-Transparent-WebDig-400px.png 400w" sizes="(max-width: 200px) 100vw, 200px" class="ascend-logo" style="max-height:113px" alt="Academic Resource Center"></a></div>			           	</div> <!-- Close left header-->
+			            <div class="kad-center-header kt-header-flex-item">
+			            				            </div>  <!-- Close center header-->
+			            <div class="kad-right-header kt-header-flex-item">
+			            		<div class="kt-header-extras clearfix">
+		<ul class="sf-menu sf-menu-normal ">
+		 
+							<li class="menu-widget-area-kt">
+								<div id="ajaxsearchlitewidget-2" class="widget-1 widget-first kt-above-lg-widget-area AjaxSearchLiteWidget"><div class="widget-inner"><div class="asl_w_container asl_w_container_1" data-id="1" data-instance="1">
+	<div id='ajaxsearchlite1'
+		data-id="1"
+		data-instance="1"
+		class="asl_w asl_m asl_m_1 asl_m_1_1">
+		<div class="probox">
+
+	
+	<div class='prosettings'  data-opened=0>
+				<div class='innericon'>
+			<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="22" height="22" viewBox="0 0 512 512" enable-background="new 0 0 512 512" xml:space="preserve">
+					<polygon transform = "rotate(90 256 256)" points="142.332,104.886 197.48,50 402.5,256 197.48,462 142.332,407.113 292.727,256 "/>
+				</svg>
+		</div>
+	</div>
+
+	
+	
+	<div class='proinput'>
+		<form role="search" action='#' autocomplete="off"
+				aria-label="Search form">
+			<input aria-label="Search input"
+					type='search' class='orig'
+					tabindex="0"
+					name='phrase'
+					placeholder='Search'
+					value=''
+					autocomplete="off"/>
+			<input aria-label="Search autocomplete"
+					type='text'
+					class='autocomplete'
+					tabindex="-1"
+					name='phrase'
+					value=''
+					autocomplete="off" disabled/>
+			<input type='submit' value="Start search" style='width:0; height: 0; visibility: hidden;'>
+		</form>
+	</div>
+
+	
+	
+	<button class='promagnifier' tabindex="0" aria-label="Search magnifier">
+				<span class='innericon' style="display:block;">
+			<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="22" height="22" viewBox="0 0 512 512" enable-background="new 0 0 512 512" xml:space="preserve">
+					<path d="M460.355,421.59L353.844,315.078c20.041-27.553,31.885-61.437,31.885-98.037
+						C385.729,124.934,310.793,50,218.686,50C126.58,50,51.645,124.934,51.645,217.041c0,92.106,74.936,167.041,167.041,167.041
+						c34.912,0,67.352-10.773,94.184-29.158L419.945,462L460.355,421.59z M100.631,217.041c0-65.096,52.959-118.056,118.055-118.056
+						c65.098,0,118.057,52.959,118.057,118.056c0,65.096-52.959,118.056-118.057,118.056C153.59,335.097,100.631,282.137,100.631,217.041
+						z"/>
+				</svg>
+		</span>
+	</button>
+
+	
+	
+	<div class='proloading'>
+
+		<div class="asl_loader"><div class="asl_loader-inner asl_simple-circle"></div></div>
+
+			</div>
+
+			<div class='proclose'>
+			<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px"
+				y="0px"
+				width="12" height="12" viewBox="0 0 512 512" enable-background="new 0 0 512 512"
+				xml:space="preserve">
+				<polygon points="438.393,374.595 319.757,255.977 438.378,137.348 374.595,73.607 255.995,192.225 137.375,73.622 73.607,137.352 192.246,255.983 73.622,374.625 137.352,438.393 256.002,319.734 374.652,438.378 "/>
+			</svg>
+		</div>
+	
+	
+</div>	</div>
+	<div class='asl_data_container' style="display:none !important;">
+		<div class="asl_init_data wpdreams_asl_data_ct"
+	style="display:none !important;"
+	id="asl_init_id_1"
+	data-asl-id="1"
+	data-asl-instance="1"
+	data-settings="{&quot;homeurl&quot;:&quot;https:\/\/arc.duke.edu\/&quot;,&quot;resultstype&quot;:&quot;vertical&quot;,&quot;resultsposition&quot;:&quot;hover&quot;,&quot;itemscount&quot;:4,&quot;charcount&quot;:0,&quot;minWordLength&quot;:2,&quot;highlight&quot;:true,&quot;highlightWholewords&quot;:true,&quot;singleHighlight&quot;:false,&quot;scrollToResults&quot;:{&quot;enabled&quot;:true,&quot;offset&quot;:0},&quot;resultareaclickable&quot;:1,&quot;autocomplete&quot;:{&quot;enabled&quot;:true,&quot;lang&quot;:&quot;en&quot;,&quot;trigger_charcount&quot;:0},&quot;mobile&quot;:{&quot;menu_selector&quot;:&quot;#menu-toggle, .menu-toggle&quot;},&quot;trigger&quot;:{&quot;click&quot;:&quot;results_page&quot;,&quot;click_location&quot;:&quot;same&quot;,&quot;update_href&quot;:false,&quot;return&quot;:&quot;results_page&quot;,&quot;return_location&quot;:&quot;same&quot;,&quot;facet&quot;:true,&quot;type&quot;:false,&quot;redirect_url&quot;:&quot;?s={phrase}&quot;,&quot;delay&quot;:300},&quot;animations&quot;:{&quot;pc&quot;:{&quot;settings&quot;:{&quot;anim&quot;:&quot;fadedrop&quot;,&quot;dur&quot;:300},&quot;results&quot;:{&quot;anim&quot;:&quot;fadedrop&quot;,&quot;dur&quot;:300},&quot;items&quot;:&quot;voidanim&quot;},&quot;mob&quot;:{&quot;settings&quot;:{&quot;anim&quot;:&quot;fadedrop&quot;,&quot;dur&quot;:300},&quot;results&quot;:{&quot;anim&quot;:&quot;fadedrop&quot;,&quot;dur&quot;:300},&quot;items&quot;:&quot;voidanim&quot;}},&quot;autop&quot;:{&quot;state&quot;:true,&quot;phrase&quot;:&quot;&quot;,&quot;count&quot;:&quot;1&quot;},&quot;resPage&quot;:{&quot;useAjax&quot;:false,&quot;selector&quot;:&quot;#main&quot;,&quot;trigger_type&quot;:true,&quot;trigger_facet&quot;:true,&quot;trigger_magnifier&quot;:false,&quot;trigger_return&quot;:false},&quot;resultsSnapTo&quot;:&quot;left&quot;,&quot;results&quot;:{&quot;width&quot;:&quot;auto&quot;,&quot;width_tablet&quot;:&quot;auto&quot;,&quot;width_phone&quot;:&quot;auto&quot;},&quot;settingsimagepos&quot;:&quot;right&quot;,&quot;closeOnDocClick&quot;:true,&quot;overridewpdefault&quot;:false,&quot;override_method&quot;:&quot;get&quot;}"></div>
+	<div id="asl_hidden_data">
+		<svg style="position:absolute" height="0" width="0">
+			<filter id="aslblur">
+				<feGaussianBlur in="SourceGraphic" stdDeviation="4"/>
+			</filter>
+		</svg>
+		<svg style="position:absolute" height="0" width="0">
+			<filter id="no_aslblur"></filter>
+		</svg>
+	</div>
+	</div>
+
+	<div id='ajaxsearchliteres1'
+	class='vertical wpdreams_asl_results asl_w asl_r asl_r_1 asl_r_1_1'>
+
+	
+	<div class="results">
+
+		
+		<div class="resdrg">
+		</div>
+
+		
+	</div>
+
+	
+	
+</div>
+
+	<div id='__original__ajaxsearchlitesettings1'
+		data-id="1"
+		class="searchsettings wpdreams_asl_settings asl_w asl_s asl_s_1">
+		<form name='options'
+		aria-label="Search settings form"
+		autocomplete = 'off'>
+
+	
+	
+	<input type="hidden" name="filters_changed" style="display:none;" value="0">
+	<input type="hidden" name="filters_initial" style="display:none;" value="1">
+
+	<div class="asl_option_inner hiddend">
+		<input type='hidden' name='qtranslate_lang' id='qtranslate_lang'
+				value='0'/>
+	</div>
+
+	
+	
+	<fieldset class="asl_sett_scroll">
+		<legend style="display: none;">Generic selectors</legend>
+		<div class="asl_option" tabindex="0">
+			<div class="asl_option_inner">
+				<input type="checkbox" value="exact"
+						aria-label="Exact matches only"
+						name="asl_gen[]" />
+				<div class="asl_option_checkbox"></div>
+			</div>
+			<div class="asl_option_label">
+				Exact matches only			</div>
+		</div>
+		<div class="asl_option" tabindex="0">
+			<div class="asl_option_inner">
+				<input type="checkbox" value="title"
+						aria-label="Search in title"
+						name="asl_gen[]"  checked="checked"/>
+				<div class="asl_option_checkbox"></div>
+			</div>
+			<div class="asl_option_label">
+				Search in title			</div>
+		</div>
+		<div class="asl_option" tabindex="0">
+			<div class="asl_option_inner">
+				<input type="checkbox" value="content"
+						aria-label="Search in content"
+						name="asl_gen[]"  checked="checked"/>
+				<div class="asl_option_checkbox"></div>
+			</div>
+			<div class="asl_option_label">
+				Search in content			</div>
+		</div>
+		<div class="asl_option_inner hiddend">
+			<input type="checkbox" value="excerpt"
+					aria-label="Search in excerpt"
+					name="asl_gen[]"  checked="checked"/>
+			<div class="asl_option_checkbox"></div>
+		</div>
+	</fieldset>
+	<fieldset class="asl_sett_scroll">
+		<legend style="display: none;">Post Type Selectors</legend>
+					<div class="asl_option_inner hiddend">
+				<input type="checkbox" value="post"
+						aria-label="Hidden option, ignore please"
+						name="customset[]" checked="checked"/>
+			</div>
+						<div class="asl_option_inner hiddend">
+				<input type="checkbox" value="page"
+						aria-label="Hidden option, ignore please"
+						name="customset[]" checked="checked"/>
+			</div>
+				</fieldset>
+	</form>
+	</div>
+</div>
+</div></div><div id="shortcodes-ultimate-3" class="widget-2 widget-last kt-above-lg-widget-area shortcodes-ultimate"><div class="widget-inner"><div class="textwidget"><div class="su-button-center"><a href="https://arc.duke.edu/welcome-to-duke/" class="su-button su-button-style-flat" style="color:#012169;background-color:#FFD960;border-color:#ccae4d;border-radius:7px" target="_self"><span style="color:#012169;padding:7px 20px;font-size:16px;line-height:24px;border-color:#ffe590;border-radius:7px;text-shadow:0px 0px 0px "><strong><i class="sui sui-external-link-square" style="font-size:16px;color:#012169"></i> Welcome! Visit our New to Duke Resources</strong></span></a></div></div></div></div>							</li> 
+		        				    </ul>
+	</div>
+    					    </div>  <!-- Close right header-->
+			        </div>  <!-- Close container--> 
+	        		   		</div> <!-- close header innner -->
+		</div>
+		</div>
+	</div>
+	</div>
+    			<div class="outside-second">	
+			<div class="second-navclass" data-sticky="none">
+				<div class="second-nav-container container">
+			        <nav class="nav-second clearfix">
+			            <ul id="menu-main" class="sf-menu sf-menu-normal"><li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-30"><a href="https://arc.duke.edu/">Home</a></li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-595 sf-dropdown"><a href="https://arc.duke.edu/about-us/">About Us</a>
+<ul class="sub-menu sf-dropdown-menu dropdown">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1864"><a href="https://arc.duke.edu/about-us/">About ARC</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-597"><a href="https://arc.duke.edu/about-arc/who/">ARC Staff</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2309"><a href="https://arc.duke.edu/about-arc/study-rooms/">ARC Study Rooms</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-596"><a href="https://arc.duke.edu/about-arc/contact-us/">Contact Us</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page current-menu-ancestor current_page_ancestor menu-item-has-children menu-item-36 sf-dropdown"><a href="https://arc.duke.edu/what-we-do/">What We Do</a>
+<ul class="sub-menu sf-dropdown-menu dropdown">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-35"><a href="https://arc.duke.edu/learning-consultations/">Learning Consultations</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page current-page-ancestor current-menu-ancestor current-menu-parent current-page-parent current_page_parent current_page_ancestor menu-item-has-children menu-item-225 sf-dropdown-submenu"><a href="https://arc.duke.edu/peer-education/">Peer Education</a>
+	<ul class="sub-menu sf-dropdown-menu dropdown">
+		<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-994"><a href="https://sites.duke.edu/academicresourcecenter/peer-education/#peertutoring">Peer Tutoring</a></li>
+		<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-993"><a href="https://sites.duke.edu/academicresourcecenter/peer-education/#sage">SAGE Learning Communities</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-686"><a href="https://arc.duke.edu/peer-education/peer-education-courses/">Peer Education Courses</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2791"><a href="https://arc.duke.edu/peer-education/test-prep-accountability-groups/">Test Prep Accountability Groups</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page current-menu-item page_item page-item-669 current_page_item menu-item-685"><a href="https://arc.duke.edu/peer-education/getting-started/" aria-current="page">Getting Started</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1537"><a href="https://arc.duke.edu/peer-education/become-a-peer-educator/">Become a Peer Educator</a></li>
+	</ul>
+</li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-1905"><a href="https://arc.duke.edu/peer-education/study-connect/">Study Connect</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-695"><a href="https://arc.duke.edu/what-we-do/adhd-ld-support/">Neurodiversity &amp; ADHD Support</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-689"><a href="https://arc.duke.edu/what-we-do/workshops-outreach/">Workshops &amp; Outreach</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3853"><a href="https://arc.duke.edu/voice-lab/">VOICE Lab</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children menu-item-4858 sf-dropdown"><a href="https://arc.duke.edu/resources/">Resources</a>
+<ul class="sub-menu sf-dropdown-menu dropdown">
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4859"><a href="https://arc.duke.edu/resources/">Learning Resources</a></li>
+	<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-3304"><a href="https://arc.duke.edu/ai-toolkit/">AI Toolkit</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children menu-item-3350 sf-dropdown-submenu"><a href="https://arc.duke.edu/study-spaces/">Study Spaces</a>
+	<ul class="sub-menu sf-dropdown-menu dropdown">
+		<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3351"><a href="https://arc.duke.edu/study-spaces-east-campus/">East Campus</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-4933"><a href="https://arc.duke.edu/study-spaces-west-campus/">West Campus</a></li>
+		<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-2308"><a href="https://arc.duke.edu/about-arc/study-rooms/">ARC Study Rooms</a></li>
+	</ul>
+</li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-2310"><a href="https://sites.duke.edu/learningstematduke/">Learning STEM at Duke</a></li>
+	<li class="menu-item menu-item-type-custom menu-item-object-custom menu-item-3291"><a href="https://sites.duke.edu/peersuccessleaders/">Peer Success Leaders</a></li>
+</ul>
+</li>
+<li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-177"><a href="https://arc.duke.edu/faculty-staff/">For Faculty &amp; Staff</a></li>
+</ul>			        </nav>
+			    </div>
+			</div>
+			</div>
+	        </header><div id="kad-mobile-banner" class="banner mobile-headerclass" data-mobile-header-sticky="0">
+  <div class="container mobile-header-container kad-mobile-header-height">
+        <div id="mobile-logo" class="logocase kad-mobile-header-height kad-mobile-logo-left"><a class="brand logofont" href="https://arc.duke.edu"><img src="https://arc.duke.edu/files/2023/08/2019-ARCLogo-Transparent-WebDig-400px-100x56.png" width="100" height="56" srcset="https://arc.duke.edu/files/2023/08/2019-ARCLogo-Transparent-WebDig-400px-100x56.png 100w, https://arc.duke.edu/files/2023/08/2019-ARCLogo-Transparent-WebDig-400px-300x168.png 300w, https://arc.duke.edu/files/2023/08/2019-ARCLogo-Transparent-WebDig-400px-200x113.png 200w, https://arc.duke.edu/files/2023/08/2019-ARCLogo-Transparent-WebDig-400px-250x141.png 250w, https://arc.duke.edu/files/2023/08/2019-ARCLogo-Transparent-WebDig-400px-324x182.png 324w, https://arc.duke.edu/files/2023/08/2019-ARCLogo-Transparent-WebDig-400px-224x126.png 224w, https://arc.duke.edu/files/2023/08/2019-ARCLogo-Transparent-WebDig-400px-150x84.png 150w, https://arc.duke.edu/files/2023/08/2019-ARCLogo-Transparent-WebDig-400px.png 400w" sizes="(max-width: 100px) 100vw, 100px" class="ascend-mobile-logo" alt="Academic Resource Center" ></a></div>        	<div class="kad-mobile-menu-flex-item kad-mobile-header-height kt-mobile-header-toggle kad-mobile-menu-right">
+             	<button class="mobile-navigation-toggle kt-sldr-pop-modal" rel="nofollow" data-mfp-src="#kt-mobile-menu" data-pop-sldr-direction="right" data-pop-sldr-class="sldr-menu-animi">
+             		<span class="kt-mnt">
+	                	<span></span>
+						<span></span>
+						<span></span>
+					</span>
+              	</button>
+            </div>
+   	    </div> <!-- Close Container -->
+</div>
+	<div id="inner-wrap" class="wrap clearfix contentclass hfeed" role="document">
+		<div id="pageheader" class="titleclass post-header-area kt_bc_not_active">
+	<div class="header-color-overlay"></div>
+			<div class="container">
+			<div class="page-header">
+				<div class="page-header-inner">
+					<h1 class="page_head_title entry-title" itemprop="name" data-max-size="55" data-min-size="30">
+						Getting Started					</h1>
+									</div>
+			</div>
+		</div><!--container-->
+			</div><!--titleclass-->
+    <div id="content" class="container container-contained">
+   		<div class="row">
+	      	<div class="main col-md-12 kt-nosidebar clearfix" id="ktmain" role="main">
+                <div class="entry-content" itemprop="mainContentOfPage" itemscope itemtype="http://schema.org/WebPageElement"><div id="pl-669"  class="panel-layout" ><div id="pg-669-0"  class="panel-grid panel-no-style" ><div id="pgc-669-0-0"  class="panel-grid-cell" ><div id="panel-669-0-0-0" class="so-panel widget_sow-editor panel-first-child panel-last-child" data-index="0" ><div
+			
+			class="so-widget-sow-editor so-widget-sow-editor-base"
+			
+		>
+<div class="siteorigin-widget-tinymce textwidget">
+	<p>See below for important information on signing up for and participating in our Peer Education services.</p>
+</div>
+</div></div></div></div><div id="pg-669-1"  class="panel-grid panel-has-style" ><div class="siteorigin-panels-stretch panel-row-style panel-row-style-for-669-1" data-stretch-type="full" ><div id="pgc-669-1-0"  class="panel-grid-cell" ><div id="panel-669-1-0-0" class="so-panel widget_sow-editor panel-first-child panel-last-child" data-index="1" ><div id="ped-guidelines" class="panel-widget-style panel-widget-style-for-669-1-0-0" ><div
+			
+			class="so-widget-sow-editor so-widget-sow-editor-base"
+			
+		>
+<div class="siteorigin-widget-tinymce textwidget">
+	<h2><span style="color: #1d6363">Sign Up</span></h2>
+</div>
+</div></div></div></div></div></div><div id="pg-669-2"  class="panel-grid panel-no-style" ><div id="pgc-669-2-0"  class="panel-grid-cell" ><div id="panel-669-2-0-0" class="so-panel widget_sow-accordion panel-first-child" data-index="2" ><div id="presage-signup" class="panel-widget-style panel-widget-style-for-669-2-0-0" ><div
+			
+			class="so-widget-sow-accordion so-widget-sow-accordion-default-2d70ef25e249-669"
+			
+		><div>
+	<div class="sow-accordion">
+			<div class="sow-accordion-panel
+		 sow-accordion-panel-open			"
+				data-anchor-id="peer-tutoring-groups-sage-learning-communities-sign-up">
+					<div class="sow-accordion-panel-header-container" role="heading" aria-level="2">
+					<div class="sow-accordion-panel-header" tabindex="0" role="button" id="accordion-label-peer-tutoring-groups-sage-learning-communities-sign-up" aria-controls="accordion-content-peer-tutoring-groups-sage-learning-communities-sign-up" aria-expanded="true">
+						<div class="sow-accordion-title sow-accordion-title-icon-left">
+																					Peer Tutoring Groups &amp; SAGE Learning Communities Sign Up													</div>
+						<div class="sow-accordion-open-close-button">
+							<div class="sow-accordion-open-button">
+								<span class="sow-icon-ionicons" data-sow-icon="&#xf218;"
+		 
+		aria-hidden="true"></span>							</div>
+							<div class="sow-accordion-close-button">
+								<span class="sow-icon-ionicons" data-sow-icon="&#xf209;"
+		 
+		aria-hidden="true"></span>							</div>
+						</div>
+					</div>
+				</div>
+
+			<div
+				class="sow-accordion-panel-content"
+				role="region"
+				aria-labelledby="accordion-label-peer-tutoring-groups-sage-learning-communities-sign-up"
+				id="accordion-content-peer-tutoring-groups-sage-learning-communities-sign-up"
+							>
+				<div class="sow-accordion-panel-border">
+					<ol>
+<li><strong>Log in to Penji </strong></li>
+</ol>
+<ul>
+<li style="list-style-type: none">
+<ul>
+<li><a href="https://web.penjiapp.com/schools/duke/communities/">Access Penji</a> with your Duke email to sign up for either Peer Tutoring Groups or SAGE Learning Communities.</li>
+<li>Use these links to navigate directly to each community:</li>
+</ul>
+</li>
+</ul>
+<p style="padding-left: 80px"><a href="https://web.penjiapp.com/schools/duke/communities/peer-tutoring">Peer Tutoring Penji Community</a><br />
+<a href="https://web.penjiapp.com/schools/duke/communities/sage">SAGE Penji Community</a></p>
+<p style="padding-left: 40px">Once you are in a Penji Community, you can navigate between communities using the links on the left.</p>
+<ol start="2">
+<li><strong>Sign Up for a group </strong></li>
+</ol>
+<ul>
+<li style="list-style-type: none">
+<ul>
+<li>Check the top left to make sure you are in the correct Penji community (Peer Tutoring or SAGE). Check our <a href="https://arc.duke.edu/peer-education/peer-education-courses/">list of courses</a> to see which offering is available for a particular course.</li>
+<li>You may need to click "Learn" if it is your first time in the Penji community.</li>
+<li>Click the appropriate Sign-up for Peer Tutoring Groups or SAGE Learning Communities button on the right. The button will say "SIGN-UP FOR PEER TUTORING GROUPS" or "SIGN-UP FOR SAGE LEARNING COMMUNITIES," respectively</li>
+<li>You can choose to filter by a particular class or view all groups available for all your enrolled courses.</li>
+<li>Many courses have multiple groups available at different times. If you are on a mobile device, be sure to scroll to check for other times. Sign up for a group by clicking on the group name.</li>
+<li>If the groups you are available for are full, please join a waitlist as we may be able to add groups if there is student interest.</li>
+</ul>
+</li>
+</ul>
+<ol start="3">
+<li><strong>Connect with your Peer Educator </strong></li>
+</ol>
+<p style="padding-left: 40px">You will receive a confirmation email listing your assigned group, peer educator’s name, and location information. Your peer educator should email you before your first meeting to connect but feel free to reach out to them in advance too.</p>
+				</div>
+			</div>
+		</div>
+		</div>
+</div>
+</div></div></div><div id="panel-669-2-0-1" class="so-panel widget_sow-accordion panel-last-child" data-index="3" ><div id="studyconnect-signup" class="panel-widget-style panel-widget-style-for-669-2-0-1" ><div
+			
+			class="so-widget-sow-accordion so-widget-sow-accordion-default-2d70ef25e249-669"
+			
+		><div>
+	<div class="sow-accordion">
+			<div class="sow-accordion-panel
+		 sow-accordion-panel-open			"
+				data-anchor-id="study-connect-sign-up">
+					<div class="sow-accordion-panel-header-container" role="heading" aria-level="2">
+					<div class="sow-accordion-panel-header" tabindex="0" role="button" id="accordion-label-study-connect-sign-up" aria-controls="accordion-content-study-connect-sign-up" aria-expanded="true">
+						<div class="sow-accordion-title sow-accordion-title-icon-left">
+																					Study Connect Sign Up													</div>
+						<div class="sow-accordion-open-close-button">
+							<div class="sow-accordion-open-button">
+								<span class="sow-icon-ionicons" data-sow-icon="&#xf218;"
+		 
+		aria-hidden="true"></span>							</div>
+							<div class="sow-accordion-close-button">
+								<span class="sow-icon-ionicons" data-sow-icon="&#xf209;"
+		 
+		aria-hidden="true"></span>							</div>
+						</div>
+					</div>
+				</div>
+
+			<div
+				class="sow-accordion-panel-content"
+				role="region"
+				aria-labelledby="accordion-label-study-connect-sign-up"
+				id="accordion-content-study-connect-sign-up"
+							>
+				<div class="sow-accordion-panel-border">
+					<div id="panel-669-0-0-1" class="so-panel widget_sow-editor" data-index="1">
+<div id="studyconnect-signup" class="panel-widget-style panel-widget-style-for-669-0-0-1">
+<div class="so-widget-sow-editor so-widget-sow-editor-base">
+<div class="siteorigin-widget-tinymce textwidget">
+<p>To connect you with other students in your classes:</p>
+<ol>
+<li>Complete <a href="https://airtable.com/appoKSt7z4GKTnen5/pagXZKBDgqTZItTkr/form">this form</a>.</li>
+</ol>
+<ol start="2">
+<li>You will receive an email from an ARC staff member with 2-4 other student names and additional information that will help you identify a day and time to meet.</li>
+</ol>
+<ol start="3">
+<li>Once group members determine the day, time, and location of their meeting, we request that one member please email these details to <a href="mailto:peereducation@duke.edu">PeerEducation@duke.edu</a>.</li>
+</ol>
+<ol start="4">
+<li>Start your online study group meetings!</li>
+</ol>
+</div>
+</div>
+</div>
+</div>
+<div id="panel-669-0-0-2" class="so-panel widget_sow-headline" data-index="2">
+<div id="per-guidelines" class="panel-widget-style panel-widget-style-for-669-0-0-2">
+<div class="so-widget-sow-headline so-widget-sow-headline-default-d6db24c2db75-669 so-widget-fittext-wrapper" data-fit-text-compressor="0.85">
+<div class="sow-headline-container "></div>
+</div>
+</div>
+</div>
+				</div>
+			</div>
+		</div>
+		</div>
+</div>
+</div></div></div></div></div><div id="pg-669-3"  class="panel-grid panel-has-style" ><div class="siteorigin-panels-stretch panel-row-style panel-row-style-for-669-3" id="guidelines" data-stretch-type="full" ><div id="pgc-669-3-0"  class="panel-grid-cell" ><div id="panel-669-3-0-0" class="so-panel widget_sow-editor panel-first-child panel-last-child" data-index="4" ><div id="ped-guidelines" class="panel-widget-style panel-widget-style-for-669-3-0-0" ><div
+			
+			class="so-widget-sow-editor so-widget-sow-editor-base"
+			
+		>
+<div class="siteorigin-widget-tinymce textwidget">
+	<h2><span style="color: #1d6363">Guidelines</span></h2>
+</div>
+</div></div></div></div></div></div><div id="pg-669-4"  class="panel-grid panel-no-style" ><div id="pgc-669-4-0"  class="panel-grid-cell" ><div id="panel-669-4-0-0" class="so-panel widget_sow-editor panel-first-child" data-index="5" ><div id="ped-enrollment" class="panel-widget-style panel-widget-style-for-669-4-0-0" ><div
+			
+			class="so-widget-sow-editor so-widget-sow-editor-base"
+			
+		><h3 class="widget-title">Enrollment</h3>
+<div class="siteorigin-widget-tinymce textwidget">
+	<p><i class="kt-icon-info-circle" style="font-size:14px; color:#1D6363;"></i>  Peer education services begin after the add/drop period and end on the last day of class.</p>
+<p><i class="kt-icon-info-circle" style="font-size:14px; color:#1D6363;"></i>  To join a peer education group, you must be currently enrolled in that course here at Duke.</p>
+<p><i class="kt-icon-info-circle" style="font-size:14px; color:#1D6363;"></i>  You can join groups for multiple courses, but you are not allowed to enroll in multiple groups of the same service for the same course. Examples:</p>
+<ul>
+<li style="list-style-type: none">
+<ul>
+<li style="list-style-type: none">
+<ul>
+<li>Peer tutoring group for CHEM101 <strong>and</strong> peer tutoring group for MATH111 – <strong><span style="color: #008000">OK!</span></strong></li>
+<li>Peer tutoring group for CHEM101 <strong>and</strong> SAGE group for CHEM101 – <span style="color: #008000"><strong>OK!</strong></span></li>
+<li>Two peer tutoring groups and/or two SAGE groups for CHEM101 – <span style="color: #993300"><span style="color: #993300"><strong>Not permitted</strong></span></span></li>
+</ul>
+</li>
+</ul>
+</li>
+</ul>
+<p><i class="kt-icon-info-circle" style="font-size:14px; color:#1D6363;"></i>  Enrollment is on a first-come, first-served basis.</p>
+<p><i class="kt-icon-info-circle" style="font-size:14px; color:#1D6363;"></i>  Waitlists are also prioritized on a first-come, first-served basis and take into consideration whether a student is not already enrolled in a peer education service for that course.</p>
+<p><i class="kt-icon-info-circle" style="font-size:14px; color:#1D6363;"></i>  If you withdraw from a course, you will no longer be eligible to participate in groups for that course.</p>
+<p><i class="kt-icon-info-circle" style="font-size:14px; color:#1D6363;"></i>  If you determine that you no longer wish to participate in a group, please remove yourself from the group so that others may take advantage of the opportunity. To do this, go to the upcoming event in Penji. After clicking on the event, click on the three dots and choose “Leave event.” Here is a video for visual reference:</p>
+<p><div class="entry-content-asset videofit"><iframe title="Leaving an Event" src="https://player.vimeo.com/video/877630716?h=6b6fe724c8&amp;dnt=1&amp;app_id=122963" width="1140" height="713" frameborder="0" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share" referrerpolicy="strict-origin-when-cross-origin"></iframe></div></p>
+</div>
+</div></div></div><div id="panel-669-4-0-1" class="so-panel widget_sow-editor" data-index="6" ><div id="pedattendance" class="panel-widget-style panel-widget-style-for-669-4-0-1" ><div
+			
+			class="so-widget-sow-editor so-widget-sow-editor-base"
+			
+		><h3 class="widget-title">Attendance and Meetings</h3>
+<div class="siteorigin-widget-tinymce textwidget">
+	<p>It is expected that you will attend all meetings for the groups you join.</p>
+<p>If you are unable to attend a group meeting, you must inform your peer educator <strong>at least 24 hours in advance of the scheduled meeting</strong>. You will accrue “no-shows” in the following cases:</p>
+<ul>
+<li style="list-style-type: none">
+<ul>
+<li>You miss a meeting without informing your peer educator in advance.</li>
+<li>You cancel within 24 hours of the meeting.</li>
+<li>You arrive more than 20 minutes late for your group meeting.</li>
+</ul>
+</li>
+</ul>
+<p style="font-weight: 400"><i class="kt-icon-exclamation" style="font-size:18px; color:#000;"></i>  After <strong>three</strong> no-shows, your access to peer education services will be revoked for the semester.</p>
+<h4>Helpful Reminders</h4>
+<div class="su-list" style="margin-left:0px">
+<ul>
+<li><i class="sui sui-check" style="color:#333"></i> There are no services offered during school breaks.</li>
+<li><i class="sui sui-check" style="color:#333"></i> Be sure to check your email regularly for updates from your peer educator about any location or timing changes.</li>
+<li><i class="sui sui-check" style="color:#333"></i> Arrive prepared for your group meetings (read class materials, attempt to do homework assignments, and prepare questions).</li>
+<li><i class="sui sui-check" style="color:#333"></i> Bring course materials (text, lecture notes, etc) with you to your tutoring sessions.</li>
+<li><i class="sui sui-check" style="color:#333"></i> Be an active participant in your learning during group time.</li>
+</ul>
+</div>
+</div>
+</div></div></div><div id="panel-669-4-0-2" class="so-panel widget_sow-editor panel-last-child" data-index="7" ><div id="pedattendance" class="panel-widget-style panel-widget-style-for-669-4-0-2" ><div
+			
+			class="so-widget-sow-editor so-widget-sow-editor-base"
+			
+		>
+<div class="siteorigin-widget-tinymce textwidget">
+	<h2><span style="color: #ffffff">Questions?</span></h2>
+<p><span style="color: #ffffff">Have questions? Drop us an email!</span></p>
+<p><span style="color: #ffffff"></p>
+<div class="row">
+<div class="col-md-6"></span></p>
+<p><span style="color: #ffffff"><i class="kt-icon-envelope" style="font-size:14px; color:#fff;"></i> <a style="color: #ffffff" href="mailto:peereducation@duke.edu">peereducation@duke.edu</a></span></p>
+<p><span style="color: #ffffff"></div>
+</div>
+<p></span></p>
+</div>
+</div></div></div></div></div></div></div>				<div id="comments" class="comments-area">
+
+  
+  
+  
+</div><!-- .comments-area -->
+			</div><!-- /.main -->
+					</div><!-- /.row-->
+	</div><!-- /.content -->
+				</div><!-- /.wrap -->
+			<footer id="containerfooter" class="footerclass">
+  <div class="container">
+  	<div class="row">
+  		 
+					<div class="col-md-4 footercol1">
+					<div class="widget-1 widget-first footer-widget widget"><aside id="block-32" class="widget_block widget_media_image">
+<figure class="wp-block-image size-full is-resized"><img loading="lazy" decoding="async" width="1913" height="969" src="https://sites.duke.edu/academicresourcecenter/files/2023/11/ARC-Logo-largeRGB-Whitefor-DarkBG-02-e1701286989741.png" alt="" class="wp-image-1576" style="width:154px;height:auto" srcset="https://arc.duke.edu/files/2023/11/ARC-Logo-largeRGB-Whitefor-DarkBG-02-e1701286989741.png 1913w, https://arc.duke.edu/files/2023/11/ARC-Logo-largeRGB-Whitefor-DarkBG-02-e1701286989741-300x152.png 300w, https://arc.duke.edu/files/2023/11/ARC-Logo-largeRGB-Whitefor-DarkBG-02-e1701286989741-1024x519.png 1024w, https://arc.duke.edu/files/2023/11/ARC-Logo-largeRGB-Whitefor-DarkBG-02-e1701286989741-768x389.png 768w, https://arc.duke.edu/files/2023/11/ARC-Logo-largeRGB-Whitefor-DarkBG-02-e1701286989741-1536x778.png 1536w" sizes="auto, (max-width: 1913px) 100vw, 1913px" /></figure>
+</aside></div><div class="widget-2 footer-widget widget"><aside id="block-36" class="widget_block widget_text">
+<p class="wp-block-paragraph">919.684.5917<br><a href="mailto:theARC@duke.edu">theARC@duke.edu</a></p>
+</aside></div><div class="widget-3 widget-last footer-widget widget"><aside id="block-38" class="widget_block">
+<ul class="wp-block-social-links is-layout-flex wp-block-social-links-is-layout-flex"><li class="wp-social-link wp-social-link-instagram wp-block-social-link"><a href="https://www.instagram.com/duke.arc/" class="wp-block-social-link-anchor"><svg width="24" height="24" viewBox="0 0 24 24" version="1.1" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M12,4.622c2.403,0,2.688,0.009,3.637,0.052c0.877,0.04,1.354,0.187,1.671,0.31c0.42,0.163,0.72,0.358,1.035,0.673 c0.315,0.315,0.51,0.615,0.673,1.035c0.123,0.317,0.27,0.794,0.31,1.671c0.043,0.949,0.052,1.234,0.052,3.637 s-0.009,2.688-0.052,3.637c-0.04,0.877-0.187,1.354-0.31,1.671c-0.163,0.42-0.358,0.72-0.673,1.035 c-0.315,0.315-0.615,0.51-1.035,0.673c-0.317,0.123-0.794,0.27-1.671,0.31c-0.949,0.043-1.233,0.052-3.637,0.052 s-2.688-0.009-3.637-0.052c-0.877-0.04-1.354-0.187-1.671-0.31c-0.42-0.163-0.72-0.358-1.035-0.673 c-0.315-0.315-0.51-0.615-0.673-1.035c-0.123-0.317-0.27-0.794-0.31-1.671C4.631,14.688,4.622,14.403,4.622,12 s0.009-2.688,0.052-3.637c0.04-0.877,0.187-1.354,0.31-1.671c0.163-0.42,0.358-0.72,0.673-1.035 c0.315-0.315,0.615-0.51,1.035-0.673c0.317-0.123,0.794-0.27,1.671-0.31C9.312,4.631,9.597,4.622,12,4.622 M12,3 C9.556,3,9.249,3.01,8.289,3.054C7.331,3.098,6.677,3.25,6.105,3.472C5.513,3.702,5.011,4.01,4.511,4.511 c-0.5,0.5-0.808,1.002-1.038,1.594C3.25,6.677,3.098,7.331,3.054,8.289C3.01,9.249,3,9.556,3,12c0,2.444,0.01,2.751,0.054,3.711 c0.044,0.958,0.196,1.612,0.418,2.185c0.23,0.592,0.538,1.094,1.038,1.594c0.5,0.5,1.002,0.808,1.594,1.038 c0.572,0.222,1.227,0.375,2.185,0.418C9.249,20.99,9.556,21,12,21s2.751-0.01,3.711-0.054c0.958-0.044,1.612-0.196,2.185-0.418 c0.592-0.23,1.094-0.538,1.594-1.038c0.5-0.5,0.808-1.002,1.038-1.594c0.222-0.572,0.375-1.227,0.418-2.185 C20.99,14.751,21,14.444,21,12s-0.01-2.751-0.054-3.711c-0.044-0.958-0.196-1.612-0.418-2.185c-0.23-0.592-0.538-1.094-1.038-1.594 c-0.5-0.5-1.002-0.808-1.594-1.038c-0.572-0.222-1.227-0.375-2.185-0.418C14.751,3.01,14.444,3,12,3L12,3z M12,7.378 c-2.552,0-4.622,2.069-4.622,4.622S9.448,16.622,12,16.622s4.622-2.069,4.622-4.622S14.552,7.378,12,7.378z M12,15 c-1.657,0-3-1.343-3-3s1.343-3,3-3s3,1.343,3,3S13.657,15,12,15z M16.804,6.116c-0.596,0-1.08,0.484-1.08,1.08 s0.484,1.08,1.08,1.08c0.596,0,1.08-0.484,1.08-1.08S17.401,6.116,16.804,6.116z"></path></svg><span class="wp-block-social-link-label screen-reader-text">Instagram</span></a></li>
+
+<li class="wp-social-link wp-social-link-youtube wp-block-social-link"><a href="https://www.youtube.com/channel/UCVsW89B9VO016wWNmTjwTwg" class="wp-block-social-link-anchor"><svg width="24" height="24" viewBox="0 0 24 24" version="1.1" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M21.8,8.001c0,0-0.195-1.378-0.795-1.985c-0.76-0.797-1.613-0.801-2.004-0.847c-2.799-0.202-6.997-0.202-6.997-0.202 h-0.009c0,0-4.198,0-6.997,0.202C4.608,5.216,3.756,5.22,2.995,6.016C2.395,6.623,2.2,8.001,2.2,8.001S2,9.62,2,11.238v1.517 c0,1.618,0.2,3.237,0.2,3.237s0.195,1.378,0.795,1.985c0.761,0.797,1.76,0.771,2.205,0.855c1.6,0.153,6.8,0.201,6.8,0.201 s4.203-0.006,7.001-0.209c0.391-0.047,1.243-0.051,2.004-0.847c0.6-0.607,0.795-1.985,0.795-1.985s0.2-1.618,0.2-3.237v-1.517 C22,9.62,21.8,8.001,21.8,8.001z M9.935,14.594l-0.001-5.62l5.404,2.82L9.935,14.594z"></path></svg><span class="wp-block-social-link-label screen-reader-text">YouTube</span></a></li>
+
+<li class="wp-social-link wp-social-link-facebook wp-block-social-link"><a href="https://www.facebook.com/DukeAcademicResourceCenter/" class="wp-block-social-link-anchor"><svg width="24" height="24" viewBox="0 0 24 24" version="1.1" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><path d="M12 2C6.5 2 2 6.5 2 12c0 5 3.7 9.1 8.4 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.5h-1.3c-1.2 0-1.6.8-1.6 1.6V12h2.8l-.4 2.9h-2.3v7C18.3 21.1 22 17 22 12c0-5.5-4.5-10-10-10z"></path></svg><span class="wp-block-social-link-label screen-reader-text">Facebook</span></a></li></ul>
+</aside></div>					</div> 
+            					 
+					<div class="col-md-4 footercol2">
+					<div class="widget-1 widget-first footer-widget widget"><aside id="block-35" class="widget_block widget_text">
+<p class="wp-block-paragraph"><strong>Academic Resource Center</strong><br><a href="https://maps.duke.edu/?focus=172" target="_blank" rel="noreferrer noopener">4 East Campus Union Dr.</a><br>Box 90694<br>Duke University<br>Durham, NC 27708-0694<br><em>(East Campus, Behind Marketplace)</em></p>
+</aside></div><div class="widget-2 footer-widget widget"><aside id="block-44" class="widget_block">
+<div style="height:100px" aria-hidden="true" class="wp-block-spacer"></div>
+</aside></div><div class="widget-3 footer-widget widget"><aside id="block-45" class="widget_block widget_text">
+<p class="has-text-align-center wp-block-paragraph"><a href="https://sites.duke.edu/academicresourcecenter/wp-admin/">Admin Login</a></p>
+</aside></div><div class="widget-4 widget-last footer-widget widget"><aside id="block-46" class="widget_block widget_text">
+<p class="wp-block-paragraph"></p>
+</aside></div>					</div> 
+		        		         
+					<div class="col-md-4 footercol3">
+					<div class="widget-1 widget-first footer-widget widget"><aside id="block-37" class="widget_block widget_text">
+<p class="wp-block-paragraph"><strong>What We Do</strong><br><a href="https://sites.duke.edu/academicresourcecenter/learning-consultations/" data-type="link" data-id="https://sites.duke.edu/academicresourcecenter/learning-consultations/">Learning Consultations</a><br><a href="https://sites.duke.edu/academicresourcecenter/peer-education/#peertutoring">Peer Tutoring</a><br><a href="https://sites.duke.edu/academicresourcecenter/peer-education/#sage" data-type="link" data-id="https://sites.duke.edu/academicresourcecenter/peer-education/#sage">SAGE Learning Communities</a><br><a href="https://sites.duke.edu/academicresourcecenter/peer-education/#studyconnect" data-type="link" data-id="https://sites.duke.edu/academicresourcecenter/peer-education/#studyconnect">Study Connect</a><br><a href="https://sites.duke.edu/academicresourcecenter/what-we-do/workshops-outreach/" data-type="link" data-id="https://sites.duke.edu/academicresourcecenter/what-we-do/workshops-outreach/">Workshops &amp; Outreach</a><br><a href="https://arc.duke.edu/about-arc/study-rooms/" data-type="link" data-id="https://arc.duke.edu/about-arc/study-rooms/">Study Rooms</a><br><a href="https://sites.duke.edu/learningstematduke/" data-type="link" data-id="https://sites.duke.edu/learningstematduke/">Learning STEM at Duke</a><br><a href="https://arc.duke.edu/voice-lab/" data-type="link" data-id="https://arc.duke.edu/voice-lab/">VOICE Lab</a></p>
+</aside></div><div class="widget-2 footer-widget widget"><aside id="block-42" class="widget_block widget_text">
+<p class="wp-block-paragraph"></p>
+</aside></div><div class="widget-3 widget-last footer-widget widget"><aside id="block-43" class="widget_block widget_text">
+<p class="wp-block-paragraph"><a href="https://oarc.duke.edu/privacy/duke-university-privacy-statement">Privacy Statement</a></p>
+</aside></div>					</div> 
+	            	                 </div> <!-- Row -->
+        </div>
+        <div class="footerbase">
+        	<div class="container">
+        		<div class="footercredits clearfix">
+    		
+		    				        	<p>
+		        		&copy; 2026 Duke University - WordPress Theme by <a rel="nofollow" href="https://www.kadencewp.com/" target="_blank">Kadence WP</a>																				        	</p>
+
+    			</div><!-- credits -->
+    		</div><!-- container -->
+    </div><!-- footerbase -->
+</footer>
+		</div><!--Wrapper-->
+		<script type="speculationrules">
+{"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/*"},{"not":{"href_matches":["/wp-*.php","/wp-admin/*","/files/*","/wp-content/*","/wp-content/plugins/*","/wp-content/themes/ascend/*","/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
+</script>
+        <style>.wpmu-footer-wrapper{width:960px;margin:0 auto;background-color:#fff;padding-bottom:10px}.wpmu-footer-table{all:unset;border-collapse:collapse;display:table;text-align:center;margin:0 auto -7px;background-color:#fff;padding-left:10px;padding-right:10px;display:flex;justify-content:center}.wpmu-footer-table .logo-wrapper,.wpmu-footer-table .text-wrapper{display:inline-block}.wpmu-footer-table .text-wrapper{margin-top:12px}.wpmu-footer-logo img{padding:10px}.wpmu-footer-p{color:#5b5b5b;font-size:10px;padding-left:10px;padding-top:8px;font-family:Helvetica,Arial,sans-serif;margin-bottom:unset;font-weight:400}.wpmu-footer-p a{color:#0577b1!important;text-decoration:underline!important}.wpmu-footer-p a:hover{text-decoration:none!important}@media only screen and (max-width:960px){.wpmu-footer-wrapper{width:auto}}@media only screen and (max-width:644px){.wpmu-footer-wrapper{width:auto}.wpmu-footer-table{flex-direction:column;align-items:center}.wpmu-footer-p{padding:0 10px;margin-top:0}.wpmu-footer-table .text-wrapper{margin-top:0}}</style>
+    <section aria-label="global sites express footer" class="wpmu-footer-wrapper">
+        <div class="wpmu-footer-table">
+            <div class="logo-wrapper">
+                <a href="https://duke.edu" id="wpmu-footer-logo" class="wpmu-footer-logo" title="Visit Duke.edu">
+                    <img src="/wp-content/mu-plugins/mu-wp-footer/duke-logo.svg" alt="Duke">
+                </a>
+            </div>
+            <div class="text-wrapper">
+                <p class="wpmu-footer-p">
+                    <a href="https://sites.duke.edu/">Sites@Duke Express</a> is powered by WordPress. Read the Sites@Duke Express
+                    <a href="https://sites.duke.edu/about/governance-policies/">policies</a> and
+                    <a href="https://sites.duke.edu/help/faqs/">FAQs</a>, or <a href="https://oit.duke.edu/help">request help</a>.
+                </p>
+            </div>
+        </div>
+    </section>
+	<div class="duke-alert-container" style="display:none;visibility:hidden;"><script src="https://alertbar.oit.duke.edu/alert.html" type="text/javascript"></script></div>		<script type="text/javascript">
+			(function() {
+				let targetObjectName = 'EM';
+				if ( typeof window[targetObjectName] === 'object' && window[targetObjectName] !== null ) {
+					Object.assign( window[targetObjectName], []);
+				} else {
+					console.warn( 'Could not merge extra data: window.' + targetObjectName + ' not found or not an object.' );
+				}
+			})();
+		</script>
+		<script id="superfish-script-js" src="https://cdnjs.cloudflare.com/ajax/libs/superfish/1.7.10/js/superfish.min.js"></script>
+<script id="duke-superfish-menu-accessibility-js" src="https://arc.duke.edu/wp-content/plugins/duke-superfish-menu-accessibility-wp-plugin/duke-superfish-menu-accessibility.js?ver=1.0.1"></script>
+<script id="wd-asl-ajaxsearchlite-js-before">
+window.ASL = typeof window.ASL !== 'undefined' ? window.ASL : {}; window.ASL.wp_rocket_exception = "DOMContentLoaded"; window.ASL.ajaxurl = "https:\/\/arc.duke.edu\/wp-admin\/admin-ajax.php"; window.ASL.backend_ajaxurl = "https:\/\/arc.duke.edu\/wp-admin\/admin-ajax.php"; window.ASL.homeurl = "https:\/\/arc.duke.edu\/"; window.ASL.asl_url = "https:\/\/arc.duke.edu\/wp-content\/plugins\/ajax-search-lite\/"; window.ASL.rest_url = "https:\/\/arc.duke.edu\/wp-json\/"; window.ASL.detect_ajax = true; window.ASL.media_query = 4791; window.ASL.version = 4791; window.ASL.pageHTML = ""; window.ASL.additional_scripts = []; window.ASL.script_async_load = false; window.ASL.init_only_in_viewport = true; window.ASL.font_url = "https:\/\/arc.duke.edu\/wp-content\/plugins\/ajax-search-lite\/css\/fonts\/icons2.woff2"; window.ASL.highlight = {"enabled":false,"data":[]}; window.ASL.analytics = {"method":false,"tracking_id":"","event":{"focus":{"items":[]},"search_start":{"items":[]},"search_end":{"items":[]},"magnifier":{"items":[]},"return":{"items":[]},"facet_change":{"items":[]},"result_click":{"items":[]}}}; window.ASL.statistics = {"enabled":false,"uid":0,"nonce":""}; window.ASL.cache = {"enabled":false,"scope":"","nonce":"","type":"super_file","blog":22815,"list":[],"url":"https:\/\/arc.duke.edu\/wp-content\/cache\/asp\/results\/","option_keys":["asl_gen","customset","categoryset","post_parent","qtranslate_lang","wpml_lang","polylang_lang","current_page_id","filters_changed","filters_initial","woo_currency"]};
+//# sourceURL=wd-asl-ajaxsearchlite-js-before
+</script>
+<script id="wd-asl-ajaxsearchlite-js" src="https://arc.duke.edu/wp-content/plugins/ajax-search-lite/js/min/plugin/merged/asl.min.js?ver=4791"></script>
+<script id="bootstrap-js" src="https://arc.duke.edu/wp-content/themes/ascend/assets/js/min/bootstrap-min.js?ver=1.4.22"></script>
+<script id="slick-js" src="https://arc.duke.edu/wp-content/themes/ascend/assets/js/min/slick-min.js?ver=1.4.22"></script>
+<script id="hoverIntent-js" src="https://arc.duke.edu/wp-includes/js/hoverIntent.min.js?ver=1.10.2"></script>
+<script id="ascend_plugins-js" src="https://arc.duke.edu/wp-content/themes/ascend/assets/js/min/ascend-plugins-min.js?ver=1.4.22"></script>
+<script id="kadence-sticky-js" src="https://arc.duke.edu/wp-content/themes/ascend/assets/js/min/ascend_sticky-min.js?ver=1.4.22"></script>
+<script id="imagesloaded-js" src="https://arc.duke.edu/wp-includes/js/imagesloaded.min.js?ver=5.0.0"></script>
+<script id="masonry-js" src="https://arc.duke.edu/wp-includes/js/masonry.min.js?ver=4.2.2"></script>
+<script id="ascend_main-js" src="https://arc.duke.edu/wp-content/themes/ascend/assets/js/min/ascend-main-min.js?ver=1.4.22"></script>
+<script id="siteorigin-panels-front-styles-js-extra">
+var panelsStyles = {"fullContainer":"#inner-wrap","stretchRows":"1"};
+//# sourceURL=siteorigin-panels-front-styles-js-extra
+</script>
+<script id="siteorigin-panels-front-styles-js" src="https://arc.duke.edu/wp-content/plugins/siteorigin-panels/js/styling.min.js?ver=2.39.0"></script>
+<script id="wp-emoji-settings" type="application/json">
+{"baseUrl":"https://s.w.org/images/core/emoji/17.0.2/72x72/","ext":".png","svgUrl":"https://s.w.org/images/core/emoji/17.0.2/svg/","svgExt":".svg","source":{"concatemoji":"https://arc.duke.edu/wp-includes/js/wp-emoji-release.min.js?ver=7.1.5"}}
+</script>
+<script type="module">
+/*! This file is auto-generated */
+var e="script#wp-emoji-settings",t=document.querySelector(e);if(!(t instanceof HTMLScriptElement))throw new Error("Element missing: "+e);const r=JSON.parse(t.text),s=(window._wpemojiSettings=r,"wpEmojiSettingsSupports"),o=["flag","emoji"];function i(e){try{var t={supportTests:e,timestamp:(new Date).valueOf()};sessionStorage.setItem(s,JSON.stringify(t))}catch(e){}}function c(e,t,n){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);t=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(n,0,0);const r=new Uint32Array(e.getImageData(0,0,e.canvas.width,e.canvas.height).data);return t.every((e,t)=>e===r[t])}function p(e,t){e.clearRect(0,0,e.canvas.width,e.canvas.height),e.fillText(t,0,0);var n=e.getImageData(16,16,1,1);for(let e=0;e<n.data.length;e++)if(0!==n.data[e])return!1;return!0}function u(e,t,n,r){switch(t){case"flag":return n(e,"\ud83c\udff3\ufe0f\u200d\u26a7\ufe0f","\ud83c\udff3\ufe0f\u200b\u26a7\ufe0f")?!1:!n(e,"\ud83c\udde8\ud83c\uddf6","\ud83c\udde8\u200b\ud83c\uddf6")&&!n(e,"\ud83c\udff4\udb40\udc67\udb40\udc62\udb40\udc65\udb40\udc6e\udb40\udc67\udb40\udc7f","\ud83c\udff4\u200b\udb40\udc67\u200b\udb40\udc62\u200b\udb40\udc65\u200b\udb40\udc6e\u200b\udb40\udc67\u200b\udb40\udc7f");case"emoji":return!r(e,"\ud83e\u1fac8")}return!1}function f(e,t,n,r){let a;const s=(a="undefined"!=typeof WorkerGlobalScope&&self instanceof WorkerGlobalScope?new OffscreenCanvas(300,150):document.createElement("canvas")).getContext("2d",{willReadFrequently:!0}),o=(s.textBaseline="top",s.font="600 32px Arial",{});return e.forEach(e=>{o[e]=t(s,e,n,r)}),o}function a(e){var t=document.createElement("script");t.src=e,t.defer=!0,document.head.appendChild(t)}r.supports={everything:!0,everythingExceptFlag:!0},new Promise(t=>{let n=function(){try{var e=JSON.parse(sessionStorage.getItem(s));if("object"==typeof e&&"number"==typeof e.timestamp&&(new Date).valueOf()<e.timestamp+604800&&"object"==typeof e.supportTests)return e.supportTests}catch(e){}return null}();if(!n){if("undefined"!=typeof Worker&&"undefined"!=typeof OffscreenCanvas&&"undefined"!=typeof URL&&URL.createObjectURL&&"undefined"!=typeof Blob)try{var e="postMessage("+f.toString()+"("+[JSON.stringify(o),u.toString(),c.toString(),p.toString()].join(",")+"));",r=new Blob([e],{type:"text/javascript"});const a=new Worker(URL.createObjectURL(r),{name:"wpTestEmojiSupports"});return void(a.onmessage=e=>{i(n=e.data),a.terminate(),t(n)})}catch(e){}i(n=f(o,u,c,p))}t(n)}).then(e=>{for(const n in e)r.supports[n]=e[n],r.supports.everything=r.supports.everything&&r.supports[n],"flag"!==n&&(r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&r.supports[n]);var t;r.supports.everythingExceptFlag=r.supports.everythingExceptFlag&&!r.supports.flag,r.supports.everything||((t=r.source||{}).concatemoji?a(t.concatemoji):t.wpemoji&&t.twemoji&&(a(t.twemoji),a(t.wpemoji)))});
+//# sourceURL=https://arc.duke.edu/wp-includes/js/wp-emoji-loader.min.js
+</script>
+    		<div class="mag-pop-sldr mfp-hide mfp-with-anim kt-mobile-menu" id="kt-mobile-menu" tabindex="-1" role="dialog" aria-hidden="true">
+	            <div class="pop-modal-content">
+	                <div class="pop-modal-body">
+                    <div class="asl_w_container asl_w_container_2" data-id="2" data-instance="1">
+	<div id='ajaxsearchlite2'
+		data-id="2"
+		data-instance="1"
+		class="asl_w asl_m asl_m_2 asl_m_2_1">
+		<div class="probox">
+
+	
+	<div class='prosettings'  data-opened=0>
+				<div class='innericon'>
+			<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="22" height="22" viewBox="0 0 512 512" enable-background="new 0 0 512 512" xml:space="preserve">
+					<polygon transform = "rotate(90 256 256)" points="142.332,104.886 197.48,50 402.5,256 197.48,462 142.332,407.113 292.727,256 "/>
+				</svg>
+		</div>
+	</div>
+
+	
+	
+	<div class='proinput'>
+		<form role="search" action='#' autocomplete="off"
+				aria-label="Search form">
+			<input aria-label="Search input"
+					type='search' class='orig'
+					tabindex="0"
+					name='phrase'
+					placeholder='Search'
+					value=''
+					autocomplete="off"/>
+			<input aria-label="Search autocomplete"
+					type='text'
+					class='autocomplete'
+					tabindex="-1"
+					name='phrase'
+					value=''
+					autocomplete="off" disabled/>
+			<input type='submit' value="Start search" style='width:0; height: 0; visibility: hidden;'>
+		</form>
+	</div>
+
+	
+	
+	<button class='promagnifier' tabindex="0" aria-label="Search magnifier">
+				<span class='innericon' style="display:block;">
+			<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="22" height="22" viewBox="0 0 512 512" enable-background="new 0 0 512 512" xml:space="preserve">
+					<path d="M460.355,421.59L353.844,315.078c20.041-27.553,31.885-61.437,31.885-98.037
+						C385.729,124.934,310.793,50,218.686,50C126.58,50,51.645,124.934,51.645,217.041c0,92.106,74.936,167.041,167.041,167.041
+						c34.912,0,67.352-10.773,94.184-29.158L419.945,462L460.355,421.59z M100.631,217.041c0-65.096,52.959-118.056,118.055-118.056
+						c65.098,0,118.057,52.959,118.057,118.056c0,65.096-52.959,118.056-118.057,118.056C153.59,335.097,100.631,282.137,100.631,217.041
+						z"/>
+				</svg>
+		</span>
+	</button>
+
+	
+	
+	<div class='proloading'>
+
+		<div class="asl_loader"><div class="asl_loader-inner asl_simple-circle"></div></div>
+
+			</div>
+
+			<div class='proclose'>
+			<svg version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px"
+				y="0px"
+				width="12" height="12" viewBox="0 0 512 512" enable-background="new 0 0 512 512"
+				xml:space="preserve">
+				<polygon points="438.393,374.595 319.757,255.977 438.378,137.348 374.595,73.607 255.995,192.225 137.375,73.622 73.607,137.352 192.246,255.983 73.622,374.625 137.352,438.393 256.002,319.734 374.652,438.378 "/>
+			</svg>
+		</div>
+	
+	
+</div>	</div>
+	<div class='asl_data_container' style="display:none !important;">
+		<div class="asl_init_data wpdreams_asl_data_ct"
+	style="display:none !important;"
+	id="asl_init_id_2"
+	data-asl-id="2"
+	data-asl-instance="1"
+	data-settings="{&quot;homeurl&quot;:&quot;https:\/\/arc.duke.edu\/&quot;,&quot;resultstype&quot;:&quot;vertical&quot;,&quot;resultsposition&quot;:&quot;hover&quot;,&quot;itemscount&quot;:4,&quot;charcount&quot;:0,&quot;minWordLength&quot;:2,&quot;highlight&quot;:true,&quot;highlightWholewords&quot;:true,&quot;singleHighlight&quot;:false,&quot;scrollToResults&quot;:{&quot;enabled&quot;:true,&quot;offset&quot;:0},&quot;resultareaclickable&quot;:1,&quot;autocomplete&quot;:{&quot;enabled&quot;:true,&quot;lang&quot;:&quot;en&quot;,&quot;trigger_charcount&quot;:0},&quot;mobile&quot;:{&quot;menu_selector&quot;:&quot;#menu-toggle, .menu-toggle&quot;},&quot;trigger&quot;:{&quot;click&quot;:&quot;results_page&quot;,&quot;click_location&quot;:&quot;same&quot;,&quot;update_href&quot;:false,&quot;return&quot;:&quot;results_page&quot;,&quot;return_location&quot;:&quot;same&quot;,&quot;facet&quot;:true,&quot;type&quot;:false,&quot;redirect_url&quot;:&quot;?s={phrase}&quot;,&quot;delay&quot;:300},&quot;animations&quot;:{&quot;pc&quot;:{&quot;settings&quot;:{&quot;anim&quot;:&quot;fadedrop&quot;,&quot;dur&quot;:300},&quot;results&quot;:{&quot;anim&quot;:&quot;fadedrop&quot;,&quot;dur&quot;:300},&quot;items&quot;:&quot;voidanim&quot;},&quot;mob&quot;:{&quot;settings&quot;:{&quot;anim&quot;:&quot;fadedrop&quot;,&quot;dur&quot;:300},&quot;results&quot;:{&quot;anim&quot;:&quot;fadedrop&quot;,&quot;dur&quot;:300},&quot;items&quot;:&quot;voidanim&quot;}},&quot;autop&quot;:{&quot;state&quot;:true,&quot;phrase&quot;:&quot;&quot;,&quot;count&quot;:&quot;1&quot;},&quot;resPage&quot;:{&quot;useAjax&quot;:false,&quot;selector&quot;:&quot;#main&quot;,&quot;trigger_type&quot;:true,&quot;trigger_facet&quot;:true,&quot;trigger_magnifier&quot;:false,&quot;trigger_return&quot;:false},&quot;resultsSnapTo&quot;:&quot;left&quot;,&quot;results&quot;:{&quot;width&quot;:&quot;auto&quot;,&quot;width_tablet&quot;:&quot;auto&quot;,&quot;width_phone&quot;:&quot;auto&quot;},&quot;settingsimagepos&quot;:&quot;right&quot;,&quot;closeOnDocClick&quot;:true,&quot;overridewpdefault&quot;:false,&quot;override_method&quot;:&quot;get&quot;}"></div>
+	</div>
+
+	<div id='ajaxsearchliteres2'
+	class='vertical wpdreams_asl_results asl_w asl_r asl_r_2 asl_r_2_1'>
+
+	
+	<div class="results">
+
+		
+		<div class="resdrg">
+		</div>
+
+		
+	</div>
+
+	
+	
+</div>
+
+	<div id='__original__ajaxsearchlitesettings2'
+		data-id="2"
+		class="searchsettings wpdreams_asl_settings asl_w asl_s asl_s_2">
+		<form name='options'
+		aria-label="Search settings form"
+		autocomplete = 'off'>
+
+	
+	
+	<input type="hidden" name="filters_changed" style="display:none;" value="0">
+	<input type="hidden" name="filters_initial" style="display:none;" value="1">
+
+	<div class="asl_option_inner hiddend">
+		<input type='hidden' name='qtranslate_lang' id='qtranslate_lang'
+				value='0'/>
+	</div>
+
+	
+	
+	<fieldset class="asl_sett_scroll">
+		<legend style="display: none;">Generic selectors</legend>
+		<div class="asl_option" tabindex="0">
+			<div class="asl_option_inner">
+				<input type="checkbox" value="exact"
+						aria-label="Exact matches only"
+						name="asl_gen[]" />
+				<div class="asl_option_checkbox"></div>
+			</div>
+			<div class="asl_option_label">
+				Exact matches only			</div>
+		</div>
+		<div class="asl_option" tabindex="0">
+			<div class="asl_option_inner">
+				<input type="checkbox" value="title"
+						aria-label="Search in title"
+						name="asl_gen[]"  checked="checked"/>
+				<div class="asl_option_checkbox"></div>
+			</div>
+			<div class="asl_option_label">
+				Search in title			</div>
+		</div>
+		<div class="asl_option" tabindex="0">
+			<div class="asl_option_inner">
+				<input type="checkbox" value="content"
+						aria-label="Search in content"
+						name="asl_gen[]"  checked="checked"/>
+				<div class="asl_option_checkbox"></div>
+			</div>
+			<div class="asl_option_label">
+				Search in content			</div>
+		</div>
+		<div class="asl_option_inner hiddend">
+			<input type="checkbox" value="excerpt"
+					aria-label="Search in excerpt"
+					name="asl_gen[]"  checked="checked"/>
+			<div class="asl_option_checkbox"></div>
+		</div>
+	</fieldset>
+	<fieldset class="asl_sett_scroll">
+		<legend style="display: none;">Post Type Selectors</legend>
+					<div class="asl_option_inner hiddend">
+				<input type="checkbox" value="post"
+						aria-label="Hidden option, ignore please"
+						name="customset[]" checked="checked"/>
+			</div>
+						<div class="asl_option_inner hiddend">
+				<input type="checkbox" value="page"
+						aria-label="Hidden option, ignore please"
+						name="customset[]" checked="checked"/>
+			</div>
+				</fieldset>
+	</form>
+	</div>
+</div>
+<ul id="menu-mobile" class="kad-mobile-nav"><li  class="menu-home menu-item menu-item-type-post_type menu-item-object-page menu-item-home menu-item-4449"><a href="https://arc.duke.edu/">Home</a></li>
+<li  class="menu-aboutus menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children sf-dropdown sf-dropdown-toggle menu-item-4455 sf-dropdown"><a href="https://arc.duke.edu/about-us/">About Us</a><span class="kad-submenu-accordion collapse-next kad-submenu-accordion-open" data-parent=".kad-nav-collapse" data-toggle="collapse" data-target=""><i class="kt-icon-chevron-down"></i><i class="kt-icon-chevron-up"></i></span>
+<ul class="sub-menu sf-dropdown-menu collapse">
+	<li  class="menu-aboutarc menu-item menu-item-type-post_type menu-item-object-page menu-item-4485"><a href="https://arc.duke.edu/about-us/">About ARC</a></li>
+	<li  class="menu-arcstaff menu-item menu-item-type-post_type menu-item-object-page menu-item-4451"><a href="https://arc.duke.edu/about-arc/who/">ARC Staff</a></li>
+	<li  class="menu-contactus menu-item menu-item-type-post_type menu-item-object-page menu-item-4454"><a href="https://arc.duke.edu/about-arc/contact-us/">Contact Us</a></li>
+</ul>
+</li>
+<li  class="menu-whatwedo menu-item menu-item-type-post_type menu-item-object-page menu-item-has-children sf-dropdown sf-dropdown-toggle menu-item-4459 sf-dropdown"><a href="https://arc.duke.edu/what-we-do/">What We Do</a><span class="kad-submenu-accordion collapse-next kad-submenu-accordion-open" data-parent=".kad-nav-collapse" data-toggle="collapse" data-target=""><i class="kt-icon-chevron-down"></i><i class="kt-icon-chevron-up"></i></span>
+<ul class="sub-menu sf-dropdown-menu collapse">
+	<li  class="menu-learningconsultations menu-item menu-item-type-post_type menu-item-object-page menu-item-4456"><a href="https://arc.duke.edu/learning-consultations/">Learning Consultations</a></li>
+	<li  class="menu-peereducation menu-item menu-item-type-post_type menu-item-object-page current-page-ancestor menu-item-4457"><a href="https://arc.duke.edu/peer-education/">Peer Education</a></li>
+	<li  class="menu-studyconnect menu-item menu-item-type-post_type menu-item-object-page menu-item-4467"><a href="https://arc.duke.edu/peer-education/study-connect/">Study Connect</a></li>
+	<li  class="menu-voicelab menu-item menu-item-type-post_type menu-item-object-page menu-item-4458"><a href="https://arc.duke.edu/voice-lab/">VOICE Lab</a></li>
+	<li  class="menu-neurodiversityampadhdsupport menu-item menu-item-type-post_type menu-item-object-page menu-item-4460"><a href="https://arc.duke.edu/what-we-do/adhd-ld-support/">Neurodiversity &amp; ADHD Support</a></li>
+	<li  class="menu-workshopsampoutreach menu-item menu-item-type-post_type menu-item-object-page menu-item-4461"><a href="https://arc.duke.edu/what-we-do/workshops-outreach/">Workshops &amp; Outreach</a></li>
+</ul>
+</li>
+<li  class="menu-resources menu-item menu-item-type-custom menu-item-object-custom menu-item-has-children sf-dropdown sf-dropdown-toggle menu-item-4472 sf-dropdown"><a href="https://arc.duke.edu/resources/">Resources</a><span class="kad-submenu-accordion collapse-next kad-submenu-accordion-open" data-parent=".kad-nav-collapse" data-toggle="collapse" data-target=""><i class="kt-icon-chevron-down"></i><i class="kt-icon-chevron-up"></i></span>
+<ul class="sub-menu sf-dropdown-menu collapse">
+	<li  class="menu-resources menu-item menu-item-type-post_type menu-item-object-page menu-item-4466"><a href="https://arc.duke.edu/?page_id=181">Resources</a></li>
+	<li  class="menu-learningresources menu-item menu-item-type-taxonomy menu-item-object-category menu-item-4468"><a href="https://arc.duke.edu/category/learning-resources/">Learning Resources</a></li>
+	<li  class="menu-aitoolkit menu-item menu-item-type-post_type menu-item-object-page menu-item-4462"><a href="https://arc.duke.edu/ai-toolkit/">AI Toolkit</a></li>
+	<li  class="menu-studyspaces menu-item menu-item-type-taxonomy menu-item-object-category menu-item-4469"><a href="https://arc.duke.edu/category/study-spaces/">Study Spaces</a></li>
+</ul>
+</li>
+<li  class="menu-forfacultyampstaff menu-item menu-item-type-post_type menu-item-object-page menu-item-4470"><a href="https://arc.duke.edu/faculty-staff/">For Faculty &amp; Staff</a></li>
+<li  class="menu-scheduleampsignup menu-item menu-item-type-post_type menu-item-object-page menu-item-4471"><a href="https://arc.duke.edu/sign-up/">Schedule &amp; Sign Up</a></li>
+</ul>	                </div>
+	            </div>
+	        </div>
+	   		</body>
+</html>

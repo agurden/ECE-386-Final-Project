@@ -1,0 +1,14 @@
+2026-27 Undergraduate Bulletin: STA360L - Bayesian Inference and Modern Statistical Methods (PDF page 3338)
+
+STA360L - Bayesian Inference and Modern Statistical Methods
+Course Description
+Principles of data analysis and advanced statistical modeling. Bayesian inference, prior and posterior distributions, multi-level models, model checking and
+selection, stochastic simulation by Markov Chain Monte Carlo. Prerequisite: STA 221 and (STA 230, 231, 240L, or MATH 231) and (MATH 202, 202D, 212,
+219, or 222) and (MATH 216, 218, or 221).
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall and/or Spring
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+STS - (STS) Science, Technology, and Society, QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

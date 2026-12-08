@@ -1,0 +1,13 @@
+2026-27 Undergraduate Bulletin: COMPSCI334 - Formal Languages and Automata with Applications (PDF page 816)
+
+COMPSCI334 - Formal Languages and Automata with Applications
+Course Description
+An introduction to theoretical computer science including studies of abstract machines, the language hierarchy from regular sets to recursively enumerable
+sets, noncomputability, and complexity theory. Prerequisite: COMPSCI 201 and 230.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall Only
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

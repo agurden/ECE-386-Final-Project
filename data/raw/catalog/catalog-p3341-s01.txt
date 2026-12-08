@@ -1,0 +1,16 @@
+2026-27 Undergraduate Bulletin: STA470S - Introduction to Statistical Consulting (PDF page 3341)
+
+STA470S - Introduction to Statistical Consulting
+Course Description
+Immerses students into real world consulting, exposing them to all aspects of research including data collection, modeling, and evaluating results. Through
+campus-wide consulting program, students work with researchers from various disciplines providing recommendations for statistical methodologies
+appropriate for their research. Projects examined through lens of research ethics underlying data collection, model assumptions, analysis, reproducibility, and
+reporting of results. Case studies such as the recent Potti case highlight what can go wrong in interdisciplinary research when researchers are not vigilant of the
+highest ethical standards. Prerequisite: Statistical Science 360L or 601.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall and/or Spring
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+EI - (EI) Ethical Inquiry, R - (R) Research, W - (W) Writing, QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

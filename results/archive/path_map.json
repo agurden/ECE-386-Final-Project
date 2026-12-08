@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-06",
+  "reason": "Separate development trials and code snapshots from final evidence.",
+  "historical_metadata_policy": "Original paths in immutable JSON are resolved through this map.",
+  "artifacts": [
+    {
+      "original_path": "results/chat_implicit_followup_v1_chat.py.txt",
+      "archived_path": "results/archive/development/chat_implicit_followup_v1_chat.py.txt",
+      "sha256": "f99c33255af2277b27e5eda667d2e0ccc676cd549baa391119e1d873088881f5"
+    },
+    {
+      "original_path": "results/chat_rewrite_regression_v2_chat.py.txt",
+      "archived_path": "results/archive/development/chat_rewrite_regression_v2_chat.py.txt",
+      "sha256": "03002bb65bc08ee5b37b0eca27ec3ea090f66c15823b149997e5d41032105dea"
+    },
+    {
+      "original_path": "results/chat_smoke_v1_chat.py.txt",
+      "archived_path": "results/archive/development/chat_smoke_v1_chat.py.txt",
+      "sha256": "12eb66254f6e1152b2ea6b2d4499e4c92e836bf57bf17b5cd234ba0ee8786913"
+    },
+    {
+      "original_path": "results/chat_smoke_v1_evaluate_chat.py.txt",
+      "archived_path": "results/archive/development/chat_smoke_v1_evaluate_chat.py.txt",
+      "sha256": "393745df9adc1cf80ef6c15f122195e885c23604521dfb7ec8002285bccbd459"
+    },
+    {
+      "original_path": "results/chat_smoke_v2_chat.py.txt",
+      "archived_path": "results/archive/development/chat_smoke_v2_chat.py.txt",
+      "sha256": "e2f1021a39cdb8e5c0e037aa3d5d9e5c219834676dabe092412851dcb8a9f0d0"
+    },
+    {
+      "original_path": "results/degree-breakdown-before-answer.py.txt",
+      "archived_path": "results/archive/development/degree-breakdown-before-answer.py.txt",
+      "sha256": "1e7602f38a7790613fb9538e2ee296f0868fbd77ca60b5382f00e200f912e864"
+    },
+    {
+      "original_path": "results/degree-breakdown-before-chat.py.txt",
+      "archived_path": "results/archive/development/degree-breakdown-before-chat.py.txt",
+      "sha256": "e1188598ca234eb53eeb4c5f5c771e17d674e9f74d2a38b4af7a3e6cd535dbc3"
+    },
+    {
+      "original_path": "results/degree-breakdown-before-retrieve.py.txt",
+      "archived_path": "results/archive/development/degree-breakdown-before-retrieve.py.txt",
+      "sha256": "cf63ebb5ffaad4c4d99be8d8fd35417ed31a84ced64a13541dad6a1342d24ed5"
+    },
+    {
+      "original_path": "results/degree-breakdown-diagnosis.json",
+      "archived_path": "results/archive/development/degree-breakdown-diagnosis.json",
+      "sha256": "ffe59076617a1e54fe4ccf6c66c7d9ad91f5e5b2cfbb184e3ef16c67b2f05fde"
+    },
+    {
+      "original_path": "results/degree-breakdown-policy-trial-retrieve.py.txt",
+      "archived_path": "results/archive/development/degree-breakdown-policy-trial-retrieve.py.txt",
+      "sha256": "5ab50777caa0ee1dd3003db5a64327dcc19af194086c7828c45dc7d18a69ce2b"
+    },
+    {
+      "original_path": "results/degree-breakdown-v1-answer.py.txt",
+      "archived_path": "results/archive/development/degree-breakdown-v1-answer.py.txt",
+      "sha256": "12a7ab061e80db5326d072191d81c0936f108d446bc88449bb392499d47b0bc6"
+    },
+    {
+      "original_path": "results/degree-breakdown-v1-retrieve.py.txt",
+      "archived_path": "results/archive/development/degree-breakdown-v1-retrieve.py.txt",
+      "sha256": "79e5b19e3696c8035ce5c1ada6cc3dac05309f58b56bd544592bad1ef23f34ec"
+    },
+    {
+      "original_path": "results/degree-breakdown-v2-answer.py.txt",
+      "archived_path": "results/archive/development/degree-breakdown-v2-answer.py.txt",
+      "sha256": "4945a5e5e2e0db858405cbd3edd0a3682db86ccdc30052e262088c7da2218d2c"
+    },
+    {
+      "original_path": "results/degree-compact-diagnosis.json",
+      "archived_path": "results/archive/development/degree-compact-diagnosis.json",
+      "sha256": "07094fa1d4222f8c730b9c908c95a20d6430f8366ff53e8cf3f92d33b23aaa1b"
+    },
+    {
+      "original_path": "results/degree-html-diagnosis.json",
+      "archived_path": "results/archive/development/degree-html-diagnosis.json",
+      "sha256": "f6b1bd3d0dd116ca1538102b1c82ba6edc8fb2d85c7136f15e4b02b64d5679e7"
+    },
+    {
+      "original_path": "results/degree-layout-diagnosis.json",
+      "archived_path": "results/archive/development/degree-layout-diagnosis.json",
+      "sha256": "f821cad5196d353352d87aa318c3cf899e40673ef9c6def07002999b39e33628"
+    },
+    {
+      "original_path": "results/degree-overview-diagnosis.json",
+      "archived_path": "results/archive/development/degree-overview-diagnosis.json",
+      "sha256": "15fbbeedf5d0fcc1b8cb05865b158bb35ddbbd599774cdfe598ac2f17797bd15"
+    },
+    {
+      "original_path": "results/degree-primary-overview-diagnosis.json",
+      "archived_path": "results/archive/development/degree-primary-overview-diagnosis.json",
+      "sha256": "ce329c40e7391fa58253d06ec77381c854a67b8d51c5035f3c7155b36febf82b"
+    },
+    {
+      "original_path": "results/degree-review-diagnosis.json",
+      "archived_path": "results/archive/development/degree-review-diagnosis.json",
+      "sha256": "b74a6d13bb4996f0ef282d56a1bd28d673fce64eba1a6312a0a172487598f476"
+    },
+    {
+      "original_path": "results/ece-list-outline-trial.json",
+      "archived_path": "results/archive/development/ece-list-outline-trial.json",
+      "sha256": "0bebacfef420c8f75be6cc2d0ae551cdcdefbd27ece24bd8e956df49cde705de"
+    },
+    {
+      "original_path": "results/ece-overview-12b-trial.json",
+      "archived_path": "results/archive/development/ece-overview-12b-trial.json",
+      "sha256": "ac986c92c936f7bcdc5e2cd0c484a79be337cb554b4e51f5963f20e897b2265a"
+    },
+    {
+      "original_path": "results/ece-overview-style-trial.json",
+      "archived_path": "results/archive/development/ece-overview-style-trial.json",
+      "sha256": "8c0756f5e887edf37d02cd77ccc1bf69bd29b1e98f98533fd77a20b41755ed4e"
+    },
+    {
+      "original_path": "results/ece-primary-12b-trial.json",
+      "archived_path": "results/archive/development/ece-primary-12b-trial.json",
+      "sha256": "64eab5cee20762853362a233f49adb50187086b12cc7e2c42dda8b9c3f4e13d5"
+    },
+    {
+      "original_path": "results/ece-verified-layout-trial.json",
+      "archived_path": "results/archive/development/ece-verified-layout-trial.json",
+      "sha256": "79bf2307e65721b386954c610bfff0847460bad518cc4ab7692fdf7c0f60aedf"
+    },
+    {
+      "original_path": "results/tutoring_dense_retrieve.py.txt",
+      "archived_path": "results/archive/development/tutoring_dense_retrieve.py.txt",
+      "sha256": "6ff9e2c949ed60a7150d4af3ba970ba15913bb00e6ce09d517a72f769a132b09"
+    }
+  ],
+  "former_readme": {
+    "path": "results/archive/README_before_cleanup.md",
+    "sha256": "f5741f11fd3dd859ac8cfcad9c7236c7926db537bbf6a8027f83aedf1aec3edf"
+  }
+}

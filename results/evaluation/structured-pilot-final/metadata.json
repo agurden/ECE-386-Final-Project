@@ -1,0 +1,29 @@
+{
+  "experiment": "structured_source_preparation",
+  "config": {
+    "model": "gemma3:4b",
+    "base_url": "http://127.0.0.1:11434",
+    "timeout_seconds": 600,
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 4096,
+      "num_predict": 1024
+    }
+  },
+  "sha256": {
+    "evaluation\\structured_pilot_questions.json": "930b11870ed7bea15b2e8966935ecc032c1d90a546b65466d9eb1b7fb6ca526a",
+    "results\\evaluation\\retrieval-v4\\answers.json": "98998302f23a95c79b01be54870f277d02c364d2ef7fa065ff4d3403c1f8b0e6",
+    "results\\evaluation\\retrieval-v4\\metadata.json": "a61322d6f52400b01a5826135df16ad138a9409fbd14e4b4cf464ba89c01fa4d",
+    "data\\structured\\pilot.json": "00e0226c68e499ca8660a259c7fdea6850b4481c5f87c6b9c891837ab32ab5c4",
+    "data\\structured_pilot_seeds.json": "02a8f2db1d9e60f745e4f14cbb54be23572803c429f1e1160f77081c4ecd7529",
+    "data\\processed\\chunks.jsonl": "ecb645e2b59938b8fd46765e774435b2bb07ae9a6cab22e2e281d5a3193468d2",
+    "data\\indexes\\embeddings.json": "b284e44092fb18996a695de078c0ea70a47df317435773f37b9b14e501ed0192",
+    "src\\answer.py": "019c8bb2d78157004809e8c5ad8569cae99c232e56a35d3f444e22308506b38b",
+    "src\\retrieve.py": "6ff9e2c949ed60a7150d4af3ba970ba15913bb00e6ce09d517a72f769a132b09",
+    "src\\structured.py": "cd229a7798345a1bb1746b68df9b83e2149872dfd283b4dfb0ddbe60ed5b01dc",
+    "C:\\Users\\agurd\\OneDrive\\Documents\\ChatGPT\\ECE 386 Final Project\\src\\check_structured.py": "c324dc4b686af816fd54272529067c62c1737cd1a81ceb23cd53480e93e8cb3b",
+    "results\\evaluation\\structured-pilot-v1\\answers.json": "313333d37f444660bbdcaebc635a0047e655a3f37641794174b082bcdf274982"
+  },
+  "scope": "Seven development cases; two historical baseline results reused and labeled. Not held out."
+}

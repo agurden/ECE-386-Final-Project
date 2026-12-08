@@ -1,0 +1,15 @@
+2026-27 Undergraduate Bulletin: MATH218D-2 - Matrices and Vectors (PDF page 2335)
+
+MATH218D-2 - Matrices and Vectors
+Course Description
+Solving systems of linear equations, matrix factorizations and fundamental vector subspaces, orthogonality, least squares problems, eigenvalues and
+eigenvectors, the singular value decomposition and principal component analysis, applications to engineering problems. Intended primarily for students in
+engineering. Prospective math majors should take Mathematics 221 instead. Not open to students who have taken Mathematics 216 or 221. Recommended
+prerequisite: Mathematics 21, 121, 106L, or 111L.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall and/or Spring
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

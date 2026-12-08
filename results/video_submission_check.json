@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-07",
+  "duration_method": "ISO BMFF moov/mvhd movie-header timescale and duration",
+  "videos": [
+    {
+      "path": "videos/Abigail-Gurden-ECE386-Demo.mp4",
+      "bytes": 14467618,
+      "MiB": 13.8,
+      "seconds": 205.683,
+      "display_duration": "3:25",
+      "below_github_100_MiB_limit": true,
+      "sha256": "a40479e3b312fc28a204795236ccfec1fec250d8104496f1120327f7bd4577a1",
+      "expected_duration_seconds": [
+        180,
+        300
+      ],
+      "within_assignment_duration": true,
+      "ignored_by_git": false
+    },
+    {
+      "path": "videos/Abigail-Gurden-ECE386-Technichal-Walkthrough.mp4",
+      "bytes": 89078556,
+      "MiB": 84.95,
+      "seconds": 577.536,
+      "display_duration": "9:37",
+      "below_github_100_MiB_limit": true,
+      "sha256": "a9745d71923510b619437b48d712503ab5f2f0779f46bf2570484fc6d835a6e1",
+      "expected_duration_seconds": [
+        300,
+        600
+      ],
+      "within_assignment_duration": true,
+      "ignored_by_git": false
+    }
+  ],
+  "git_lfs_required_for_these_files": false,
+  "staged_committed_or_pushed_by_assistant": false,
+  "github_limit_source": "https://docs.github.com/en/repositories/working-with-files/managing-large-files/about-large-files-on-github",
+  "note": "Checks file size and duration metadata, not narration/content accuracy. The walkthrough exceeds the 50 MiB warning threshold but is below the 100 MiB blocking limit."
+}

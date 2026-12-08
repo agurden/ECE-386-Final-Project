@@ -1,0 +1,68 @@
+ECE Undergraduate Handbook (2023-2024 Academic Year, Fall) (duke.app.box.com; applicability unverified) (PDF page 40)
+
+Electrical & Computer Engineering                       ________________________________
+ECE with Concentration in ML and COMPSCI Second Major (matric ≥ 2021)     Name
+NOTE: Students are encouraged to use the ECE w/ ML checksheet in lieu of this one and separately consult with CS regarding CS requirements.
+                                                        Semester Taken    Grade    Notes
+        Writing
+     1.  Writing 101
+
+        Mathematics and Natural Science
+     2.  MATH 111L [or AP credit for Math 21]
+     3.  MATH 112L [or AP credit for Math 22]
+     4.  MATH 218D-2
+     5.  MATH 219
+     6.  MATH 353
+     7.   Statistics elective  ________                                                                        Approved options: Stat 240L or Math 230 or Math 340
+                                                                                                                                            or EGR 238L or ECE 380 or ECE 555
+     8.  CHEM 101DL [or AP credit for Chem 20 or 21]
+     9.  PHY 151L [or AP credit for Physics 25]
+   10.  PHY 152L [or AP credit for Physics 26 + approved PHY course]1
+
+      ECE and COMPSCI Courses
+    11.  EGR 101L
+   12.  EGR 103L2
+   13.  ECE 110L
+   14.  ECE 230L
+   15.  ECE 250D
+   16.  ECE 270DL
+   17.  ECE 280L
+   18.  ECE 350L
+
+   19.  COMPSCI 201
+   20.  COMPSCI 307D or COMPSCI 308
+   21.  COMPSCI 310
+   22.  COMPSCI 330
+   23.  COMPSCI Elective/ML5           ________                                  CS 371, CS 527, CS 571, or CS 671D
+   24.  ECE Digital Systems Elective/ML3   ________                                       From list of approved Digital Systems
+                                                                                                                    Concentration courses, with ML focus (e.g.,
+                                                                                ECE 661, 662, 663)
+   25.  ECE Concentration Elective/ML1    ECE 480
+   26.  ECE Extension Elective/ML4        ________                                 ECE 588, 661, 662, 663, 682D, 684, 685D,
+                                                                                                      687D, or ECE 590 with ML focus (w/
+                                                                                                                       approval)
+   27.  ECE Elective/ML2             ECE 580
+   28.  ECE Design Elective               ________                                 ECE 449, 458, 459, 469, 487, 489, 532, 539, or
+                                                                                                     559
+
+        Humanities and Social Sciences3                              Area
+   29.  __________
+   30.  __________
+   31.  __________
+   32.  __________
+   33.  __________
+
+         Electives
+   34.  __________
+
+
+             1.  Students must take (or have AP credit for) PHY 151L and 152L, and at least one physics course must be taken post-matriculation. If a student has
+           AP credit for both 25 & 26, then one of PHY 153L, 163D, 264, 361, or 362 must be taken. Alternatively, AP credit for 26 can be waived by taking
+               152L.
+             2.  Students who place into CompSci 201 are not required to take EGR 103L.
+             3.  Five required. At least one SS and 2 from remaining areas of knowledge (FL, CZ, ALP). For depth, two must be from the same approved
+               department or program – and one course must be at the 200-level or above. See Pratt Policies & Procedures for detailed list of approved
+               departments and programs (http://www.pratt.duke.edu/undergrad/policies/3505#humanities).
+
+
+Version F23 10.25.2023                                                                     40

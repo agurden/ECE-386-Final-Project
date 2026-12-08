@@ -1,0 +1,59 @@
+Download Handbook (duke.app.box.com; applicability unverified) (PDF page 49)
+
+Table 5b: BME(BSE)/CompSci (BA)Second Major (matriculating class of 2025)
+                                           First Year
+Fall Semester                                      Spring Semester
+EGR 101L Engineering Design and Communication       Bio 201L Gateway to Biol: Molecular Biology or, with
+                                                     Bio AP=5, Bio 203L for 2023 matriculating class
+Chem 101DL Core Concepts in Chemistry or           Academic Writing 120
+Chem 110DL or Chem 21
+
+Math 111L Laboratory Calculus I or Math 21            Math 112L Lab Calculus II or Math 22
+EGR 105L Computing for Engineers or, with AP CS       Physics 151L Intro Mechanics or Phy 25
+credit, CS 201 Data Structures & Algorithms
+
+
+                            Sophomore Year
+Fall Semester                                      Spring Semester
+BME 244L Quant Physiology with Biostat Appl            Physics 152L Intro Electr Magn Opt or Phy 261
+Chem 210DL Mod Apps Chem Principles or           ECE 110L Fund Electr and Comput Eng or BME 290L
+Chem 201DL Organic Chem                            Biomedical Electronic Measurements
+Math 218D-2 Matrices and Vectors                  Math 219 Multivariable Calculus
+EGR 201L Mechanics of Solids                  BME 260L Modeling Cellul and Molecular Systems
+CS 201 (if not already taken to replace EGR 103L)          Liberal Arts Elective
+
+                                      Junior Year
+Fall Semester                                      Spring Semester
+CS 210 Introduction to Computer Systems or CS 250    One of CS 310, 316, 356, 351, or 350
+Computer Architecture
+BME 271D Signals & Systems                   BME Area Core Class I2
+BME 221L Biomaterials                       BME Area Core Class II2
+Math 353 Ordinary and Partial Diff Equations         BME 354L Intro to Medical Instrumentation
+Liberal Arts Elective                                       Liberal Arts Elective
+
+                                   Senior Year
+Fall Semester                                      Spring Semester
+BME Design3 or 1st course of 2-semester BME Design    BME Advanced Elective5 or 2nd course of 2-
+(counts as an Advanced Elective)4                    semester BME Design (counts as the Design
+                                                   Requirement)4
+BME Advanced Elective5                      BME General Elective6
+BME Advanced Elective5                       CS 330 Introduction to Design and Analysis of
+                                                     Algorithms or CS Elective7
+CS Elective7 or CS 330 Introduction to Design and         Liberal Arts Elective
+Analysis of Algorithms
+Liberal Arts Elective
+
+  8. See also the Physics requirements on p. 12.
+  9. Selected from the Area Core classes listed in Table 7.
+  10. For 1-semester Design, select from the following
+       list: BME 432L Biomechanics of Vehicle Safety
+     Engineering BME 436L Biophotonics
+     Instrumentation
+   BME 462L Design for the Developing World
+   BME 464L Medical Instrument Design
+   BME 490L Special Topics in BME Design
+  11.    For details of 2-semester design options consisting of a specific Advanced Elective + Design class pairing, see p. 17.
+  12.   Two of the Advanced Electives must have the same Area of Focus (Tables 7-8).
+  13.    The BME General Elective can be at any level. A fourth Advanced Elective can be taken instead.
+  14.   CS Elective must be a CS course that is 200 level or higher and cannot be an independent study
+     Version 2026-2027                                                                      48

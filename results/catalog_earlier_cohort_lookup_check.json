@@ -1,0 +1,44 @@
+{
+  "question": "I started Duke in Fall 2024. Which ECE undergraduate handbook should I use?",
+  "answer": "Use ECE Undergraduate Handbook v1.0 (2025-26, earlier entrants) - Students matriculating Summer 2025 or before (PDF page 1) [1]. Its stated applicability is: Students matriculating Summer 2025 or before.",
+  "status": "answered",
+  "answer_mode": "verified_handbook_metadata_lookup",
+  "sources": [
+    {
+      "source_id": "ece-ece-ugradh-f25-pref25-p001",
+      "title": "ECE Undergraduate Handbook v1.0 (2025-26, earlier entrants) - Students matriculating Summer 2025 or before (PDF page 1)",
+      "url": "https://ece.duke.edu/students/bse-degree-planning/",
+      "accessed_at": "2026-11-27",
+      "file": "departmental/ece-ece-ugradh-f25-pref25-p001.txt",
+      "cohort": "Students matriculating Summer 2025 or before",
+      "academic_year": "2025-2026",
+      "pdf_url": "https://duke.box.com/v/ECE-ugradh-F25-preF25",
+      "pdf_page": 1,
+      "collector": "ece-departmental-v1",
+      "citation": 1,
+      "text": "ECE Undergraduate Handbook v1.0 (2025-26, earlier entrants) - Students matriculating Summer 2025 or before (PDF page 1)\n\nUndergraduate Program Handbook\n  For Students Matriculating Summer 2025 or Before\n\n\n\n\n\n                          v1.0 2025-2026 Academic Year\n\n                    The handbook is updated every year.\n       Students and faculty should always use the latest version of the handbook.\n"
+    }
+  ],
+  "retrieved_chunks": [
+    "ece-ece-ugradh-f25-pref25-p001"
+  ],
+  "retrieved_passages": [
+    {
+      "source_id": "ece-ece-ugradh-f25-pref25-p001",
+      "title": "ECE Undergraduate Handbook v1.0 (2025-26, earlier entrants) - Students matriculating Summer 2025 or before (PDF page 1)",
+      "url": "https://ece.duke.edu/students/bse-degree-planning/",
+      "accessed_at": "2026-11-27",
+      "file": "departmental/ece-ece-ugradh-f25-pref25-p001.txt",
+      "cohort": "Students matriculating Summer 2025 or before",
+      "academic_year": "2025-2026",
+      "pdf_url": "https://duke.box.com/v/ECE-ugradh-F25-preF25",
+      "pdf_page": 1,
+      "collector": "ece-departmental-v1",
+      "citation": 1,
+      "text": "ECE Undergraduate Handbook v1.0 (2025-26, earlier entrants) - Students matriculating Summer 2025 or before (PDF page 1)\n\nUndergraduate Program Handbook\n  For Students Matriculating Summer 2025 or Before\n\n\n\n\n\n                          v1.0 2025-2026 Academic Year\n\n                    The handbook is updated every year.\n       Students and faculty should always use the latest version of the handbook.\n"
+    }
+  ],
+  "model": null,
+  "generation_seconds": 0,
+  "total_seconds": 0.101
+}

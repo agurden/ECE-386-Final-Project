@@ -1,0 +1,41 @@
+Download (cee.duke.edu; applicability unverified) (PDF page 97)
+
+CE-E/W
+
+Matriculation: F25
+
+
+                        Fall Semester                                       Spring Semester
+  First Year
+ MATH 111L Differential Calculus                 MATH 112L Integral Calculus
+ CHEM 101DL Core Concepts in Chemistry           PHYSICS 151L Mechanics
+ EGR 105L Computing for Engineers                WRITING 120 Academic Writing
+ EGR 101L, Engr Design & Communication          CEE 132L Engineering the Planet
+ Sophomore Year
+ MATH 218-2 Matrices and Vectors               MATH 219 Multivariable Calculus
+ EGR 201L Mechanics of Solids                   PHYSICS 152L Electricity, Magnetism, & Optics
+ Elective                               EGR 244L Dynamics
+ Elective                                 CEE 251L Uncertainty, Design & Optimization
+ Elective                                                   Elective
+ Junior Year
+ MATH 353 Ordinary and Partial Differential Eqns      CEE 302L Soil Mechanics
+ CEE 301L Fluid Mechanics                    CEE 462L Biological Principles
+ CEE 461L Aquatic Chemistry                             Elective
+ CEE 351 Engr Economics, Risk, and Decision-Making    Elective
+ Senior Year
+ CEE 463L Water Resources                   CEE 469 Integrated Environmental Design
+ Elective                                                   Elective
+ Elective                                                   Elective
+ Elective                                                   Elective
+
+NOTES
+(1) Schedule, consisting of 34 units, assumes no AP credit
+(2) Course subject codes and numbers in bold font are typically only offered once a year—during the semester
+    indicated.
+(3) Electives are (a) 5 LA, (b) 1 NS, (c) 1 E&AS, (d) 3 Upper-level CEE, and (e) 2 Free.
+
+
+
+
+
+2025-26 Edition v1                 BSE Degree Check Sheet                      81

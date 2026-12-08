@@ -1,0 +1,16 @@
+2026-27 Undergraduate Bulletin: LINGUIST472 - Linguistic Theory-Based Approaches to Large Language Models (PDF page 2157)
+
+LINGUIST472 - Linguistic Theory-Based Approaches to Large Language Models
+Course Description
+Emergence of models of natural language processing provides new opportunities for linguistic theoretical approaches to provide disciplinary perspectives to
+the toolbox of these models, how they interact with linguistic theories in the context of generating & utilization of text, narrative & dialogue in AI. Focus on
+principal linguistic theories -generative grammar, sociolinguistics, speech act theory, cognitive linguistics, functional linguistics, cognitive neurolinguistics.
+BARD, Llama 2, BERT, Chat GPT, GPT-NEO used in examining large language models. Role of humans in labeling data, understanding domains,
+multilingual perspectives.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall and/or Spring
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+R - (R) Research, SB - (SB) Social & Behavioral Analysis: A&S Curriculum, SS - (SS) Social Sciences

@@ -1,0 +1,21 @@
+ECE Undergraduate Handbook v1.0 (2025-26, earlier entrants) - Students matriculating Summer 2025 or before (PDF page 39)
+
+PHYSICS Major/ECE Minor
+   Core courses (choose at least two, and up to three)1:
+        o ECE 110L Fundamentals of ECE,
+        o ECE 230L Microelectronic Devices & Circuits,
+        o ECE 250D Computer Architecture,
+        o ECE 280L Signals & Systems
+    Upper-level courses: Take a minimum of two upper-level courses2. Student may choose to
+       replace up to one (of three) ECE core courses with additional upper-level ECE courses.
+
+1 ECE 270DL cannot count toward the ECE Minor due to a substantially equivalent requirement for the Physics major.
+2 Because the PHYSICS major requires courses with significant overlap with ECE 270DL, a student majoring in PHYSICS can
+ choose to reduce the number of ECE core courses taken to fulfill Minor requirements to as few as two, and take additional
+ upper-level courses to meet the minimum requirement of 5 ECE courses.
+
+
+
+
+
+Version F24.2 10.25.2024                                                       39

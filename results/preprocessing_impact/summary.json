@@ -1,0 +1,35 @@
+{
+  "reviewer": "OpenAI Codex",
+  "date": "2026-12-06",
+  "note": "Input-quality measurements, not QA accuracy. Same local snapshots/tokenizer; no corpus, index, or model writes.",
+  "token_budget": {
+    "model": "sentence-transformers/all-MiniLM-L6-v2",
+    "limit_including_special_tokens": 256,
+    "word_window_size": 120,
+    "word_overlap": 24,
+    "before_windows": 17159,
+    "before_over_limit": 197,
+    "before_max_tokens": 2559,
+    "after_windows": 17480,
+    "after_over_limit": 0,
+    "after_max_tokens": 256
+  },
+  "html_scope": {
+    "source": "https://arc.duke.edu/peer-education/getting-started/",
+    "excluded_selector": "[data-anchor-id=\"study-connect-sign-up\"]",
+    "before_study_connect_mentions": 1,
+    "after_study_connect_mentions": 0,
+    "before_peer_tutoring_route_retained": true,
+    "after_peer_tutoring_route_retained": true,
+    "before_enrollment_condition_retained": true,
+    "after_enrollment_condition_retained": true
+  },
+  "sha256": {
+    "C:\\Users\\agurd\\OneDrive\\Documents\\ChatGPT\\ECE 386 Final Project\\src\\analyze_preprocessing.py": "083e9e681650700079fa29beac7741de91d9d8762d92135a280905f3d49eed85",
+    "src\\ingest.py": "812c47941414a720e09b180e2d2c6464a5374816ff84286e787caf13ea912da0",
+    "src\\collect_resources.py": "657ea96b44b2f7ecd86b060609346fe0adb30c38e5dd3f8ef141c9e45d007dfa",
+    "data\\sources.json": "2ca1a2217b5682db3a3f76305c15753287cc3c8824d70ae06201863a5d22bdae",
+    "data\\raw\\arc-peer-education-signup.html": "eaf540ec3a43b419892d2a321acae9c40bfdcb821ee1d1bd70e806ae4a950c5c",
+    "data\\tutoring_signup_seeds.json": "e7eff3fdd8cbc3e9f36d8a0f889e95d1f5fa7d23798a936d96734d19d107094e"
+  }
+}

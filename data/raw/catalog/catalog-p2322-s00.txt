@@ -1,0 +1,17 @@
+2026-27 Undergraduate Bulletin: MATH340 - Advanced Introduction to Probability (PDF page 2322)
+
+MATH340 - Advanced Introduction to Probability
+Course Description
+Advanced introduction to basic, non-measure theoretic probability covering topics in more depth and with more rigor than MATH 230. Topics include random
+variables with discrete and continuous distributions. Independence, joint distributions, conditional distributions, generating functions, Bayes' formula, and
+Markov chains. Rigorous arguments are presented for the law of large numbers, central limit theorem, and Poisson limit theorems. Prerequisite: Mathematics
+202, 212, 219, or 222. Not open to those who have taken Mathematics 230 or Statistics 230.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall and/or Spring
+Units
+Min Units:                               Max Units:
+1                                                               1
+Crosslisted Courses
+STA231 ADVANCED INTRO PROBABILITY
+General Education Curriculum Codes
+QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

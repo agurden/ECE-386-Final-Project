@@ -1,0 +1,15 @@
+2026-27 Undergraduate Bulletin: MATH216 - Linear Algebra and Differential Equations (PDF page 2309)
+
+MATH216 - Linear Algebra and Differential Equations
+Course Description
+Systems of linear equations, matrix operations, vector spaces, linear transformations, orthogonality, determinants, eigenvalues and eigenvectors,
+diagonalization, linear differential equations, systems of differential equations with constant coefficients, applications, computer simulations. Intended
+primarily for engineering students. Prospective math majors should take Math 221 instead. Prerequisite: Mathematics 202, 212 or 222. Not open to students
+who have had Mathematics 218 or 221 or 356.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall and/or Spring
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

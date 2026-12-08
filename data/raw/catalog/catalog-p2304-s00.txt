@@ -1,0 +1,18 @@
+2026-27 Undergraduate Bulletin: MATH163FS - Mathematics of Data Science (PDF page 2304)
+
+MATH163FS - Mathematics of Data Science
+Course Description
+Introduction to the mathematics and algorithms that are central to a variety of data science applications. Basic mathematical concepts underlying popular data
+science algorithms will be introduced and students will write code implementing these algorithms. We will discuss the impact of these algorithms on society
+and ethical implications. Algorithms examined include: Google's pagerank, principal component analysis for visualizing high dimensional data, hidden
+Markov models for speech recognition, and classifiers detecting spam emails. Linear algebra and basic probability will be the mathematical focus and there
+will be a programming component to this class using the R programming language. Open only to students in the Focus Program. Department consent required.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall Only
+Units
+Min Units:                               Max Units:
+1                                                               1
+Crosslisted Courses
+STA115FS MATHEMATICS OF DATA SCIENCE
+General Education Curriculum Codes
+STS - (STS) Science, Technology, and Society, QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

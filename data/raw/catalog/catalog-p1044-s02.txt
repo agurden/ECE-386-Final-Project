@@ -1,0 +1,13 @@
+2026-27 Undergraduate Bulletin: ECE110L9 - Fundamentals of Electrical and Computer Engineering - Lab (PDF page 1044)
+
+ECE110L9 - Fundamentals of Electrical and Computer Engineering - Lab
+Course Description
+Students learn core ECE concepts, providing a foundation on which subsequent courses build. Concepts include techniques for analyzing linear circuits,
+semiconductor and photonic devices, frequency representation, filtering, combinational and sequential logic. Central to the course is an extensive design
+challenge that requires students to integrate knowledge across topics while honing practical design and project management skills. Course culminates in an
+exciting competition in which teams of robots race to overcome challenging obstacles using sensor data acquisition and processing.
+Grading Basis                                 Course Typically Offered
+Unattached Labs                                                                 Fall and/or Spring
+Units
+Min Units:                               Max Units:
+0                                                               0

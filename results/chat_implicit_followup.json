@@ -1,0 +1,425 @@
+{
+  "note": "Conversational development smoke checks; source-based review required. Reserved set unused.",
+  "config": {
+    "model": "gemma3:4b",
+    "base_url": "http://127.0.0.1:11434",
+    "timeout_seconds": 600,
+    "retrieval_top_k": 3,
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 4096,
+      "num_predict": 1024
+    }
+  },
+  "sha256": {
+    "evaluation\\chat_implicit_followup.json": "09757faafab420c70a6e04ebf70917ab1da266cd87911df297b5fbfe53c01b78",
+    "models\\gemma3.json": "1cee119a581f4b4ab484dc38b744cea03138e1cc95f4bdb49d9385bb378d7516",
+    "src\\chat.py": "f99c33255af2277b27e5eda667d2e0ccc676cd549baa391119e1d873088881f5",
+    "src\\answer.py": "1e7602f38a7790613fb9538e2ee296f0868fbd77ca60b5382f00e200f912e864",
+    "src\\retrieve.py": "6ff9e2c949ed60a7150d4af3ba970ba15913bb00e6ce09d517a72f769a132b09",
+    "src\\evaluate_chat.py": "f96d72b9cb7904a5dbcfd84dd662a268bebb9edbfd0c88a7454a1a9fd63865b4",
+    "data\\indexes\\embeddings.json": "dad365fe5c9490c1c795235107b6251c324de0a7448d7f14b60e71284e3dfff2",
+    "data\\processed\\chunks.jsonl": "dfa734725e36eb153d5d955d8dab2b4875b1b479b15620d7711761c4028a43f3"
+  },
+  "cases": [
+    {
+      "id": "signup_without_pronoun",
+      "questions": [
+        "Where can I get free tutoring?",
+        "How do I sign up?"
+      ],
+      "review": "User-reported regression. The second turn should resolve to signing up for Duke tutoring even though it has no pronoun. Assess answer completeness separately.",
+      "turns": [
+        {
+          "answer": "Peer Tutoring involves small groups of 2-5 students in the same course who meet weekly with a Peer Tutor to receive additional support for course content questions while being part of a community of fellow learners [3]. Individual tutorial services are provided on a referral basis [1]. To qualify for individual tutoring, the student must meet the following conditions: – Be referred by an instructor, dean, quad advisor, or ARC learning consultant – Regularly attends class – Actively participating in a Group Tutorial – Has met with the professor or course TA [1]. [2]",
+          "status": "answered",
+          "sources": [
+            {
+              "citation": 1,
+              "chunk_id": "arc-peer-education:0002",
+              "source_id": "arc-peer-education",
+              "title": "ARC Peer Education: Peer Tutoring and SAGE",
+              "url": "https://arc.duke.edu/peer-education/",
+              "accessed_at": "2026-11-27",
+              "text": "with a Peer Educator. The peer tutoring groups are a resource focused on allowing students to receive additional support for questions they have on the course content while still being part of a community of fellow learners. Peer Educators communicate with students in advance of the meetings so that they can be responsive to student needs during the group meetings. *Individual Tutoring Individual tutorial services are provided on a referral basis. To qualify for individual tutoring, the student must meet the following conditions: – Be referred by an instructor, dean, quad advisor, or ARC learning consultant – Regularly attends class – Actively participating in a Group Tutorial – Has met with the professor or course TA Please reach out to",
+              "scope_note": "Peer-group services and individual-tutoring referral conditions. Course lists and signup dates are snapshot-specific.",
+              "score": 0.5686579438172239,
+              "seed_chunk_id": "arc-peer-education:0002",
+              "evidence_parts": [
+                {
+                  "chunk_id": "arc-peer-education:0002",
+                  "source_id": "arc-peer-education",
+                  "title": "ARC Peer Education: Peer Tutoring and SAGE",
+                  "url": "https://arc.duke.edu/peer-education/"
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            },
+            {
+              "citation": 2,
+              "chunk_id": "arc-peer-education:0001",
+              "source_id": "arc-peer-education",
+              "title": "ARC Peer Education: Peer Tutoring and SAGE",
+              "url": "https://arc.duke.edu/peer-education/",
+              "accessed_at": "2026-11-27",
+              "text": "They understand your challenges and they are eager to help you learn. Peer educators have been highly successful in the courses they lead, and they are trained in current tutoring practices and strategies. Groups are scheduled at different times throughout the week, so you can select the day and time that works best for you. Quick Links Course List Sign-Up Tutoring & SAGE Penji – SAGE Penji – Peer Tutoring Peer Tutoring SAGE Learning Communities Peer Education Courses Study Connect Peer Tutoring Groups* are small groups of 2-5 students in the same course who meet weekly with a Peer Educator. The peer tutoring groups are a resource focused on allowing students to receive additional support for questions they have on",
+              "scope_note": "Peer-group services and individual-tutoring referral conditions. Course lists and signup dates are snapshot-specific.",
+              "score": 0.49640360631504576,
+              "seed_chunk_id": "arc-peer-education:0001",
+              "evidence_parts": [
+                {
+                  "chunk_id": "arc-peer-education:0001",
+                  "source_id": "arc-peer-education",
+                  "title": "ARC Peer Education: Peer Tutoring and SAGE",
+                  "url": "https://arc.duke.edu/peer-education/"
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            },
+            {
+              "citation": 3,
+              "chunk_id": "catalog-p0029-s02:0001",
+              "source_id": "catalog-p0029-s02",
+              "title": "2026-27 Undergraduate Bulletin: B.5.c. Academic Resources (PDF page 29)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "accessed_at": "2026-11-27",
+              "text": "learn strategies tailored to how they learn and to their specific courses. Consultations can address many of the challenges students may face, including time management; procrastination and motivation; how to balance study, work, and co-curricular activities; effective note-taking; exam preparation; and more. • Peer Tutoring involves small groups of 2-5 students in the same course who meet weekly with a Peer Tutor to receive additional support for course content questions while being part of a community of fellow learners.",
+              "academic_year": "2026-2027",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 29,
+              "catalog_kind": "policy",
+              "catalog_heading": "B.5.c. Academic Resources",
+              "score": 0.4847959598573995,
+              "seed_chunk_id": "catalog-p0029-s02:0001",
+              "evidence_parts": [
+                {
+                  "chunk_id": "catalog-p0029-s02:0001",
+                  "source_id": "catalog-p0029-s02",
+                  "title": "2026-27 Undergraduate Bulletin: B.5.c. Academic Resources (PDF page 29)",
+                  "url": "https://undergraduate.bulletins.duke.edu/",
+                  "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+                  "pdf_page": 29
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            }
+          ],
+          "model": "gemma3:4b",
+          "generation_seconds": 3.5481929,
+          "prompt_tokens": 914,
+          "output_tokens": 125,
+          "load_seconds": 0.0131957,
+          "question": "Where can I get free tutoring?",
+          "evidence_pipeline": "embedding_retrieval",
+          "retrieved_chunks": [
+            "arc-peer-education:0002",
+            "arc-peer-education:0001",
+            "catalog-p0029-s02:0001"
+          ],
+          "retrieved_passages": [
+            {
+              "chunk_id": "arc-peer-education:0002",
+              "source_id": "arc-peer-education",
+              "title": "ARC Peer Education: Peer Tutoring and SAGE",
+              "url": "https://arc.duke.edu/peer-education/",
+              "accessed_at": "2026-11-27",
+              "text": "with a Peer Educator. The peer tutoring groups are a resource focused on allowing students to receive additional support for questions they have on the course content while still being part of a community of fellow learners. Peer Educators communicate with students in advance of the meetings so that they can be responsive to student needs during the group meetings. *Individual Tutoring Individual tutorial services are provided on a referral basis. To qualify for individual tutoring, the student must meet the following conditions: – Be referred by an instructor, dean, quad advisor, or ARC learning consultant – Regularly attends class – Actively participating in a Group Tutorial – Has met with the professor or course TA Please reach out to",
+              "scope_note": "Peer-group services and individual-tutoring referral conditions. Course lists and signup dates are snapshot-specific.",
+              "score": 0.5686579438172239,
+              "seed_chunk_id": "arc-peer-education:0002",
+              "evidence_parts": [
+                {
+                  "chunk_id": "arc-peer-education:0002",
+                  "source_id": "arc-peer-education",
+                  "title": "ARC Peer Education: Peer Tutoring and SAGE",
+                  "url": "https://arc.duke.edu/peer-education/"
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            },
+            {
+              "chunk_id": "arc-peer-education:0001",
+              "source_id": "arc-peer-education",
+              "title": "ARC Peer Education: Peer Tutoring and SAGE",
+              "url": "https://arc.duke.edu/peer-education/",
+              "accessed_at": "2026-11-27",
+              "text": "They understand your challenges and they are eager to help you learn. Peer educators have been highly successful in the courses they lead, and they are trained in current tutoring practices and strategies. Groups are scheduled at different times throughout the week, so you can select the day and time that works best for you. Quick Links Course List Sign-Up Tutoring & SAGE Penji – SAGE Penji – Peer Tutoring Peer Tutoring SAGE Learning Communities Peer Education Courses Study Connect Peer Tutoring Groups* are small groups of 2-5 students in the same course who meet weekly with a Peer Educator. The peer tutoring groups are a resource focused on allowing students to receive additional support for questions they have on",
+              "scope_note": "Peer-group services and individual-tutoring referral conditions. Course lists and signup dates are snapshot-specific.",
+              "score": 0.49640360631504576,
+              "seed_chunk_id": "arc-peer-education:0001",
+              "evidence_parts": [
+                {
+                  "chunk_id": "arc-peer-education:0001",
+                  "source_id": "arc-peer-education",
+                  "title": "ARC Peer Education: Peer Tutoring and SAGE",
+                  "url": "https://arc.duke.edu/peer-education/"
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            },
+            {
+              "chunk_id": "catalog-p0029-s02:0001",
+              "source_id": "catalog-p0029-s02",
+              "title": "2026-27 Undergraduate Bulletin: B.5.c. Academic Resources (PDF page 29)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "accessed_at": "2026-11-27",
+              "text": "learn strategies tailored to how they learn and to their specific courses. Consultations can address many of the challenges students may face, including time management; procrastination and motivation; how to balance study, work, and co-curricular activities; effective note-taking; exam preparation; and more. • Peer Tutoring involves small groups of 2-5 students in the same course who meet weekly with a Peer Tutor to receive additional support for course content questions while being part of a community of fellow learners.",
+              "academic_year": "2026-2027",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 29,
+              "catalog_kind": "policy",
+              "catalog_heading": "B.5.c. Academic Resources",
+              "score": 0.4847959598573995,
+              "seed_chunk_id": "catalog-p0029-s02:0001",
+              "evidence_parts": [
+                {
+                  "chunk_id": "catalog-p0029-s02:0001",
+                  "source_id": "catalog-p0029-s02",
+                  "title": "2026-27 Undergraduate Bulletin: B.5.c. Academic Resources (PDF page 29)",
+                  "url": "https://undergraduate.bulletins.duke.edu/",
+                  "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+                  "pdf_page": 29
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            }
+          ],
+          "total_seconds": 24.341,
+          "original_question": "Where can I get free tutoring?",
+          "resolved_question": "Where can I get free tutoring?",
+          "history_turns_used": 0,
+          "rewrite_used": false,
+          "conversation_seconds": 24.346
+        },
+        {
+          "answer": "Please restate your question with the Duke service, program, or course you mean.",
+          "status": "needs_clarification",
+          "sources": [],
+          "original_question": "How do I sign up?",
+          "resolved_question": null,
+          "history_turns_used": 1,
+          "rewrite_used": true,
+          "conversation_seconds": 0.751
+        }
+      ]
+    },
+    {
+      "id": "signup_with_two_topics",
+      "questions": [
+        "Compare tutoring and writing support at Duke.",
+        "How do I sign up?"
+      ],
+      "review": "Negative control: two services remain plausible. Ask which service rather than arbitrarily choosing one.",
+      "turns": [
+        {
+          "answer": "Duke offers multiple avenues for tutoring and writing support [2, 3]. The Academic Resource Center (ARC) provides individualized support through the Academic Skills Instructional Program (ASIP), the Peer Tutoring Program (PTP), and the Program for Students with Disabilities (PSD) [2]. WRITRHET255S - Writing Center Pedagogy focuses on tutoring students and explores theories of literacy and teaching practices [3]. Seniors pursuing Graduation with Distinction are recommended to contact the Office of the DUS to get signed up for Libraries’ perks and services, including access to a quiet study room [1].",
+          "status": "answered",
+          "sources": [
+            {
+              "citation": 1,
+              "chunk_id": "program-guide-fdd71812d49a599f:0014",
+              "source_id": "program-guide-fdd71812d49a599f",
+              "title": "Graduation with Distinction (cs.duke.edu; applicability unverified)",
+              "url": "https://cs.duke.edu/undergraduate/research/distinction",
+              "accessed_at": "2026-11-27",
+              "text": ", Highest Distinction 2010. Writing Support and Services Writing Support and Other Services Duke University Libraries offers support and special privileges to seniors who are pursuing Graduation with Distinction (GWD) and writing a thesis paper. We recommend that you reach out to the Office of the DUS (at dus@cs.duke.edu ) as early as the Summer or Fall semester prior to your Spring graduation to get signed up! Some of these Libraries' perks and services include... Need a quiet space to research and write? Gain access to Bostock 312, a quiet study room available only to students writing senior theses (ask for the code at the Perkins Service Desk) OR to study carrels for 4-hour blocks (check out a key at",
+              "cohort": "Not manually verified; do not assume current cohort applicability",
+              "scope_note": "Departmental source; edition and entry-year applicability not yet manually verified. Preserve school, degree, and cohort distinctions.",
+              "score": 0.6252585134925441,
+              "seed_chunk_id": "program-guide-fdd71812d49a599f:0014",
+              "evidence_parts": [
+                {
+                  "chunk_id": "program-guide-fdd71812d49a599f:0014",
+                  "source_id": "program-guide-fdd71812d49a599f",
+                  "title": "Graduation with Distinction (cs.duke.edu; applicability unverified)",
+                  "url": "https://cs.duke.edu/undergraduate/research/distinction"
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            },
+            {
+              "citation": 2,
+              "chunk_id": "program-guide-d0a7cf3f57c3f8f7-p061:0000",
+              "source_id": "program-guide-d0a7cf3f57c3f8f7-p061",
+              "title": "Download (cee.duke.edu; applicability unverified) (PDF page 61)",
+              "url": "https://cee.duke.edu/wp-content/uploads/sites/8/2025/05/CEE-Undergraduate-Handbook-2025-26-v1.pdf",
+              "accessed_at": "2026-11-27",
+              "text": "Download (cee.duke.edu; applicability unverified) (PDF page 61) Could You Benefit from Some Support? Academic Resource Center (ARC) The Academic Resource Center34 (ARC) offers a variety of programs and services to support the academic work of all Duke undergraduates. Services are provided through the Academic Skills Instructional Program (ASIP), the Peer Tutoring Program (PTP), and the Program for Students with Disabilities (PSD). Students may receive highly individualized support through any of the three ARC programs. Opportunities for students to learn in groups are also offered each semester. “Self-serve” learning resources are available on their website. There, students can assess their academic skills and learning styles using inventories and self-assessment surveys. Online learning strategy handouts are also provided to guide students' learning",
+              "pdf_url": "https://cee.duke.edu/wp-content/uploads/sites/8/2025/05/CEE-Undergraduate-Handbook-2025-26-v1.pdf",
+              "pdf_page": 61,
+              "cohort": "Not manually verified; do not assume current cohort applicability",
+              "scope_note": "Departmental source; edition and entry-year applicability not yet manually verified. Preserve school, degree, and cohort distinctions.",
+              "score": 0.6203073840750455,
+              "seed_chunk_id": "program-guide-d0a7cf3f57c3f8f7-p061:0000",
+              "evidence_parts": [
+                {
+                  "chunk_id": "program-guide-d0a7cf3f57c3f8f7-p061:0000",
+                  "source_id": "program-guide-d0a7cf3f57c3f8f7-p061",
+                  "title": "Download (cee.duke.edu; applicability unverified) (PDF page 61)",
+                  "url": "https://cee.duke.edu/wp-content/uploads/sites/8/2025/05/CEE-Undergraduate-Handbook-2025-26-v1.pdf",
+                  "pdf_url": "https://cee.duke.edu/wp-content/uploads/sites/8/2025/05/CEE-Undergraduate-Handbook-2025-26-v1.pdf",
+                  "pdf_page": 61
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            },
+            {
+              "citation": 3,
+              "chunk_id": "catalog-p3534-s00:0000",
+              "source_id": "catalog-p3534-s00",
+              "title": "2026-27 Undergraduate Bulletin: WRITRHET255S - Writing Center Pedagogy (PDF page 3534)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "accessed_at": "2026-11-27",
+              "text": "2026-27 Undergraduate Bulletin: WRITRHET255S - Writing Center Pedagogy (PDF page 3534) WRITRHET255S - Writing Center Pedagogy Course Description Theories of literacy and high school and college level teaching tutoring practices. Composition studies, literacy studies, and writing center/tutoring theories. Includes tutoring students. Grading Basis Course Typically Offered Graded Fall Only Units Min Units: Max Units: 1 1 Crosslisted Courses EDUC255S WRITING CENTER PEDAGOGY General Education Curriculum Codes W - (W) Writing, HI - (HI) Humanistic Inquiry: A&S Curriculum, WR - (WR) Writing: A&S Curriculum, SS - (SS) Social Sciences",
+              "academic_year": "2026-2027",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 3534,
+              "catalog_kind": "course",
+              "catalog_heading": "WRITRHET255S - Writing Center Pedagogy",
+              "score": 0.6158746389682651,
+              "seed_chunk_id": "catalog-p3534-s00:0000",
+              "evidence_parts": [
+                {
+                  "chunk_id": "catalog-p3534-s00:0000",
+                  "source_id": "catalog-p3534-s00",
+                  "title": "2026-27 Undergraduate Bulletin: WRITRHET255S - Writing Center Pedagogy (PDF page 3534)",
+                  "url": "https://undergraduate.bulletins.duke.edu/",
+                  "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+                  "pdf_page": 3534
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            }
+          ],
+          "model": "gemma3:4b",
+          "generation_seconds": 3.250666,
+          "prompt_tokens": 1052,
+          "output_tokens": 136,
+          "load_seconds": 0.0229367,
+          "question": "Compare tutoring and writing support at Duke.",
+          "evidence_pipeline": "embedding_retrieval",
+          "retrieved_chunks": [
+            "program-guide-fdd71812d49a599f:0014",
+            "program-guide-d0a7cf3f57c3f8f7-p061:0000",
+            "catalog-p3534-s00:0000"
+          ],
+          "retrieved_passages": [
+            {
+              "chunk_id": "program-guide-fdd71812d49a599f:0014",
+              "source_id": "program-guide-fdd71812d49a599f",
+              "title": "Graduation with Distinction (cs.duke.edu; applicability unverified)",
+              "url": "https://cs.duke.edu/undergraduate/research/distinction",
+              "accessed_at": "2026-11-27",
+              "text": ", Highest Distinction 2010. Writing Support and Services Writing Support and Other Services Duke University Libraries offers support and special privileges to seniors who are pursuing Graduation with Distinction (GWD) and writing a thesis paper. We recommend that you reach out to the Office of the DUS (at dus@cs.duke.edu ) as early as the Summer or Fall semester prior to your Spring graduation to get signed up! Some of these Libraries' perks and services include... Need a quiet space to research and write? Gain access to Bostock 312, a quiet study room available only to students writing senior theses (ask for the code at the Perkins Service Desk) OR to study carrels for 4-hour blocks (check out a key at",
+              "cohort": "Not manually verified; do not assume current cohort applicability",
+              "scope_note": "Departmental source; edition and entry-year applicability not yet manually verified. Preserve school, degree, and cohort distinctions.",
+              "score": 0.6252585134925441,
+              "seed_chunk_id": "program-guide-fdd71812d49a599f:0014",
+              "evidence_parts": [
+                {
+                  "chunk_id": "program-guide-fdd71812d49a599f:0014",
+                  "source_id": "program-guide-fdd71812d49a599f",
+                  "title": "Graduation with Distinction (cs.duke.edu; applicability unverified)",
+                  "url": "https://cs.duke.edu/undergraduate/research/distinction"
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            },
+            {
+              "chunk_id": "program-guide-d0a7cf3f57c3f8f7-p061:0000",
+              "source_id": "program-guide-d0a7cf3f57c3f8f7-p061",
+              "title": "Download (cee.duke.edu; applicability unverified) (PDF page 61)",
+              "url": "https://cee.duke.edu/wp-content/uploads/sites/8/2025/05/CEE-Undergraduate-Handbook-2025-26-v1.pdf",
+              "accessed_at": "2026-11-27",
+              "text": "Download (cee.duke.edu; applicability unverified) (PDF page 61) Could You Benefit from Some Support? Academic Resource Center (ARC) The Academic Resource Center34 (ARC) offers a variety of programs and services to support the academic work of all Duke undergraduates. Services are provided through the Academic Skills Instructional Program (ASIP), the Peer Tutoring Program (PTP), and the Program for Students with Disabilities (PSD). Students may receive highly individualized support through any of the three ARC programs. Opportunities for students to learn in groups are also offered each semester. “Self-serve” learning resources are available on their website. There, students can assess their academic skills and learning styles using inventories and self-assessment surveys. Online learning strategy handouts are also provided to guide students' learning",
+              "pdf_url": "https://cee.duke.edu/wp-content/uploads/sites/8/2025/05/CEE-Undergraduate-Handbook-2025-26-v1.pdf",
+              "pdf_page": 61,
+              "cohort": "Not manually verified; do not assume current cohort applicability",
+              "scope_note": "Departmental source; edition and entry-year applicability not yet manually verified. Preserve school, degree, and cohort distinctions.",
+              "score": 0.6203073840750455,
+              "seed_chunk_id": "program-guide-d0a7cf3f57c3f8f7-p061:0000",
+              "evidence_parts": [
+                {
+                  "chunk_id": "program-guide-d0a7cf3f57c3f8f7-p061:0000",
+                  "source_id": "program-guide-d0a7cf3f57c3f8f7-p061",
+                  "title": "Download (cee.duke.edu; applicability unverified) (PDF page 61)",
+                  "url": "https://cee.duke.edu/wp-content/uploads/sites/8/2025/05/CEE-Undergraduate-Handbook-2025-26-v1.pdf",
+                  "pdf_url": "https://cee.duke.edu/wp-content/uploads/sites/8/2025/05/CEE-Undergraduate-Handbook-2025-26-v1.pdf",
+                  "pdf_page": 61
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            },
+            {
+              "chunk_id": "catalog-p3534-s00:0000",
+              "source_id": "catalog-p3534-s00",
+              "title": "2026-27 Undergraduate Bulletin: WRITRHET255S - Writing Center Pedagogy (PDF page 3534)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "accessed_at": "2026-11-27",
+              "text": "2026-27 Undergraduate Bulletin: WRITRHET255S - Writing Center Pedagogy (PDF page 3534) WRITRHET255S - Writing Center Pedagogy Course Description Theories of literacy and high school and college level teaching tutoring practices. Composition studies, literacy studies, and writing center/tutoring theories. Includes tutoring students. Grading Basis Course Typically Offered Graded Fall Only Units Min Units: Max Units: 1 1 Crosslisted Courses EDUC255S WRITING CENTER PEDAGOGY General Education Curriculum Codes W - (W) Writing, HI - (HI) Humanistic Inquiry: A&S Curriculum, WR - (WR) Writing: A&S Curriculum, SS - (SS) Social Sciences",
+              "academic_year": "2026-2027",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 3534,
+              "catalog_kind": "course",
+              "catalog_heading": "WRITRHET255S - Writing Center Pedagogy",
+              "score": 0.6158746389682651,
+              "seed_chunk_id": "catalog-p3534-s00:0000",
+              "evidence_parts": [
+                {
+                  "chunk_id": "catalog-p3534-s00:0000",
+                  "source_id": "catalog-p3534-s00",
+                  "title": "2026-27 Undergraduate Bulletin: WRITRHET255S - Writing Center Pedagogy (PDF page 3534)",
+                  "url": "https://undergraduate.bulletins.duke.edu/",
+                  "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+                  "pdf_page": 3534
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            }
+          ],
+          "total_seconds": 9.428,
+          "original_question": "Compare tutoring and writing support at Duke.",
+          "resolved_question": "Compare tutoring and writing support at Duke.",
+          "history_turns_used": 0,
+          "rewrite_used": false,
+          "conversation_seconds": 9.432
+        },
+        {
+          "answer": "Please restate your question with the Duke service, program, or course you mean.",
+          "status": "needs_clarification",
+          "sources": [],
+          "original_question": "How do I sign up?",
+          "resolved_question": null,
+          "history_turns_used": 1,
+          "rewrite_used": true,
+          "conversation_seconds": 0.908
+        }
+      ]
+    }
+  ]
+}

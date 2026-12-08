@@ -1,0 +1,13 @@
+2026-27 Undergraduate Bulletin: COMPSCI370D - Introduction to Artificial Intelligence (PDF page 821)
+
+COMPSCI370D - Introduction to Artificial Intelligence
+Course Description
+Algorithms and representations used in artificial intelligence. Introduction and implementation of algorithms for search, planning, decision, theory, logic,
+Bayesian networks, robotics and machine learning.
+Grading Basis                                 Course Typically Offered
+Graded                                                                 Spring Only
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

@@ -1,0 +1,16 @@
+2026-27 Undergraduate Bulletin: STA113FS - Visualizing Data (PDF page 3327)
+
+STA113FS - Visualizing Data
+Course Description
+This class will teach you how to use modern data science tools to visualize data and, through the lens of visualization, it will introduce you to programming
+and data science concepts and workflows. Working with data on issues of local, national, and global societal importance, we will learn to create elegant,
+insightful, and impactful data visualizations through iterative and reproducible processes. We will also discuss the role of visualization in exploratory data
+analyses as well as in communicating the results of statistical inference and modeling. The course will focus on the R statistical computing language. No
+statistical or computing background is necessary.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall Only
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+R - (R) Research, QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

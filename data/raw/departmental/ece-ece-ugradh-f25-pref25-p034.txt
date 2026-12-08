@@ -1,0 +1,69 @@
+ECE Undergraduate Handbook v1.0 (2025-26, earlier entrants) - Students matriculating Summer 2025 or before (PDF page 34)
+
+Electrical & Computer Engineering                       ________________________________
+ECE with BME Second Major (2021<=matric<=F2025)           Name
+
+
+                                                   Semester Taken     Grade     Notes
+       Writing
+     1.  Writing 101
+
+       Mathematics and Natural Science
+     2.  MATH 111L [or AP credit for Math 21]
+     3.  MATH 112L [or AP credit for Math 22]
+     4.  MATH 218D-2
+     5.  MATH 219
+     6.  MATH 353
+     7.   Statistics elective  ________                                                                     Approved options: Stat 240L or Math 230, 231, 340 or
+                                                                                     EGR 238L or ECE 380 or ECE 555
+     8.  CHEM 101DL [AP credit for Chem 21]                                                                  Alternate option : CHEM 110DL
+     9.  CHEM 201DL or CHEM 210DL
+   10.  PHY 151L [or AP credit for Physics 25]
+   11.  PHY 152L [or AP credit for Physics 26 + approved PHY
+           course]1
+   12.  Biology 201L or [if Bio AP=5, Bio 203L]
+
+     ECE and BME Courses
+   13.  EGR 101L
+   14.  EGR 103L or EGR 105L2
+   15.  COMPSCI 201
+   16.  ECE 110L
+   17.  ECE 230L
+   18.  ECE 250D
+   19.  ECE 270DL
+   20.  ECE 280L
+   21.  ECE Area Elective 13 ________
+   22.  ECE Area Elective 23 ________
+   23.  ECE Elective  ________                                                       Any ECE course at the 300-level or above
+   24. BME 244L
+   25.  EGR 201L
+   26. BME 221L or ME 221L
+   27. BME 260L
+   28. BME 354L
+   29. BME 301L or BME 303L4
+   30. BME Advanced Elective 4 ________
+   31. BME General Elective ________
+   32. BME Design Elective  ________                                                        Approved options: BME 436L or 464L or 474L
+
+       Humanities and Social Sciences5                        Area
+   33.  __________
+   34.  __________
+   35.  __________
+   36.  __________
+   37.  __________
+
+
+            1.       Students must take (or have AP credit for) PHY 151L and 152L, and at least one physics course must be taken post-matriculation. If a student has AP
+                     credit for both 25 & 26, then one of PHY 153L, 163D, 264, 361, or 362 must be taken. Alternatively, AP credit for 26 can be waived by taking 152L.
+            2.       Students who place into CompSci 201 are not required to take EGR 103L or EGR 105L.
+            3.      Courses must be selected from the same concentration area.
+            4.         If BME 301L is taken the Advanced Elective must be from the Electrobiology (EL) Area
+                         If BME 303L is taken the Advanced Elective must be from the Imaging and Measurement Systems (IM) Area
+            5.      Five required. At least one SS and 2 from remaining areas of knowledge (FL, CZ, ALP). For depth, two must be from the same approved department
+                   or program – and one course must be at the 200-level or above. See Pratt Policies & Procedures for detailed list of approved departments and
+                 programs (http://www.pratt.duke.edu/undergrad/policies/3505#humanities).
+
+
+
+
+Version F24.2 10.25.2024                                                                   34

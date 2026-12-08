@@ -1,0 +1,17 @@
+2026-27 Undergraduate Bulletin: ISS101L - Technical and Social Analysis of Information and the Internet (PDF page 1966)
+
+ISS101L - Technical and Social Analysis of Information and the Internet
+Course Description
+Study of standards, software, policy, and the impact of computing and the Internet on science and society. Analysis and creation of software and other
+computational and digital artifacts to solve problems in many domains using different approaches, including data mining, web-based communication,
+algorithmic and data-driven approaches, crowd-sourcing. Use of real-world problems in understanding evolving international standards. Analysis of tradeoffs
+in ethical, economic, and technical areas.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall Only
+Units
+Min Units:                               Max Units:
+1                                                               1
+Crosslisted Courses
+COMPSCI92L INFORMATION AND THE INTERNET
+General Education Curriculum Codes
+EI - (EI) Ethical Inquiry, STS - (STS) Science, Technology, and Society, QS - (QS) Quantitative Studies

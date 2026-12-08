@@ -1,0 +1,19 @@
+2026-27 Undergraduate Bulletin: ISS255 - Humanities Text Mining and Meaning (PDF page 1981)
+
+ISS255 - Humanities Text Mining and Meaning
+Course Description
+The digital text has led to new forms of research and is receiving increasing attention from artificial intelligence (AI). The application of machine learning to
+text, known as text mining, presents unique intellectual challenges that require major contributions from the humanities. This course introduces students to the
+interdisciplinary domain of text mining through a humanities-based media-theoretic framework. Students will first learn text data prep skills and practices
+fundamental to meaningful analysis. The semester will later introduce unsupervised machine learning and topic modeling, and culminate in a group project.
+Not recommended for advanced CS students.
+Grading Basis                                 Course Typically Offered
+Graded                                                                   Occasionally
+Units
+Min Units:                               Max Units:
+1                                                               1
+Crosslisted Courses
+CMAC255 HUMANITIES TEXT MINING/MEANING, VMS281 HUMANITIES TEXT MINING/MEANING
+General Education Curriculum Codes
+R - (R) Research, STS - (STS) Science, Technology, and Society, HI - (HI) Humanistic Inquiry: A&S Curriculum, ALP - (ALP) Arts, Literature &
+Performance, SS - (SS) Social Sciences

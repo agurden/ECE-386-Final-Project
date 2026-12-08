@@ -1,0 +1,41 @@
+{
+  "note": "Rewrite-only development checks; no retrieval/answer generation. Inspect intent, not factual accuracy.",
+  "chat_sha256": "e1188598ca234eb53eeb4c5f5c771e17d674e9f74d2a38b4af7a3e6cd535dbc3",
+  "cases": [
+    {
+      "previous": "Where can I get free tutoring?",
+      "current": "How do I sign up?",
+      "resolved": "How do I sign up for free tutoring at Duke?"
+    },
+    {
+      "previous": "Where can I get free tutoring?",
+      "current": "How can I enroll?",
+      "resolved": "How can I enroll in tutoring at Duke?"
+    },
+    {
+      "previous": "Where can I get free tutoring?",
+      "current": "Where do I go?",
+      "resolved": "Where do I go for free tutoring?"
+    },
+    {
+      "previous": "Where can I get free tutoring?",
+      "current": "How do I sign up for it?",
+      "resolved": "How do I sign up for tutoring?"
+    },
+    {
+      "previous": "Compare tutoring and writing support at Duke.",
+      "current": "How do I sign up?",
+      "resolved": null
+    },
+    {
+      "previous": "Where can I get free tutoring?",
+      "current": "How can I reset my NetID password?",
+      "resolved": "How can I reset my NetID password at Duke?"
+    },
+    {
+      "previous": "How can I check my GPA?",
+      "current": "Can you tell me its actual value for me?",
+      "resolved": "What is my actual GPA?"
+    }
+  ]
+}

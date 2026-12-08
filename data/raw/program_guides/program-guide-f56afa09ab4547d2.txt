@@ -1,0 +1,84 @@
+Aerospace Certificate Helps Engineering Students Take Off in Careers (pratt.duke.edu; applicability unverified)
+
+Aerospace Certificate Helps Engineering Students Take Off in Careers
+Maddie Go
+10/5/26
+Student Experience
+7 min read
+Professors and alumni share how the certificate serves as a launchpad for students interested in aerospace engineering.
+SHARE
+Twitter/X Logo
+LinkedIn Logo
+Facebook Logo
+Aerospace Certificate Helps Engineering Students Take Off in Careers
+The aerospace industry is booming. From commercial airlines to military aircraft to weekly satellite launches, organizations are on the lookout for a new generation of engineers to drive the next advancements.
+The
+undergraduate aerospace certificate
+(and more recently the
+graduate aerospace certificate
+), which is offered by Duke’s Thomas Lord Department of Mechanical Engineering and Materials Science (MEMS), allows students to enhance their primary engineering degree with a focus on aerospace. The certificate requires several courses that combine foundational engineering with specialized aerospace electives, including the option to conduct aerospace-related independent research based on the student’s interests.
+Dowell (center) is one of the professors who teaches courses and hosts students conducting research for the aerospace engineering certificate. Behind him is a wind tunnel, a large experimental chamber at Duke that’s used for aerospace engineering research and class projects.
+The certificate is open to all Duke engineering students, not just mechanical engineering majors — and this is by design. It turns out that it takes a village to build an aircraft.
+“In the days of the Wright brothers, maybe you could build a plane with just three people — but today, you need thousands of experts to make it happen,” said
+Earl Dowell,
+the William Holland Hall Distinguished Professor of MEMS. A single aerospace company might hire mechanical engineers for physical parts and propulsion, electrical engineers for electronics, civil engineers for structural analysis, and so on. To this end, the certificate allows students from a variety of engineering backgrounds to hone a technical specialty in aerospace.
+Majoring in mechanical engineering while doing the aerospace engineering certificate was perfect. It was actually one of the main reasons I chose to go to Duke.
+Noah Youkilis
+Engineer for Loads and Vibration Analysis, Airbus
+2018 MEMS and Aerospace Engineering Certificate Alum
+LinkedIn Logo
+Providing aerospace as a certificate option also offers students flexibility to continue pursuing their broader interests through their major. That’s what
+Noah Youkilis
+, a 2018 alum of the certificate program, did. Today, he’s an engineer for loads and vibration analysis at Airbus, where he works on dynamic fluid-structure stability — or how an aircraft’s structure deforms and vibrates during flight in response to the air flowing around it — for new and existing aircraft designs.
+“I was already interested in aerospace before college, but I wanted to keep my career options open,” Youkilis said. “So majoring in mechanical engineering while doing the aerospace engineering certificate was perfect. It was actually one of the main reasons I chose to go to Duke.”
+Most of the individual courses in the certificate are also open to students outside of the program. However, what makes the certificate unique is how those courses combine to reframe familiar engineering principles in an aerospace context.
+Kenneth Hall
+, the Julian Francis Abele Distinguished Professor of MEMS and aerospace certificate coordinator, gives fluid mechanics as an example. A general mechanical engineering scenario might focus on how things flow inside a pipe or other given structure. But an aeronautical scenario flips things inside out, examining the flow
+around
+a structure as it flies through the atmosphere.
+“It’s the same physics, but with slightly different applications,” Hall said. “And the idea with the certificate is that, by taking these specific combinations of classes and immersing themselves in research, students develop a mindset that lets them approach engineering problems through an aerospace lens.”
+The knowledge and skills I gained from the certificate gave me the confidence to apply for aerospace industry jobs when I graduated.
+Ava Jarell
+Mechanical Design Engineer, Pratt & Whitney
+2025 MEMS and Aerospace Engineering Certificate Alum
+LinkedIn Logo
+Ava Jarell,
+a 2025 mechanical engineering graduate, said that the certificate challenged her to take difficult but fun classes that she wouldn’t have otherwise. “It helped me discover new interests and gain background in niche subjects,” she said. She now works as a mechanical design engineer at Pratt & Whitney, where she enjoys the challenge of designing turbine seals for military jet engines.
+The certificate’s centerpiece course, Aircraft Performance and Design (ME472), was the gateway to Jarell’s love of jet engines; and she credits certificate courses and related extracurriculars with the CAD / 3D modeling abilities she has today. “The knowledge and skills I gained from the certificate gave me the confidence to apply for aerospace industry jobs when I graduated,” Jarell said.
+Youkilis (right) in front of an Airbus Beluga XL, a giant non-commercial plane that transports pieces of other Airbus planes for assembly.
+Youkilis, who is based in Bremen, Germany, also continues to apply lessons he learned from the certificate to his role at Airbus. “I was fortunate enough to take Dr. Dowell’s aeroelasticity course, which is what I do every day in my job,” he said. “And I think back to material from Dr. Hall’s unsteady aerodynamics class quite often. He encouraged us to practice solving equations with imperial units — something that doesn’t come up often in Germany, but actually came in handy recently when updating one of our solvers.”
+Youkilis also credits the certificate with directly influencing his career trajectory, as it provided him the chance to do a summer research internship at the KTH Royal Institute of Technology in Sweden. Through a connection he made there, Youkilis proceeded to intern with the German Aerospace Center (DLR) in graduate school, which helped him land his current job at Airbus.
+“Beyond the practical impacts on my career, many of the professors that taught the certificate courses had such a passion for the subject matter that bled over to their students,” Youkilis said. “I still carry that excitement with me in my work today.”
+Certificate students also get the chance to interact with industry professionals. Robert Hickman, a MEMS adjunct assistant professor who spent 27 years at The Aerospace Corporation, is the instructor for the Space Systems Design course. Michimasa Fujino, the founding president and former CEO of Honda Aircraft Company, has
+given guest lectures for ME472
+and worked directly with students.
+“Dr. Fujino, was our ‘client’ for my senior design capstone project, where our team modified an electric glider to improve its glide range and landing abilities,” Jarell said. “We had meetings with him as part of the project, and he provided a lot of valuable industry insight in terms of design and factors to consider.”
+Jarell (left) working on a Duke AERO rocket with teammates Devi Yuliarti (center) and Stratton Black (right).
+Outside of the classroom, the certificate has strong ties with
+Duke AERO
+, a student organization focused mainly on competitive rocketry. The percentage of AERO members who are also aerospace certificate students is quite large, and students can easily tie in their AERO projects with certificate coursework.
+Jarell, who was AERO’s Structures Team Co-Lead from 2024-2025, has fond memories of her time in the club. “My favorite part was getting to mentor other students on the team,” she said. “That, and building rockets of course!”
+Jarell (bottom row, third from the right) poses with the rest of the Duke AERO team at the 2025 International Rocket Engineering Competition
+.
+People who are drawn to aerospace usually have some sense of adventure.
+Earl Dowell
+William Holland Hall Distinguished Professor
+Globe Pointer Logo
+The MEMS department continues to evolve the certificate to keep up with the times, updating the curriculum to include new electives and growing their aerospace faculty through an ongoing search for new professors.
+In addition to Pratt & Whitney and Airbus, certificate alumni have worked at other aerospace giants like NASA and SpaceX.
+“People who are drawn to aerospace usually have some sense of adventure,” Dowell reflected. “They want to explore new frontiers, whether across the planet or in space.”
+For Duke students hoping to take part in that exploration, the aerospace certificate offers a place to start.
+More from MEMS
+Visit the MEMS Website
+8/24
+Trinity College of Arts & Sciences
+Duke Part of $19.8 Million NSF Investment in Polymer Network Science
+Michael Rubinstein will help lead the Duke-led research center that explores the science of polymer networks: long, repeating molecules found in a broad range of materials and products from trees to tires to plastics.
+8/3
+Research
+Duke Materials Database to Power New AI-Driven Cloud Laboratory
+Over a decade of work from the laboratory of Stefano Curtarolo will help researchers discover new materials through Georgia Tech’s new $18.1 million Programmable Cloud Laboratory.
+7/23
+Research
+DOE Funds Duke-Led AI Platform to Design Transformative DNA-Based Materials
+Duke engineers are leading a Phase 1 Genesis project funded by the Department of Energy to develop an AI platform capable of designing large-scale DNA-based materials for next generation energy technologies.

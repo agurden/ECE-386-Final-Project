@@ -1,0 +1,15 @@
+2026-27 Undergraduate Bulletin: POLSCI330 - Quantitative Political Inquiry and Evaluation (PDF page 2706)
+
+POLSCI330 - Quantitative Political Inquiry and Evaluation
+Course Description
+Theory and practice of causal inference in political science research and policy impact evaluation. Students master how to test hypotheses and evaluate the
+substantive impacts of policy treatments using regression, experimental and survey techniques. Also develop skills in software applications such as Stata and
+R. Assigned texts assist learning of both the quantitative methods and how they are applied in practice and assignments emphasize practical applications.
+Prerequisites: Statistics 101 or higher; first semester of calculus (Mathematics 21, 111L or 121).
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall Only
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+(QS) Quantitative Studies, (SS) Social Sciences

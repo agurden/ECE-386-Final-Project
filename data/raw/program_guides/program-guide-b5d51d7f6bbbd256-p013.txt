@@ -1,0 +1,54 @@
+Download Handbook (duke.app.box.com; applicability unverified) (PDF page 13)
+
+BIOMEDICAL ENGINEERING DEGREE REQUIREMENTS
+
+   As an Accreditation Board of Engineering and Technology (ABET) accredited program, BME
+   must meet core requirements in mathematics, science, and engineering. The Pratt School of
+    Engineering also sets requirements for all engineering students. To meet these, the BME
+   Department has defined specific course requirements. Sample curricula for different BME-
+    related paths are shown in Tables 1-6. Required courses are listed below.
+
+   Chemistry
+   Two courses are required for BME students. For questions about Chemistry placement, see
+    http://chem.duke.edu/undergraduate/placement-guidelines
+
+         IF:                    1st CHEMISTRY COURSE OPTION      2ND CHEMISTRY COURSE REQUIRED
+     NO AP       CHEM 101DL                 CHEM 201DL or CHEM 210DL
+     CHEM 20 AP*   CHEM 101DL or CHEM 110DL**     CHEM 201DL** or CHEM 210DL
+     CHEM 21 AP***    1st Chemistry course SATISFIED      CHEM 201DL or CHEM 210DL
+
+   *CHEM 20 is awarded for a 4 on AP CHEM and not accepted by BME.
+    ** CHEM 201DL is the only option if CHEM 110DL is taken as 1st Chemistry course.
+   ***CHEM 21 is awarded for a 5 on AP CHEM.
+
+   Physics
+   Two courses are required. At least one physics course must be taken after matriculation*, regardless
+    of AP credit.
+
+        IF:               1st PHYSICS COURSE REQUIRED:       2ND PHYSICS COURSE REQUIRED:
+     No AP credit  PHY 151L                       PHY 152L
+     PHY 25**      Satisfied with PHY 25               PHY 152L
+     PHY 26***   PHY 151L                                 Satisfied with PHY 26
+     PHY 25 & 26   Satisfied with PHY 25                 1 course required after matriculation:
+
+                                                                                                    If you are interested in 2nd major in
+                                                             Physics, follow the recommendations
+                                                       found here.
+                                                                                                              _____________________________________
+                                                                                                    If you aren’t planning a 2nd major or
+                                                      minor in physics, AND you have
+                                                               multivariable calculus credit, then take
+                                           PHY 264L (Optics & Modern Physics)
+                                                                                                              _____________________________________
+                                                                                                    If you aren’t planning a 2nd major or
+                                                      minor in physics, and you do NOT have
+                                                               multivariable calculus credit, then take
+                                                      any of the following:
+                                                >PHY 152L, or
+                                                      >any intermediate core physics
+                                                             course: PHY 361, 362D, 363, 464,
+                                                            513, or
+                                                     > a Gateway Core Physics course:
+                                                PHY 305, 320L, 380, or 414
+
+Version 2026-2027                                                                    12

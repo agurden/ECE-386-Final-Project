@@ -1,0 +1,15 @@
+2026-27 Undergraduate Bulletin: LINGUIST211 - Introduction to Computational Linguistics (PDF page 2138)
+
+LINGUIST211 - Introduction to Computational Linguistics
+Course Description
+This course will explore a range of techniques designed to help machines perform tasks involving human language. We will cover both rules-based and
+machine learning approaches for morphological, syntactic, semantic, co-reference, and discourse processing. We will also touch on issues involved in natural
+language understanding, such as cognitive and linguistic phenomena and applications that can benefit from natural language processing such as question
+answering, machine translation, and spoken language understanding.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall and/or Spring
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies, SS - (SS) Social Sciences

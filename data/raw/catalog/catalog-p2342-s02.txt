@@ -1,0 +1,13 @@
+2026-27 Undergraduate Bulletin: ME472 - Aircraft Performance (PDF page 2342)
+
+ME472 - Aircraft Performance
+Course Description
+Brief overview of the aerodynamics of wings and bodies including profile and induced drag, performance of propellers and internal combustion and gas
+turbine power plants; the power curve and implications on the performance of the aircraft in steady-state and accelerated flight included power required,
+airspeeds to fly, takeoff and landing performance, performance of aircraft in turning flight; introduction to the conceptual design of new aircraft. Co-requisite:
+Mechanical Engineering 336L.
+Grading Basis
+Graded
+Units
+Min Units:                               Max Units:
+1                                                               1

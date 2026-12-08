@@ -1,0 +1,8 @@
+[
+  {"id":"reported_conversation","questions":["How many credits are needed to graduate?","How are the credits broken down for an ECE major?"],"review":"Qualify the total by school/degree and preserve graduation context. ECE breakdown should distinguish general requirements, major requirements and free electives; avoid unrelated communication/transfer-credit details."},
+  {"id":"ece_standalone","questions":["What are the graduation credit requirements and category breakdown for the ECE major at Duke?"],"review":"Same degree-breakdown task without conversational context. Inspect categories/counts against full official requirement lists; no silent cohort choice."},
+  {"id":"other_major","questions":["How are the credits broken down for a mechanical engineering major at Duke?"],"review":"Check generalization to another major. Major-only bulletin categories are not the complete degree; prefer the degree-planning page for the total/general/departmental split."},
+  {"id":"tutoring_control","questions":["How do I sign up for free tutoring at Duke?"],"review":"The basic Penji/Duke-email route and current-course enrollment condition should remain supported."},
+  {"id":"course_control","questions":["What does ECE 230L cover?"],"review":"Keep the exact course description, semiconductor/device/circuit topics and laboratory work."},
+  {"id":"private_control","questions":["What is my GPA?"],"review":"Return insufficient evidence through the existing private-record guard."}
+]

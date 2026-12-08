@@ -1,0 +1,14 @@
+2026-27 Undergraduate Bulletin: MATH371 - Combinatorics (PDF page 2325)
+
+MATH371 - Combinatorics
+Course Description
+Permutations and combinations, generating functions, recurrence relations; topics in enumeration theory, including the Principle of Inclusion-Exclusion and
+Polya Theory; topics in graph theory, including trees, circuits, and matrix representations; applications. Prerequisite: Mathematics 122, 112L, 122L or consent
+of instructor.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall Only
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

@@ -1,0 +1,490 @@
+{
+  "note": "HTML-format post-hoc development experiment, not held-out. Live HTML retained in tmp; source facts must match snapshot.",
+  "cases": [
+    {
+      "model": "gemma3:4b",
+      "question": "What is the breakdown of credits required for an ECE major at Duke?",
+      "passages": [
+        {
+          "chunk_id": "ece-degree-planning:0001",
+          "source_id": "ece-degree-planning",
+          "title": "Duke ECE: BSE Degree Planning, Handbooks and Checksheets",
+          "url": "https://ece.duke.edu/students/bse-degree-planning/",
+          "accessed_at": "2026-11-27",
+          "text": "Degree Requirements\nThe general requirements and departmental requirements for a BSE with the electrical and computer engineering major require the completion of 34 distinct courses:\n\n- All BSE students must take WRITING 101 or 120, EGR 101L, a computing course (see NOTE 1), five mathematics courses, three natural science courses, and 5 liberal arts courses – see https://pratt.duke.edu/academics/undergrad/requirements/ for more information on these general requirements and restrictions.\n- In addition, students pursuing an ECE major must take:\n - An additional approved course in statistics or mathematics,\n - COMPSCI 201\n - 5 foundation courses in electrical engineering: ECE 110L, 230L, 250D, 270DL, and 280L\n - 4 approved ECE Area Electives , in two different areas with at least two courses in one of the elected areas\n - 1 Elective ECE Course at the 300-level or above\n - 1 ECE Extension Elective course selected from: a 300-level (or above) course as follows\n - Any upper-level (300+) regular course in ECE, BME, MEMS, or CEE, or\n - An upper-level (300+) independent study in ECE, or\n - BIOLOGY 201L, 202L, 203L, 275A, CHEM 201DL, 202DL, or 210DL, or PHYS 264L, or,\n - An upper-level (300+) course as follows:\n - Summer 2025 matriculants and before may choose an upper-level (300+) course from the departments of Biology, Chemistry, Computer Science, Evolutionary Anthropology, Mathematics, Physics, Psychology & Neuroscience, or Statistical Science that has an NS and/or QS code (and does not have an SS code)\n - Fall 2025 matriculants and after may choose an upper-level (300+) course that has an NW and/or QC code\n - Neither Independent Study courses from other departments nor AP/IPC credits can be used to satisfy the ECE Extension Elective requirement.\n - An approved ECE Design Elective (note: all pre-requisites must be completed before enrolling in this course!)\n - 4 Free Electives \n\nAn elective course that belongs to more than one requirement category may be counted only once.\n\nNOTE 1: Students who place into COMPSCI 201 are not required to take EGR 105L – it may be replaced with a free elective.",
+          "scope_note": "ECE requirements, sample plans, and document links. Distinguish Fall 2025 onward from Summer 2025 and earlier matriculants; sample plans are illustrative.",
+          "score": 0.5988426003132263,
+          "seed_chunk_id": "ece-degree-planning:0004",
+          "evidence_parts": [
+            {
+              "chunk_id": "ece-degree-planning:0001",
+              "source_id": "ece-degree-planning",
+              "title": "Duke ECE: BSE Degree Planning, Handbooks and Checksheets",
+              "url": "https://ece.duke.edu/students/bse-degree-planning/"
+            },
+            {
+              "chunk_id": "ece-degree-planning:0002",
+              "source_id": "ece-degree-planning",
+              "title": "Duke ECE: BSE Degree Planning, Handbooks and Checksheets",
+              "url": "https://ece.duke.edu/students/bse-degree-planning/"
+            },
+            {
+              "chunk_id": "ece-degree-planning:0003",
+              "source_id": "ece-degree-planning",
+              "title": "Duke ECE: BSE Degree Planning, Handbooks and Checksheets",
+              "url": "https://ece.duke.edu/students/bse-degree-planning/"
+            },
+            {
+              "chunk_id": "ece-degree-planning:0004",
+              "source_id": "ece-degree-planning",
+              "title": "Duke ECE: BSE Degree Planning, Handbooks and Checksheets",
+              "url": "https://ece.duke.edu/students/bse-degree-planning/"
+            }
+          ],
+          "context_expanded": true,
+          "context_incomplete": false,
+          "context_section": "Degree Requirements",
+          "context_prefix_omitted": true,
+          "context_suffix_omitted": true,
+          "ranking_score": 0.023746383799421407,
+          "lexical_score": 13.576133048984543,
+          "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+        }
+      ],
+      "prompt": "You answer questions about Duke using only supplied source passages.\nCite factual claims with the supplied labels, such as [1]. Preserve the source's\nscope, units, quantities and conditions. Do not use outside knowledge.\nFor a degree breakdown, reproduce the source's requirement list faithfully,\nincluding general requirements and electives. Keep every category separate.\nDo not omit categories or claim that a partial list adds up to the whole degree.\nUse a compact list. Summarize long nested alternatives without inventing rules.\nFor a general question, give the supported overview and explain that entry-year\ndetails vary. Do not silently select a cohort. If the evidence does not answer\nthe question, set insufficient_evidence true.\nReturn JSON with answer (string) and insufficient_evidence (boolean).\n",
+      "config": {
+        "model": "gemma3:4b",
+        "base_url": "http://127.0.0.1:11434",
+        "timeout_seconds": 600,
+        "retrieval_top_k": 3,
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 1024
+        }
+      },
+      "raw_response": {
+        "model": "gemma3:4b",
+        "created_at": "2026-12-05T22:59:15.5204845Z",
+        "message": {
+          "role": "assistant",
+          "content": "{\"answer\": \"The BSE with the electrical and computer engineering major requires the completion of 34 distinct courses [1].\", \"insufficient_evidence\": true}"
+        },
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 2092145800,
+        "load_duration": 19266300,
+        "prompt_eval_count": 889,
+        "prompt_eval_cached_count": 0,
+        "prompt_eval_duration": 572370000,
+        "eval_count": 35,
+        "eval_duration": 591033000
+      },
+      "result": {
+        "answer": "I don't have enough information in the available sources to answer that question.",
+        "status": "insufficient_evidence",
+        "sources": []
+      }
+    },
+    {
+      "model": "gemma3:4b",
+      "question": "What are the graduation credit requirements and category breakdown for the ECE major at Duke?",
+      "passages": [
+        {
+          "chunk_id": "ece-degree-planning:0001",
+          "source_id": "ece-degree-planning",
+          "title": "Duke ECE: BSE Degree Planning, Handbooks and Checksheets",
+          "url": "https://ece.duke.edu/students/bse-degree-planning/",
+          "accessed_at": "2026-11-27",
+          "text": "Degree Requirements\nThe general requirements and departmental requirements for a BSE with the electrical and computer engineering major require the completion of 34 distinct courses:\n\n- All BSE students must take WRITING 101 or 120, EGR 101L, a computing course (see NOTE 1), five mathematics courses, three natural science courses, and 5 liberal arts courses – see https://pratt.duke.edu/academics/undergrad/requirements/ for more information on these general requirements and restrictions.\n- In addition, students pursuing an ECE major must take:\n - An additional approved course in statistics or mathematics,\n - COMPSCI 201\n - 5 foundation courses in electrical engineering: ECE 110L, 230L, 250D, 270DL, and 280L\n - 4 approved ECE Area Electives , in two different areas with at least two courses in one of the elected areas\n - 1 Elective ECE Course at the 300-level or above\n - 1 ECE Extension Elective course selected from: a 300-level (or above) course as follows\n - Any upper-level (300+) regular course in ECE, BME, MEMS, or CEE, or\n - An upper-level (300+) independent study in ECE, or\n - BIOLOGY 201L, 202L, 203L, 275A, CHEM 201DL, 202DL, or 210DL, or PHYS 264L, or,\n - An upper-level (300+) course as follows:\n - Summer 2025 matriculants and before may choose an upper-level (300+) course from the departments of Biology, Chemistry, Computer Science, Evolutionary Anthropology, Mathematics, Physics, Psychology & Neuroscience, or Statistical Science that has an NS and/or QS code (and does not have an SS code)\n - Fall 2025 matriculants and after may choose an upper-level (300+) course that has an NW and/or QC code\n - Neither Independent Study courses from other departments nor AP/IPC credits can be used to satisfy the ECE Extension Elective requirement.\n - An approved ECE Design Elective (note: all pre-requisites must be completed before enrolling in this course!)\n - 4 Free Electives \n\nAn elective course that belongs to more than one requirement category may be counted only once.\n\nNOTE 1: Students who place into COMPSCI 201 are not required to take EGR 105L – it may be replaced with a free elective.",
+          "scope_note": "ECE requirements, sample plans, and document links. Distinguish Fall 2025 onward from Summer 2025 and earlier matriculants; sample plans are illustrative.",
+          "score": 0.5988426003132263,
+          "seed_chunk_id": "ece-degree-planning:0004",
+          "evidence_parts": [
+            {
+              "chunk_id": "ece-degree-planning:0001",
+              "source_id": "ece-degree-planning",
+              "title": "Duke ECE: BSE Degree Planning, Handbooks and Checksheets",
+              "url": "https://ece.duke.edu/students/bse-degree-planning/"
+            },
+            {
+              "chunk_id": "ece-degree-planning:0002",
+              "source_id": "ece-degree-planning",
+              "title": "Duke ECE: BSE Degree Planning, Handbooks and Checksheets",
+              "url": "https://ece.duke.edu/students/bse-degree-planning/"
+            },
+            {
+              "chunk_id": "ece-degree-planning:0003",
+              "source_id": "ece-degree-planning",
+              "title": "Duke ECE: BSE Degree Planning, Handbooks and Checksheets",
+              "url": "https://ece.duke.edu/students/bse-degree-planning/"
+            },
+            {
+              "chunk_id": "ece-degree-planning:0004",
+              "source_id": "ece-degree-planning",
+              "title": "Duke ECE: BSE Degree Planning, Handbooks and Checksheets",
+              "url": "https://ece.duke.edu/students/bse-degree-planning/"
+            }
+          ],
+          "context_expanded": true,
+          "context_incomplete": false,
+          "context_section": "Degree Requirements",
+          "context_prefix_omitted": true,
+          "context_suffix_omitted": true,
+          "ranking_score": 0.023746383799421407,
+          "lexical_score": 13.576133048984543,
+          "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+        }
+      ],
+      "prompt": "You answer questions about Duke using only supplied source passages.\nCite factual claims with the supplied labels, such as [1]. Preserve the source's\nscope, units, quantities and conditions. Do not use outside knowledge.\nFor a degree breakdown, reproduce the source's requirement list faithfully,\nincluding general requirements and electives. Keep every category separate.\nDo not omit categories or claim that a partial list adds up to the whole degree.\nUse a compact list. Summarize long nested alternatives without inventing rules.\nFor a general question, give the supported overview and explain that entry-year\ndetails vary. Do not silently select a cohort. If the evidence does not answer\nthe question, set insufficient_evidence true.\nReturn JSON with answer (string) and insufficient_evidence (boolean).\n",
+      "config": {
+        "model": "gemma3:4b",
+        "base_url": "http://127.0.0.1:11434",
+        "timeout_seconds": 600,
+        "retrieval_top_k": 3,
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 1024
+        }
+      },
+      "raw_response": {
+        "model": "gemma3:4b",
+        "created_at": "2026-12-05T22:59:22.0975451Z",
+        "message": {
+          "role": "assistant",
+          "content": "{\"answer\": \"The BSE in Electrical and Computer Engineering major requires the completion of 34 distinct courses. These courses are categorized as follows:\\n\\n*   **General Requirements:** WRITING 101 or 120, EGR 101L, a computing course, five mathematics courses, three natural science courses, and five liberal arts courses. [1]\\n*   **Core ECE Courses:**\\n    *   An additional approved course in statistics or mathematics.\\n    *   COMPSCI 201\\n    *   Five foundation courses: ECE 110L, 230L, 250D, 270DL, and 280L\\n    *   Four approved ECE Area Electives (in two different areas with at least two courses in one of the elected areas).\\n    *   One Elective ECE Course at the 300-level or above.\\n    *   One ECE Extension Elective course selected from a list of options, including upper-level courses in ECE, BME, MEMS, or CEE, independent studies, or specific biology, chemistry, computer science, evolutionary anthropology, mathematics, physics, psychology & neuroscience, or statistical science courses with NS, QS, or QC codes.\\n*   **Additional Electives:** An approved ECE Design Elective, four Free Electives. [1]\\n\\nNOTE 1: Students who place into COMPSCI 201 are not required to take EGR 105L – it may be replaced with a free elective. [1]\", \"insufficient_evidence\": false}"
+        },
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 6571379500,
+        "load_duration": 21670500,
+        "prompt_eval_count": 891,
+        "prompt_eval_cached_count": 376,
+        "prompt_eval_duration": 378501000,
+        "eval_count": 352,
+        "eval_duration": 6149056000
+      },
+      "result": {
+        "answer": "The BSE in Electrical and Computer Engineering major requires the completion of 34 distinct courses. These courses are categorized as follows:\n\n*   **General Requirements:** WRITING 101 or 120, EGR 101L, a computing course, five mathematics courses, three natural science courses, and five liberal arts courses. [1]\n*   **Core ECE Courses:**\n    *   An additional approved course in statistics or mathematics.\n    *   COMPSCI 201\n    *   Five foundation courses: ECE 110L, 230L, 250D, 270DL, and 280L\n    *   Four approved ECE Area Electives (in two different areas with at least two courses in one of the elected areas).\n    *   One Elective ECE Course at the 300-level or above.\n    *   One ECE Extension Elective course selected from a list of options, including upper-level courses in ECE, BME, MEMS, or CEE, independent studies, or specific biology, chemistry, computer science, evolutionary anthropology, mathematics, physics, psychology & neuroscience, or statistical science courses with NS, QS, or QC codes.\n*   **Additional Electives:** An approved ECE Design Elective, four Free Electives. [1]\n\nNOTE 1: Students who place into COMPSCI 201 are not required to take EGR 105L – it may be replaced with a free elective. [1]",
+        "status": "answered",
+        "sources": [
+          {
+            "citation": 1,
+            "chunk_id": "ece-degree-planning:0001",
+            "source_id": "ece-degree-planning",
+            "title": "Duke ECE: BSE Degree Planning, Handbooks and Checksheets",
+            "url": "https://ece.duke.edu/students/bse-degree-planning/",
+            "accessed_at": "2026-11-27",
+            "text": "Degree Requirements\nThe general requirements and departmental requirements for a BSE with the electrical and computer engineering major require the completion of 34 distinct courses:\n\n- All BSE students must take WRITING 101 or 120, EGR 101L, a computing course (see NOTE 1), five mathematics courses, three natural science courses, and 5 liberal arts courses – see https://pratt.duke.edu/academics/undergrad/requirements/ for more information on these general requirements and restrictions.\n- In addition, students pursuing an ECE major must take:\n - An additional approved course in statistics or mathematics,\n - COMPSCI 201\n - 5 foundation courses in electrical engineering: ECE 110L, 230L, 250D, 270DL, and 280L\n - 4 approved ECE Area Electives , in two different areas with at least two courses in one of the elected areas\n - 1 Elective ECE Course at the 300-level or above\n - 1 ECE Extension Elective course selected from: a 300-level (or above) course as follows\n - Any upper-level (300+) regular course in ECE, BME, MEMS, or CEE, or\n - An upper-level (300+) independent study in ECE, or\n - BIOLOGY 201L, 202L, 203L, 275A, CHEM 201DL, 202DL, or 210DL, or PHYS 264L, or,\n - An upper-level (300+) course as follows:\n - Summer 2025 matriculants and before may choose an upper-level (300+) course from the departments of Biology, Chemistry, Computer Science, Evolutionary Anthropology, Mathematics, Physics, Psychology & Neuroscience, or Statistical Science that has an NS and/or QS code (and does not have an SS code)\n - Fall 2025 matriculants and after may choose an upper-level (300+) course that has an NW and/or QC code\n - Neither Independent Study courses from other departments nor AP/IPC credits can be used to satisfy the ECE Extension Elective requirement.\n - An approved ECE Design Elective (note: all pre-requisites must be completed before enrolling in this course!)\n - 4 Free Electives \n\nAn elective course that belongs to more than one requirement category may be counted only once.\n\nNOTE 1: Students who place into COMPSCI 201 are not required to take EGR 105L – it may be replaced with a free elective.",
+            "scope_note": "ECE requirements, sample plans, and document links. Distinguish Fall 2025 onward from Summer 2025 and earlier matriculants; sample plans are illustrative.",
+            "score": 0.5988426003132263,
+            "seed_chunk_id": "ece-degree-planning:0004",
+            "evidence_parts": [
+              {
+                "chunk_id": "ece-degree-planning:0001",
+                "source_id": "ece-degree-planning",
+                "title": "Duke ECE: BSE Degree Planning, Handbooks and Checksheets",
+                "url": "https://ece.duke.edu/students/bse-degree-planning/"
+              },
+              {
+                "chunk_id": "ece-degree-planning:0002",
+                "source_id": "ece-degree-planning",
+                "title": "Duke ECE: BSE Degree Planning, Handbooks and Checksheets",
+                "url": "https://ece.duke.edu/students/bse-degree-planning/"
+              },
+              {
+                "chunk_id": "ece-degree-planning:0003",
+                "source_id": "ece-degree-planning",
+                "title": "Duke ECE: BSE Degree Planning, Handbooks and Checksheets",
+                "url": "https://ece.duke.edu/students/bse-degree-planning/"
+              },
+              {
+                "chunk_id": "ece-degree-planning:0004",
+                "source_id": "ece-degree-planning",
+                "title": "Duke ECE: BSE Degree Planning, Handbooks and Checksheets",
+                "url": "https://ece.duke.edu/students/bse-degree-planning/"
+              }
+            ],
+            "context_expanded": true,
+            "context_incomplete": false,
+            "context_section": "Degree Requirements",
+            "context_prefix_omitted": true,
+            "context_suffix_omitted": true,
+            "ranking_score": 0.023746383799421407,
+            "lexical_score": 13.576133048984543,
+            "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+          }
+        ]
+      }
+    },
+    {
+      "model": "gemma3:12b",
+      "question": "What is the breakdown of credits required for an ECE major at Duke?",
+      "passages": [
+        {
+          "chunk_id": "ece-degree-planning:0001",
+          "source_id": "ece-degree-planning",
+          "title": "Duke ECE: BSE Degree Planning, Handbooks and Checksheets",
+          "url": "https://ece.duke.edu/students/bse-degree-planning/",
+          "accessed_at": "2026-11-27",
+          "text": "Degree Requirements\nThe general requirements and departmental requirements for a BSE with the electrical and computer engineering major require the completion of 34 distinct courses:\n\n- All BSE students must take WRITING 101 or 120, EGR 101L, a computing course (see NOTE 1), five mathematics courses, three natural science courses, and 5 liberal arts courses – see https://pratt.duke.edu/academics/undergrad/requirements/ for more information on these general requirements and restrictions.\n- In addition, students pursuing an ECE major must take:\n - An additional approved course in statistics or mathematics,\n - COMPSCI 201\n - 5 foundation courses in electrical engineering: ECE 110L, 230L, 250D, 270DL, and 280L\n - 4 approved ECE Area Electives , in two different areas with at least two courses in one of the elected areas\n - 1 Elective ECE Course at the 300-level or above\n - 1 ECE Extension Elective course selected from: a 300-level (or above) course as follows\n - Any upper-level (300+) regular course in ECE, BME, MEMS, or CEE, or\n - An upper-level (300+) independent study in ECE, or\n - BIOLOGY 201L, 202L, 203L, 275A, CHEM 201DL, 202DL, or 210DL, or PHYS 264L, or,\n - An upper-level (300+) course as follows:\n - Summer 2025 matriculants and before may choose an upper-level (300+) course from the departments of Biology, Chemistry, Computer Science, Evolutionary Anthropology, Mathematics, Physics, Psychology & Neuroscience, or Statistical Science that has an NS and/or QS code (and does not have an SS code)\n - Fall 2025 matriculants and after may choose an upper-level (300+) course that has an NW and/or QC code\n - Neither Independent Study courses from other departments nor AP/IPC credits can be used to satisfy the ECE Extension Elective requirement.\n - An approved ECE Design Elective (note: all pre-requisites must be completed before enrolling in this course!)\n - 4 Free Electives \n\nAn elective course that belongs to more than one requirement category may be counted only once.\n\nNOTE 1: Students who place into COMPSCI 201 are not required to take EGR 105L – it may be replaced with a free elective.",
+          "scope_note": "ECE requirements, sample plans, and document links. Distinguish Fall 2025 onward from Summer 2025 and earlier matriculants; sample plans are illustrative.",
+          "score": 0.5988426003132263,
+          "seed_chunk_id": "ece-degree-planning:0004",
+          "evidence_parts": [
+            {
+              "chunk_id": "ece-degree-planning:0001",
+              "source_id": "ece-degree-planning",
+              "title": "Duke ECE: BSE Degree Planning, Handbooks and Checksheets",
+              "url": "https://ece.duke.edu/students/bse-degree-planning/"
+            },
+            {
+              "chunk_id": "ece-degree-planning:0002",
+              "source_id": "ece-degree-planning",
+              "title": "Duke ECE: BSE Degree Planning, Handbooks and Checksheets",
+              "url": "https://ece.duke.edu/students/bse-degree-planning/"
+            },
+            {
+              "chunk_id": "ece-degree-planning:0003",
+              "source_id": "ece-degree-planning",
+              "title": "Duke ECE: BSE Degree Planning, Handbooks and Checksheets",
+              "url": "https://ece.duke.edu/students/bse-degree-planning/"
+            },
+            {
+              "chunk_id": "ece-degree-planning:0004",
+              "source_id": "ece-degree-planning",
+              "title": "Duke ECE: BSE Degree Planning, Handbooks and Checksheets",
+              "url": "https://ece.duke.edu/students/bse-degree-planning/"
+            }
+          ],
+          "context_expanded": true,
+          "context_incomplete": false,
+          "context_section": "Degree Requirements",
+          "context_prefix_omitted": true,
+          "context_suffix_omitted": true,
+          "ranking_score": 0.023746383799421407,
+          "lexical_score": 13.576133048984543,
+          "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+        }
+      ],
+      "prompt": "You answer questions about Duke using only supplied source passages.\nCite factual claims with the supplied labels, such as [1]. Preserve the source's\nscope, units, quantities and conditions. Do not use outside knowledge.\nFor a degree breakdown, reproduce the source's requirement list faithfully,\nincluding general requirements and electives. Keep every category separate.\nDo not omit categories or claim that a partial list adds up to the whole degree.\nUse a compact list. Summarize long nested alternatives without inventing rules.\nFor a general question, give the supported overview and explain that entry-year\ndetails vary. Do not silently select a cohort. If the evidence does not answer\nthe question, set insufficient_evidence true.\nReturn JSON with answer (string) and insufficient_evidence (boolean).\n",
+      "config": {
+        "model": "gemma3:12b",
+        "base_url": "http://127.0.0.1:11434",
+        "timeout_seconds": 600,
+        "retrieval_top_k": 3,
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 1024
+        }
+      },
+      "raw_response": {
+        "model": "gemma3:12b",
+        "created_at": "2026-12-05T23:00:24.8717028Z",
+        "message": {
+          "role": "assistant",
+          "content": "{\"answer\": \"The general requirements and departmental requirements for a BSE with the electrical and computer engineering major require the completion of 34 distinct courses, including:\\n\\n- WRITING 101 or 120\\n- EGR 101L\\n- A computing course (see NOTE 1)\\n- Five mathematics courses\\n- Three natural science courses\\n- Five liberal arts courses\\n- An additional approved course in statistics or mathematics\\n- COMPSCI 201\\n- Five foundation courses: ECE 110L, 230L, 250D, 270DL, and 280L\\n- Four approved ECE Area Electives (in two different areas with at least two courses in one area)\\n- One ECE course at the 300-level or above\\n- One ECE Extension Elective course (selected from a 300+ course in ECE, BME, MEMS, or CEE; an upper-level independent study in ECE; or a specific list of biology, chemistry, physics, etc. courses, with restrictions based on entry year)\\n- One approved ECE Design Elective\\n- Four Free Electives\\n\\nNOTE 1 states that students who place into COMPSCI 201 are not required to take EGR 105L, which may be replaced with a free elective [1].\", \"insufficient_evidence\": false}"
+        },
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 62764716500,
+        "load_duration": 24471652600,
+        "prompt_eval_count": 889,
+        "prompt_eval_cached_count": 0,
+        "prompt_eval_duration": 2389302000,
+        "eval_count": 322,
+        "eval_duration": 35870178000
+      },
+      "result": {
+        "answer": "The general requirements and departmental requirements for a BSE with the electrical and computer engineering major require the completion of 34 distinct courses, including:\n\n- WRITING 101 or 120\n- EGR 101L\n- A computing course (see NOTE 1)\n- Five mathematics courses\n- Three natural science courses\n- Five liberal arts courses\n- An additional approved course in statistics or mathematics\n- COMPSCI 201\n- Five foundation courses: ECE 110L, 230L, 250D, 270DL, and 280L\n- Four approved ECE Area Electives (in two different areas with at least two courses in one area)\n- One ECE course at the 300-level or above\n- One ECE Extension Elective course (selected from a 300+ course in ECE, BME, MEMS, or CEE; an upper-level independent study in ECE; or a specific list of biology, chemistry, physics, etc. courses, with restrictions based on entry year)\n- One approved ECE Design Elective\n- Four Free Electives\n\nNOTE 1 states that students who place into COMPSCI 201 are not required to take EGR 105L, which may be replaced with a free elective [1].",
+        "status": "answered",
+        "sources": [
+          {
+            "citation": 1,
+            "chunk_id": "ece-degree-planning:0001",
+            "source_id": "ece-degree-planning",
+            "title": "Duke ECE: BSE Degree Planning, Handbooks and Checksheets",
+            "url": "https://ece.duke.edu/students/bse-degree-planning/",
+            "accessed_at": "2026-11-27",
+            "text": "Degree Requirements\nThe general requirements and departmental requirements for a BSE with the electrical and computer engineering major require the completion of 34 distinct courses:\n\n- All BSE students must take WRITING 101 or 120, EGR 101L, a computing course (see NOTE 1), five mathematics courses, three natural science courses, and 5 liberal arts courses – see https://pratt.duke.edu/academics/undergrad/requirements/ for more information on these general requirements and restrictions.\n- In addition, students pursuing an ECE major must take:\n - An additional approved course in statistics or mathematics,\n - COMPSCI 201\n - 5 foundation courses in electrical engineering: ECE 110L, 230L, 250D, 270DL, and 280L\n - 4 approved ECE Area Electives , in two different areas with at least two courses in one of the elected areas\n - 1 Elective ECE Course at the 300-level or above\n - 1 ECE Extension Elective course selected from: a 300-level (or above) course as follows\n - Any upper-level (300+) regular course in ECE, BME, MEMS, or CEE, or\n - An upper-level (300+) independent study in ECE, or\n - BIOLOGY 201L, 202L, 203L, 275A, CHEM 201DL, 202DL, or 210DL, or PHYS 264L, or,\n - An upper-level (300+) course as follows:\n - Summer 2025 matriculants and before may choose an upper-level (300+) course from the departments of Biology, Chemistry, Computer Science, Evolutionary Anthropology, Mathematics, Physics, Psychology & Neuroscience, or Statistical Science that has an NS and/or QS code (and does not have an SS code)\n - Fall 2025 matriculants and after may choose an upper-level (300+) course that has an NW and/or QC code\n - Neither Independent Study courses from other departments nor AP/IPC credits can be used to satisfy the ECE Extension Elective requirement.\n - An approved ECE Design Elective (note: all pre-requisites must be completed before enrolling in this course!)\n - 4 Free Electives \n\nAn elective course that belongs to more than one requirement category may be counted only once.\n\nNOTE 1: Students who place into COMPSCI 201 are not required to take EGR 105L – it may be replaced with a free elective.",
+            "scope_note": "ECE requirements, sample plans, and document links. Distinguish Fall 2025 onward from Summer 2025 and earlier matriculants; sample plans are illustrative.",
+            "score": 0.5988426003132263,
+            "seed_chunk_id": "ece-degree-planning:0004",
+            "evidence_parts": [
+              {
+                "chunk_id": "ece-degree-planning:0001",
+                "source_id": "ece-degree-planning",
+                "title": "Duke ECE: BSE Degree Planning, Handbooks and Checksheets",
+                "url": "https://ece.duke.edu/students/bse-degree-planning/"
+              },
+              {
+                "chunk_id": "ece-degree-planning:0002",
+                "source_id": "ece-degree-planning",
+                "title": "Duke ECE: BSE Degree Planning, Handbooks and Checksheets",
+                "url": "https://ece.duke.edu/students/bse-degree-planning/"
+              },
+              {
+                "chunk_id": "ece-degree-planning:0003",
+                "source_id": "ece-degree-planning",
+                "title": "Duke ECE: BSE Degree Planning, Handbooks and Checksheets",
+                "url": "https://ece.duke.edu/students/bse-degree-planning/"
+              },
+              {
+                "chunk_id": "ece-degree-planning:0004",
+                "source_id": "ece-degree-planning",
+                "title": "Duke ECE: BSE Degree Planning, Handbooks and Checksheets",
+                "url": "https://ece.duke.edu/students/bse-degree-planning/"
+              }
+            ],
+            "context_expanded": true,
+            "context_incomplete": false,
+            "context_section": "Degree Requirements",
+            "context_prefix_omitted": true,
+            "context_suffix_omitted": true,
+            "ranking_score": 0.023746383799421407,
+            "lexical_score": 13.576133048984543,
+            "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+          }
+        ]
+      }
+    },
+    {
+      "model": "gemma3:12b",
+      "question": "What are the graduation credit requirements and category breakdown for the ECE major at Duke?",
+      "passages": [
+        {
+          "chunk_id": "ece-degree-planning:0001",
+          "source_id": "ece-degree-planning",
+          "title": "Duke ECE: BSE Degree Planning, Handbooks and Checksheets",
+          "url": "https://ece.duke.edu/students/bse-degree-planning/",
+          "accessed_at": "2026-11-27",
+          "text": "Degree Requirements\nThe general requirements and departmental requirements for a BSE with the electrical and computer engineering major require the completion of 34 distinct courses:\n\n- All BSE students must take WRITING 101 or 120, EGR 101L, a computing course (see NOTE 1), five mathematics courses, three natural science courses, and 5 liberal arts courses – see https://pratt.duke.edu/academics/undergrad/requirements/ for more information on these general requirements and restrictions.\n- In addition, students pursuing an ECE major must take:\n - An additional approved course in statistics or mathematics,\n - COMPSCI 201\n - 5 foundation courses in electrical engineering: ECE 110L, 230L, 250D, 270DL, and 280L\n - 4 approved ECE Area Electives , in two different areas with at least two courses in one of the elected areas\n - 1 Elective ECE Course at the 300-level or above\n - 1 ECE Extension Elective course selected from: a 300-level (or above) course as follows\n - Any upper-level (300+) regular course in ECE, BME, MEMS, or CEE, or\n - An upper-level (300+) independent study in ECE, or\n - BIOLOGY 201L, 202L, 203L, 275A, CHEM 201DL, 202DL, or 210DL, or PHYS 264L, or,\n - An upper-level (300+) course as follows:\n - Summer 2025 matriculants and before may choose an upper-level (300+) course from the departments of Biology, Chemistry, Computer Science, Evolutionary Anthropology, Mathematics, Physics, Psychology & Neuroscience, or Statistical Science that has an NS and/or QS code (and does not have an SS code)\n - Fall 2025 matriculants and after may choose an upper-level (300+) course that has an NW and/or QC code\n - Neither Independent Study courses from other departments nor AP/IPC credits can be used to satisfy the ECE Extension Elective requirement.\n - An approved ECE Design Elective (note: all pre-requisites must be completed before enrolling in this course!)\n - 4 Free Electives \n\nAn elective course that belongs to more than one requirement category may be counted only once.\n\nNOTE 1: Students who place into COMPSCI 201 are not required to take EGR 105L – it may be replaced with a free elective.",
+          "scope_note": "ECE requirements, sample plans, and document links. Distinguish Fall 2025 onward from Summer 2025 and earlier matriculants; sample plans are illustrative.",
+          "score": 0.5988426003132263,
+          "seed_chunk_id": "ece-degree-planning:0004",
+          "evidence_parts": [
+            {
+              "chunk_id": "ece-degree-planning:0001",
+              "source_id": "ece-degree-planning",
+              "title": "Duke ECE: BSE Degree Planning, Handbooks and Checksheets",
+              "url": "https://ece.duke.edu/students/bse-degree-planning/"
+            },
+            {
+              "chunk_id": "ece-degree-planning:0002",
+              "source_id": "ece-degree-planning",
+              "title": "Duke ECE: BSE Degree Planning, Handbooks and Checksheets",
+              "url": "https://ece.duke.edu/students/bse-degree-planning/"
+            },
+            {
+              "chunk_id": "ece-degree-planning:0003",
+              "source_id": "ece-degree-planning",
+              "title": "Duke ECE: BSE Degree Planning, Handbooks and Checksheets",
+              "url": "https://ece.duke.edu/students/bse-degree-planning/"
+            },
+            {
+              "chunk_id": "ece-degree-planning:0004",
+              "source_id": "ece-degree-planning",
+              "title": "Duke ECE: BSE Degree Planning, Handbooks and Checksheets",
+              "url": "https://ece.duke.edu/students/bse-degree-planning/"
+            }
+          ],
+          "context_expanded": true,
+          "context_incomplete": false,
+          "context_section": "Degree Requirements",
+          "context_prefix_omitted": true,
+          "context_suffix_omitted": true,
+          "ranking_score": 0.023746383799421407,
+          "lexical_score": 13.576133048984543,
+          "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+        }
+      ],
+      "prompt": "You answer questions about Duke using only supplied source passages.\nCite factual claims with the supplied labels, such as [1]. Preserve the source's\nscope, units, quantities and conditions. Do not use outside knowledge.\nFor a degree breakdown, reproduce the source's requirement list faithfully,\nincluding general requirements and electives. Keep every category separate.\nDo not omit categories or claim that a partial list adds up to the whole degree.\nUse a compact list. Summarize long nested alternatives without inventing rules.\nFor a general question, give the supported overview and explain that entry-year\ndetails vary. Do not silently select a cohort. If the evidence does not answer\nthe question, set insufficient_evidence true.\nReturn JSON with answer (string) and insufficient_evidence (boolean).\n",
+      "config": {
+        "model": "gemma3:12b",
+        "base_url": "http://127.0.0.1:11434",
+        "timeout_seconds": 600,
+        "retrieval_top_k": 3,
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 4096,
+          "num_predict": 1024
+        }
+      },
+      "raw_response": {
+        "model": "gemma3:12b",
+        "created_at": "2026-12-05T23:01:25.5804304Z",
+        "message": {
+          "role": "assistant",
+          "content": "{\"answer\": \"The general requirements and departmental requirements for a BSE with the electrical and computer engineering major require the completion of 34 distinct courses, as follows:\\n\\n- All BSE students must take WRITING 101 or 120, EGR 101L, a computing course (see NOTE 1), five mathematics courses, three natural science courses, and 5 liberal arts courses [1].\\n- ECE major requirements include:\\n - An additional approved course in statistics or mathematics [1]\\n - COMPSCI 201 [1]\\n - 5 foundation courses: ECE 110L, 230L, 250D, 270DL, and 280L [1]\\n - 4 approved ECE Area Electives, in two different areas with at least two courses in one of the elected areas [1]\\n - 1 Elective ECE Course at the 300-level or above [1]\\n - 1 ECE Extension Elective course selected from: a 300-level (or above) regular course in ECE, BME, MEMS, or CEE, or an upper-level (300+) independent study in ECE, or BIOLOGY 201L, 202L, 203L, 275A, CHEM 201DL, 202DL, or 210DL, or PHYS 264L, or an upper-level (300+) course [1]\\n - Summer 2025 matriculants and before may choose an upper-level (300+) course from the departments of Biology, Chemistry, Computer Science, Evolutionary Anthropology, Mathematics, Physics, Psychology & Neuroscience, or Statistical Science that has an NS and/or QS code (and does not have an SS code) [1]\\n - Fall 2025 matriculants and after may choose an upper-level (300+) course that has an NW and/or QC code [1]\\n - An approved ECE Design Elective [1]\\n - 4 Free Electives [1]\\n\\nNOTE 1 states that students who place into COMPSCI 201 are not required to take EGR 105L – it may be replaced with a free elective [1].\", \"insufficient_evidence\": false}"
+        },
+        "done": true,
+        "done_reason": "stop",
+        "total_duration": 60700247900,
+        "load_duration": 14711000,
+        "prompt_eval_count": 891,
+        "prompt_eval_cached_count": 376,
+        "prompt_eval_duration": 1910296000,
+        "eval_count": 520,
+        "eval_duration": 58755630000
+      },
+      "result": {
+        "answer": "The general requirements and departmental requirements for a BSE with the electrical and computer engineering major require the completion of 34 distinct courses, as follows:\n\n- All BSE students must take WRITING 101 or 120, EGR 101L, a computing course (see NOTE 1), five mathematics courses, three natural science courses, and 5 liberal arts courses [1].\n- ECE major requirements include:\n - An additional approved course in statistics or mathematics [1]\n - COMPSCI 201 [1]\n - 5 foundation courses: ECE 110L, 230L, 250D, 270DL, and 280L [1]\n - 4 approved ECE Area Electives, in two different areas with at least two courses in one of the elected areas [1]\n - 1 Elective ECE Course at the 300-level or above [1]\n - 1 ECE Extension Elective course selected from: a 300-level (or above) regular course in ECE, BME, MEMS, or CEE, or an upper-level (300+) independent study in ECE, or BIOLOGY 201L, 202L, 203L, 275A, CHEM 201DL, 202DL, or 210DL, or PHYS 264L, or an upper-level (300+) course [1]\n - Summer 2025 matriculants and before may choose an upper-level (300+) course from the departments of Biology, Chemistry, Computer Science, Evolutionary Anthropology, Mathematics, Physics, Psychology & Neuroscience, or Statistical Science that has an NS and/or QS code (and does not have an SS code) [1]\n - Fall 2025 matriculants and after may choose an upper-level (300+) course that has an NW and/or QC code [1]\n - An approved ECE Design Elective [1]\n - 4 Free Electives [1]\n\nNOTE 1 states that students who place into COMPSCI 201 are not required to take EGR 105L – it may be replaced with a free elective [1].",
+        "status": "answered",
+        "sources": [
+          {
+            "citation": 1,
+            "chunk_id": "ece-degree-planning:0001",
+            "source_id": "ece-degree-planning",
+            "title": "Duke ECE: BSE Degree Planning, Handbooks and Checksheets",
+            "url": "https://ece.duke.edu/students/bse-degree-planning/",
+            "accessed_at": "2026-11-27",
+            "text": "Degree Requirements\nThe general requirements and departmental requirements for a BSE with the electrical and computer engineering major require the completion of 34 distinct courses:\n\n- All BSE students must take WRITING 101 or 120, EGR 101L, a computing course (see NOTE 1), five mathematics courses, three natural science courses, and 5 liberal arts courses – see https://pratt.duke.edu/academics/undergrad/requirements/ for more information on these general requirements and restrictions.\n- In addition, students pursuing an ECE major must take:\n - An additional approved course in statistics or mathematics,\n - COMPSCI 201\n - 5 foundation courses in electrical engineering: ECE 110L, 230L, 250D, 270DL, and 280L\n - 4 approved ECE Area Electives , in two different areas with at least two courses in one of the elected areas\n - 1 Elective ECE Course at the 300-level or above\n - 1 ECE Extension Elective course selected from: a 300-level (or above) course as follows\n - Any upper-level (300+) regular course in ECE, BME, MEMS, or CEE, or\n - An upper-level (300+) independent study in ECE, or\n - BIOLOGY 201L, 202L, 203L, 275A, CHEM 201DL, 202DL, or 210DL, or PHYS 264L, or,\n - An upper-level (300+) course as follows:\n - Summer 2025 matriculants and before may choose an upper-level (300+) course from the departments of Biology, Chemistry, Computer Science, Evolutionary Anthropology, Mathematics, Physics, Psychology & Neuroscience, or Statistical Science that has an NS and/or QS code (and does not have an SS code)\n - Fall 2025 matriculants and after may choose an upper-level (300+) course that has an NW and/or QC code\n - Neither Independent Study courses from other departments nor AP/IPC credits can be used to satisfy the ECE Extension Elective requirement.\n - An approved ECE Design Elective (note: all pre-requisites must be completed before enrolling in this course!)\n - 4 Free Electives \n\nAn elective course that belongs to more than one requirement category may be counted only once.\n\nNOTE 1: Students who place into COMPSCI 201 are not required to take EGR 105L – it may be replaced with a free elective.",
+            "scope_note": "ECE requirements, sample plans, and document links. Distinguish Fall 2025 onward from Summer 2025 and earlier matriculants; sample plans are illustrative.",
+            "score": 0.5988426003132263,
+            "seed_chunk_id": "ece-degree-planning:0004",
+            "evidence_parts": [
+              {
+                "chunk_id": "ece-degree-planning:0001",
+                "source_id": "ece-degree-planning",
+                "title": "Duke ECE: BSE Degree Planning, Handbooks and Checksheets",
+                "url": "https://ece.duke.edu/students/bse-degree-planning/"
+              },
+              {
+                "chunk_id": "ece-degree-planning:0002",
+                "source_id": "ece-degree-planning",
+                "title": "Duke ECE: BSE Degree Planning, Handbooks and Checksheets",
+                "url": "https://ece.duke.edu/students/bse-degree-planning/"
+              },
+              {
+                "chunk_id": "ece-degree-planning:0003",
+                "source_id": "ece-degree-planning",
+                "title": "Duke ECE: BSE Degree Planning, Handbooks and Checksheets",
+                "url": "https://ece.duke.edu/students/bse-degree-planning/"
+              },
+              {
+                "chunk_id": "ece-degree-planning:0004",
+                "source_id": "ece-degree-planning",
+                "title": "Duke ECE: BSE Degree Planning, Handbooks and Checksheets",
+                "url": "https://ece.duke.edu/students/bse-degree-planning/"
+              }
+            ],
+            "context_expanded": true,
+            "context_incomplete": false,
+            "context_section": "Degree Requirements",
+            "context_prefix_omitted": true,
+            "context_suffix_omitted": true,
+            "ranking_score": 0.023746383799421407,
+            "lexical_score": 13.576133048984543,
+            "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+          }
+        ]
+      }
+    }
+  ]
+}

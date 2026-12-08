@@ -1,0 +1,17 @@
+2026-27 Undergraduate Bulletin: ME413 - Introduction to Condensed Matter Physics (PDF page 2339)
+
+ME413 - Introduction to Condensed Matter Physics
+Course Description
+Explore the physics of solids—how atomic arrangements and electron behavior determine the properties of materials. Topics include crystal structures,
+diffraction, lattice vibrations, electronic band structure, semiconductors, magnetism, and superconductivity. Understand how microscopic interactions in solids
+lead to the diverse phenomena underlying today's technologies. Recommended prerequisite: Physics 264L or 142L; Mathematics through multivariable
+calculus and linear algebra.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall and/or Spring
+Units
+Min Units:                               Max Units:
+1                                                               1
+Crosslisted Courses
+CHEM385 CONDENSED MATTER PHYSICS, ECE332 CONDENSED MATTER PHYSICS, PHYSICS385 CONDENSED MATTER PHYSICS
+General Education Curriculum Codes
+NW - (NW) Investigating Natural World: A&S Curriculum, NS - (NS) Natural Sciences

@@ -1,0 +1,16 @@
+ECE Undergraduate Handbook (2025-2026 Academic Year, Fall) (duke.app.box.com; applicability unverified) (PDF page 44)
+
+Table D.3: Approved ECE Statistics Courses
+   • STA 240L Probability for Statistical Inference, Modeling, and Data Analysis
+   • MATH 230 Probability
+   • MATH 231 Algorithmic Introduction to Probability
+   • MATH 340 Advanced Introduction to Probability
+   • EGR 238L Data and Decision Science (not offered since Spring 2022)
+   • ECE 380 Introduction to Random Signals and Noisea
+   • ECE 555 Probability for Electrical and Computer Engineersb
+
+
+
+
+
+Duke ECE Undergraduate Handbook 2025-2026 v2.0 for Fall 2025 Matriculants and After     44

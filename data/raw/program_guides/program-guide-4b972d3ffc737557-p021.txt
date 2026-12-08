@@ -1,0 +1,36 @@
+Download handbook (Fall 2026 version for Fall 2025 Matriculants and later) (duke.app.box.com; applicability unverified) (PDF page 21)
+
+8.1. Requirements for a Minor in Electrical and Computer
+    Engineering
+A minor in electrical and computer engineering provides Duke undergraduates with a creditable
+exposure to ECE that complements the program of study in their first major.  It is designed to
+provide students with a broad, fundamental foundation in ECE, coupled with the opportunity to
+explore advanced topics tailored to a student’s specific interests.
+
+The minor in ECE requires a minimum of five technical courses. Three courses must be drawn from
+the set of “core courses” required of all ECE majors and two must be upper-level ECE courses.
+
+     • Core courses (3): Choose 3 from the following 5 core ECE coursesa:
+      ◦ECE 110L Fundamentals of ECEb
+      ◦ECE 230L Microelectronic Devices & Circuits
+      ◦ECE 250D Computer Architecture
+      ◦ECE 270DL Fields & Waves
+      ◦ECE 280L Signals & Systems
+     • Upper-level courses (2): Two ECE courses at or above the 300-level
+      ◦At most, one ECE Independent Study (supervised by an ECE faculty member) can
+           be used toward satisfying this requirement.
+      ◦At most, one 300-level (or above) course cross-listed between ECE and the major
+           department can be used toward satisfying this requirement. This course may not
+           be double-counted toward a major.
+
+   aStudents with credit for any of these courses (e.g., exact or equivalent course taken to satisfy a requirement
+      of their major(s)) may substitute additional upper-level ECE courses. The ECE DUS must approve such
+      exceptions.
+   bNote that ECE 110L is a prerequisite for ECE 230L, 270DL, and 280L, while COMPSCI 201 is a prerequisite
+      for ECE 250D.
+
+
+
+
+
+Duke ECE Undergraduate Handbook 2026-2027 v1.1 for Fall 2025 Matriculants and After     21

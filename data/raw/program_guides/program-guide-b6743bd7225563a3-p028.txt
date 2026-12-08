@@ -1,0 +1,59 @@
+ECE Undergraduate Handbook (2025-2026 Academic Year, Fall) (duke.app.box.com; applicability unverified) (PDF page 28)
+
+Table A.3: ECE Major w/ Software Engineering Concentration (matric ≥Fall 2025)
+                                First Year
+  Fall Semester                                 Spring Semester
+ EGR 101L Engineering Design & Communication     ECE 110L Fundamentals of ECE
+ EGR 105L Computing for Engineers or            WRITING 120
+ COMPSCI 201 Data Structures & Algorithmsa
+ MATH 111L Introductory Calculus I            MATH 112L Introductory Calculus II
+ CHEM 101DL Core Concepts in Chemistryb         PHYSICS 151L Introductory Mechanicsc
+                      Sophomore Year
+  Fall Semester                                 Spring Semester
+ ECE 230L Intro. to Microelectronic Dev. and Ckts. or  ECE 250D Computer Architectured
+ ECE 280L Signals and Systems
+ COMPSCI 201 Data Structures and Algorithms     MATH 219 Multivariable Calculus
+   (if not already taken to replace EGR 105L)
+ MATH 218D-2 Matrices and Vectors              PHYSICS 152L Intro Electricity, Magnetism, Opticsc
+  Liberal Arts Elective 1e                                     Statistics Electivef
+                            Junior Year
+  Fall Semester                                 Spring Semester
+ ECE 230L or 270DL or 280L                  ECE 230L or 270DL or 280L
+ ECE 351 (Area Elective 1g/SWE1)              ECE Area Elective 2g/SWE2
+ MATH 353 Ordinary & Partial Differential Equations  ECE Electiveh/SWE4 or
+                                     ECE Area Elective 3g
+  Liberal Arts Elective 2e                                 Liberal Arts Elective 3e
+  Free Elective                                          Free Elective
+                            Senior Year
+  Fall Semester                                 Spring Semester
+ ECE Extension Electivei/SWE5 or              ECE Design Electivej or
+ ECE Design Electivej                       ECE Extension Electivei/SWE5
+ ECE Area Elective 3g or                     ECE Area Elective 4g/SWE3
+ ECE Electiveh/SWE4
+  Liberal Arts Elective 4e                                 Liberal Arts Elective 5e
+  Free Elective                                          Free Elective
+
+
+
+
+ aStudents who place into COMPSCI 201 are not required to take EGR 105L.
+ bAP credit for CHEM 20 or 21 is also acceptable.
+ cSee Physics requirements on page 10.
+ dECE 250D is a prerequisite for ECE 351
+ eSee Liberal Arts requirements on page 11.
+  fSee Statistics requirements on page 10 and Table D.3 on page 44 for a list of all currently approved statistics
+    courses.
+ gSee ECE Approved Curricular Area Electives requirements on page 12 and Appendix C ECE Approved Curricular
+   Area Elective Courses starting on page 38 for a complete course listing.  For the SWE Concentration, these
+   should include ECE 351 (SWE Requirement 1), an HCI/UX course (SWE Requirement 2), a Systems course
+  (SWE Requirement 3), and at least one course outside of the CEDS Area
+ hECE Elective: Any ECE course at the 300 level or above. For the SWE Concentration, this should satisfy SWE
+   Requirement 4.
+  iSee ECE Extension Elective requirements on page 13.  For the SWE Concentration, this should satisfy SWE
+   Requirement 5.
+  jSee ECE Design Elective requirements on page 13 and Table D.1 on page 43 for a list of all currently approved
+   design elective courses.
+
+
+
+Duke ECE Undergraduate Handbook 2025-2026 v2.0 for Fall 2025 Matriculants and After     28

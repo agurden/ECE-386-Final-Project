@@ -1,0 +1,16 @@
+2026-27 Undergraduate Bulletin: ISS317 - User Experience and User Interface Design and Development (PDF page 1992)
+
+ISS317 - User Experience and User Interface Design and Development
+Course Description
+How do we build knowledge about computational, aesthetic, product and spatial experience? What tools and methods enable our work in the design of these
+interactions? This course applies methods and technologies found in the User Experience (UX) and User Interface (UI) disciplines to analyze, document,
+design and prototype a number of spatial and product interactions.
+Grading Basis                                 Course Typically Offered
+Graded                                                                   Occasionally
+Units
+Min Units:                               Max Units:
+1                                                               1
+Crosslisted Courses
+VMS307 UI / UX DESIGN, ARTSVIS307 UI / UX DESIGN, CMAC317 UI / UX DESIGN
+General Education Curriculum Codes
+STS - (STS) Science, Technology, and Society

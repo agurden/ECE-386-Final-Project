@@ -1,0 +1,12 @@
+{
+  "checks": [
+    "Desktop welcome and initial composer",
+    "About dialog open/close",
+    "Suggested question, citation click, merged source cards and source disclosure",
+    "Error display, retry without duplicate question, and recovered composer",
+    "New conversation clears displayed transcript and backend session",
+    "390px mobile layout, no horizontal overflow, navigation and about dialog"
+  ],
+  "browser_errors": [],
+  "fixture_note": "Recorded-answer network interception used only for visual/error tests above. Production server has no fake-answer mode."
+}

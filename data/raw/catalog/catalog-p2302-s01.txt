@@ -1,0 +1,15 @@
+2026-27 Undergraduate Bulletin: MATH112L - Laboratory Calculus II (PDF page 2302)
+
+MATH112L - Laboratory Calculus II
+Course Description
+Second semester of introductory calculus with a laboratory component. Emphasis on laboratory projects, group work, and written reports. Methods of
+integration, applications of integrals, functions defined by integration, improper integrals, introduction to probability and distributions, infinite series, Taylor
+polynomials, series solutions of differential equations, systems of differential equations, Fourier series. Not open to students who have had Mathematics 122 or
+122L. Prerequisite: Mathematics 106L or 111L (AP/IPC/PMC placement credit for Math 21 is not sufficient if Math 122L is offered) or consent.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall and/or Spring
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

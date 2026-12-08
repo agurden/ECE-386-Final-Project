@@ -1,0 +1,15 @@
+2026-27 Undergraduate Bulletin: STA444L - Statistical Modeling of Spatial and Time Series Data (PDF page 3340)
+
+STA444L - Statistical Modeling of Spatial and Time Series Data
+Course Description
+Introduction to Bayesian modeling for data with spatial and/or time dependence. Exploratory analysis of spatial (point referenced and areal) and time series
+data. Gaussian processes and generalizations. Extending hierarchical Bayesian linear models and generalized linear models. Spatial models: CAR, SAR,
+kriging and time series models: ARM, ARMA, dynamic linear models. Computational methods for model fitting and diagnostics. Prerequisite: Statistical
+Science 360 or 601 or 602L.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall and/or Spring
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+R - (R) Research, QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

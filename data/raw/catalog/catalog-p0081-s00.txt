@@ -1,0 +1,24 @@
+2026-27 Undergraduate Bulletin: Computational Media, Interdepartmental (AB) (PDF page 81)
+
+Academic Requirements
+At least 14 units total to complete the major. At least 34 units total to earn a degree.
+•  Prerequisites (3 units)
+◦  Computer Science: COMPSCI 101L, or COMPSCI 102L, or COMPSCI 116
+◦  Math 1: MATH 21, or MATH 111L
+◦  Math 2: MATH 22, or MATH 112L, or any 100-level STA course
+•  Required Courses (8 units)
+◦  COMPSCI 201
+◦  COMPSCI 230D, COMPSCI 231D, COMPSCI 232, or COMPSCI 330
+◦  COMPSCI 210D, or COMPSCI 250D
+◦ VMS 202D
+◦ VMS 327S, or VMS 328S
+◦  Any COMPSCI systems course, COMPSCI 370, COMPSCI 371, or COMPSCI 372
+▪ A comprehensive list of courses is available to students in the degree audit system.
+◦  Any 2 VMS practices courses
+▪ A comprehensive list of courses is available to students in the degree audit system.
+•  Electives (6 units)
+◦  Any 3 COMPSCI courses 200-level and above (at most 1 independent study may count)
+◦  Any 3 CMAC, ISS, or VMS courses 200-level and above (at most 1 independent study may count)
+◦  At most 1 Social and Policy Oriented Computing course may count toward the elective requirement
+•  Technical Project
+At least two of the 7 Computer Science courses (core or elective) must be 300-level or above.

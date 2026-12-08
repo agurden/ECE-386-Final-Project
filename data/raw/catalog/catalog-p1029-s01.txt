@@ -1,0 +1,14 @@
+2026-27 Undergraduate Bulletin: ECE330L - Fundamentals of Microelectronic Devices (PDF page 1029)
+
+ECE330L - Fundamentals of Microelectronic Devices
+Course Description
+Fundamentals of semiconductor device physics (semiconductor technology, dopants and carrier concentrations, carrier drift and diffusion, semiconductor
+equations, semiconductor device models). Principles of semiconductor device analysis (current-voltage and capacitance-voltage characteristics). Static, small-
+signal, and dynamic operation of semiconductor contacts, PN-junction diodes, MOS capacitors, MOS field-effect transistors (MOSFETs), and bipolar-junction
+transistors (BJTs). SPICE models and parameter extraction. Fabrication and electrical characterization of MOS capacitors in the Shared Materials
+Instrumentation Facility (SMIF). Prerequisite: ECE 230L.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall Only
+Units
+Min Units:                               Max Units:
+1                                                               1

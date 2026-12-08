@@ -1,0 +1,36 @@
+2026-27 Undergraduate Bulletin: Electrical and Computer Engineering Minor (PDF page 150)
+
+The Department of Electrical and Computer Engineering has designed its curriculum based on the theme of integrated sensing and information processing
+(ISIP). The ISIP theme capitalizes on the collective research expertise of the ECE faculty and provides a coherent, overarching framework that links principles
+of ECE to each other and real-world engineering problems. The cornerstone of the ECE curriculum is the first course fundamentals of electrical and computer
+engineering, which has been designed to provide students with a holistic view of ECE by introducing concepts spanning how to interface sensors and systems
+with the physical world, how to transfer/transmit energy/information, and how to extract, manipulate, analyze, and interpret information. The integrated design
+challenge in this first course introduces students to team problem-solving and motivates the in-depth study of ECE concepts in subsequent terms. Each of the
+four follow-on core courses focuses on a specific subfield of ECE (digital systems, microelectronics, sensing and waves, signals, and systems), and integrates
+lateral and vertical connections to other courses through the use of thematic examples. Following the five core courses are seven ECE technical electives that
+include a culminating engineering design course where teams of students address a significant real-world problem or opportunity.
+The ECE curriculum emphasizes creative problem-solving through open-ended design challenges in many courses. Working in teams, students collaborate to
+utilize and develop their individual and collective technical, management, and leadership skills to design, simulate, build, and test components and systems to
+meet a set of specifications, often defined by industry standards.
+Students have the option to pursue two or more areas of concentration, depending on personal interests. The upper-level technical electives, which extend the
+breadth and depth of the ECE core curriculum, provide a firm foundation for future technical accomplishment and for effective problem-solving in the diverse
+fields that our graduates pursue.
+The flexibility of the ECE curriculum enables students and their faculty advisors to tailor a unique educational experience for every student. This may include
+a semester abroad; a second major, minor, or certificate program; and/or a research experience with a faculty member. The most popular second majors are
+computer science and biomedical engineering. Other popular second majors include mathematics, economics, and physics. Interests such as pre-medicine, pre-
+law, art, music, psychology, and social sciences can be accommodated through individually designed programs. Students are encouraged to take more than the
+minimum required courses in the sciences and the liberal arts, as is fitting at an engineering school in a university with a strong liberal arts tradition.
+Go to Programs by Department to view all related programs.
+Academic Requirements
+At least 5 units total to complete the minor. At least 34 units total to earn a degree.
+•  Core Courses (3 units)
+◦  ECE 110L
+◦  ECE 230L
+◦  ECE 250D
+◦  ECE 270DL
+◦  ECE 280L
+•  Upper-Level Courses (2 units)
+◦  Any 2 ECE courses 300-level and above
+◦  May include at most 1 independent study
+◦  May not include courses used toward the major
+◦  May not include courses with content substantially equivalent to courses in the major

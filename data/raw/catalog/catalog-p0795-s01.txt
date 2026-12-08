@@ -1,0 +1,13 @@
+2026-27 Undergraduate Bulletin: COMPSCI94FS - Programming and Problem Solving (PDF page 795)
+
+COMPSCI94FS - Programming and Problem Solving
+Course Description
+Programming and problem solving in a specific domain such as designing and implementing games, robotics, virtual worlds, web programming, biology,
+genomics, or computer science. Students learn the basics of programming by studying problems in one application area.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall Only
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

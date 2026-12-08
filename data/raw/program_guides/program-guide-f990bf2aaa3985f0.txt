@@ -1,0 +1,7 @@
+Major & Minor Requirements (math.duke.edu; applicability unverified)
+
+Major & Minor Requirements
+Credential | Overview of Requirements
+Mathematics, Bachelor of Science | 4 prerequisite math courses 8 courses in math numbered 226 or above, including Math 401 or 501 Math 431 or 531 At least one of Math 333, 343, 411, 412, 421, 502, 532, 541, and 581 No more than 3 at the 200-level a pair of 2 science courses from a certain list 1 computer science course recommended for students with no programming experience
+Mathematics, Bachelor of Arts | 4 prerequisite math courses 7 courses in math numbered 226 or above, including Math 401 or 501 Math 431 or 531 No more than 3 at the 200-level 1 computer science course recommended for students with no programming experience
+Mathematics Minor | 1 prerequisite math course 5 math courses numbered above 212 other than 222 (including one from a certain list) 1 computer science course recommended for students with no programming experience

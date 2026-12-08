@@ -1,0 +1,14 @@
+2026-27 Undergraduate Bulletin: ECE483 - Introduction to Digital Communication Systems (PDF page 1041)
+
+ECE483 - Introduction to Digital Communication Systems
+Course Description
+Introduction to the design and analysis of modern digital communication systems. Communication channel characterization. Baseband and passband
+modulation techniques. Optimal demodulation techniques with performance comparisons. Key information-theoretic concepts including entropy and channel
+capacity. Channel-coding techniques based on block, convolutional and Trellis codes. Equalization techniques. Applications to design of digital telephone
+modems, compact discs and digital wireless communication systems. Prerequisite: ECE 280L and one of (Statistical Science 130L or Statistical Science 240L
+or Mathematics 230 or or Mathematics 340 or ECE 380 or ECE 555 or Engineering 238L).
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall Only
+Units
+Min Units:                               Max Units:
+1                                                               1

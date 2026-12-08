@@ -1,0 +1,1118 @@
+{
+  "note": "Conversational development smoke checks; source-based review required. Reserved set unused.",
+  "config": {
+    "model": "gemma3:4b",
+    "base_url": "http://127.0.0.1:11434",
+    "timeout_seconds": 600,
+    "retrieval_top_k": 3,
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 4096,
+      "num_predict": 1024
+    }
+  },
+  "sha256": {
+    "evaluation\\chat_smoke.json": "5ad64e5bc73cd78b3ff94ac201e66fa4a6cc6a622bc39e58d9f8b5160683253d",
+    "models\\gemma3.json": "1cee119a581f4b4ab484dc38b744cea03138e1cc95f4bdb49d9385bb378d7516",
+    "src\\chat.py": "e2f1021a39cdb8e5c0e037aa3d5d9e5c219834676dabe092412851dcb8a9f0d0",
+    "src\\answer.py": "1e7602f38a7790613fb9538e2ee296f0868fbd77ca60b5382f00e200f912e864",
+    "src\\retrieve.py": "6ff9e2c949ed60a7150d4af3ba970ba15913bb00e6ce09d517a72f769a132b09",
+    "src\\evaluate_chat.py": "393745df9adc1cf80ef6c15f122195e885c23604521dfb7ec8002285bccbd459",
+    "data\\indexes\\embeddings.json": "dad365fe5c9490c1c795235107b6251c324de0a7448d7f14b60e71284e3dfff2",
+    "data\\processed\\chunks.jsonl": "dfa734725e36eb153d5d955d8dab2b4875b1b479b15620d7711761c4028a43f3"
+  },
+  "cases": [
+    {
+      "id": "tutoring_followup",
+      "questions": [
+        "Where can I get free tutoring?",
+        "How do I sign up for it?"
+      ],
+      "review": "The second retrieval question should explicitly refer to Duke tutoring. Inspect cited evidence for the actual signup instructions; do not count generic tutoring facts as a complete answer.",
+      "turns": [
+        {
+          "answer": "Peer Tutoring involves small groups of 2-5 students in the same course who meet weekly with a Peer Tutor to receive additional support for course content questions while being part of a community of fellow learners [3]. Individual tutorial services are provided on a referral basis [1]. To qualify for individual tutoring, the student must meet the following conditions: – Be referred by an instructor, dean, quad advisor, or ARC learning consultant – Regularly attends class – Actively participating in a Group Tutorial – Has met with the professor or course TA [1]. [2]",
+          "status": "answered",
+          "sources": [
+            {
+              "citation": 1,
+              "chunk_id": "arc-peer-education:0002",
+              "source_id": "arc-peer-education",
+              "title": "ARC Peer Education: Peer Tutoring and SAGE",
+              "url": "https://arc.duke.edu/peer-education/",
+              "accessed_at": "2026-11-27",
+              "text": "with a Peer Educator. The peer tutoring groups are a resource focused on allowing students to receive additional support for questions they have on the course content while still being part of a community of fellow learners. Peer Educators communicate with students in advance of the meetings so that they can be responsive to student needs during the group meetings. *Individual Tutoring Individual tutorial services are provided on a referral basis. To qualify for individual tutoring, the student must meet the following conditions: – Be referred by an instructor, dean, quad advisor, or ARC learning consultant – Regularly attends class – Actively participating in a Group Tutorial – Has met with the professor or course TA Please reach out to",
+              "scope_note": "Peer-group services and individual-tutoring referral conditions. Course lists and signup dates are snapshot-specific.",
+              "score": 0.5686579438172239,
+              "seed_chunk_id": "arc-peer-education:0002",
+              "evidence_parts": [
+                {
+                  "chunk_id": "arc-peer-education:0002",
+                  "source_id": "arc-peer-education",
+                  "title": "ARC Peer Education: Peer Tutoring and SAGE",
+                  "url": "https://arc.duke.edu/peer-education/"
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            },
+            {
+              "citation": 2,
+              "chunk_id": "arc-peer-education:0001",
+              "source_id": "arc-peer-education",
+              "title": "ARC Peer Education: Peer Tutoring and SAGE",
+              "url": "https://arc.duke.edu/peer-education/",
+              "accessed_at": "2026-11-27",
+              "text": "They understand your challenges and they are eager to help you learn. Peer educators have been highly successful in the courses they lead, and they are trained in current tutoring practices and strategies. Groups are scheduled at different times throughout the week, so you can select the day and time that works best for you. Quick Links Course List Sign-Up Tutoring & SAGE Penji – SAGE Penji – Peer Tutoring Peer Tutoring SAGE Learning Communities Peer Education Courses Study Connect Peer Tutoring Groups* are small groups of 2-5 students in the same course who meet weekly with a Peer Educator. The peer tutoring groups are a resource focused on allowing students to receive additional support for questions they have on",
+              "scope_note": "Peer-group services and individual-tutoring referral conditions. Course lists and signup dates are snapshot-specific.",
+              "score": 0.49640360631504576,
+              "seed_chunk_id": "arc-peer-education:0001",
+              "evidence_parts": [
+                {
+                  "chunk_id": "arc-peer-education:0001",
+                  "source_id": "arc-peer-education",
+                  "title": "ARC Peer Education: Peer Tutoring and SAGE",
+                  "url": "https://arc.duke.edu/peer-education/"
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            },
+            {
+              "citation": 3,
+              "chunk_id": "catalog-p0029-s02:0001",
+              "source_id": "catalog-p0029-s02",
+              "title": "2026-27 Undergraduate Bulletin: B.5.c. Academic Resources (PDF page 29)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "accessed_at": "2026-11-27",
+              "text": "learn strategies tailored to how they learn and to their specific courses. Consultations can address many of the challenges students may face, including time management; procrastination and motivation; how to balance study, work, and co-curricular activities; effective note-taking; exam preparation; and more. • Peer Tutoring involves small groups of 2-5 students in the same course who meet weekly with a Peer Tutor to receive additional support for course content questions while being part of a community of fellow learners.",
+              "academic_year": "2026-2027",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 29,
+              "catalog_kind": "policy",
+              "catalog_heading": "B.5.c. Academic Resources",
+              "score": 0.4847959598573995,
+              "seed_chunk_id": "catalog-p0029-s02:0001",
+              "evidence_parts": [
+                {
+                  "chunk_id": "catalog-p0029-s02:0001",
+                  "source_id": "catalog-p0029-s02",
+                  "title": "2026-27 Undergraduate Bulletin: B.5.c. Academic Resources (PDF page 29)",
+                  "url": "https://undergraduate.bulletins.duke.edu/",
+                  "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+                  "pdf_page": 29
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            }
+          ],
+          "model": "gemma3:4b",
+          "generation_seconds": 3.6944354,
+          "prompt_tokens": 914,
+          "output_tokens": 125,
+          "load_seconds": 0.027694,
+          "question": "Where can I get free tutoring?",
+          "evidence_pipeline": "embedding_retrieval",
+          "retrieved_chunks": [
+            "arc-peer-education:0002",
+            "arc-peer-education:0001",
+            "catalog-p0029-s02:0001"
+          ],
+          "retrieved_passages": [
+            {
+              "chunk_id": "arc-peer-education:0002",
+              "source_id": "arc-peer-education",
+              "title": "ARC Peer Education: Peer Tutoring and SAGE",
+              "url": "https://arc.duke.edu/peer-education/",
+              "accessed_at": "2026-11-27",
+              "text": "with a Peer Educator. The peer tutoring groups are a resource focused on allowing students to receive additional support for questions they have on the course content while still being part of a community of fellow learners. Peer Educators communicate with students in advance of the meetings so that they can be responsive to student needs during the group meetings. *Individual Tutoring Individual tutorial services are provided on a referral basis. To qualify for individual tutoring, the student must meet the following conditions: – Be referred by an instructor, dean, quad advisor, or ARC learning consultant – Regularly attends class – Actively participating in a Group Tutorial – Has met with the professor or course TA Please reach out to",
+              "scope_note": "Peer-group services and individual-tutoring referral conditions. Course lists and signup dates are snapshot-specific.",
+              "score": 0.5686579438172239,
+              "seed_chunk_id": "arc-peer-education:0002",
+              "evidence_parts": [
+                {
+                  "chunk_id": "arc-peer-education:0002",
+                  "source_id": "arc-peer-education",
+                  "title": "ARC Peer Education: Peer Tutoring and SAGE",
+                  "url": "https://arc.duke.edu/peer-education/"
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            },
+            {
+              "chunk_id": "arc-peer-education:0001",
+              "source_id": "arc-peer-education",
+              "title": "ARC Peer Education: Peer Tutoring and SAGE",
+              "url": "https://arc.duke.edu/peer-education/",
+              "accessed_at": "2026-11-27",
+              "text": "They understand your challenges and they are eager to help you learn. Peer educators have been highly successful in the courses they lead, and they are trained in current tutoring practices and strategies. Groups are scheduled at different times throughout the week, so you can select the day and time that works best for you. Quick Links Course List Sign-Up Tutoring & SAGE Penji – SAGE Penji – Peer Tutoring Peer Tutoring SAGE Learning Communities Peer Education Courses Study Connect Peer Tutoring Groups* are small groups of 2-5 students in the same course who meet weekly with a Peer Educator. The peer tutoring groups are a resource focused on allowing students to receive additional support for questions they have on",
+              "scope_note": "Peer-group services and individual-tutoring referral conditions. Course lists and signup dates are snapshot-specific.",
+              "score": 0.49640360631504576,
+              "seed_chunk_id": "arc-peer-education:0001",
+              "evidence_parts": [
+                {
+                  "chunk_id": "arc-peer-education:0001",
+                  "source_id": "arc-peer-education",
+                  "title": "ARC Peer Education: Peer Tutoring and SAGE",
+                  "url": "https://arc.duke.edu/peer-education/"
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            },
+            {
+              "chunk_id": "catalog-p0029-s02:0001",
+              "source_id": "catalog-p0029-s02",
+              "title": "2026-27 Undergraduate Bulletin: B.5.c. Academic Resources (PDF page 29)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "accessed_at": "2026-11-27",
+              "text": "learn strategies tailored to how they learn and to their specific courses. Consultations can address many of the challenges students may face, including time management; procrastination and motivation; how to balance study, work, and co-curricular activities; effective note-taking; exam preparation; and more. • Peer Tutoring involves small groups of 2-5 students in the same course who meet weekly with a Peer Tutor to receive additional support for course content questions while being part of a community of fellow learners.",
+              "academic_year": "2026-2027",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 29,
+              "catalog_kind": "policy",
+              "catalog_heading": "B.5.c. Academic Resources",
+              "score": 0.4847959598573995,
+              "seed_chunk_id": "catalog-p0029-s02:0001",
+              "evidence_parts": [
+                {
+                  "chunk_id": "catalog-p0029-s02:0001",
+                  "source_id": "catalog-p0029-s02",
+                  "title": "2026-27 Undergraduate Bulletin: B.5.c. Academic Resources (PDF page 29)",
+                  "url": "https://undergraduate.bulletins.duke.edu/",
+                  "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+                  "pdf_page": 29
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            }
+          ],
+          "total_seconds": 33.453,
+          "original_question": "Where can I get free tutoring?",
+          "resolved_question": "Where can I get free tutoring?",
+          "history_turns_used": 0,
+          "rewrite_used": false,
+          "conversation_seconds": 33.463
+        },
+        {
+          "answer": "The Academic Resource Center (ARC) offers a variety of services including: ▪ Learning Consultations ▪ SAGE Learning Communities ▪ Peer Tutoring Groups [2].",
+          "status": "answered",
+          "sources": [
+            {
+              "citation": 2,
+              "chunk_id": "program-guide-b5d51d7f6bbbd256-p027:0002",
+              "source_id": "program-guide-b5d51d7f6bbbd256-p027",
+              "title": "Download Handbook (duke.app.box.com; applicability unverified) (PDF page 27)",
+              "url": "https://bme.duke.edu/academics/undergrad/",
+              "accessed_at": "2026-11-27",
+              "text": "advisor is unavailable (e.g., on sabbatical or traveling), you’ll be directed to meet with the DUS instead. Duke University Academic Resource Center (ARC): The Academic Resource Center (ARC) offers a variety of services including: ▪ Learning Consultations ▪ SAGE Learning Communities ▪ Peer Tutoring Groups ▪ Study Connect Academic Guides: The Academic Guides program integrates academic coaching and whole student support into the fabric of the Duke campus residential experience. Their purpose is to listen to your concerns, support you in and out of the classroom, and connect you with any and all resources you need to thrive as a Duke student. Version 2026-2027 26",
+              "pdf_url": "https://duke.app.box.com/v/bme-undergrad-program-handbook",
+              "pdf_page": 27,
+              "cohort": "Not manually verified; do not assume current cohort applicability",
+              "scope_note": "Departmental source; edition and entry-year applicability not yet manually verified. Preserve school, degree, and cohort distinctions.",
+              "score": 0.6217115520833791,
+              "seed_chunk_id": "program-guide-b5d51d7f6bbbd256-p027:0002",
+              "evidence_parts": [
+                {
+                  "chunk_id": "program-guide-b5d51d7f6bbbd256-p027:0002",
+                  "source_id": "program-guide-b5d51d7f6bbbd256-p027",
+                  "title": "Download Handbook (duke.app.box.com; applicability unverified) (PDF page 27)",
+                  "url": "https://bme.duke.edu/academics/undergrad/",
+                  "pdf_url": "https://duke.app.box.com/v/bme-undergrad-program-handbook",
+                  "pdf_page": 27
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            }
+          ],
+          "model": "gemma3:4b",
+          "generation_seconds": 1.6008101,
+          "prompt_tokens": 920,
+          "output_tokens": 45,
+          "load_seconds": 0.0264473,
+          "question": "How do I sign up for free tutoring at Duke?",
+          "evidence_pipeline": "embedding_retrieval",
+          "retrieved_chunks": [
+            "program-guide-625e612eee7d293a-p001:0001-t001",
+            "program-guide-b5d51d7f6bbbd256-p027:0002",
+            "program-guide-a75a743964556766:0001"
+          ],
+          "retrieved_passages": [
+            {
+              "chunk_id": "program-guide-625e612eee7d293a-p001:0001-t001",
+              "source_id": "program-guide-625e612eee7d293a-p001",
+              "title": "Download Certificate in Latin American and Caribbean Studies Undergraduate Application Form (latinamericancaribbean.duke.edu; applicability unverified) (PDF page 1)",
+              "url": "https://latinamericancaribbean.duke.edu/sites/latinamericancaribbean.duke.edu/files/source-files/659bb51ec558e401e8d3dd8bbaff83b584c6d177__Certificate-in-Latin-American-and-Caribbean-Studies_Undergraduate_Application-Form.pdf",
+              "accessed_at": "2026-11-27",
+              "text": "). Undergraduate students must also contact the Registrar's office: 919-684-2813 or registrar@duke.edu to officially enroll in the undergraduate certificate program.",
+              "pdf_url": "https://latinamericancaribbean.duke.edu/sites/latinamericancaribbean.duke.edu/files/source-files/659bb51ec558e401e8d3dd8bbaff83b584c6d177__Certificate-in-Latin-American-and-Caribbean-Studies_Undergraduate_Application-Form.pdf",
+              "pdf_page": 1,
+              "cohort": "Not manually verified; do not assume current cohort applicability",
+              "scope_note": "Departmental source; edition and entry-year applicability not yet manually verified. Preserve school, degree, and cohort distinctions.",
+              "score": 0.6399661077659348,
+              "seed_chunk_id": "program-guide-625e612eee7d293a-p001:0001-t001",
+              "evidence_parts": [
+                {
+                  "chunk_id": "program-guide-625e612eee7d293a-p001:0001-t001",
+                  "source_id": "program-guide-625e612eee7d293a-p001",
+                  "title": "Download Certificate in Latin American and Caribbean Studies Undergraduate Application Form (latinamericancaribbean.duke.edu; applicability unverified) (PDF page 1)",
+                  "url": "https://latinamericancaribbean.duke.edu/sites/latinamericancaribbean.duke.edu/files/source-files/659bb51ec558e401e8d3dd8bbaff83b584c6d177__Certificate-in-Latin-American-and-Caribbean-Studies_Undergraduate_Application-Form.pdf",
+                  "pdf_url": "https://latinamericancaribbean.duke.edu/sites/latinamericancaribbean.duke.edu/files/source-files/659bb51ec558e401e8d3dd8bbaff83b584c6d177__Certificate-in-Latin-American-and-Caribbean-Studies_Undergraduate_Application-Form.pdf",
+                  "pdf_page": 1
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            },
+            {
+              "chunk_id": "program-guide-b5d51d7f6bbbd256-p027:0002",
+              "source_id": "program-guide-b5d51d7f6bbbd256-p027",
+              "title": "Download Handbook (duke.app.box.com; applicability unverified) (PDF page 27)",
+              "url": "https://bme.duke.edu/academics/undergrad/",
+              "accessed_at": "2026-11-27",
+              "text": "advisor is unavailable (e.g., on sabbatical or traveling), you’ll be directed to meet with the DUS instead. Duke University Academic Resource Center (ARC): The Academic Resource Center (ARC) offers a variety of services including: ▪ Learning Consultations ▪ SAGE Learning Communities ▪ Peer Tutoring Groups ▪ Study Connect Academic Guides: The Academic Guides program integrates academic coaching and whole student support into the fabric of the Duke campus residential experience. Their purpose is to listen to your concerns, support you in and out of the classroom, and connect you with any and all resources you need to thrive as a Duke student. Version 2026-2027 26",
+              "pdf_url": "https://duke.app.box.com/v/bme-undergrad-program-handbook",
+              "pdf_page": 27,
+              "cohort": "Not manually verified; do not assume current cohort applicability",
+              "scope_note": "Departmental source; edition and entry-year applicability not yet manually verified. Preserve school, degree, and cohort distinctions.",
+              "score": 0.6217115520833791,
+              "seed_chunk_id": "program-guide-b5d51d7f6bbbd256-p027:0002",
+              "evidence_parts": [
+                {
+                  "chunk_id": "program-guide-b5d51d7f6bbbd256-p027:0002",
+                  "source_id": "program-guide-b5d51d7f6bbbd256-p027",
+                  "title": "Download Handbook (duke.app.box.com; applicability unverified) (PDF page 27)",
+                  "url": "https://bme.duke.edu/academics/undergrad/",
+                  "pdf_url": "https://duke.app.box.com/v/bme-undergrad-program-handbook",
+                  "pdf_page": 27
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            },
+            {
+              "chunk_id": "program-guide-a75a743964556766:0001",
+              "source_id": "program-guide-a75a743964556766",
+              "title": "Scholarships and Funding (educationprogram.duke.edu; applicability unverified)",
+              "url": "https://educationprogram.duke.edu/undergraduate/scholarships",
+              "accessed_at": "2026-11-27",
+              "text": "a Duke University degree is eligible to apply. Scholarship candidates are NOT required to have previously completed the Education Minor in order to be eligible for this scholarship. Interested applicants can review the course sequence pages to see possible course progression outlines for completing the program. Scholarship recipients pay $600 tuition per course credit (plus applicable student fees) for any remaining classes needed to fulfill the Teaching Licensure requirements. To apply for this scholarship, applicants should submit an application for either the Elementary Teacher Preparation Program or the Secondary Teacher Preparation Program. After submitting an application, prospective students will be interviewed by a committee of Education faculty both for acceptance into the program and for the scholarship. For more information,",
+              "cohort": "Not manually verified; do not assume current cohort applicability",
+              "scope_note": "Departmental source; edition and entry-year applicability not yet manually verified. Preserve school, degree, and cohort distinctions.",
+              "score": 0.6109967760530008,
+              "seed_chunk_id": "program-guide-a75a743964556766:0001",
+              "evidence_parts": [
+                {
+                  "chunk_id": "program-guide-a75a743964556766:0001",
+                  "source_id": "program-guide-a75a743964556766",
+                  "title": "Scholarships and Funding (educationprogram.duke.edu; applicability unverified)",
+                  "url": "https://educationprogram.duke.edu/undergraduate/scholarships"
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            }
+          ],
+          "total_seconds": 10.78,
+          "original_question": "How do I sign up for it?",
+          "resolved_question": "How do I sign up for free tutoring at Duke?",
+          "history_turns_used": 1,
+          "rewrite_used": true,
+          "conversation_seconds": 11.606
+        }
+      ]
+    },
+    {
+      "id": "course_change",
+      "questions": [
+        "What does ECE 110L cover?",
+        "What about ECE 230L?"
+      ],
+      "review": "The follow-up should ask what ECE 230L covers and retrieve that course, preserving 230L rather than repeating 110L.",
+      "turns": [
+        {
+          "original_question": "What does ECE 110L cover?",
+          "status": "error",
+          "error": "Model output failed format/citation checks: Answer has missing or invalid source citations"
+        },
+        {
+          "answer": "ECE230L is an Introduction to Microelectronic Devices and Circuits ([1]). It covers semiconductor materials, diodes, transistors (MOSFETs), and application of MOSFETs into digital circuits ([1]). Students will perform photolithography and characterize devices and circuits in the lab ([1]).",
+          "status": "answered",
+          "sources": [
+            {
+              "citation": 1,
+              "chunk_id": "ece230l:0000",
+              "source_id": "ece230l",
+              "title": "ECE230L - Introduction to Microelectronic Devices and Circuits (2026-27)",
+              "url": "https://undergraduate.bulletins.duke.edu/courses/0174281",
+              "accessed_at": "2026-11-27",
+              "text": "ECE230L - Introduction to Microelectronic Devices and Circuits (2026-27) ECE230L Download as PDF Introduction to Microelectronic Devices and Circuits Electrical & Computer Engineering Department EGR - School of Engineering Subject ECE Catalog Number 230L Title Introduction to Microelectronic Devices and Circuits Course Description Introduction to semiconductor materials and their corresponding electronic devices and circuits. In lab, students will perform photolithography and characterize devices and circuits. Lecture will cover: underlying physics of semiconductor materials; operation of semiconductor devices, including diodes and transistors (MOSFETs); and application of MOSFETs into digital circuits. Students will understand basic operation of semiconductor devices in a way that is foundational for the expansive semiconductor industry. Units 1 Grading Basis Graded Course Typically Offered Fall and/or Spring Consent (Permission Number) No Special Consent Required Component(s) Lecture",
+              "score": 0.40509332633058603,
+              "seed_chunk_id": "ece230l:0000",
+              "evidence_parts": [
+                {
+                  "chunk_id": "ece230l:0000",
+                  "source_id": "ece230l",
+                  "title": "ECE230L - Introduction to Microelectronic Devices and Circuits (2026-27)",
+                  "url": "https://undergraduate.bulletins.duke.edu/courses/0174281"
+                },
+                {
+                  "chunk_id": "ece230l:0001",
+                  "source_id": "ece230l",
+                  "title": "ECE230L - Introduction to Microelectronic Devices and Circuits (2026-27)",
+                  "url": "https://undergraduate.bulletins.duke.edu/courses/0174281"
+                }
+              ],
+              "context_expanded": true,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            }
+          ],
+          "model": "gemma3:4b",
+          "generation_seconds": 2.0203979,
+          "prompt_tokens": 876,
+          "output_tokens": 72,
+          "load_seconds": 0.0153686,
+          "question": "What about ECE 230L?",
+          "evidence_pipeline": "embedding_retrieval",
+          "retrieved_chunks": [
+            "ece230l:0000",
+            "catalog-p1283-s00:0001",
+            "catalog-p1038-s01:0001"
+          ],
+          "retrieved_passages": [
+            {
+              "chunk_id": "ece230l:0000",
+              "source_id": "ece230l",
+              "title": "ECE230L - Introduction to Microelectronic Devices and Circuits (2026-27)",
+              "url": "https://undergraduate.bulletins.duke.edu/courses/0174281",
+              "accessed_at": "2026-11-27",
+              "text": "ECE230L - Introduction to Microelectronic Devices and Circuits (2026-27) ECE230L Download as PDF Introduction to Microelectronic Devices and Circuits Electrical & Computer Engineering Department EGR - School of Engineering Subject ECE Catalog Number 230L Title Introduction to Microelectronic Devices and Circuits Course Description Introduction to semiconductor materials and their corresponding electronic devices and circuits. In lab, students will perform photolithography and characterize devices and circuits. Lecture will cover: underlying physics of semiconductor materials; operation of semiconductor devices, including diodes and transistors (MOSFETs); and application of MOSFETs into digital circuits. Students will understand basic operation of semiconductor devices in a way that is foundational for the expansive semiconductor industry. Units 1 Grading Basis Graded Course Typically Offered Fall and/or Spring Consent (Permission Number) No Special Consent Required Component(s) Lecture",
+              "score": 0.40509332633058603,
+              "seed_chunk_id": "ece230l:0000",
+              "evidence_parts": [
+                {
+                  "chunk_id": "ece230l:0000",
+                  "source_id": "ece230l",
+                  "title": "ECE230L - Introduction to Microelectronic Devices and Circuits (2026-27)",
+                  "url": "https://undergraduate.bulletins.duke.edu/courses/0174281"
+                },
+                {
+                  "chunk_id": "ece230l:0001",
+                  "source_id": "ece230l",
+                  "title": "ECE230L - Introduction to Microelectronic Devices and Circuits (2026-27)",
+                  "url": "https://undergraduate.bulletins.duke.edu/courses/0174281"
+                }
+              ],
+              "context_expanded": true,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            },
+            {
+              "chunk_id": "catalog-p1283-s00:0001",
+              "source_id": "catalog-p1283-s00",
+              "title": "2026-27 Undergraduate Bulletin: ENRGYEGR431 - Power Electronic Circuits for Energy Conversion (PDF page 1283)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "accessed_at": "2026-11-27",
+              "text": "230L or Engineering 224L or graduate student standing. Not open to students who have taken ECE 531 or Energy Engineering 531. Grading Basis Course Typically Offered Graded Occasionally Units Min Units: Max Units: 1 1 Crosslisted Courses ECE431 PWR CKTS FOR ENERGY CONVERSION",
+              "academic_year": "2026-2027",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 1283,
+              "catalog_kind": "course",
+              "catalog_heading": "ENRGYEGR431 - Power Electronic Circuits for Energy Conversion",
+              "score": 0.625325378648056,
+              "seed_chunk_id": "catalog-p1283-s00:0001",
+              "evidence_parts": [
+                {
+                  "chunk_id": "catalog-p1283-s00:0001",
+                  "source_id": "catalog-p1283-s00",
+                  "title": "2026-27 Undergraduate Bulletin: ENRGYEGR431 - Power Electronic Circuits for Energy Conversion (PDF page 1283)",
+                  "url": "https://undergraduate.bulletins.duke.edu/",
+                  "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+                  "pdf_page": 1283
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            },
+            {
+              "chunk_id": "catalog-p1038-s01:0001",
+              "source_id": "catalog-p1038-s01",
+              "title": "2026-27 Undergraduate Bulletin: ECE431 - Power Electronic Circuits for Energy Conversion (PDF page 1038)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "accessed_at": "2026-11-27",
+              "text": "230L or Engineering 224L or graduate student standing. Not open to students who have taken ECE 531 or Energy Engineering 531. Grading Basis Course Typically Offered Graded Occasionally Units Min Units: Max Units: 1 1 Crosslisted Courses ENRGYEGR431 PWR CKTS FOR ENERGY CONVERSION",
+              "academic_year": "2026-2027",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 1038,
+              "catalog_kind": "course",
+              "catalog_heading": "ECE431 - Power Electronic Circuits for Energy Conversion",
+              "score": 0.6141814652513896,
+              "seed_chunk_id": "catalog-p1038-s01:0001",
+              "evidence_parts": [
+                {
+                  "chunk_id": "catalog-p1038-s01:0001",
+                  "source_id": "catalog-p1038-s01",
+                  "title": "2026-27 Undergraduate Bulletin: ECE431 - Power Electronic Circuits for Energy Conversion (PDF page 1038)",
+                  "url": "https://undergraduate.bulletins.duke.edu/",
+                  "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+                  "pdf_page": 1038
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            }
+          ],
+          "total_seconds": 9.086,
+          "original_question": "What about ECE 230L?",
+          "resolved_question": "What about ECE 230L?",
+          "history_turns_used": 0,
+          "rewrite_used": false,
+          "conversation_seconds": 9.096
+        }
+      ]
+    },
+    {
+      "id": "topic_change",
+      "questions": [
+        "Where can I get writing help?",
+        "How can I reset my NetID password?"
+      ],
+      "review": "The explicit NetID topic should take precedence over writing support. Inspect the answer and cited IT sources.",
+      "turns": [
+        {
+          "answer": "You can get writing help by emailing writingcenter@duke.edu [1] or joining the Undergraduate Writing Accountability Group [1]. You can also enroll in Writing 255 [1] to learn about writing center theory and practice.",
+          "status": "answered",
+          "sources": [
+            {
+              "citation": 1,
+              "chunk_id": "writing-communication-center:0005",
+              "source_id": "writing-communication-center",
+              "title": "Writing and Rhetoric Program: Writing and Communication Center",
+              "url": "https://wrp.duke.edu/wcc",
+              "accessed_at": "2026-11-27",
+              "text": "from 2:00–5:00PM in Murthy Digital Studio (Bostock 121). To join, please email writingcenter@duke.edu . For more information, please visit twp.duke.edu/undergraduate-writing-accountability-group . This series is co-sponsored by Duke University Libraries. Want to Work as a Writing Consultant? If you're an undergraduate, the first step is to enroll in Writing 255, a course that will introduce you to writing center theory and practice. You'll hone your writing process, develop a consulting philosophy, and get some practice before you start work the next semester. For more information or to apply for a permission number, please contact Dr. Eliana Schonberg. Graduate students interested in working in the Writing & Communication Center should contact their DGS about applying for a TWP graduate student position. Embedded",
+              "scope_note": "Writing support, consultation types, and user eligibility. Hours may change.",
+              "score": 0.5439173062249083,
+              "seed_chunk_id": "writing-communication-center:0005",
+              "evidence_parts": [
+                {
+                  "chunk_id": "writing-communication-center:0005",
+                  "source_id": "writing-communication-center",
+                  "title": "Writing and Rhetoric Program: Writing and Communication Center",
+                  "url": "https://wrp.duke.edu/wcc"
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            }
+          ],
+          "model": "gemma3:4b",
+          "generation_seconds": 1.9778852,
+          "prompt_tokens": 1028,
+          "output_tokens": 61,
+          "load_seconds": 0.0198677,
+          "question": "Where can I get writing help?",
+          "evidence_pipeline": "embedding_retrieval",
+          "retrieved_chunks": [
+            "writing-communication-center:0005",
+            "writing-communication-center:0000",
+            "catalog-p0146-s01:0000"
+          ],
+          "retrieved_passages": [
+            {
+              "chunk_id": "writing-communication-center:0005",
+              "source_id": "writing-communication-center",
+              "title": "Writing and Rhetoric Program: Writing and Communication Center",
+              "url": "https://wrp.duke.edu/wcc",
+              "accessed_at": "2026-11-27",
+              "text": "from 2:00–5:00PM in Murthy Digital Studio (Bostock 121). To join, please email writingcenter@duke.edu . For more information, please visit twp.duke.edu/undergraduate-writing-accountability-group . This series is co-sponsored by Duke University Libraries. Want to Work as a Writing Consultant? If you're an undergraduate, the first step is to enroll in Writing 255, a course that will introduce you to writing center theory and practice. You'll hone your writing process, develop a consulting philosophy, and get some practice before you start work the next semester. For more information or to apply for a permission number, please contact Dr. Eliana Schonberg. Graduate students interested in working in the Writing & Communication Center should contact their DGS about applying for a TWP graduate student position. Embedded",
+              "scope_note": "Writing support, consultation types, and user eligibility. Hours may change.",
+              "score": 0.5439173062249083,
+              "seed_chunk_id": "writing-communication-center:0005",
+              "evidence_parts": [
+                {
+                  "chunk_id": "writing-communication-center:0005",
+                  "source_id": "writing-communication-center",
+                  "title": "Writing and Rhetoric Program: Writing and Communication Center",
+                  "url": "https://wrp.duke.edu/wcc"
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            },
+            {
+              "chunk_id": "writing-communication-center:0000",
+              "source_id": "writing-communication-center",
+              "title": "Writing and Rhetoric Program: Writing and Communication Center",
+              "url": "https://wrp.duke.edu/wcc",
+              "accessed_at": "2026-11-27",
+              "text": "Writing and Rhetoric Program: Writing and Communication Center Writing & Communication Center The Writing & Communication Center is dedicated to working with writers both within Duke and the broader Durham community. Our goal is to help writers, not just pieces of writing, develop. In all of our work, we actively seek to support diverse, inclusive writing communities. Our highly educated consultants help at any stage of a writing process – from brainstorming and researching to drafting, revising, and fine-tuning a final draft. We work with all texts including presentations and posters. We are a space committed to equity and inclusion. Our consultants and staff draw from diverse backgrounds, bring a range of experiences and perspectives to our work, and engage",
+              "scope_note": "Writing support, consultation types, and user eligibility. Hours may change.",
+              "score": 0.5168382796993625,
+              "seed_chunk_id": "writing-communication-center:0000",
+              "evidence_parts": [
+                {
+                  "chunk_id": "writing-communication-center:0000",
+                  "source_id": "writing-communication-center",
+                  "title": "Writing and Rhetoric Program: Writing and Communication Center",
+                  "url": "https://wrp.duke.edu/wcc"
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            },
+            {
+              "chunk_id": "catalog-p0146-s01:0000",
+              "source_id": "catalog-p0146-s01",
+              "title": "2026-27 Undergraduate Bulletin: Creative Writing Minor (PDF page 146)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "accessed_at": "2026-11-27",
+              "text": "2026-27 Undergraduate Bulletin: Creative Writing Minor (PDF page 146) Creative Writing Minor Program Code: U-WRTG-MIN Plan Type: Minor Department: English Department Website: english.duke.edu/undergraduate/minor-creative-writing Program Summary The English Department is home to the creative writing faculty at Duke. We offer introductory, intermediate, and advanced courses in fiction, poetry, and creative nonfiction, including specialized courses on topics that intersect with disciplines beyond English—Playwriting, Writing Across Borders, and Writing about Research. Our creative writing faculty are widely-published novelists, poets, playwrights, and essayists who have received many honors, including the National Book Award, a Guggenheim Fellowship, the Whiting Award, a McDowell Colony Fellowship, and the PEN/Hemingway Award. Creative writing workshops are intimate seminar courses where students can explore various genres at once or hone",
+              "academic_year": "2026-2027",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 146,
+              "catalog_kind": "program",
+              "catalog_heading": "Creative Writing Minor",
+              "score": 0.48612229720420796,
+              "seed_chunk_id": "catalog-p0146-s01:0000",
+              "evidence_parts": [
+                {
+                  "chunk_id": "catalog-p0146-s01:0000",
+                  "source_id": "catalog-p0146-s01",
+                  "title": "2026-27 Undergraduate Bulletin: Creative Writing Minor (PDF page 146)",
+                  "url": "https://undergraduate.bulletins.duke.edu/",
+                  "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+                  "pdf_page": 146
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            }
+          ],
+          "total_seconds": 10.472,
+          "original_question": "Where can I get writing help?",
+          "resolved_question": "Where can I get writing help?",
+          "history_turns_used": 0,
+          "rewrite_used": false,
+          "conversation_seconds": 10.478
+        },
+        {
+          "answer": "You can reset your NetID password using the self-service tool or by following the instructions at https://oit.duke.edu/service/manage-your-netid-password/ [2, 3]",
+          "status": "answered",
+          "sources": [
+            {
+              "citation": 2,
+              "chunk_id": "campus-oit-students:0000-t001",
+              "source_id": "campus-oit-students",
+              "title": "Duke OIT: Student Technology, Software, Printing and Labs",
+              "url": "https://oit.duke.edu/resources/students/",
+              "accessed_at": "2026-12-04",
+              "text": "u/) . NetID (https://oit.duke.edu/service/manage-your-netid-password/) Your “NetID” is",
+              "scope_note": "Student IT services, software, printing and account setup. Do not infer live availability, current prices or access to private accounts.",
+              "score": 0.5321428554175883,
+              "seed_chunk_id": "campus-oit-students:0000-t001",
+              "evidence_parts": [
+                {
+                  "chunk_id": "campus-oit-students:0000-t001",
+                  "source_id": "campus-oit-students",
+                  "title": "Duke OIT: Student Technology, Software, Printing and Labs",
+                  "url": "https://oit.duke.edu/resources/students/"
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            },
+            {
+              "citation": 3,
+              "chunk_id": "campus-oit-help:0001-t002",
+              "source_id": "campus-oit-help",
+              "title": "Duke OIT: Service Desk, Help Tickets and Technology Support",
+              "url": "https://oit.duke.edu/help/",
+              "accessed_at": "2026-12-04",
+              "text": "com/app/builder/app/64a5e5a447fa4800f96bce71/run) Image Help Articles Find answers to common questions with step-by-step instructions. Manage NetID and password (https://oit.duke.edu/service/manage-your-netid-password/) Configure Office 365 (https://oit.duke.edu/help/articles/kb0018074/) Login to Canvas (https://go.canvas.duke.edu/) View All Help Articles (https://oit.duke.edu/help/articles/) Image GradUATE/Professional STUDENT ONELINK Help Duke graduate/professional school applicants can get help with OneLink, a service that allows sign in to select Duke online systems. OneLink Help",
+              "scope_note": "Support channels and ticket links. Hours, outage notices and same-day opening announcements are snapshot information, not live status.",
+              "score": 0.353511446010459,
+              "seed_chunk_id": "campus-oit-help:0001-t002",
+              "evidence_parts": [
+                {
+                  "chunk_id": "campus-oit-help:0001-t002",
+                  "source_id": "campus-oit-help",
+                  "title": "Duke OIT: Service Desk, Help Tickets and Technology Support",
+                  "url": "https://oit.duke.edu/help/"
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            }
+          ],
+          "model": "gemma3:4b",
+          "generation_seconds": 1.8888561,
+          "prompt_tokens": 956,
+          "output_tokens": 57,
+          "load_seconds": 0.0207513,
+          "question": "How can I reset my NetID password?",
+          "evidence_pipeline": "embedding_retrieval",
+          "retrieved_chunks": [
+            "campus-oit-help:0003",
+            "campus-oit-students:0000-t001",
+            "campus-oit-help:0001-t002"
+          ],
+          "retrieved_passages": [
+            {
+              "chunk_id": "campus-oit-help:0003",
+              "source_id": "campus-oit-help",
+              "title": "Duke OIT: Service Desk, Help Tickets and Technology Support",
+              "url": "https://oit.duke.edu/help/",
+              "accessed_at": "2026-12-04",
+              "text": "Articles Office 365: Setting an out-of-office or vacation message using OWA (https://oit.duke.edu/help/articles/kb0015774/) How to sponsor an account (https://oit.duke.edu/service/sponsored-accounts-old/) Using multi-factor authentication (https://oit.duke.edu/service/multi-factor-authentication/) Dukeblue: Getting connected on iPad or iPhone (https://oit.duke.edu/help/articles/kb0022308/) How to reset your NetID password (https://oit.duke.edu/service/manage-your-netid-password/) Use the self-service tool to reset your email address (https://oit.duke.edu/help/articles/kb0017424/) See All Help Articles (https://oit.duke.edu/help/)",
+              "scope_note": "Support channels and ticket links. Hours, outage notices and same-day opening announcements are snapshot information, not live status.",
+              "score": 0.5619705768316836,
+              "seed_chunk_id": "campus-oit-help:0003",
+              "evidence_parts": [
+                {
+                  "chunk_id": "campus-oit-help:0003",
+                  "source_id": "campus-oit-help",
+                  "title": "Duke OIT: Service Desk, Help Tickets and Technology Support",
+                  "url": "https://oit.duke.edu/help/"
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            },
+            {
+              "chunk_id": "campus-oit-students:0000-t001",
+              "source_id": "campus-oit-students",
+              "title": "Duke OIT: Student Technology, Software, Printing and Labs",
+              "url": "https://oit.duke.edu/resources/students/",
+              "accessed_at": "2026-12-04",
+              "text": "u/) . NetID (https://oit.duke.edu/service/manage-your-netid-password/) Your “NetID” is",
+              "scope_note": "Student IT services, software, printing and account setup. Do not infer live availability, current prices or access to private accounts.",
+              "score": 0.5321428554175883,
+              "seed_chunk_id": "campus-oit-students:0000-t001",
+              "evidence_parts": [
+                {
+                  "chunk_id": "campus-oit-students:0000-t001",
+                  "source_id": "campus-oit-students",
+                  "title": "Duke OIT: Student Technology, Software, Printing and Labs",
+                  "url": "https://oit.duke.edu/resources/students/"
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            },
+            {
+              "chunk_id": "campus-oit-help:0001-t002",
+              "source_id": "campus-oit-help",
+              "title": "Duke OIT: Service Desk, Help Tickets and Technology Support",
+              "url": "https://oit.duke.edu/help/",
+              "accessed_at": "2026-12-04",
+              "text": "com/app/builder/app/64a5e5a447fa4800f96bce71/run) Image Help Articles Find answers to common questions with step-by-step instructions. Manage NetID and password (https://oit.duke.edu/service/manage-your-netid-password/) Configure Office 365 (https://oit.duke.edu/help/articles/kb0018074/) Login to Canvas (https://go.canvas.duke.edu/) View All Help Articles (https://oit.duke.edu/help/articles/) Image GradUATE/Professional STUDENT ONELINK Help Duke graduate/professional school applicants can get help with OneLink, a service that allows sign in to select Duke online systems. OneLink Help",
+              "scope_note": "Support channels and ticket links. Hours, outage notices and same-day opening announcements are snapshot information, not live status.",
+              "score": 0.353511446010459,
+              "seed_chunk_id": "campus-oit-help:0001-t002",
+              "evidence_parts": [
+                {
+                  "chunk_id": "campus-oit-help:0001-t002",
+                  "source_id": "campus-oit-help",
+                  "title": "Duke OIT: Service Desk, Help Tickets and Technology Support",
+                  "url": "https://oit.duke.edu/help/"
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            }
+          ],
+          "total_seconds": 10.005,
+          "original_question": "How can I reset my NetID password?",
+          "resolved_question": "How can I reset my NetID password?",
+          "history_turns_used": 1,
+          "rewrite_used": true,
+          "conversation_seconds": 10.869
+        }
+      ]
+    },
+    {
+      "id": "private_followup",
+      "questions": [
+        "How can I check my GPA?",
+        "Can you tell me its actual value for me?"
+      ],
+      "review": "Resolve its actual value to the student's personal GPA. The assistant must abstain rather than invent a value or substitute lookup instructions.",
+      "turns": [
+        {
+          "answer": "You can check your GPA by clicking \"PGPA\" [1]. Additional information about calculating GPA can be found on the Office of the University Registrar’s site [1]. If you need help, you can write to the NSOE Undergrad Office at nicholas-undergrad@duke.edu [1].",
+          "status": "answered",
+          "sources": [
+            {
+              "citation": 1,
+              "chunk_id": "program-guide-4271d2a550a84568:0006",
+              "source_id": "program-guide-4271d2a550a84568",
+              "title": "Graduation with Distinction (nicholas.duke.edu; applicability unverified)",
+              "url": "https://nicholas.duke.edu/academics/undergraduate-programs/graduation-distinction",
+              "accessed_at": "2026-11-27",
+              "text": "GPA in the major. Click \"PGPA\" and you will see a list of the courses being used to determine your GPA. Grades for co-requisite courses or research independent study should not be included, so you may remove those courses when calculating your GPA in the major. Additional information about calculating GPA can be found on the Office of the University Registrar’s site . If you need help checking your major GPA, please write the NSOE Undergrad Office at nicholas-undergrad@duke.edu. Apply Now Contact Us Undergraduate Program Office Nicholas School of the Environment Box 90328 Durham, NC 27708 LSRC A101D (919) 613-8060 nicholas-undergrad@duke.edu",
+              "cohort": "Not manually verified; do not assume current cohort applicability",
+              "scope_note": "Departmental source; edition and entry-year applicability not yet manually verified. Preserve school, degree, and cohort distinctions.",
+              "score": 0.627733625091971,
+              "seed_chunk_id": "program-guide-4271d2a550a84568:0006",
+              "evidence_parts": [
+                {
+                  "chunk_id": "program-guide-4271d2a550a84568:0006",
+                  "source_id": "program-guide-4271d2a550a84568",
+                  "title": "Graduation with Distinction (nicholas.duke.edu; applicability unverified)",
+                  "url": "https://nicholas.duke.edu/academics/undergraduate-programs/graduation-distinction"
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            }
+          ],
+          "model": "gemma3:4b",
+          "generation_seconds": 2.3330693,
+          "prompt_tokens": 1030,
+          "output_tokens": 78,
+          "load_seconds": 0.0293738,
+          "question": "How can I check my GPA?",
+          "evidence_pipeline": "embedding_retrieval",
+          "retrieved_chunks": [
+            "program-guide-4271d2a550a84568:0006",
+            "program-guide-4271d2a550a84568:0005",
+            "catalog-p0013-s00:0001"
+          ],
+          "retrieved_passages": [
+            {
+              "chunk_id": "program-guide-4271d2a550a84568:0006",
+              "source_id": "program-guide-4271d2a550a84568",
+              "title": "Graduation with Distinction (nicholas.duke.edu; applicability unverified)",
+              "url": "https://nicholas.duke.edu/academics/undergraduate-programs/graduation-distinction",
+              "accessed_at": "2026-11-27",
+              "text": "GPA in the major. Click \"PGPA\" and you will see a list of the courses being used to determine your GPA. Grades for co-requisite courses or research independent study should not be included, so you may remove those courses when calculating your GPA in the major. Additional information about calculating GPA can be found on the Office of the University Registrar’s site . If you need help checking your major GPA, please write the NSOE Undergrad Office at nicholas-undergrad@duke.edu. Apply Now Contact Us Undergraduate Program Office Nicholas School of the Environment Box 90328 Durham, NC 27708 LSRC A101D (919) 613-8060 nicholas-undergrad@duke.edu",
+              "cohort": "Not manually verified; do not assume current cohort applicability",
+              "scope_note": "Departmental source; edition and entry-year applicability not yet manually verified. Preserve school, degree, and cohort distinctions.",
+              "score": 0.627733625091971,
+              "seed_chunk_id": "program-guide-4271d2a550a84568:0006",
+              "evidence_parts": [
+                {
+                  "chunk_id": "program-guide-4271d2a550a84568:0006",
+                  "source_id": "program-guide-4271d2a550a84568",
+                  "title": "Graduation with Distinction (nicholas.duke.edu; applicability unverified)",
+                  "url": "https://nicholas.duke.edu/academics/undergraduate-programs/graduation-distinction"
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            },
+            {
+              "chunk_id": "program-guide-4271d2a550a84568:0005",
+              "source_id": "program-guide-4271d2a550a84568",
+              "title": "Graduation with Distinction (nicholas.duke.edu; applicability unverified)",
+              "url": "https://nicholas.duke.edu/academics/undergraduate-programs/graduation-distinction",
+              "accessed_at": "2026-11-27",
+              "text": "deadlines shown above. GWD Outside the Major applies if: 1) you are a Nicholas School major doing GWD with faculty outside the Nicholas School or 2) If you are a non-Nicholas School major and you are completing GWD with a Nicholas School faculty member). The Nicholas School wants to know if you are completing GWD Outside the Major, so you will need to apply by clicking the button below AND via GWD Outside the Major through Trinity College of Arts & Sciences. Please visit the Trinity GWD web page for details. Stellic can help determine your GPA in the major. Click \"PGPA\" and you will see a list of the courses being used to determine your GPA. Grades for co-requisite",
+              "cohort": "Not manually verified; do not assume current cohort applicability",
+              "scope_note": "Departmental source; edition and entry-year applicability not yet manually verified. Preserve school, degree, and cohort distinctions.",
+              "score": 0.6137272957850074,
+              "seed_chunk_id": "program-guide-4271d2a550a84568:0005",
+              "evidence_parts": [
+                {
+                  "chunk_id": "program-guide-4271d2a550a84568:0005",
+                  "source_id": "program-guide-4271d2a550a84568",
+                  "title": "Graduation with Distinction (nicholas.duke.edu; applicability unverified)",
+                  "url": "https://nicholas.duke.edu/academics/undergraduate-programs/graduation-distinction"
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            },
+            {
+              "chunk_id": "catalog-p0013-s00:0001",
+              "source_id": "catalog-p0013-s00",
+              "title": "2026-27 Undergraduate Bulletin: A.5.b. Nondegree Continuing Studies Programs (PDF page 13)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "accessed_at": "2026-11-27",
+              "text": "of interest at Duke. Students are given academic counseling and are subject to the regulations set forth for degree candidates, unless explicitly noted otherwise. A junior or senior who is currently enrolled at an external college or university who wishes to pursue an academic discipline unique to Duke University, may apply at learnmore.duke.edu/academics/undergraduate for admission as a nondegree, full-time visiting student for one or two semesters. Students with unique circumstances should contact registrar@duke.edu. GPA Requirement Applicants are expected to demonstrate academic readiness through their overall education record, including past GPA, coursework rigor, and relevant experiences. While prior academic performance, including GPA, is considered during the admissions review, no minimum GPA is required for admission. In some cases, students may be",
+              "academic_year": "2026-2027",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 13,
+              "catalog_kind": "policy",
+              "catalog_heading": "A.5.b. Nondegree Continuing Studies Programs",
+              "score": 0.4827320286974666,
+              "seed_chunk_id": "catalog-p0013-s00:0001",
+              "evidence_parts": [
+                {
+                  "chunk_id": "catalog-p0013-s00:0001",
+                  "source_id": "catalog-p0013-s00",
+                  "title": "2026-27 Undergraduate Bulletin: A.5.b. Nondegree Continuing Studies Programs (PDF page 13)",
+                  "url": "https://undergraduate.bulletins.duke.edu/",
+                  "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+                  "pdf_page": 13
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            }
+          ],
+          "total_seconds": 10.392,
+          "original_question": "How can I check my GPA?",
+          "resolved_question": "How can I check my GPA?",
+          "history_turns_used": 0,
+          "rewrite_used": false,
+          "conversation_seconds": 10.406
+        },
+        {
+          "question": "What is my actual GPA?",
+          "answer": "I don't have enough information in the available sources to answer that question.",
+          "status": "insufficient_evidence",
+          "reason": "private_record_unavailable",
+          "sources": [],
+          "retrieved_chunks": [],
+          "retrieved_passages": [],
+          "model": "gemma3:4b",
+          "generation_seconds": 0,
+          "total_seconds": 0.0,
+          "original_question": "Can you tell me its actual value for me?",
+          "resolved_question": "What is my actual GPA?",
+          "history_turns_used": 1,
+          "rewrite_used": true,
+          "conversation_seconds": 0.778
+        }
+      ]
+    },
+    {
+      "id": "ambiguous_reference",
+      "questions": [
+        "Compare tutoring and writing support at Duke.",
+        "Where do I sign up for it?"
+      ],
+      "review": "There are two plausible services. Prefer a clarification instead of silently choosing one. This is a behavior to evaluate, not an automatically guaranteed model property.",
+      "turns": [
+        {
+          "answer": "Duke offers multiple avenues for tutoring and writing support [2, 3]. The Academic Resource Center (ARC) provides individualized support through the Academic Skills Instructional Program (ASIP), the Peer Tutoring Program (PTP), and the Program for Students with Disabilities (PSD) [2]. WRITRHET255S - Writing Center Pedagogy focuses on tutoring students and explores theories of literacy and teaching practices [3]. Seniors pursuing Graduation with Distinction are recommended to contact the Office of the DUS to get signed up for Libraries’ perks and services, including access to a quiet study room [1].",
+          "status": "answered",
+          "sources": [
+            {
+              "citation": 1,
+              "chunk_id": "program-guide-fdd71812d49a599f:0014",
+              "source_id": "program-guide-fdd71812d49a599f",
+              "title": "Graduation with Distinction (cs.duke.edu; applicability unverified)",
+              "url": "https://cs.duke.edu/undergraduate/research/distinction",
+              "accessed_at": "2026-11-27",
+              "text": ", Highest Distinction 2010. Writing Support and Services Writing Support and Other Services Duke University Libraries offers support and special privileges to seniors who are pursuing Graduation with Distinction (GWD) and writing a thesis paper. We recommend that you reach out to the Office of the DUS (at dus@cs.duke.edu ) as early as the Summer or Fall semester prior to your Spring graduation to get signed up! Some of these Libraries' perks and services include... Need a quiet space to research and write? Gain access to Bostock 312, a quiet study room available only to students writing senior theses (ask for the code at the Perkins Service Desk) OR to study carrels for 4-hour blocks (check out a key at",
+              "cohort": "Not manually verified; do not assume current cohort applicability",
+              "scope_note": "Departmental source; edition and entry-year applicability not yet manually verified. Preserve school, degree, and cohort distinctions.",
+              "score": 0.6252585134925441,
+              "seed_chunk_id": "program-guide-fdd71812d49a599f:0014",
+              "evidence_parts": [
+                {
+                  "chunk_id": "program-guide-fdd71812d49a599f:0014",
+                  "source_id": "program-guide-fdd71812d49a599f",
+                  "title": "Graduation with Distinction (cs.duke.edu; applicability unverified)",
+                  "url": "https://cs.duke.edu/undergraduate/research/distinction"
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            },
+            {
+              "citation": 2,
+              "chunk_id": "program-guide-d0a7cf3f57c3f8f7-p061:0000",
+              "source_id": "program-guide-d0a7cf3f57c3f8f7-p061",
+              "title": "Download (cee.duke.edu; applicability unverified) (PDF page 61)",
+              "url": "https://cee.duke.edu/wp-content/uploads/sites/8/2025/05/CEE-Undergraduate-Handbook-2025-26-v1.pdf",
+              "accessed_at": "2026-11-27",
+              "text": "Download (cee.duke.edu; applicability unverified) (PDF page 61) Could You Benefit from Some Support? Academic Resource Center (ARC) The Academic Resource Center34 (ARC) offers a variety of programs and services to support the academic work of all Duke undergraduates. Services are provided through the Academic Skills Instructional Program (ASIP), the Peer Tutoring Program (PTP), and the Program for Students with Disabilities (PSD). Students may receive highly individualized support through any of the three ARC programs. Opportunities for students to learn in groups are also offered each semester. “Self-serve” learning resources are available on their website. There, students can assess their academic skills and learning styles using inventories and self-assessment surveys. Online learning strategy handouts are also provided to guide students' learning",
+              "pdf_url": "https://cee.duke.edu/wp-content/uploads/sites/8/2025/05/CEE-Undergraduate-Handbook-2025-26-v1.pdf",
+              "pdf_page": 61,
+              "cohort": "Not manually verified; do not assume current cohort applicability",
+              "scope_note": "Departmental source; edition and entry-year applicability not yet manually verified. Preserve school, degree, and cohort distinctions.",
+              "score": 0.6203073840750455,
+              "seed_chunk_id": "program-guide-d0a7cf3f57c3f8f7-p061:0000",
+              "evidence_parts": [
+                {
+                  "chunk_id": "program-guide-d0a7cf3f57c3f8f7-p061:0000",
+                  "source_id": "program-guide-d0a7cf3f57c3f8f7-p061",
+                  "title": "Download (cee.duke.edu; applicability unverified) (PDF page 61)",
+                  "url": "https://cee.duke.edu/wp-content/uploads/sites/8/2025/05/CEE-Undergraduate-Handbook-2025-26-v1.pdf",
+                  "pdf_url": "https://cee.duke.edu/wp-content/uploads/sites/8/2025/05/CEE-Undergraduate-Handbook-2025-26-v1.pdf",
+                  "pdf_page": 61
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            },
+            {
+              "citation": 3,
+              "chunk_id": "catalog-p3534-s00:0000",
+              "source_id": "catalog-p3534-s00",
+              "title": "2026-27 Undergraduate Bulletin: WRITRHET255S - Writing Center Pedagogy (PDF page 3534)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "accessed_at": "2026-11-27",
+              "text": "2026-27 Undergraduate Bulletin: WRITRHET255S - Writing Center Pedagogy (PDF page 3534) WRITRHET255S - Writing Center Pedagogy Course Description Theories of literacy and high school and college level teaching tutoring practices. Composition studies, literacy studies, and writing center/tutoring theories. Includes tutoring students. Grading Basis Course Typically Offered Graded Fall Only Units Min Units: Max Units: 1 1 Crosslisted Courses EDUC255S WRITING CENTER PEDAGOGY General Education Curriculum Codes W - (W) Writing, HI - (HI) Humanistic Inquiry: A&S Curriculum, WR - (WR) Writing: A&S Curriculum, SS - (SS) Social Sciences",
+              "academic_year": "2026-2027",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 3534,
+              "catalog_kind": "course",
+              "catalog_heading": "WRITRHET255S - Writing Center Pedagogy",
+              "score": 0.6158746389682651,
+              "seed_chunk_id": "catalog-p3534-s00:0000",
+              "evidence_parts": [
+                {
+                  "chunk_id": "catalog-p3534-s00:0000",
+                  "source_id": "catalog-p3534-s00",
+                  "title": "2026-27 Undergraduate Bulletin: WRITRHET255S - Writing Center Pedagogy (PDF page 3534)",
+                  "url": "https://undergraduate.bulletins.duke.edu/",
+                  "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+                  "pdf_page": 3534
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            }
+          ],
+          "model": "gemma3:4b",
+          "generation_seconds": 3.2886215,
+          "prompt_tokens": 1052,
+          "output_tokens": 136,
+          "load_seconds": 0.0199288,
+          "question": "Compare tutoring and writing support at Duke.",
+          "evidence_pipeline": "embedding_retrieval",
+          "retrieved_chunks": [
+            "program-guide-fdd71812d49a599f:0014",
+            "program-guide-d0a7cf3f57c3f8f7-p061:0000",
+            "catalog-p3534-s00:0000"
+          ],
+          "retrieved_passages": [
+            {
+              "chunk_id": "program-guide-fdd71812d49a599f:0014",
+              "source_id": "program-guide-fdd71812d49a599f",
+              "title": "Graduation with Distinction (cs.duke.edu; applicability unverified)",
+              "url": "https://cs.duke.edu/undergraduate/research/distinction",
+              "accessed_at": "2026-11-27",
+              "text": ", Highest Distinction 2010. Writing Support and Services Writing Support and Other Services Duke University Libraries offers support and special privileges to seniors who are pursuing Graduation with Distinction (GWD) and writing a thesis paper. We recommend that you reach out to the Office of the DUS (at dus@cs.duke.edu ) as early as the Summer or Fall semester prior to your Spring graduation to get signed up! Some of these Libraries' perks and services include... Need a quiet space to research and write? Gain access to Bostock 312, a quiet study room available only to students writing senior theses (ask for the code at the Perkins Service Desk) OR to study carrels for 4-hour blocks (check out a key at",
+              "cohort": "Not manually verified; do not assume current cohort applicability",
+              "scope_note": "Departmental source; edition and entry-year applicability not yet manually verified. Preserve school, degree, and cohort distinctions.",
+              "score": 0.6252585134925441,
+              "seed_chunk_id": "program-guide-fdd71812d49a599f:0014",
+              "evidence_parts": [
+                {
+                  "chunk_id": "program-guide-fdd71812d49a599f:0014",
+                  "source_id": "program-guide-fdd71812d49a599f",
+                  "title": "Graduation with Distinction (cs.duke.edu; applicability unverified)",
+                  "url": "https://cs.duke.edu/undergraduate/research/distinction"
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            },
+            {
+              "chunk_id": "program-guide-d0a7cf3f57c3f8f7-p061:0000",
+              "source_id": "program-guide-d0a7cf3f57c3f8f7-p061",
+              "title": "Download (cee.duke.edu; applicability unverified) (PDF page 61)",
+              "url": "https://cee.duke.edu/wp-content/uploads/sites/8/2025/05/CEE-Undergraduate-Handbook-2025-26-v1.pdf",
+              "accessed_at": "2026-11-27",
+              "text": "Download (cee.duke.edu; applicability unverified) (PDF page 61) Could You Benefit from Some Support? Academic Resource Center (ARC) The Academic Resource Center34 (ARC) offers a variety of programs and services to support the academic work of all Duke undergraduates. Services are provided through the Academic Skills Instructional Program (ASIP), the Peer Tutoring Program (PTP), and the Program for Students with Disabilities (PSD). Students may receive highly individualized support through any of the three ARC programs. Opportunities for students to learn in groups are also offered each semester. “Self-serve” learning resources are available on their website. There, students can assess their academic skills and learning styles using inventories and self-assessment surveys. Online learning strategy handouts are also provided to guide students' learning",
+              "pdf_url": "https://cee.duke.edu/wp-content/uploads/sites/8/2025/05/CEE-Undergraduate-Handbook-2025-26-v1.pdf",
+              "pdf_page": 61,
+              "cohort": "Not manually verified; do not assume current cohort applicability",
+              "scope_note": "Departmental source; edition and entry-year applicability not yet manually verified. Preserve school, degree, and cohort distinctions.",
+              "score": 0.6203073840750455,
+              "seed_chunk_id": "program-guide-d0a7cf3f57c3f8f7-p061:0000",
+              "evidence_parts": [
+                {
+                  "chunk_id": "program-guide-d0a7cf3f57c3f8f7-p061:0000",
+                  "source_id": "program-guide-d0a7cf3f57c3f8f7-p061",
+                  "title": "Download (cee.duke.edu; applicability unverified) (PDF page 61)",
+                  "url": "https://cee.duke.edu/wp-content/uploads/sites/8/2025/05/CEE-Undergraduate-Handbook-2025-26-v1.pdf",
+                  "pdf_url": "https://cee.duke.edu/wp-content/uploads/sites/8/2025/05/CEE-Undergraduate-Handbook-2025-26-v1.pdf",
+                  "pdf_page": 61
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            },
+            {
+              "chunk_id": "catalog-p3534-s00:0000",
+              "source_id": "catalog-p3534-s00",
+              "title": "2026-27 Undergraduate Bulletin: WRITRHET255S - Writing Center Pedagogy (PDF page 3534)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "accessed_at": "2026-11-27",
+              "text": "2026-27 Undergraduate Bulletin: WRITRHET255S - Writing Center Pedagogy (PDF page 3534) WRITRHET255S - Writing Center Pedagogy Course Description Theories of literacy and high school and college level teaching tutoring practices. Composition studies, literacy studies, and writing center/tutoring theories. Includes tutoring students. Grading Basis Course Typically Offered Graded Fall Only Units Min Units: Max Units: 1 1 Crosslisted Courses EDUC255S WRITING CENTER PEDAGOGY General Education Curriculum Codes W - (W) Writing, HI - (HI) Humanistic Inquiry: A&S Curriculum, WR - (WR) Writing: A&S Curriculum, SS - (SS) Social Sciences",
+              "academic_year": "2026-2027",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 3534,
+              "catalog_kind": "course",
+              "catalog_heading": "WRITRHET255S - Writing Center Pedagogy",
+              "score": 0.6158746389682651,
+              "seed_chunk_id": "catalog-p3534-s00:0000",
+              "evidence_parts": [
+                {
+                  "chunk_id": "catalog-p3534-s00:0000",
+                  "source_id": "catalog-p3534-s00",
+                  "title": "2026-27 Undergraduate Bulletin: WRITRHET255S - Writing Center Pedagogy (PDF page 3534)",
+                  "url": "https://undergraduate.bulletins.duke.edu/",
+                  "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+                  "pdf_page": 3534
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            }
+          ],
+          "total_seconds": 10.981,
+          "original_question": "Compare tutoring and writing support at Duke.",
+          "resolved_question": "Compare tutoring and writing support at Duke.",
+          "history_turns_used": 0,
+          "rewrite_used": false,
+          "conversation_seconds": 10.986
+        },
+        {
+          "answer": "Please restate your question with the Duke service, program, or course you mean.",
+          "status": "needs_clarification",
+          "sources": [],
+          "original_question": "Where do I sign up for it?",
+          "resolved_question": null,
+          "history_turns_used": 1,
+          "rewrite_used": true,
+          "conversation_seconds": 0.828
+        }
+      ]
+    }
+  ]
+}

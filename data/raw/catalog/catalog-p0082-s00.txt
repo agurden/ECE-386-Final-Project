@@ -1,0 +1,22 @@
+2026-27 Undergraduate Bulletin: Computer Science (AB) (PDF page 82)
+
+•  Electives (2 units)
+◦  1 COMPSCI course - 200-level or higher with the QC code, or a COMPSCI independent study course.
+◦  1 COMPSCI course - 200-level or higher, or an independent study course which has a substantial emphasis on computer science topics
+within any department approved by the Director of Undergraduate Studies (DUS). (This course could be a social and policy oriented
+computing course.)
+◦ A comprehensive list of elective courses is available to students in the degree audit system.
+Areas of Concentration
+Students may elect to complete requirements in specified areas of concentration. Currently, there is one area of concentration for the computer science AB
+major: software engineering and design.
+Departmental Graduation with Distinction
+A program for Graduation with Distinction in computer science is available. Candidates for a degree with Distinction, High Distinction, or Highest Distinction
+must apply to the director of undergraduate studies and meet the following criteria. Candidates for Graduation with Distinction must have a grade point average
+of 3.0 or higher in computer science courses numbered above 200. Candidates must complete a substantial project related to computing, representing at least
+one year’s work and including at least one independent study, under the guidance of a faculty member in computer science (or with approval from the DUS,
+a faculty member in another department) who oversees and endorses the project. The project should represent a significant intellectual endeavor including the
+writing of a report. A presentation of the project must be made to a committee of three faculty members, two of whom will normally be from computer science
+although for interdisciplinary projects this restriction can be relaxed. Graduation with High or Highest Distinction is awarded at the discretion of the faculty
+committee in consultation with the director of undergraduate studies. Graduation with High or Highest Distinction is typically awarded for projects that are of
+publishable quality. In addition, candidates for a degree with high or highest distinction should have a grade point average of 3.5 or higher in those computer
+science courses related to the area of research; these courses must include at least one course at the 500 level.

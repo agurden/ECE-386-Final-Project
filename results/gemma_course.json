@@ -1,0 +1,25 @@
+{
+  "answer": "ECE230L covers introduction to semiconductor materials and their corresponding electronic devices and circuits [1]. Lecture will cover: underlying physics of semiconductor materials; operation of semiconductor devices, including diodes and transistors (MOSFETs); and application of MOSFETs into digital circuits [1]. Students will perform photolithography and characterize devices and circuits in lab [1].",
+  "status": "answered",
+  "sources": [
+    {
+      "citation": 1,
+      "score": 0.35857408215592745,
+      "chunk_id": "ece230l:0000",
+      "source_id": "ece230l",
+      "title": "ECE230L - Introduction to Microelectronic Devices and Circuits (2026-27)",
+      "url": "https://undergraduate.bulletins.duke.edu/courses/0174281",
+      "accessed_at": "2026-11-27",
+      "text": "ECE230L - Introduction to Microelectronic Devices and Circuits (2026-27) ECE230L Download as PDF Introduction to Microelectronic Devices and Circuits Electrical & Computer Engineering Department EGR - School of Engineering Subject ECE Catalog Number 230L Title Introduction to Microelectronic Devices and Circuits Course Description Introduction to semiconductor materials and their corresponding electronic devices and circuits. In lab, students will perform photolithography and characterize devices and circuits. Lecture will cover: underlying physics of semiconductor materials; operation of semiconductor devices, including diodes and transistors (MOSFETs); and application of MOSFETs into digital circuits. Students will understand basic operation of semiconductor devices in a way that is foundational for the expansive semiconductor industry. Units 1 Grading Basis Graded Course Typically Offered Fall and/or Spring Consent (Permission Number) No Special Consent Required Component(s) Lecture"
+    }
+  ],
+  "model": "gemma3:4b",
+  "generation_seconds": 3.1057935,
+  "question": "What does ECE 230L cover?",
+  "retrieved_chunks": [
+    "ece230l:0000",
+    "ece110l:0000",
+    "academic-resources:0000"
+  ],
+  "total_seconds": 18.836
+}

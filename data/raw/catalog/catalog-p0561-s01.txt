@@ -1,0 +1,17 @@
+2026-27 Undergraduate Bulletin: BIOLOGY323 - Biodiversity on a Changing Planet (PDF page 561)
+
+BIOLOGY323 - Biodiversity on a Changing Planet
+Course Description
+Evaluates the science of biodiversity and climate change, including changes happening now, in the past, and what we can expect in the future. Topics include
+forest diebacks, intensifying drought, increased wildfire, insect and pathogen outbreaks, and poleward migrations of land and marine populations. Analytical
+tools used to quantify change include elements of basic distribution theory, data manipulation in R, and examples of simulation methods. Course includes
+required travel. Prerequisites: calculus, statistics.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall and/or Spring
+Units
+Min Units:                               Max Units:
+1                                                               1
+Crosslisted Courses
+ENVIRON323 BIODIVERSITY CHANGING PLANET
+General Education Curriculum Codes
+NW - (NW) Investigating Natural World: A&S Curriculum, NS - (NS) Natural Sciences

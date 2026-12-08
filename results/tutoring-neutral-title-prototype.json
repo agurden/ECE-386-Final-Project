@@ -1,0 +1,155 @@
+[
+  {
+    "question": "How do I sign up for free tutoring at Duke?",
+    "passages": [
+      {
+        "chunk_id": "arc-peer-education-signup:0000",
+        "source_id": "arc-peer-education-signup",
+        "title": "ARC Getting Started: Peer Education Signup and Guidelines",
+        "url": "https://arc.duke.edu/peer-education/getting-started/",
+        "accessed_at": "2026-12-04",
+        "text": "ARC Peer Tutoring and SAGE: Sign-Up Instructions and Enrollment See below for important information on signing up for and participating in our Peer Education services. Sign Up Peer Tutoring Groups & SAGE Learning Communities Sign Up Log in to Penji Access Penji (https://web.penjiapp.com/schools/duke/communities/) with your Duke email to sign up for either Peer Tutoring Groups or SAGE Learning Communities. Use these links to navigate directly to each community: Peer Tutoring Penji Community (https://web.penjiapp.com/schools/duke/communities/peer-tutoring) SAGE Penji Community (https://web.penjiapp.com/schools/duke/communities/sage) Once you are in a Penji Community, you can navigate between communities using the links on the left. Sign Up for a group Check the top left to make sure you are in the correct Penji community (Peer Tutoring or SAGE). Check our",
+        "scope_note": "Peer tutoring/SAGE signup and participation guidelines. Students must be enrolled in the relevant Duke course. Group spaces and waitlists are not live availability; individual tutoring has separate referral conditions.",
+        "score": 0.6149680547115899,
+        "seed_chunk_id": "arc-peer-education-signup:0000",
+        "evidence_parts": [
+          {
+            "chunk_id": "arc-peer-education-signup:0000",
+            "source_id": "arc-peer-education-signup",
+            "title": "ARC Getting Started: Peer Education Signup and Guidelines",
+            "url": "https://arc.duke.edu/peer-education/getting-started/"
+          }
+        ],
+        "context_expanded": false,
+        "context_incomplete": false,
+        "ranking_score": 0.032018442622950824,
+        "lexical_score": 21.051348452460658,
+        "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+      },
+      {
+        "chunk_id": "arc-peer-education-signup:0003",
+        "source_id": "arc-peer-education-signup",
+        "title": "ARC Getting Started: Peer Education Signup and Guidelines",
+        "url": "https://arc.duke.edu/peer-education/getting-started/",
+        "accessed_at": "2026-12-04",
+        "text": "email you before your first meeting to connect but feel free to reach out to them in advance too. Study Connect Sign Up To connect you with other students in your classes: Complete this form (https://airtable.com/appoKSt7z4GKTnen5/pagXZKBDgqTZItTkr/form) . You will receive an email from an ARC staff member with 2-4 other student names and additional information that will help you identify a day and time to meet. Once group members determine the day, time, and location of their meeting, we request that one member please email these details to PeerEducation@duke.edu . Start your online study group meetings! Guidelines Enrollment Peer education services begin after the add/drop period and end on the last day of class. To join a peer education group,",
+        "scope_note": "Peer tutoring/SAGE signup and participation guidelines. Students must be enrolled in the relevant Duke course. Group spaces and waitlists are not live availability; individual tutoring has separate referral conditions.",
+        "score": 0.6438930378147991,
+        "seed_chunk_id": "arc-peer-education-signup:0003",
+        "evidence_parts": [
+          {
+            "chunk_id": "arc-peer-education-signup:0003",
+            "source_id": "arc-peer-education-signup",
+            "title": "ARC Getting Started: Peer Education Signup and Guidelines",
+            "url": "https://arc.duke.edu/peer-education/getting-started/"
+          }
+        ],
+        "context_expanded": false,
+        "context_incomplete": false,
+        "ranking_score": 0.0287391216352965,
+        "lexical_score": 9.235284699974885,
+        "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+      },
+      {
+        "chunk_id": "academic-resources:0000",
+        "source_id": "academic-resources",
+        "title": "Academic Resources",
+        "url": "https://students.duke.edu/get-assistance/resources/academic-support/",
+        "accessed_at": "2026-11-27",
+        "text": "Academic Resources Resources and support for your academic success. Duke offers a wide variety of resources to help you manage your academics and excel during your time at Duke. Academic Advising The advising system at Duke is designed to support students from the time they are first accepted at the university until graduation day. Find out about pre-major advising, academic deans, peer success leaders, pre-professional advising, and more. Visit the Advising website Academic Resource Center The ARC provides services and resources to support undergraduate students at any point during their academic career. Services are free and available to any Duke undergrad, in any year, studying in any discipline. The ARC offers learning consultations, peer tutoring, and more. Visit the ARC",
+        "score": 0.5596329811097589,
+        "seed_chunk_id": "academic-resources:0000",
+        "evidence_parts": [
+          {
+            "chunk_id": "academic-resources:0000",
+            "source_id": "academic-resources",
+            "title": "Academic Resources",
+            "url": "https://students.duke.edu/get-assistance/resources/academic-support/"
+          }
+        ],
+        "context_expanded": false,
+        "context_incomplete": false,
+        "ranking_score": 0.02438307873090482,
+        "lexical_score": 10.165968098522693,
+        "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+      }
+    ]
+  },
+  {
+    "question": "How do I sign up for the free tutoring at Duke?",
+    "passages": [
+      {
+        "chunk_id": "arc-peer-education-signup:0000",
+        "source_id": "arc-peer-education-signup",
+        "title": "ARC Getting Started: Peer Education Signup and Guidelines",
+        "url": "https://arc.duke.edu/peer-education/getting-started/",
+        "accessed_at": "2026-12-04",
+        "text": "ARC Peer Tutoring and SAGE: Sign-Up Instructions and Enrollment See below for important information on signing up for and participating in our Peer Education services. Sign Up Peer Tutoring Groups & SAGE Learning Communities Sign Up Log in to Penji Access Penji (https://web.penjiapp.com/schools/duke/communities/) with your Duke email to sign up for either Peer Tutoring Groups or SAGE Learning Communities. Use these links to navigate directly to each community: Peer Tutoring Penji Community (https://web.penjiapp.com/schools/duke/communities/peer-tutoring) SAGE Penji Community (https://web.penjiapp.com/schools/duke/communities/sage) Once you are in a Penji Community, you can navigate between communities using the links on the left. Sign Up for a group Check the top left to make sure you are in the correct Penji community (Peer Tutoring or SAGE). Check our",
+        "scope_note": "Peer tutoring/SAGE signup and participation guidelines. Students must be enrolled in the relevant Duke course. Group spaces and waitlists are not live availability; individual tutoring has separate referral conditions.",
+        "score": 0.6219361088596975,
+        "seed_chunk_id": "arc-peer-education-signup:0000",
+        "evidence_parts": [
+          {
+            "chunk_id": "arc-peer-education-signup:0000",
+            "source_id": "arc-peer-education-signup",
+            "title": "ARC Getting Started: Peer Education Signup and Guidelines",
+            "url": "https://arc.duke.edu/peer-education/getting-started/"
+          }
+        ],
+        "context_expanded": false,
+        "context_incomplete": false,
+        "ranking_score": 0.032266458495966696,
+        "lexical_score": 21.051348452460658,
+        "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+      },
+      {
+        "chunk_id": "arc-peer-education-signup:0003",
+        "source_id": "arc-peer-education-signup",
+        "title": "ARC Getting Started: Peer Education Signup and Guidelines",
+        "url": "https://arc.duke.edu/peer-education/getting-started/",
+        "accessed_at": "2026-12-04",
+        "text": "email you before your first meeting to connect but feel free to reach out to them in advance too. Study Connect Sign Up To connect you with other students in your classes: Complete this form (https://airtable.com/appoKSt7z4GKTnen5/pagXZKBDgqTZItTkr/form) . You will receive an email from an ARC staff member with 2-4 other student names and additional information that will help you identify a day and time to meet. Once group members determine the day, time, and location of their meeting, we request that one member please email these details to PeerEducation@duke.edu . Start your online study group meetings! Guidelines Enrollment Peer education services begin after the add/drop period and end on the last day of class. To join a peer education group,",
+        "scope_note": "Peer tutoring/SAGE signup and participation guidelines. Students must be enrolled in the relevant Duke course. Group spaces and waitlists are not live availability; individual tutoring has separate referral conditions.",
+        "score": 0.6452098539408784,
+        "seed_chunk_id": "arc-peer-education-signup:0003",
+        "evidence_parts": [
+          {
+            "chunk_id": "arc-peer-education-signup:0003",
+            "source_id": "arc-peer-education-signup",
+            "title": "ARC Getting Started: Peer Education Signup and Guidelines",
+            "url": "https://arc.duke.edu/peer-education/getting-started/"
+          }
+        ],
+        "context_expanded": false,
+        "context_incomplete": false,
+        "ranking_score": 0.0287391216352965,
+        "lexical_score": 9.235284699974885,
+        "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+      },
+      {
+        "chunk_id": "arc-peer-education-signup:0002",
+        "source_id": "arc-peer-education-signup",
+        "title": "ARC Getting Started: Peer Education Signup and Guidelines",
+        "url": "https://arc.duke.edu/peer-education/getting-started/",
+        "accessed_at": "2026-12-04",
+        "text": "view all groups available for all your enrolled courses. Many courses have multiple groups available at different times. If you are on a mobile device, be sure to scroll to check for other times. Sign up for a group by clicking on the group name. If the groups you are available for are full, please join a waitlist as we may be able to add groups if there is student interest. Connect with your Peer Educator You will receive a confirmation email listing your assigned group, peer educator’s name, and location information. Your peer educator should email you before your first meeting to connect but feel free to reach out to them in advance too. Study Connect Sign Up To",
+        "scope_note": "Peer tutoring/SAGE signup and participation guidelines. Students must be enrolled in the relevant Duke course. Group spaces and waitlists are not live availability; individual tutoring has separate referral conditions.",
+        "score": 0.5419817995947135,
+        "seed_chunk_id": "arc-peer-education-signup:0002",
+        "evidence_parts": [
+          {
+            "chunk_id": "arc-peer-education-signup:0002",
+            "source_id": "arc-peer-education-signup",
+            "title": "ARC Getting Started: Peer Education Signup and Guidelines",
+            "url": "https://arc.duke.edu/peer-education/getting-started/"
+          }
+        ],
+        "context_expanded": false,
+        "context_incomplete": false,
+        "ranking_score": 0.024449182658137884,
+        "lexical_score": 11.82340858955536,
+        "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+      }
+    ]
+  }
+]

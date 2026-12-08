@@ -1,0 +1,16 @@
+2026-27 Undergraduate Bulletin: ECON104D - Statistical Foundations of Econometrics and Data Science (PDF page 1049)
+
+ECON104D - Statistical Foundations of Econometrics and Data Science
+Course Description
+Rigorous introduction to statistical concepts that underpin econometrics. Course emphasizes conceptual understanding, uses mathematics to illustrate ideas,
+and applies ideas to examples from economics broadly construed. Students analyze data to reinforce understanding. Topics include experimental and non-
+experimental research designs; modern approaches to summarizing data; random variables, probability, expectations, density and distribution functions;
+sampling; estimation; inference and hypothesis testing; introduction to linear regression. First course in two-semester econometrics sequence. Prerequisite:
+Mathematics 21, 106L,111L, 112L, 121, 122, 122L, 202, 202D, 212, or 222.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall and/or Spring
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

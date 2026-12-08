@@ -1,0 +1,49 @@
+Download Handbook (duke.app.box.com; applicability unverified) (PDF page 53)
+
+Table 5f: BME(BSE)/CompSci (BS) Second Major (matriculating class of 2023 and 2024)
+                                           First Year
+Fall Semester                                      Spring Semester
+EGR 101L Engineering Design and Communication       Bio 201L Gateway to Biol: Molecular Biology or, with
+                                                     Bio AP=5, Bio 203L for 2023 matriculating class
+Chem 101DL Core Concepts in Chemistry or          AP CS credit, CS 201 Data Structures & Algorithms7 or
+Chem 110DL or Chem 21                         Academic Writing 101
+Math 111L Laboratory Calculus I or Math 21            Math 112L Lab Calculus II or Math 22
+AP CS credit (or prior programming experience), CS 201  Physics 151L Intro Mechanics or Phy 25
+Data Structures & Algorithms7 or Academic Writing 101
+
+                            Sophomore Year
+Fall Semester                                      Spring Semester
+BME 244L Quant Physiology with Biostat Appl         EGR 201L Mechanics of Solids
+Chem 210DL Mod Apps Chem Principles or           ECE 110L Fund Electr and Comput Eng or BME 290L
+Chem 201DL Organic Chem                            Biomedical Electronic Measurements
+Math 218D-2 Matrices and Vectors                  Math 219 Multivariable Calculus
+Physics 152L Intro Electr Magn Opt or Phy 261         BME 260L Modeling Cellul and Molecular Systems
+CS 210 Introduction to Computer Systems or CS 250     Social Science and Humanities Elective
+Computer Architecture
+
+                                      Junior Year
+Fall Semester                                      Spring Semester
+BME 271D Signals & Systems                     One of CS 310, 316, 356, 351, or 350
+BME 221L Biomaterials                       BME Area Core Class I2
+Math 353 Ordinary and Partial Diff Equations         BME Area Core Class II2
+Social Science and Humanities Elective            BME 354L Intro to Medical Instrumentation
+CS Elective8                                            Social Science and Humanities Elective
+
+                                   Senior Year
+Fall Semester                                      Spring Semester
+BME Design3 or 1st course of 2-semester BME Design    BME Advanced Elective5 or 2nd course of 2-
+(counts as an Advanced Elective)4                    semester BME Design (counts as the Design
+                                                   Requirement)4
+BME Advanced Elective &CS Elective: BME 547        BME General Elective6
+Medical Software Design
+BME Advanced Elective5                       CS 330 Introduction to Design and Analysis of
+                                                     Algorithms or CS Elective
+CS Elective8 or CS 330 Introduction to Design and         Social Science and Humanities Elective
+Analysis of Algorithms
+Social Science and Humanities Elective             CS Elective8
+
+
+
+
+
+    Version 2025-2026                                                                      52

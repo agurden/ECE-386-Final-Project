@@ -1,0 +1,17 @@
+2026-27 Undergraduate Bulletin: PHYSICS380 - Introduction to Quantum Information Science (PDF page 2631)
+
+PHYSICS380 - Introduction to Quantum Information Science
+Course Description
+This course introduces the basic concepts of Quantum Information Science (QIS). First, we begin by introducing the principles of quantum theory from an QIS
+perspective. Specifically, we discuss the notion of qubits (quantum bits) and explain concepts such as states, measurements, and time evolution in terms of
+these systems. As we explore the fundamental concepts of quantum theory, we also examine their implications in QIS. Additionally, we cover various topics in
+QIS, including Quantum Cryptography, Quantum Communications, Quantum Algorithms, and Quantum Error Correction.
+Grading Basis                                 Course Typically Offered
+Graded                                                                 Spring Only
+Units
+Min Units:                               Max Units:
+1                                                               1
+Crosslisted Courses
+MATH363 INT TO QUANTUM INFORMATION SCI
+General Education Curriculum Codes
+NW - (NW) Investigating Natural World: A&S Curriculum, NS - (NS) Natural Sciences, QS - (QS) Quantitative Studies

@@ -1,0 +1,1087 @@
+{
+  "answer": "Computer Science (BS)\nScope: the collected 2026-2027 Undergraduate Bulletin. Entering-year equivalence is not established; this is not a personal degree audit.\nAt least 15 units total to complete the major. At least 34 units total to earn a degree. [1]\n\nPrerequisites (4 units) - Complete every required row below. [1]\n- Intro Course: COMPSCI 101L, or COMPSCI 102L, or COMPSCI 116 (COMPSCI 201 may also count) [1]\n- Math: MATH 111L & 112L (MATH 21 & 22 and other equivalents may also count) [1]\n- Math/Statistics: MATH 230, or MATH 230S, or MATH 231, or MATH 340, or STA 240L [1]\n\nRequired Courses (5 units) - Complete every required row below. [2]\n- COMPSCI 201 [2]\n- COMPSCI 230, or COMPSCI 231D, or COMPSCI 232 (see substitutions) [2]\n- COMPSCI 210D, or COMPSCI 250D [2]\n- Choose EITHER COMPSCI 270 OR BOTH groups below: [2]\n  - one of MATH 202, MATH 212, or MATH 219 [2]\n  - one of MATH 216, MATH 218, or MATH 221 [2]\n- COMPSCI 330 [2]\n\nSystems (1 unit) - Choose ONE listed option. [3]\n- COMPSCI 310 or 510 [3]\n- COMPSCI 316 or 516 [3]\n- COMPSCI 345 [3]\n- COMPSCI 350L or 550 [3]\n- COMPSCI 351 or 581 [3]\n- COMPSCI 356 or 514 [3]\n- COMPSCI 512 [3]\n\nArtificial Intelligence Core Course (1 unit) - Complete every required row below. [4]\n- Choose ONE of the following: [4]\n  - COMPSCI 370 or 570 [4]\n  - COMPSCI 371 or 671 [4]\n  - COMPSCI 376 [4]\n  - COMPSCI 526 [4]\n  - COMPSCI 527 [4]\n  - COMPSCI 575 [4]\n\nElectives (4 units) - Complete every required row below. [5]\n- 3 COMPSCI courses - 200-level or higher with the QC code, one of which may be a COMPSCI independent study course [5]\n- 1 COMPSCI course - 200-level or higher and may be an independent study course that has a substantial emphasis on computer science topics within any department approved by the Director of Undergraduate Studies (DUS). (This course could be a social and policy oriented computing course.) [5]\n- Note: A comprehensive list of elective courses is available to students in the degree audit system. [5]\n\nSource difference: The collected departmental AI course list differs from the bulletin list. This answer follows the bulletin; entering-year applicability is unresolved. [4, 6]",
+  "status": "answered",
+  "model": null,
+  "answer_mode": "structured_source_rendering",
+  "answer_completeness": "source_record_with_conflict",
+  "generation_seconds": 0,
+  "sources": [
+    {
+      "citation": 1,
+      "source_id": "catalog-p0082-s01",
+      "title": "2026-27 Undergraduate Bulletin: Computer Science (BS) (PDF page 82)",
+      "url": "https://undergraduate.bulletins.duke.edu/",
+      "accessed_at": "2026-11-27",
+      "file": "catalog/catalog-p0082-s01.txt",
+      "academic_year": "2026-2027",
+      "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+      "pdf_page": 82,
+      "catalog_kind": "program",
+      "catalog_heading": "Computer Science (BS)",
+      "collector": "bulletin-full-v1",
+      "text_sha256": "13c83f908de51c30bd5d7f8a7185fc1dac757a3ded1610889a06805fb70a3f24",
+      "chunk_id": "structured:csbs:0",
+      "text": "Computer Science (BS), 2026-27 bulletin requirement section.\nAt least 15 units total to complete the major. At least 34 units total to earn a degree.\n- Prerequisites (4 units) [ALL child rows]\n  - Intro Course: COMPSCI 101L, or COMPSCI 102L, or COMPSCI 116 (COMPSCI 201 may also count)\n  - Math: MATH 111L & 112L (MATH 21 & 22 and other equivalents may also count)\n  - Math/Statistics: MATH 230, or MATH 230S, or MATH 231, or MATH 340, or STA 240L",
+      "scope_note": "2026-27 bulletin only; not an entering-year equivalence or personal audit. Department page used only to verify group operators, not to substitute different AI elective lists.",
+      "context_incomplete": false,
+      "retrieval_method": "structured_source_pilot",
+      "evidence_parts": [
+        {
+          "source_id": "catalog-p0082-s01",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+          "pdf_page": 82
+        }
+      ],
+      "structured_kind": "program_section",
+      "program_name": "Computer Science (BS)",
+      "section_node": {
+        "text": "Prerequisites (4 units)",
+        "children": [
+          {
+            "text": "Intro Course: COMPSCI 101L, or COMPSCI 102L, or COMPSCI 116 (COMPSCI 201 may also count)",
+            "children": [],
+            "spans": [
+              {
+                "source_id": "catalog-p0082-s01",
+                "line": 16
+              }
+            ]
+          },
+          {
+            "text": "Math: MATH 111L & 112L (MATH 21 & 22 and other equivalents may also count)",
+            "children": [],
+            "spans": [
+              {
+                "source_id": "catalog-p0082-s01",
+                "line": 17
+              }
+            ]
+          },
+          {
+            "text": "Math/Statistics: MATH 230, or MATH 230S, or MATH 231, or MATH 340, or STA 240L",
+            "children": [],
+            "spans": [
+              {
+                "source_id": "catalog-p0082-s01",
+                "line": 18
+              }
+            ]
+          }
+        ],
+        "spans": [
+          {
+            "source_id": "catalog-p0082-s01",
+            "line": 15
+          }
+        ]
+      },
+      "section_mode": "ALL",
+      "program_totals": [
+        {
+          "text": "At least 15 units total to complete the major. At least 34 units total to earn a degree.",
+          "spans": [
+            {
+              "source_id": "catalog-p0082-s01",
+              "line": 14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "citation": 2,
+      "source_id": "catalog-p0082-s01",
+      "title": "2026-27 Undergraduate Bulletin: Computer Science (BS) (PDF page 82)",
+      "url": "https://undergraduate.bulletins.duke.edu/",
+      "accessed_at": "2026-11-27",
+      "file": "catalog/catalog-p0082-s01.txt",
+      "academic_year": "2026-2027",
+      "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+      "pdf_page": 82,
+      "catalog_kind": "program",
+      "catalog_heading": "Computer Science (BS)",
+      "collector": "bulletin-full-v1",
+      "text_sha256": "13c83f908de51c30bd5d7f8a7185fc1dac757a3ded1610889a06805fb70a3f24",
+      "chunk_id": "structured:csbs:1",
+      "text": "Computer Science (BS), 2026-27 bulletin requirement section.\n- Required Courses (5 units) [ALL child rows]\n  - COMPSCI 201\n  - COMPSCI 230, or COMPSCI 231D, or COMPSCI 232 (see substitutions)\n  - COMPSCI 210D, or COMPSCI 250D\n  - EITHER COMPSCI 270 OR BOTH: (one of MATH 202, MATH 212, or MATH 219) AND (one of MATH 216, MATH 218, or MATH 221)\n  - COMPSCI 330",
+      "scope_note": "2026-27 bulletin only; not an entering-year equivalence or personal audit. Department page used only to verify group operators, not to substitute different AI elective lists.",
+      "context_incomplete": false,
+      "retrieval_method": "structured_source_pilot",
+      "evidence_parts": [
+        {
+          "source_id": "catalog-p0082-s01",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+          "pdf_page": 82
+        }
+      ],
+      "structured_kind": "program_section",
+      "program_name": "Computer Science (BS)",
+      "section_node": {
+        "text": "Required Courses (5 units)",
+        "children": [
+          {
+            "text": "COMPSCI 201",
+            "children": [],
+            "spans": [
+              {
+                "source_id": "catalog-p0082-s01",
+                "line": 20
+              }
+            ]
+          },
+          {
+            "text": "COMPSCI 230, or COMPSCI 231D, or COMPSCI 232 (see substitutions)",
+            "children": [],
+            "spans": [
+              {
+                "source_id": "catalog-p0082-s01",
+                "line": 21
+              }
+            ]
+          },
+          {
+            "text": "COMPSCI 210D, or COMPSCI 250D",
+            "children": [],
+            "spans": [
+              {
+                "source_id": "catalog-p0082-s01",
+                "line": 22
+              }
+            ]
+          },
+          {
+            "text": "COMPSCI 270, or two of the following courses:",
+            "children": [
+              {
+                "text": "one of MATH 202, MATH 212, or MATH 219",
+                "children": [],
+                "spans": [
+                  {
+                    "source_id": "catalog-p0082-s01",
+                    "line": 24
+                  }
+                ]
+              },
+              {
+                "text": "one of MATH 216, MATH 218, or MATH 221",
+                "children": [],
+                "spans": [
+                  {
+                    "source_id": "catalog-p0082-s01",
+                    "line": 25
+                  }
+                ]
+              }
+            ],
+            "spans": [
+              {
+                "source_id": "catalog-p0082-s01",
+                "line": 23
+              }
+            ]
+          },
+          {
+            "text": "COMPSCI 330",
+            "children": [],
+            "spans": [
+              {
+                "source_id": "catalog-p0082-s01",
+                "line": 26
+              }
+            ]
+          }
+        ],
+        "spans": [
+          {
+            "source_id": "catalog-p0082-s01",
+            "line": 19
+          }
+        ]
+      },
+      "section_mode": "ALL",
+      "program_totals": []
+    },
+    {
+      "citation": 3,
+      "source_id": "catalog-p0082-s01",
+      "title": "2026-27 Undergraduate Bulletin: Computer Science (BS) (PDF page 82)",
+      "url": "https://undergraduate.bulletins.duke.edu/",
+      "accessed_at": "2026-11-27",
+      "file": "catalog/catalog-p0082-s01.txt",
+      "academic_year": "2026-2027",
+      "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+      "pdf_page": 82,
+      "catalog_kind": "program",
+      "catalog_heading": "Computer Science (BS)",
+      "collector": "bulletin-full-v1",
+      "text_sha256": "13c83f908de51c30bd5d7f8a7185fc1dac757a3ded1610889a06805fb70a3f24",
+      "chunk_id": "structured:csbs:2",
+      "text": "Computer Science (BS), 2026-27 bulletin requirement section.\n- Systems (1 unit) [CHOOSE ONE child rows]\n  - COMPSCI 310 or 510\n  - COMPSCI 316 or 516\n  - COMPSCI 345\n  - COMPSCI 350L or 550\n  - COMPSCI 351 or 581\n  - COMPSCI 356 or 514\n  - COMPSCI 512",
+      "scope_note": "2026-27 bulletin only; not an entering-year equivalence or personal audit. Department page used only to verify group operators, not to substitute different AI elective lists.",
+      "context_incomplete": false,
+      "retrieval_method": "structured_source_pilot",
+      "evidence_parts": [
+        {
+          "source_id": "catalog-p0082-s01",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+          "pdf_page": 82
+        }
+      ],
+      "structured_kind": "program_section",
+      "program_name": "Computer Science (BS)",
+      "section_node": {
+        "text": "Systems (1 unit)",
+        "children": [
+          {
+            "text": "COMPSCI 310 or 510",
+            "children": [],
+            "spans": [
+              {
+                "source_id": "catalog-p0082-s01",
+                "line": 28
+              }
+            ]
+          },
+          {
+            "text": "COMPSCI 316 or 516",
+            "children": [],
+            "spans": [
+              {
+                "source_id": "catalog-p0082-s01",
+                "line": 29
+              }
+            ]
+          },
+          {
+            "text": "COMPSCI 345",
+            "children": [],
+            "spans": [
+              {
+                "source_id": "catalog-p0082-s01",
+                "line": 30
+              }
+            ]
+          },
+          {
+            "text": "COMPSCI 350L or 550",
+            "children": [],
+            "spans": [
+              {
+                "source_id": "catalog-p0082-s01",
+                "line": 31
+              }
+            ]
+          },
+          {
+            "text": "COMPSCI 351 or 581",
+            "children": [],
+            "spans": [
+              {
+                "source_id": "catalog-p0082-s01",
+                "line": 32
+              }
+            ]
+          },
+          {
+            "text": "COMPSCI 356 or 514",
+            "children": [],
+            "spans": [
+              {
+                "source_id": "catalog-p0082-s01",
+                "line": 33
+              }
+            ]
+          },
+          {
+            "text": "COMPSCI 512",
+            "children": [],
+            "spans": [
+              {
+                "source_id": "catalog-p0082-s01",
+                "line": 34
+              }
+            ]
+          }
+        ],
+        "spans": [
+          {
+            "source_id": "catalog-p0082-s01",
+            "line": 27
+          }
+        ]
+      },
+      "section_mode": "CHOOSE ONE",
+      "program_totals": []
+    },
+    {
+      "citation": 4,
+      "source_id": "catalog-p0083-s00",
+      "title": "2026-27 Undergraduate Bulletin: Computer Science (BS) (PDF page 83)",
+      "url": "https://undergraduate.bulletins.duke.edu/",
+      "accessed_at": "2026-11-27",
+      "file": "catalog/catalog-p0083-s00.txt",
+      "academic_year": "2026-2027",
+      "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+      "pdf_page": 83,
+      "catalog_kind": "program",
+      "catalog_heading": "Computer Science (BS)",
+      "collector": "bulletin-full-v1",
+      "text_sha256": "3fe4a801ec5e029b14715acdd5af48cebd145415b550081ce8a92dd0e21c98aa",
+      "chunk_id": "structured:csbs:3",
+      "text": "Computer Science (BS), 2026-27 bulletin requirement section.\n- Artificial Intelligence Core Course (1 unit) [ALL child rows]\n  - One of the following: [CHOOSE ONE child rows]\n    - COMPSCI 370 or 570\n    - COMPSCI 371 or 671\n    - COMPSCI 376\n    - COMPSCI 526\n    - COMPSCI 527\n    - COMPSCI 575",
+      "scope_note": "2026-27 bulletin only; not an entering-year equivalence or personal audit. Department page used only to verify group operators, not to substitute different AI elective lists.",
+      "context_incomplete": false,
+      "retrieval_method": "structured_source_pilot",
+      "evidence_parts": [
+        {
+          "source_id": "catalog-p0083-s00",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+          "pdf_page": 83
+        }
+      ],
+      "structured_kind": "program_section",
+      "program_name": "Computer Science (BS)",
+      "section_node": {
+        "text": "Artificial Intelligence Core Course (1 unit)",
+        "children": [
+          {
+            "text": "One of the following:",
+            "children": [
+              {
+                "text": "COMPSCI 370 or 570",
+                "children": [],
+                "spans": [
+                  {
+                    "source_id": "catalog-p0083-s00",
+                    "line": 5
+                  }
+                ]
+              },
+              {
+                "text": "COMPSCI 371 or 671",
+                "children": [],
+                "spans": [
+                  {
+                    "source_id": "catalog-p0083-s00",
+                    "line": 6
+                  }
+                ]
+              },
+              {
+                "text": "COMPSCI 376",
+                "children": [],
+                "spans": [
+                  {
+                    "source_id": "catalog-p0083-s00",
+                    "line": 7
+                  }
+                ]
+              },
+              {
+                "text": "COMPSCI 526",
+                "children": [],
+                "spans": [
+                  {
+                    "source_id": "catalog-p0083-s00",
+                    "line": 8
+                  }
+                ]
+              },
+              {
+                "text": "COMPSCI 527",
+                "children": [],
+                "spans": [
+                  {
+                    "source_id": "catalog-p0083-s00",
+                    "line": 9
+                  }
+                ]
+              },
+              {
+                "text": "COMPSCI 575",
+                "children": [],
+                "spans": [
+                  {
+                    "source_id": "catalog-p0083-s00",
+                    "line": 10
+                  }
+                ]
+              }
+            ],
+            "spans": [
+              {
+                "source_id": "catalog-p0083-s00",
+                "line": 4
+              }
+            ]
+          }
+        ],
+        "spans": [
+          {
+            "source_id": "catalog-p0083-s00",
+            "line": 3
+          }
+        ]
+      },
+      "section_mode": "ALL",
+      "program_totals": []
+    },
+    {
+      "citation": 5,
+      "source_id": "catalog-p0083-s00",
+      "title": "2026-27 Undergraduate Bulletin: Computer Science (BS) (PDF page 83)",
+      "url": "https://undergraduate.bulletins.duke.edu/",
+      "accessed_at": "2026-11-27",
+      "file": "catalog/catalog-p0083-s00.txt",
+      "academic_year": "2026-2027",
+      "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+      "pdf_page": 83,
+      "catalog_kind": "program",
+      "catalog_heading": "Computer Science (BS)",
+      "collector": "bulletin-full-v1",
+      "text_sha256": "3fe4a801ec5e029b14715acdd5af48cebd145415b550081ce8a92dd0e21c98aa",
+      "chunk_id": "structured:csbs:4",
+      "text": "Computer Science (BS), 2026-27 bulletin requirement section.\n- Electives (4 units) [ALL child rows]\n  - 3 COMPSCI courses - 200-level or higher with the QC code, one of which may be a COMPSCI independent study course\n  - 1 COMPSCI course - 200-level or higher and may be an independent study course that has a substantial emphasis on computer science topics within any department approved by the Director of Undergraduate Studies (DUS). (This course could be a social and policy oriented computing course.)\n  - A comprehensive list of elective courses is available to students in the degree audit system.",
+      "scope_note": "2026-27 bulletin only; not an entering-year equivalence or personal audit. Department page used only to verify group operators, not to substitute different AI elective lists.",
+      "context_incomplete": false,
+      "retrieval_method": "structured_source_pilot",
+      "evidence_parts": [
+        {
+          "source_id": "catalog-p0083-s00",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+          "pdf_page": 83
+        }
+      ],
+      "structured_kind": "program_section",
+      "program_name": "Computer Science (BS)",
+      "section_node": {
+        "text": "Electives (4 units)",
+        "children": [
+          {
+            "text": "3 COMPSCI courses - 200-level or higher with the QC code, one of which may be a COMPSCI independent study course",
+            "children": [],
+            "spans": [
+              {
+                "source_id": "catalog-p0083-s00",
+                "line": 12
+              }
+            ]
+          },
+          {
+            "text": "1 COMPSCI course - 200-level or higher and may be an independent study course that has a substantial emphasis on computer science topics within any department approved by the Director of Undergraduate Studies (DUS). (This course could be a social and policy oriented computing course.)",
+            "children": [],
+            "spans": [
+              {
+                "source_id": "catalog-p0083-s00",
+                "line": 13
+              },
+              {
+                "source_id": "catalog-p0083-s00",
+                "line": 14
+              },
+              {
+                "source_id": "catalog-p0083-s00",
+                "line": 15
+              }
+            ]
+          },
+          {
+            "text": "A comprehensive list of elective courses is available to students in the degree audit system.",
+            "children": [],
+            "spans": [
+              {
+                "source_id": "catalog-p0083-s00",
+                "line": 16
+              }
+            ]
+          }
+        ],
+        "spans": [
+          {
+            "source_id": "catalog-p0083-s00",
+            "line": 11
+          }
+        ]
+      },
+      "section_mode": "ALL",
+      "program_totals": []
+    },
+    {
+      "citation": 6,
+      "source_id": "program-guide-a94f14769f84a8a7",
+      "title": "Bachelor of Science in Computer Science (cs.duke.edu; applicability unverified)",
+      "url": "https://cs.duke.edu/undergraduate/degrees/BS",
+      "file": "program_guides/program-guide-a94f14769f84a8a7.txt",
+      "accessed_at": "2026-11-27",
+      "cohort": "Not manually verified; do not assume current cohort applicability",
+      "scope_note": "Source-list difference only; do not merge departmental choices into the bulletin list.",
+      "collector": "program-guides-v1",
+      "program_codes": [
+        "U-CPS-BS"
+      ],
+      "text_sha256": "94eea3a0793b29264c7c18ab64ce50ab0a4a6e455c8384164469d341a38aed6d",
+      "chunk_id": "structured:csbs:conflict:0",
+      "text": "The collected departmental AI course list differs from the bulletin list. This answer follows the bulletin; entering-year applicability is unresolved.",
+      "context_incomplete": false,
+      "retrieval_method": "structured_source_pilot",
+      "evidence_parts": [],
+      "structured_kind": "source_conflict",
+      "program_name": "Computer Science (BS)",
+      "conflict": {
+        "section_prefix": "Artificial Intelligence Core Course",
+        "other_source_id": "program-guide-a94f14769f84a8a7",
+        "book_source_ids": [
+          "catalog-p0083-s00"
+        ],
+        "message": "The collected departmental AI course list differs from the bulletin list. This answer follows the bulletin; entering-year applicability is unresolved."
+      }
+    }
+  ],
+  "question": "What are the requirements for the computer science BS in the 2026-27 bulletin?",
+  "evidence_pipeline": "structured_source_pilot",
+  "retrieved_chunks": [
+    "structured:csbs:0",
+    "structured:csbs:1",
+    "structured:csbs:2",
+    "structured:csbs:3",
+    "structured:csbs:4",
+    "structured:csbs:conflict:0"
+  ],
+  "retrieved_passages": [
+    {
+      "source_id": "catalog-p0082-s01",
+      "title": "2026-27 Undergraduate Bulletin: Computer Science (BS) (PDF page 82)",
+      "url": "https://undergraduate.bulletins.duke.edu/",
+      "accessed_at": "2026-11-27",
+      "file": "catalog/catalog-p0082-s01.txt",
+      "academic_year": "2026-2027",
+      "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+      "pdf_page": 82,
+      "catalog_kind": "program",
+      "catalog_heading": "Computer Science (BS)",
+      "collector": "bulletin-full-v1",
+      "text_sha256": "13c83f908de51c30bd5d7f8a7185fc1dac757a3ded1610889a06805fb70a3f24",
+      "chunk_id": "structured:csbs:0",
+      "text": "Computer Science (BS), 2026-27 bulletin requirement section.\nAt least 15 units total to complete the major. At least 34 units total to earn a degree.\n- Prerequisites (4 units) [ALL child rows]\n  - Intro Course: COMPSCI 101L, or COMPSCI 102L, or COMPSCI 116 (COMPSCI 201 may also count)\n  - Math: MATH 111L & 112L (MATH 21 & 22 and other equivalents may also count)\n  - Math/Statistics: MATH 230, or MATH 230S, or MATH 231, or MATH 340, or STA 240L",
+      "scope_note": "2026-27 bulletin only; not an entering-year equivalence or personal audit. Department page used only to verify group operators, not to substitute different AI elective lists.",
+      "context_incomplete": false,
+      "retrieval_method": "structured_source_pilot",
+      "evidence_parts": [
+        {
+          "source_id": "catalog-p0082-s01",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+          "pdf_page": 82
+        }
+      ],
+      "structured_kind": "program_section",
+      "program_name": "Computer Science (BS)",
+      "section_node": {
+        "text": "Prerequisites (4 units)",
+        "children": [
+          {
+            "text": "Intro Course: COMPSCI 101L, or COMPSCI 102L, or COMPSCI 116 (COMPSCI 201 may also count)",
+            "children": [],
+            "spans": [
+              {
+                "source_id": "catalog-p0082-s01",
+                "line": 16
+              }
+            ]
+          },
+          {
+            "text": "Math: MATH 111L & 112L (MATH 21 & 22 and other equivalents may also count)",
+            "children": [],
+            "spans": [
+              {
+                "source_id": "catalog-p0082-s01",
+                "line": 17
+              }
+            ]
+          },
+          {
+            "text": "Math/Statistics: MATH 230, or MATH 230S, or MATH 231, or MATH 340, or STA 240L",
+            "children": [],
+            "spans": [
+              {
+                "source_id": "catalog-p0082-s01",
+                "line": 18
+              }
+            ]
+          }
+        ],
+        "spans": [
+          {
+            "source_id": "catalog-p0082-s01",
+            "line": 15
+          }
+        ]
+      },
+      "section_mode": "ALL",
+      "program_totals": [
+        {
+          "text": "At least 15 units total to complete the major. At least 34 units total to earn a degree.",
+          "spans": [
+            {
+              "source_id": "catalog-p0082-s01",
+              "line": 14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source_id": "catalog-p0082-s01",
+      "title": "2026-27 Undergraduate Bulletin: Computer Science (BS) (PDF page 82)",
+      "url": "https://undergraduate.bulletins.duke.edu/",
+      "accessed_at": "2026-11-27",
+      "file": "catalog/catalog-p0082-s01.txt",
+      "academic_year": "2026-2027",
+      "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+      "pdf_page": 82,
+      "catalog_kind": "program",
+      "catalog_heading": "Computer Science (BS)",
+      "collector": "bulletin-full-v1",
+      "text_sha256": "13c83f908de51c30bd5d7f8a7185fc1dac757a3ded1610889a06805fb70a3f24",
+      "chunk_id": "structured:csbs:1",
+      "text": "Computer Science (BS), 2026-27 bulletin requirement section.\n- Required Courses (5 units) [ALL child rows]\n  - COMPSCI 201\n  - COMPSCI 230, or COMPSCI 231D, or COMPSCI 232 (see substitutions)\n  - COMPSCI 210D, or COMPSCI 250D\n  - EITHER COMPSCI 270 OR BOTH: (one of MATH 202, MATH 212, or MATH 219) AND (one of MATH 216, MATH 218, or MATH 221)\n  - COMPSCI 330",
+      "scope_note": "2026-27 bulletin only; not an entering-year equivalence or personal audit. Department page used only to verify group operators, not to substitute different AI elective lists.",
+      "context_incomplete": false,
+      "retrieval_method": "structured_source_pilot",
+      "evidence_parts": [
+        {
+          "source_id": "catalog-p0082-s01",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+          "pdf_page": 82
+        }
+      ],
+      "structured_kind": "program_section",
+      "program_name": "Computer Science (BS)",
+      "section_node": {
+        "text": "Required Courses (5 units)",
+        "children": [
+          {
+            "text": "COMPSCI 201",
+            "children": [],
+            "spans": [
+              {
+                "source_id": "catalog-p0082-s01",
+                "line": 20
+              }
+            ]
+          },
+          {
+            "text": "COMPSCI 230, or COMPSCI 231D, or COMPSCI 232 (see substitutions)",
+            "children": [],
+            "spans": [
+              {
+                "source_id": "catalog-p0082-s01",
+                "line": 21
+              }
+            ]
+          },
+          {
+            "text": "COMPSCI 210D, or COMPSCI 250D",
+            "children": [],
+            "spans": [
+              {
+                "source_id": "catalog-p0082-s01",
+                "line": 22
+              }
+            ]
+          },
+          {
+            "text": "COMPSCI 270, or two of the following courses:",
+            "children": [
+              {
+                "text": "one of MATH 202, MATH 212, or MATH 219",
+                "children": [],
+                "spans": [
+                  {
+                    "source_id": "catalog-p0082-s01",
+                    "line": 24
+                  }
+                ]
+              },
+              {
+                "text": "one of MATH 216, MATH 218, or MATH 221",
+                "children": [],
+                "spans": [
+                  {
+                    "source_id": "catalog-p0082-s01",
+                    "line": 25
+                  }
+                ]
+              }
+            ],
+            "spans": [
+              {
+                "source_id": "catalog-p0082-s01",
+                "line": 23
+              }
+            ]
+          },
+          {
+            "text": "COMPSCI 330",
+            "children": [],
+            "spans": [
+              {
+                "source_id": "catalog-p0082-s01",
+                "line": 26
+              }
+            ]
+          }
+        ],
+        "spans": [
+          {
+            "source_id": "catalog-p0082-s01",
+            "line": 19
+          }
+        ]
+      },
+      "section_mode": "ALL",
+      "program_totals": []
+    },
+    {
+      "source_id": "catalog-p0082-s01",
+      "title": "2026-27 Undergraduate Bulletin: Computer Science (BS) (PDF page 82)",
+      "url": "https://undergraduate.bulletins.duke.edu/",
+      "accessed_at": "2026-11-27",
+      "file": "catalog/catalog-p0082-s01.txt",
+      "academic_year": "2026-2027",
+      "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+      "pdf_page": 82,
+      "catalog_kind": "program",
+      "catalog_heading": "Computer Science (BS)",
+      "collector": "bulletin-full-v1",
+      "text_sha256": "13c83f908de51c30bd5d7f8a7185fc1dac757a3ded1610889a06805fb70a3f24",
+      "chunk_id": "structured:csbs:2",
+      "text": "Computer Science (BS), 2026-27 bulletin requirement section.\n- Systems (1 unit) [CHOOSE ONE child rows]\n  - COMPSCI 310 or 510\n  - COMPSCI 316 or 516\n  - COMPSCI 345\n  - COMPSCI 350L or 550\n  - COMPSCI 351 or 581\n  - COMPSCI 356 or 514\n  - COMPSCI 512",
+      "scope_note": "2026-27 bulletin only; not an entering-year equivalence or personal audit. Department page used only to verify group operators, not to substitute different AI elective lists.",
+      "context_incomplete": false,
+      "retrieval_method": "structured_source_pilot",
+      "evidence_parts": [
+        {
+          "source_id": "catalog-p0082-s01",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+          "pdf_page": 82
+        }
+      ],
+      "structured_kind": "program_section",
+      "program_name": "Computer Science (BS)",
+      "section_node": {
+        "text": "Systems (1 unit)",
+        "children": [
+          {
+            "text": "COMPSCI 310 or 510",
+            "children": [],
+            "spans": [
+              {
+                "source_id": "catalog-p0082-s01",
+                "line": 28
+              }
+            ]
+          },
+          {
+            "text": "COMPSCI 316 or 516",
+            "children": [],
+            "spans": [
+              {
+                "source_id": "catalog-p0082-s01",
+                "line": 29
+              }
+            ]
+          },
+          {
+            "text": "COMPSCI 345",
+            "children": [],
+            "spans": [
+              {
+                "source_id": "catalog-p0082-s01",
+                "line": 30
+              }
+            ]
+          },
+          {
+            "text": "COMPSCI 350L or 550",
+            "children": [],
+            "spans": [
+              {
+                "source_id": "catalog-p0082-s01",
+                "line": 31
+              }
+            ]
+          },
+          {
+            "text": "COMPSCI 351 or 581",
+            "children": [],
+            "spans": [
+              {
+                "source_id": "catalog-p0082-s01",
+                "line": 32
+              }
+            ]
+          },
+          {
+            "text": "COMPSCI 356 or 514",
+            "children": [],
+            "spans": [
+              {
+                "source_id": "catalog-p0082-s01",
+                "line": 33
+              }
+            ]
+          },
+          {
+            "text": "COMPSCI 512",
+            "children": [],
+            "spans": [
+              {
+                "source_id": "catalog-p0082-s01",
+                "line": 34
+              }
+            ]
+          }
+        ],
+        "spans": [
+          {
+            "source_id": "catalog-p0082-s01",
+            "line": 27
+          }
+        ]
+      },
+      "section_mode": "CHOOSE ONE",
+      "program_totals": []
+    },
+    {
+      "source_id": "catalog-p0083-s00",
+      "title": "2026-27 Undergraduate Bulletin: Computer Science (BS) (PDF page 83)",
+      "url": "https://undergraduate.bulletins.duke.edu/",
+      "accessed_at": "2026-11-27",
+      "file": "catalog/catalog-p0083-s00.txt",
+      "academic_year": "2026-2027",
+      "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+      "pdf_page": 83,
+      "catalog_kind": "program",
+      "catalog_heading": "Computer Science (BS)",
+      "collector": "bulletin-full-v1",
+      "text_sha256": "3fe4a801ec5e029b14715acdd5af48cebd145415b550081ce8a92dd0e21c98aa",
+      "chunk_id": "structured:csbs:3",
+      "text": "Computer Science (BS), 2026-27 bulletin requirement section.\n- Artificial Intelligence Core Course (1 unit) [ALL child rows]\n  - One of the following: [CHOOSE ONE child rows]\n    - COMPSCI 370 or 570\n    - COMPSCI 371 or 671\n    - COMPSCI 376\n    - COMPSCI 526\n    - COMPSCI 527\n    - COMPSCI 575",
+      "scope_note": "2026-27 bulletin only; not an entering-year equivalence or personal audit. Department page used only to verify group operators, not to substitute different AI elective lists.",
+      "context_incomplete": false,
+      "retrieval_method": "structured_source_pilot",
+      "evidence_parts": [
+        {
+          "source_id": "catalog-p0083-s00",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+          "pdf_page": 83
+        }
+      ],
+      "structured_kind": "program_section",
+      "program_name": "Computer Science (BS)",
+      "section_node": {
+        "text": "Artificial Intelligence Core Course (1 unit)",
+        "children": [
+          {
+            "text": "One of the following:",
+            "children": [
+              {
+                "text": "COMPSCI 370 or 570",
+                "children": [],
+                "spans": [
+                  {
+                    "source_id": "catalog-p0083-s00",
+                    "line": 5
+                  }
+                ]
+              },
+              {
+                "text": "COMPSCI 371 or 671",
+                "children": [],
+                "spans": [
+                  {
+                    "source_id": "catalog-p0083-s00",
+                    "line": 6
+                  }
+                ]
+              },
+              {
+                "text": "COMPSCI 376",
+                "children": [],
+                "spans": [
+                  {
+                    "source_id": "catalog-p0083-s00",
+                    "line": 7
+                  }
+                ]
+              },
+              {
+                "text": "COMPSCI 526",
+                "children": [],
+                "spans": [
+                  {
+                    "source_id": "catalog-p0083-s00",
+                    "line": 8
+                  }
+                ]
+              },
+              {
+                "text": "COMPSCI 527",
+                "children": [],
+                "spans": [
+                  {
+                    "source_id": "catalog-p0083-s00",
+                    "line": 9
+                  }
+                ]
+              },
+              {
+                "text": "COMPSCI 575",
+                "children": [],
+                "spans": [
+                  {
+                    "source_id": "catalog-p0083-s00",
+                    "line": 10
+                  }
+                ]
+              }
+            ],
+            "spans": [
+              {
+                "source_id": "catalog-p0083-s00",
+                "line": 4
+              }
+            ]
+          }
+        ],
+        "spans": [
+          {
+            "source_id": "catalog-p0083-s00",
+            "line": 3
+          }
+        ]
+      },
+      "section_mode": "ALL",
+      "program_totals": []
+    },
+    {
+      "source_id": "catalog-p0083-s00",
+      "title": "2026-27 Undergraduate Bulletin: Computer Science (BS) (PDF page 83)",
+      "url": "https://undergraduate.bulletins.duke.edu/",
+      "accessed_at": "2026-11-27",
+      "file": "catalog/catalog-p0083-s00.txt",
+      "academic_year": "2026-2027",
+      "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+      "pdf_page": 83,
+      "catalog_kind": "program",
+      "catalog_heading": "Computer Science (BS)",
+      "collector": "bulletin-full-v1",
+      "text_sha256": "3fe4a801ec5e029b14715acdd5af48cebd145415b550081ce8a92dd0e21c98aa",
+      "chunk_id": "structured:csbs:4",
+      "text": "Computer Science (BS), 2026-27 bulletin requirement section.\n- Electives (4 units) [ALL child rows]\n  - 3 COMPSCI courses - 200-level or higher with the QC code, one of which may be a COMPSCI independent study course\n  - 1 COMPSCI course - 200-level or higher and may be an independent study course that has a substantial emphasis on computer science topics within any department approved by the Director of Undergraduate Studies (DUS). (This course could be a social and policy oriented computing course.)\n  - A comprehensive list of elective courses is available to students in the degree audit system.",
+      "scope_note": "2026-27 bulletin only; not an entering-year equivalence or personal audit. Department page used only to verify group operators, not to substitute different AI elective lists.",
+      "context_incomplete": false,
+      "retrieval_method": "structured_source_pilot",
+      "evidence_parts": [
+        {
+          "source_id": "catalog-p0083-s00",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+          "pdf_page": 83
+        }
+      ],
+      "structured_kind": "program_section",
+      "program_name": "Computer Science (BS)",
+      "section_node": {
+        "text": "Electives (4 units)",
+        "children": [
+          {
+            "text": "3 COMPSCI courses - 200-level or higher with the QC code, one of which may be a COMPSCI independent study course",
+            "children": [],
+            "spans": [
+              {
+                "source_id": "catalog-p0083-s00",
+                "line": 12
+              }
+            ]
+          },
+          {
+            "text": "1 COMPSCI course - 200-level or higher and may be an independent study course that has a substantial emphasis on computer science topics within any department approved by the Director of Undergraduate Studies (DUS). (This course could be a social and policy oriented computing course.)",
+            "children": [],
+            "spans": [
+              {
+                "source_id": "catalog-p0083-s00",
+                "line": 13
+              },
+              {
+                "source_id": "catalog-p0083-s00",
+                "line": 14
+              },
+              {
+                "source_id": "catalog-p0083-s00",
+                "line": 15
+              }
+            ]
+          },
+          {
+            "text": "A comprehensive list of elective courses is available to students in the degree audit system.",
+            "children": [],
+            "spans": [
+              {
+                "source_id": "catalog-p0083-s00",
+                "line": 16
+              }
+            ]
+          }
+        ],
+        "spans": [
+          {
+            "source_id": "catalog-p0083-s00",
+            "line": 11
+          }
+        ]
+      },
+      "section_mode": "ALL",
+      "program_totals": []
+    },
+    {
+      "source_id": "program-guide-a94f14769f84a8a7",
+      "title": "Bachelor of Science in Computer Science (cs.duke.edu; applicability unverified)",
+      "url": "https://cs.duke.edu/undergraduate/degrees/BS",
+      "file": "program_guides/program-guide-a94f14769f84a8a7.txt",
+      "accessed_at": "2026-11-27",
+      "cohort": "Not manually verified; do not assume current cohort applicability",
+      "scope_note": "Source-list difference only; do not merge departmental choices into the bulletin list.",
+      "collector": "program-guides-v1",
+      "program_codes": [
+        "U-CPS-BS"
+      ],
+      "text_sha256": "94eea3a0793b29264c7c18ab64ce50ab0a4a6e455c8384164469d341a38aed6d",
+      "chunk_id": "structured:csbs:conflict:0",
+      "text": "The collected departmental AI course list differs from the bulletin list. This answer follows the bulletin; entering-year applicability is unresolved.",
+      "context_incomplete": false,
+      "retrieval_method": "structured_source_pilot",
+      "evidence_parts": [],
+      "structured_kind": "source_conflict",
+      "program_name": "Computer Science (BS)",
+      "conflict": {
+        "section_prefix": "Artificial Intelligence Core Course",
+        "other_source_id": "program-guide-a94f14769f84a8a7",
+        "book_source_ids": [
+          "catalog-p0083-s00"
+        ],
+        "message": "The collected departmental AI course list differs from the bulletin list. This answer follows the bulletin; entering-year applicability is unresolved."
+      }
+    }
+  ],
+  "total_seconds": 0.076
+}

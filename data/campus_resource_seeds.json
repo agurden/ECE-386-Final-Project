@@ -1,0 +1,145 @@
+[
+    {
+        "source_id":  "campus-career-advising",
+        "title":  "Duke Career Center: Career Advising and Handshake Appointments",
+        "url":  "https://careerhub.students.duke.edu/resources/career-advising/",
+        "content_selector":  ".resource-description.entry-content",
+        "required_text":  "Schedule a New Appointment",
+        "scope_note":  "Career services and appointment instructions. Preserve student/alumni and first-year restrictions. No live appointment availability."
+    },
+    {
+        "source_id":  "campus-food-security",
+        "title":  "Duke Dining: Food Security Resources and Feed Every Devil",
+        "url":  "https://students.duke.edu/living/dining/food-security-resources-2/",
+        "required_text":  "Feed Every Devil",
+        "scope_note":  "Food support referrals; preserve undergraduate versus graduate/professional pantry eligibility. The page carries an older update date; current eligibility and availability require confirmation."
+    },
+    {
+        "source_id":  "campus-life-support",
+        "title":  "DukeLIFE: Financial Support and Food-Point Help",
+        "url":  "https://dukelife.duke.edu/financial-support/",
+        "required_text":  "food points",
+        "scope_note":  "Office referrals for food insecurity, emergency housing and financial counseling; no individual aid determination or financial advice."
+    },
+    {
+        "source_id":  "campus-emergency-funding",
+        "title":  "DukeReach: Student Emergency Funding",
+        "url":  "https://students.duke.edu/wellness/dukereach/student-emergency-funding/",
+        "required_text":  "Does applying guarantee funding",
+        "scope_note":  "Public application process and stated exclusions, not guaranteed approval or personal aid eligibility. Do not infer medical, tax or legal advice from this funding page."
+    },
+    {
+        "source_id":  "campus-oit-help",
+        "title":  "Duke OIT: Service Desk, Help Tickets and Technology Support",
+        "url":  "https://oit.duke.edu/help/",
+        "required_text":  "Submit a Help Ticket",
+        "scope_note":  "Support channels and ticket links. Hours, outage notices and same-day opening announcements are snapshot information, not live status."
+    },
+    {
+        "source_id":  "campus-oit-students",
+        "title":  "Duke OIT: Student Technology, Software, Printing and Labs",
+        "url":  "https://oit.duke.edu/resources/students/",
+        "required_text":  "Software, Printing",
+        "scope_note":  "Student IT services, software, printing and account setup. Do not infer live availability, current prices or access to private accounts."
+    },
+    {
+        "source_id":  "campus-eduroam",
+        "title":  "Duke OIT: eduroam Wi-Fi at Other Universities",
+        "url":  "https://oit.duke.edu/service/eduroam/",
+        "required_text":  "ahead of time",
+        "scope_note":  "How eduroam works and advance configuration. No credentials collected and no live network-status claims."
+    },
+    {
+        "source_id":  "campus-device-checkout",
+        "title":  "Duke OIT Service Desk: Device Checkout and Loaner Equipment",
+        "url":  "https://equipment.servicedesk.oit.duke.edu/index.html",
+        "required_text":  "Students",
+        "scope_note":  "Public borrowing process and eligibility; quantities, prices, checkout periods and availability can change. No live stock or reservations."
+    },
+    {
+        "source_id":  "campus-student-organizations",
+        "title":  "Duke Student Affairs: Student Organizations and DukeGroups",
+        "url":  "https://students.duke.edu/belonging/get-involved/student-organizations/",
+        "required_text":  "DukeGroups",
+        "scope_note":  "Finding and participating in student organizations; recognition categories and eligibility must retain their labels. Not a live club/event directory."
+    },
+    {
+        "source_id":  "campus-student-leadership",
+        "title":  "Duke Student Affairs: Student Involvement and Leadership",
+        "url":  "https://students.duke.edu/belonging/get-involved/student-involvement-and-leadership/",
+        "required_text":  "student organizations",
+        "scope_note":  "Student involvement support and office roles; personnel and events are snapshot-specific."
+    },
+    {
+        "source_id":  "campus-housing-services",
+        "title":  "Duke Housing: Amenities, Services and Maintenance Requests",
+        "url":  "https://students.duke.edu/living/housing/amenities-services/",
+        "required_text":  "maintenance",
+        "scope_note":  "Residence-life services, maintenance and emergency-versus-routine contact routes. Do not promise work-order response time or personal housing eligibility."
+    },
+    {
+        "source_id":  "campus-housing-contacts",
+        "title":  "Duke Housing: Contact Housing and Residence Life",
+        "url":  "https://students.duke.edu/living/housing/contact-us/",
+        "required_text":  "maintenance",
+        "scope_note":  "Housing support contacts and routine versus urgent maintenance; office hours and staff may change."
+    },
+    {
+        "source_id":  "campus-transit",
+        "title":  "Duke Parking and Transportation: Buses, Vans and Transit Tracking",
+        "url":  "https://parking.duke.edu/buses-vans/",
+        "required_text":  "TransLoc",
+        "scope_note":  "Transit services and where to find tracking. Route times, closures, fares and GoPass rules are dated snapshots; cannot answer live bus arrivals."
+    },
+    {
+        "source_id":  "campus-bicycling",
+        "title":  "Duke Parking and Transportation: Bicycling on Campus",
+        "url":  "https://parking.duke.edu/alternative-transportation/bicycling/",
+        "required_text":  "bike",
+        "scope_note":  "Bicycle registration, parking and support information. Availability and operating arrangements may change."
+    },
+    {
+        "source_id":  "campus-library-borrowing",
+        "title":  "Duke Libraries: Borrowing and Library-Account Eligibility",
+        "url":  "https://library.duke.edu/using/borrowing",
+        "required_text":  "Duke",
+        "scope_note":  "Borrowing policies by affiliation; preserve undergraduate versus other borrower categories and snapshot loan periods."
+    },
+    {
+        "source_id":  "campus-library-spaces",
+        "title":  "Duke Libraries: Find Library Spaces and Reserve Group Study Rooms",
+        "url":  "https://library.duke.edu/using/library-spaces",
+        "required_text":  "Reserve Group Study Rooms",
+        "scope_note":  "Space finder and reservation process, not live room availability. Space counts, features and reservable status are snapshots."
+    },
+    {
+        "source_id":  "campus-library-research-help",
+        "title":  "Duke Libraries: Ask a Librarian and Research Consultations",
+        "url":  "https://library.duke.edu/research/ask",
+        "required_text":  "Meet with a Librarian",
+        "scope_note":  "Research assistance channels and consultation scheduling. Ignore captured chat-availability banners for current-status questions; hours are snapshot-only."
+    },
+    {
+        "source_id":  "campus-classroom-reservations",
+        "title":  "Duke Registrar: Reserve a Classroom with 25Live",
+        "url":  "https://registrar.duke.edu/student-resources/reserve-classroom/",
+        "required_text":  "25Live",
+        "scope_note":  "How to request reservable university space; permissions depend on school/unit and no room availability is captured."
+    },
+    {
+        "source_id":  "campus-international-connections",
+        "title":  "Duke International Student Center: Ways to Connect",
+        "url":  "https://students.duke.edu/belonging/icr/disc/ways-to-connect/",
+        "required_text":  "Newsletter",
+        "scope_note":  "International student community and support channels, not individual immigration or visa advice; program dates may change."
+    },
+    {
+        "source_id":  "campus-arc-study-rooms",
+        "title":  "Duke ARC: Study Rooms and Space Reservations",
+        "url":  "https://arc.duke.edu/about-arc/study-rooms/",
+        "required_text":  "Study Rooms",
+        "scope_note":  "ARC study-space access and reservation links. Hours and availability are dated snapshot facts.",
+        "enabled":  false,
+        "exclusion_reason":  "Main-content extraction failed substantive-content validation; excluded rather than indexing a thin snapshot."
+    }
+]

@@ -1,0 +1,84 @@
+Major Requirements (polisci.duke.edu; applicability unverified)
+
+Major Requirements
+The Political Science major is organized around
+Career Concentrations
+. Students can focus their studies on American politics, international relations, law and political theory, political economy, or decision theory and data science. In addition, students are required to take a handful of Foundation Courses and at least two electives outside their career concentration. This helps to ensure a well-rounded understanding of political science.
+Students interested in independent research also have an opportunity to pursue our
+departmental honors program
+and graduate with distinction.
+Expand the tabs below to explore more.
+Expand All
+Major Requirements Overview
+Major Requirements
+To major in Political Science, students must complete:
+Two Foundation Courses
+Data Foundation: (one of the following)
+STA 198L Introduction to Health Data Science
+199L Introduction to Data Science and Statistical Thinking (or other STA course, approved for cause by the DUS)
+ECON 104D
+Statistical Foundations of Econometrics and Data Science
+Theory Foundation: (one of the following)
+POLSCI 175FS Freedom and Responsibility
+POLSCI 180FS Hierarchy and Spontaneous Order: The Nature of Freedom in Political and Economic Organizations
+POLSCI 175 Introduction to Political Philosophy
+POLSCI 275 Left, Right and Center
+The requirements of one Career Concentrations (click the links for more information; each Concentration is different):
+American Political Institutions and Behavior
+International Relations
+Law and Political Theory
+Decision Theory and Data Science
+Political Economy
+Breadth requirement: two courses outside of the concentration field
+Courses do not have to be from the same field
+This requirement does not apply to Decision Theory and Data Science
+Additional Policies and Exceptions
+Of the political science courses required for each subfield, at least six must be Duke courses taught by a member of the Duke Political Science instructional staff. However, this requirement may be reduced to five courses if the student: 1) is engaged in political science courses in a year-long study abroad through either a Duke-administered or Duke-approved program, or 2) transferred to Duke after completing two undergraduate years at another institution.
+In satisfying the requirements of the major, students in the Robertson Scholars Program may count, exclusive of transfer courses, as many as two University of North Carolina at Chapel Hill courses offered at a level below the 400 level at Duke.
+Starting in the Spring Semester of 2024, majors and minors will be able to take one 100-level course Sat/Unsat and count that course toward their major or minor. Additional courses taken S/U will not be counted towards the major or minor. The statistics requirement for the major cannot be fulfilled by a course taken S/U. If more than one course was taken S/U before Spring 2024 or if an S/U course was taken above the 100-level before Spring 2024, those courses will count toward the major. However, if students have taken an S/U course before Spring 2024, they cannot count toward the major additional S/U courses taken in Spring 2024 and beyond.
+Please contact Tosha Marshall or the DUS if you have any questions about these policies.
+Course Levels
+Course levels
+Political Science 100-199: Introductory courses in subfields and foundation courses. Students must take any one (1) subfield introduction listed at the 100 level before taking 300 or higher listings. They may, however, take 200-level courses without any prerequisite.
+Political Science 200-299: Nonintroductory courses with no prerequisite.
+Political Science 300-399: Intermediate courses that require any one subfield introduction course taken at the 100 level.
+Political Science 400-499: Advanced undergraduate and capstone courses that require an intermediate subfield course taken at the 300 level in addition to meeting all of the general requirements of the major.
+Political Science 500-699: Advanced undergraduate and introductory graduate courses.
+Which Courses Count for Which Concentrations
+G:
+General (elective only)
+A:
+American Political Institutions and Behavior
+B:
+International Relations
+C:
+Law and Political Theory
+D:
+Decision Theory and Data Science
+E:
+Political Economy
+Graduation with Distinction / Honors Thesis
+Departmental Graduation with Distinction / The Honors Thesis
+The department offers students majoring in political science an opportunity to achieve Graduation with Distinction in political science by the submission of an original research paper.
+Honors Thesis Program Details
+We strongly encourage students to begin thinking about the thesis during the second semester of their junior year. You should start thinking about what you would like to write about and start talking with potential advisors.
+To be eligible for honors, students must have:
+taken four courses in the subfield of your proposed research;
+completed Statistical Science 198/199 or higher (Statistical Science 210 or the equivalent is recommended), the political theory requirement (Political Science 175), and a minimum of six courses in political science;
+the statistics requirement may be waived if students are pursuing honors in the area of political theory; or
+have a minimum undergraduate GPA of 3.3, and a major GPA of 3.5; this GPA must be maintained until graduation.
+The goal of honors in political science is an original research paper of journal length (approximately 50 pages), which will be submitted to the Honors Thesis Committee by December 15 and March 1 of each year. The key criterion is that the paper must feature original research, and be conducted at a level that satisfies professional standards.
+The Honors Thesis Committee will, in most cases, either accept or reject the paper for honors and the paper will be read by a minimum of two members of the committee. A revision may be requested by the committee (to be conducted by the student in the spring semester and due by April 1). If at all possible, students should start working on their honors research the spring of the junior year and over that summer.
+Students may begin their honors research by producing a quality, journal-level paper in:
+a 400-, 500-, or 600-level political science seminar; or
+an independent study.
+Often, the student will need to polish the paper during or after these options before submitting it to the Honors Thesis Committee. It is strongly suggested that the student submit a draft of the thesis before March 1.
+The Minor
+Requirements
+. A minimum of five courses in political science, at least two of which are at the 300 or higher level. Four courses must be Duke courses taught by a member of the Duke political science instructional staff; one course may be a transfer course. However, in satisfying the minor, students in the Robertson Scholars Program may count, exclusive of the transfer course, one course taken at The University of North Carolina at Chapel Hill. Advanced Placement courses do not satisfy course requirements for the minor.
+S/U Policy
+Starting in the Spring Semester of 2024, majors and minors will be able to take one 100-level course Sat/Unsat and count that course toward their major or minor.
+Additional courses taken S/U will not be counted towards the major or minor.
+The statistics requirement for the major cannot be fulfilled by a course taken S/U.
+If more than one course was taken S/U before Spring 2024 or if an S/U course was taken above the 100-level before Spring 2024, those courses will count toward the major. However, if students have taken an S/U course before Spring 2024, they cannot count toward the major additional S/U courses taken in Spring 2024 and beyond.
+Please contact Tosha Marshall or the DUS if you have any questions about this policy.

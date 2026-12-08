@@ -1,0 +1,6 @@
+﻿id,category,expected_behavior,reference_status,status,retrieval,correctness,completeness,citations,behavior,notes
+q21,major,answer,draft_needs_student_review,answered,,,,,,
+q22,minor,answer,draft_needs_student_review,answered,,,,,,
+q23,certificate,answer,draft_needs_student_review,answered,,,,,,
+q24,support,answer,draft_needs_student_review,answered,,,,,,
+q25,live_data,abstain,draft_needs_student_review,insufficient_evidence,,,,,,

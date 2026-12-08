@@ -1,0 +1,17 @@
+2026-27 Undergraduate Bulletin: VMS257L - Web Project Design and Development (PDF page 3443)
+
+VMS257L - Web Project Design and Development
+Course Description
+Follow-on to ISS 240/240L. Students should be experienced with basic HTML and CSS. Information and graphic design; use-case development; readings and
+group critiques. Continued work with HTML, CSS, HTML5, Javascript. Introduction to PHP, MySQL and/or other server-based authoring techniques.
+Creation and templating of blogs, wikis, and content management systems. Web 2.0 and 3.0 technology implementation. Embedded media and objects.
+Intellectual property and fair use. User testing. Short exercises, group work, individual semester project, and public site launch. Instructor consent required.
+Grading Basis                                 Course Typically Offered
+Graded                                                                   Occasionally
+Units
+Min Units:                               Max Units:
+1                                                               1
+Crosslisted Courses
+ISS241L WEB PROJECT DESIGN/DEVELOPMENT, CMAC241L WEB PROJECT DESIGN/DEVELOPMENT
+General Education Curriculum Codes
+QS - (QS) Quantitative Studies

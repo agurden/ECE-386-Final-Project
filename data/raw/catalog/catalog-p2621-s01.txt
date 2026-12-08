@@ -1,0 +1,15 @@
+2026-27 Undergraduate Bulletin: PHYSICS152L - Introduction to Fields: Electromagnetism and Vector Calculus (PDF page 2621)
+
+PHYSICS152L - Introduction to Fields: Electromagnetism and Vector Calculus
+Course Description
+Intended principally for students in engineering and the physical sciences. Topics include: electric charge, vector fields and flux, Gauss's Law, potential,
+electrical current, electric and magnetic fields and forces, Ampere's Law, magnetic induction, Faraday's Law, Maxwell's Equations, electromagnetic waves,
+passive circuit elements, and concepts of vector calculus. Can be taken concurrently with MATH 219 or MATH 212. Recommended prerequisite: PHYSICS
+151L and MATH 122, or equivalents.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall and/or Spring
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+NW - (NW) Investigating Natural World: A&S Curriculum, NS - (NS) Natural Sciences, QS - (QS) Quantitative Studies

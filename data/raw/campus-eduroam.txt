@@ -1,0 +1,52 @@
+Duke OIT: eduroam Wi-Fi at Other Universities
+
+eduroam
+Security
+Links
+eduroam Website
+(https://www.eduroam.org)
+Duke Wireless Options
+(https://oit.duke.edu/what-we-do/services/wireless-network/)
+Related Services & Tools
+Wireless Network
+(https://oit.duke.edu/service/wireless-network/)
+Get Help
+Contact the Service Desk
+(https://oit.duke.edu/help/)
+You can access secure WiFi even while traveling to other university campuses globally.
+Duke students, faculty, and staff can access the eduroam (education roaming) service to securely access the Internet when visiting other participating institutions worldwide.
+With eduroam you get secure (encrypted) wireless access using your Duke NetID and password. To use eduroam at a participating institution, you should configure your machine ahead of time while at Duke.
+Visitors to Duke from other participating institutions can use their home institution credentials to log in to eduroam while at Duke. They do not need to register as a guest or obtain any Duke credentials in order to use eduroam.
+Join Eduroam
+(https://cloud.securew2.com/public/77146/eduroam/)
+Click the
+Join Eduroam
+button and
+follow the instructions
+to join a secure wireless network while at member universities. If you have difficulty please refer to the support documents.
+No registration necessary
+.
+Related Help Articles
+Eduroam: Getting connected on Android devices
+(https://oit.duke.edu/help/articles/kb0023576/)
+Related News
+November
+30
+,
+2026
+Update: Shibboleth Service Provider security patches now available
+(https://oit.duke.edu/news/update-shibboleth-service-provider-security-patches-now-available/)
+Developers have characterized the security patches as a high-priority issue.
+November
+25
+,
+2026
+ALERT: Urgent Shibboleth SP security update expected Monday, Nov. 30
+(https://oit.duke.edu/news/alert-urgent-shibboleth-sp-security-update-expected-monday-nov-30/)
+October
+21
+,
+2026
+Update on Duke website outages
+(https://oit.duke.edu/news/update-duke-website-outages/)
+Duke IT teams are responding to a critical security vulnerability affecting websites and web applications across the internet.

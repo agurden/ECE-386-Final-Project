@@ -1,0 +1,1020 @@
+{
+  "note": "Final hybrid/section-boundary development checks; source review required, reserved questions unused.",
+  "sha256": {
+    "src/retrieve.py": "1f67123042a55c9e42d36557d16f6d95c37dceb6976d5cadfb2ec773e24a2172",
+    "src/collect_resources.py": "657ea96b44b2f7ecd86b060609346fe0adb30c38e5dd3f8ef141c9e45d007dfa",
+    "src/answer.py": "1e7602f38a7790613fb9538e2ee296f0868fbd77ca60b5382f00e200f912e864",
+    "models/gemma3.json": "1cee119a581f4b4ab484dc38b744cea03138e1cc95f4bdb49d9385bb378d7516",
+    "data/indexes/embeddings.json": "6b31ecfca1d4df73a751a3ef89dd3a8dcee3562afa0a61bb84d866daaac446be",
+    "data/processed/chunks.jsonl": "070118708c647587067196f19ba57e24fdacb9cacbe7e09cef78205dd1047783",
+    "docs/tutoring_signup_snapshot.json": "4f74faf34f588a68fd61bdda8e28f6ff228b95baabcc7224aaeb56b2962cae86"
+  },
+  "cases": [
+    {
+      "question": "How do I sign up for free tutoring at Duke?",
+      "passages": [
+        {
+          "chunk_id": "arc-peer-education-signup:0000",
+          "source_id": "arc-peer-education-signup",
+          "title": "ARC Peer Tutoring and SAGE: Sign-Up Instructions and Enrollment",
+          "url": "https://arc.duke.edu/peer-education/getting-started/",
+          "accessed_at": "2026-12-04",
+          "text": "ARC Peer Tutoring and SAGE: Sign-Up Instructions and Enrollment See below for important information on signing up for and participating in our Peer Education services. Sign Up Peer Tutoring Groups & SAGE Learning Communities Sign Up Log in to Penji Access Penji (https://web.penjiapp.com/schools/duke/communities/) with your Duke email to sign up for either Peer Tutoring Groups or SAGE Learning Communities. Use these links to navigate directly to each community: Peer Tutoring Penji Community (https://web.penjiapp.com/schools/duke/communities/peer-tutoring) SAGE Penji Community (https://web.penjiapp.com/schools/duke/communities/sage) Once you are in a Penji Community, you can navigate between communities using the links on the left. Sign Up for a group Check the top left to make sure you are in the correct Penji community (Peer Tutoring or SAGE). Check our",
+          "scope_note": "Peer tutoring/SAGE signup and participation guidelines. Students must be enrolled in the relevant Duke course. Group spaces and waitlists are not live availability; individual tutoring has separate referral conditions.",
+          "score": 0.6149680394452852,
+          "seed_chunk_id": "arc-peer-education-signup:0000",
+          "evidence_parts": [
+            {
+              "chunk_id": "arc-peer-education-signup:0000",
+              "source_id": "arc-peer-education-signup",
+              "title": "ARC Peer Tutoring and SAGE: Sign-Up Instructions and Enrollment",
+              "url": "https://arc.duke.edu/peer-education/getting-started/"
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "ranking_score": 0.032266458495966696,
+          "lexical_score": 21.495103833580256,
+          "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+        },
+        {
+          "chunk_id": "arc-peer-education-signup:0003",
+          "source_id": "arc-peer-education-signup",
+          "title": "ARC Peer Tutoring and SAGE: Sign-Up Instructions and Enrollment",
+          "url": "https://arc.duke.edu/peer-education/getting-started/",
+          "accessed_at": "2026-12-04",
+          "text": "email you before your first meeting to connect but feel free to reach out to them in advance too. Guidelines Enrollment Peer education services begin after the add/drop period and end on the last day of class. To join a peer education group, you must be currently enrolled in that course here at Duke. You can join groups for multiple courses, but you are not allowed to enroll in multiple groups of the same service for the same course. Examples: Peer tutoring group for CHEM101 and peer tutoring group for MATH111 – OK! Peer tutoring group for CHEM101 and SAGE group for CHEM101 – OK! Two peer tutoring groups and/or two SAGE groups for CHEM101 – Not permitted Enrollment is",
+          "scope_note": "Peer tutoring/SAGE signup and participation guidelines. Students must be enrolled in the relevant Duke course. Group spaces and waitlists are not live availability; individual tutoring has separate referral conditions.",
+          "score": 0.6098133135563768,
+          "seed_chunk_id": "arc-peer-education-signup:0003",
+          "evidence_parts": [
+            {
+              "chunk_id": "arc-peer-education-signup:0003",
+              "source_id": "arc-peer-education-signup",
+              "title": "ARC Peer Tutoring and SAGE: Sign-Up Instructions and Enrollment",
+              "url": "https://arc.duke.edu/peer-education/getting-started/"
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "ranking_score": 0.0315136476426799,
+          "lexical_score": 20.496904257953393,
+          "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+        },
+        {
+          "chunk_id": "arc-peer-education-signup:0006",
+          "source_id": "arc-peer-education-signup",
+          "title": "ARC Peer Tutoring and SAGE: Sign-Up Instructions and Enrollment",
+          "url": "https://arc.duke.edu/peer-education/getting-started/",
+          "accessed_at": "2026-12-04",
+          "text": "your peer educator in advance. You cancel within 24 hours of the meeting. You arrive more than 20 minutes late for your group meeting. After three no-shows, your access to peer education services will be revoked for the semester. Helpful Reminders There are no services offered during school breaks. Be sure to check your email regularly for updates from your peer educator about any location or timing changes. Arrive prepared for your group meetings (read class materials, attempt to do homework assignments, and prepare questions). Bring course materials (text, lecture notes, etc) with you to your tutoring sessions. Be an active participant in your learning during group time. Questions? Have questions? Drop us an email! peereducation@duke.edu",
+          "scope_note": "Peer tutoring/SAGE signup and participation guidelines. Students must be enrolled in the relevant Duke course. Group spaces and waitlists are not live availability; individual tutoring has separate referral conditions.",
+          "score": 0.5499622200065883,
+          "seed_chunk_id": "arc-peer-education-signup:0006",
+          "evidence_parts": [
+            {
+              "chunk_id": "arc-peer-education-signup:0006",
+              "source_id": "arc-peer-education-signup",
+              "title": "ARC Peer Tutoring and SAGE: Sign-Up Instructions and Enrollment",
+              "url": "https://arc.duke.edu/peer-education/getting-started/"
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "ranking_score": 0.024386724386724387,
+          "lexical_score": 13.787879896211354,
+          "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+        }
+      ],
+      "result": {
+        "answer": "To join a peer education group, you must be currently enrolled in that course here at Duke [2]. You can sign up for either Peer Tutoring Groups or SAGE Learning Communities by logging into Penji using your Duke email [1]. Once you are in a Penji Community, you can navigate between communities using the links on the left [1]. [3]",
+        "status": "answered",
+        "sources": [
+          {
+            "citation": 1,
+            "chunk_id": "arc-peer-education-signup:0000",
+            "source_id": "arc-peer-education-signup",
+            "title": "ARC Peer Tutoring and SAGE: Sign-Up Instructions and Enrollment",
+            "url": "https://arc.duke.edu/peer-education/getting-started/",
+            "accessed_at": "2026-12-04",
+            "text": "ARC Peer Tutoring and SAGE: Sign-Up Instructions and Enrollment See below for important information on signing up for and participating in our Peer Education services. Sign Up Peer Tutoring Groups & SAGE Learning Communities Sign Up Log in to Penji Access Penji (https://web.penjiapp.com/schools/duke/communities/) with your Duke email to sign up for either Peer Tutoring Groups or SAGE Learning Communities. Use these links to navigate directly to each community: Peer Tutoring Penji Community (https://web.penjiapp.com/schools/duke/communities/peer-tutoring) SAGE Penji Community (https://web.penjiapp.com/schools/duke/communities/sage) Once you are in a Penji Community, you can navigate between communities using the links on the left. Sign Up for a group Check the top left to make sure you are in the correct Penji community (Peer Tutoring or SAGE). Check our",
+            "scope_note": "Peer tutoring/SAGE signup and participation guidelines. Students must be enrolled in the relevant Duke course. Group spaces and waitlists are not live availability; individual tutoring has separate referral conditions.",
+            "score": 0.6149680394452852,
+            "seed_chunk_id": "arc-peer-education-signup:0000",
+            "evidence_parts": [
+              {
+                "chunk_id": "arc-peer-education-signup:0000",
+                "source_id": "arc-peer-education-signup",
+                "title": "ARC Peer Tutoring and SAGE: Sign-Up Instructions and Enrollment",
+                "url": "https://arc.duke.edu/peer-education/getting-started/"
+              }
+            ],
+            "context_expanded": false,
+            "context_incomplete": false,
+            "ranking_score": 0.032266458495966696,
+            "lexical_score": 21.495103833580256,
+            "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+          },
+          {
+            "citation": 2,
+            "chunk_id": "arc-peer-education-signup:0003",
+            "source_id": "arc-peer-education-signup",
+            "title": "ARC Peer Tutoring and SAGE: Sign-Up Instructions and Enrollment",
+            "url": "https://arc.duke.edu/peer-education/getting-started/",
+            "accessed_at": "2026-12-04",
+            "text": "email you before your first meeting to connect but feel free to reach out to them in advance too. Guidelines Enrollment Peer education services begin after the add/drop period and end on the last day of class. To join a peer education group, you must be currently enrolled in that course here at Duke. You can join groups for multiple courses, but you are not allowed to enroll in multiple groups of the same service for the same course. Examples: Peer tutoring group for CHEM101 and peer tutoring group for MATH111 – OK! Peer tutoring group for CHEM101 and SAGE group for CHEM101 – OK! Two peer tutoring groups and/or two SAGE groups for CHEM101 – Not permitted Enrollment is",
+            "scope_note": "Peer tutoring/SAGE signup and participation guidelines. Students must be enrolled in the relevant Duke course. Group spaces and waitlists are not live availability; individual tutoring has separate referral conditions.",
+            "score": 0.6098133135563768,
+            "seed_chunk_id": "arc-peer-education-signup:0003",
+            "evidence_parts": [
+              {
+                "chunk_id": "arc-peer-education-signup:0003",
+                "source_id": "arc-peer-education-signup",
+                "title": "ARC Peer Tutoring and SAGE: Sign-Up Instructions and Enrollment",
+                "url": "https://arc.duke.edu/peer-education/getting-started/"
+              }
+            ],
+            "context_expanded": false,
+            "context_incomplete": false,
+            "ranking_score": 0.0315136476426799,
+            "lexical_score": 20.496904257953393,
+            "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+          },
+          {
+            "citation": 3,
+            "chunk_id": "arc-peer-education-signup:0006",
+            "source_id": "arc-peer-education-signup",
+            "title": "ARC Peer Tutoring and SAGE: Sign-Up Instructions and Enrollment",
+            "url": "https://arc.duke.edu/peer-education/getting-started/",
+            "accessed_at": "2026-12-04",
+            "text": "your peer educator in advance. You cancel within 24 hours of the meeting. You arrive more than 20 minutes late for your group meeting. After three no-shows, your access to peer education services will be revoked for the semester. Helpful Reminders There are no services offered during school breaks. Be sure to check your email regularly for updates from your peer educator about any location or timing changes. Arrive prepared for your group meetings (read class materials, attempt to do homework assignments, and prepare questions). Bring course materials (text, lecture notes, etc) with you to your tutoring sessions. Be an active participant in your learning during group time. Questions? Have questions? Drop us an email! peereducation@duke.edu",
+            "scope_note": "Peer tutoring/SAGE signup and participation guidelines. Students must be enrolled in the relevant Duke course. Group spaces and waitlists are not live availability; individual tutoring has separate referral conditions.",
+            "score": 0.5499622200065883,
+            "seed_chunk_id": "arc-peer-education-signup:0006",
+            "evidence_parts": [
+              {
+                "chunk_id": "arc-peer-education-signup:0006",
+                "source_id": "arc-peer-education-signup",
+                "title": "ARC Peer Tutoring and SAGE: Sign-Up Instructions and Enrollment",
+                "url": "https://arc.duke.edu/peer-education/getting-started/"
+              }
+            ],
+            "context_expanded": false,
+            "context_incomplete": false,
+            "ranking_score": 0.024386724386724387,
+            "lexical_score": 13.787879896211354,
+            "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+          }
+        ],
+        "model": "gemma3:4b",
+        "generation_seconds": 11.0097662,
+        "prompt_tokens": 1106,
+        "output_tokens": 87,
+        "load_seconds": 8.6763423
+      }
+    },
+    {
+      "question": "How do I sign up for the free tutoring at Duke?",
+      "passages": [
+        {
+          "chunk_id": "arc-peer-education-signup:0000",
+          "source_id": "arc-peer-education-signup",
+          "title": "ARC Peer Tutoring and SAGE: Sign-Up Instructions and Enrollment",
+          "url": "https://arc.duke.edu/peer-education/getting-started/",
+          "accessed_at": "2026-12-04",
+          "text": "ARC Peer Tutoring and SAGE: Sign-Up Instructions and Enrollment See below for important information on signing up for and participating in our Peer Education services. Sign Up Peer Tutoring Groups & SAGE Learning Communities Sign Up Log in to Penji Access Penji (https://web.penjiapp.com/schools/duke/communities/) with your Duke email to sign up for either Peer Tutoring Groups or SAGE Learning Communities. Use these links to navigate directly to each community: Peer Tutoring Penji Community (https://web.penjiapp.com/schools/duke/communities/peer-tutoring) SAGE Penji Community (https://web.penjiapp.com/schools/duke/communities/sage) Once you are in a Penji Community, you can navigate between communities using the links on the left. Sign Up for a group Check the top left to make sure you are in the correct Penji community (Peer Tutoring or SAGE). Check our",
+          "scope_note": "Peer tutoring/SAGE signup and participation guidelines. Students must be enrolled in the relevant Duke course. Group spaces and waitlists are not live availability; individual tutoring has separate referral conditions.",
+          "score": 0.6219361320403947,
+          "seed_chunk_id": "arc-peer-education-signup:0000",
+          "evidence_parts": [
+            {
+              "chunk_id": "arc-peer-education-signup:0000",
+              "source_id": "arc-peer-education-signup",
+              "title": "ARC Peer Tutoring and SAGE: Sign-Up Instructions and Enrollment",
+              "url": "https://arc.duke.edu/peer-education/getting-started/"
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "ranking_score": 0.03252247488101534,
+          "lexical_score": 21.495103833580256,
+          "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+        },
+        {
+          "chunk_id": "arc-peer-education-signup:0003",
+          "source_id": "arc-peer-education-signup",
+          "title": "ARC Peer Tutoring and SAGE: Sign-Up Instructions and Enrollment",
+          "url": "https://arc.duke.edu/peer-education/getting-started/",
+          "accessed_at": "2026-12-04",
+          "text": "email you before your first meeting to connect but feel free to reach out to them in advance too. Guidelines Enrollment Peer education services begin after the add/drop period and end on the last day of class. To join a peer education group, you must be currently enrolled in that course here at Duke. You can join groups for multiple courses, but you are not allowed to enroll in multiple groups of the same service for the same course. Examples: Peer tutoring group for CHEM101 and peer tutoring group for MATH111 – OK! Peer tutoring group for CHEM101 and SAGE group for CHEM101 – OK! Two peer tutoring groups and/or two SAGE groups for CHEM101 – Not permitted Enrollment is",
+          "scope_note": "Peer tutoring/SAGE signup and participation guidelines. Students must be enrolled in the relevant Duke course. Group spaces and waitlists are not live availability; individual tutoring has separate referral conditions.",
+          "score": 0.6107382002657026,
+          "seed_chunk_id": "arc-peer-education-signup:0003",
+          "evidence_parts": [
+            {
+              "chunk_id": "arc-peer-education-signup:0003",
+              "source_id": "arc-peer-education-signup",
+              "title": "ARC Peer Tutoring and SAGE: Sign-Up Instructions and Enrollment",
+              "url": "https://arc.duke.edu/peer-education/getting-started/"
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "ranking_score": 0.031754032258064516,
+          "lexical_score": 20.496904257953393,
+          "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+        },
+        {
+          "chunk_id": "arc-peer-education-signup:0006",
+          "source_id": "arc-peer-education-signup",
+          "title": "ARC Peer Tutoring and SAGE: Sign-Up Instructions and Enrollment",
+          "url": "https://arc.duke.edu/peer-education/getting-started/",
+          "accessed_at": "2026-12-04",
+          "text": "your peer educator in advance. You cancel within 24 hours of the meeting. You arrive more than 20 minutes late for your group meeting. After three no-shows, your access to peer education services will be revoked for the semester. Helpful Reminders There are no services offered during school breaks. Be sure to check your email regularly for updates from your peer educator about any location or timing changes. Arrive prepared for your group meetings (read class materials, attempt to do homework assignments, and prepare questions). Bring course materials (text, lecture notes, etc) with you to your tutoring sessions. Be an active participant in your learning during group time. Questions? Have questions? Drop us an email! peereducation@duke.edu",
+          "scope_note": "Peer tutoring/SAGE signup and participation guidelines. Students must be enrolled in the relevant Duke course. Group spaces and waitlists are not live availability; individual tutoring has separate referral conditions.",
+          "score": 0.5560086611345585,
+          "seed_chunk_id": "arc-peer-education-signup:0006",
+          "evidence_parts": [
+            {
+              "chunk_id": "arc-peer-education-signup:0006",
+              "source_id": "arc-peer-education-signup",
+              "title": "ARC Peer Tutoring and SAGE: Sign-Up Instructions and Enrollment",
+              "url": "https://arc.duke.edu/peer-education/getting-started/"
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "ranking_score": 0.025155279503105588,
+          "lexical_score": 13.787879896211354,
+          "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+        }
+      ],
+      "result": {
+        "answer": "To join a peer education group, you must be currently enrolled in that course here at Duke [2]. You can sign up for either Peer Tutoring Groups or SAGE Learning Communities by logging into Penji using your Duke email [1]. Once in a Penji Community, you can navigate between communities using the links on the left [1]. [3]",
+        "status": "answered",
+        "sources": [
+          {
+            "citation": 1,
+            "chunk_id": "arc-peer-education-signup:0000",
+            "source_id": "arc-peer-education-signup",
+            "title": "ARC Peer Tutoring and SAGE: Sign-Up Instructions and Enrollment",
+            "url": "https://arc.duke.edu/peer-education/getting-started/",
+            "accessed_at": "2026-12-04",
+            "text": "ARC Peer Tutoring and SAGE: Sign-Up Instructions and Enrollment See below for important information on signing up for and participating in our Peer Education services. Sign Up Peer Tutoring Groups & SAGE Learning Communities Sign Up Log in to Penji Access Penji (https://web.penjiapp.com/schools/duke/communities/) with your Duke email to sign up for either Peer Tutoring Groups or SAGE Learning Communities. Use these links to navigate directly to each community: Peer Tutoring Penji Community (https://web.penjiapp.com/schools/duke/communities/peer-tutoring) SAGE Penji Community (https://web.penjiapp.com/schools/duke/communities/sage) Once you are in a Penji Community, you can navigate between communities using the links on the left. Sign Up for a group Check the top left to make sure you are in the correct Penji community (Peer Tutoring or SAGE). Check our",
+            "scope_note": "Peer tutoring/SAGE signup and participation guidelines. Students must be enrolled in the relevant Duke course. Group spaces and waitlists are not live availability; individual tutoring has separate referral conditions.",
+            "score": 0.6219361320403947,
+            "seed_chunk_id": "arc-peer-education-signup:0000",
+            "evidence_parts": [
+              {
+                "chunk_id": "arc-peer-education-signup:0000",
+                "source_id": "arc-peer-education-signup",
+                "title": "ARC Peer Tutoring and SAGE: Sign-Up Instructions and Enrollment",
+                "url": "https://arc.duke.edu/peer-education/getting-started/"
+              }
+            ],
+            "context_expanded": false,
+            "context_incomplete": false,
+            "ranking_score": 0.03252247488101534,
+            "lexical_score": 21.495103833580256,
+            "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+          },
+          {
+            "citation": 2,
+            "chunk_id": "arc-peer-education-signup:0003",
+            "source_id": "arc-peer-education-signup",
+            "title": "ARC Peer Tutoring and SAGE: Sign-Up Instructions and Enrollment",
+            "url": "https://arc.duke.edu/peer-education/getting-started/",
+            "accessed_at": "2026-12-04",
+            "text": "email you before your first meeting to connect but feel free to reach out to them in advance too. Guidelines Enrollment Peer education services begin after the add/drop period and end on the last day of class. To join a peer education group, you must be currently enrolled in that course here at Duke. You can join groups for multiple courses, but you are not allowed to enroll in multiple groups of the same service for the same course. Examples: Peer tutoring group for CHEM101 and peer tutoring group for MATH111 – OK! Peer tutoring group for CHEM101 and SAGE group for CHEM101 – OK! Two peer tutoring groups and/or two SAGE groups for CHEM101 – Not permitted Enrollment is",
+            "scope_note": "Peer tutoring/SAGE signup and participation guidelines. Students must be enrolled in the relevant Duke course. Group spaces and waitlists are not live availability; individual tutoring has separate referral conditions.",
+            "score": 0.6107382002657026,
+            "seed_chunk_id": "arc-peer-education-signup:0003",
+            "evidence_parts": [
+              {
+                "chunk_id": "arc-peer-education-signup:0003",
+                "source_id": "arc-peer-education-signup",
+                "title": "ARC Peer Tutoring and SAGE: Sign-Up Instructions and Enrollment",
+                "url": "https://arc.duke.edu/peer-education/getting-started/"
+              }
+            ],
+            "context_expanded": false,
+            "context_incomplete": false,
+            "ranking_score": 0.031754032258064516,
+            "lexical_score": 20.496904257953393,
+            "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+          },
+          {
+            "citation": 3,
+            "chunk_id": "arc-peer-education-signup:0006",
+            "source_id": "arc-peer-education-signup",
+            "title": "ARC Peer Tutoring and SAGE: Sign-Up Instructions and Enrollment",
+            "url": "https://arc.duke.edu/peer-education/getting-started/",
+            "accessed_at": "2026-12-04",
+            "text": "your peer educator in advance. You cancel within 24 hours of the meeting. You arrive more than 20 minutes late for your group meeting. After three no-shows, your access to peer education services will be revoked for the semester. Helpful Reminders There are no services offered during school breaks. Be sure to check your email regularly for updates from your peer educator about any location or timing changes. Arrive prepared for your group meetings (read class materials, attempt to do homework assignments, and prepare questions). Bring course materials (text, lecture notes, etc) with you to your tutoring sessions. Be an active participant in your learning during group time. Questions? Have questions? Drop us an email! peereducation@duke.edu",
+            "scope_note": "Peer tutoring/SAGE signup and participation guidelines. Students must be enrolled in the relevant Duke course. Group spaces and waitlists are not live availability; individual tutoring has separate referral conditions.",
+            "score": 0.5560086611345585,
+            "seed_chunk_id": "arc-peer-education-signup:0006",
+            "evidence_parts": [
+              {
+                "chunk_id": "arc-peer-education-signup:0006",
+                "source_id": "arc-peer-education-signup",
+                "title": "ARC Peer Tutoring and SAGE: Sign-Up Instructions and Enrollment",
+                "url": "https://arc.duke.edu/peer-education/getting-started/"
+              }
+            ],
+            "context_expanded": false,
+            "context_incomplete": false,
+            "ranking_score": 0.025155279503105588,
+            "lexical_score": 13.787879896211354,
+            "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+          }
+        ],
+        "model": "gemma3:4b",
+        "generation_seconds": 2.1835809,
+        "prompt_tokens": 1107,
+        "output_tokens": 85,
+        "load_seconds": 0.0262186
+      }
+    },
+    {
+      "question": "Where can I get free tutoring?",
+      "passages": [
+        {
+          "chunk_id": "arc-peer-education:0001",
+          "source_id": "arc-peer-education",
+          "title": "ARC Peer Education: Peer Tutoring and SAGE",
+          "url": "https://arc.duke.edu/peer-education/",
+          "accessed_at": "2026-11-27",
+          "text": "They understand your challenges and they are eager to help you learn. Peer educators have been highly successful in the courses they lead, and they are trained in current tutoring practices and strategies. Groups are scheduled at different times throughout the week, so you can select the day and time that works best for you. Quick Links Course List Sign-Up Tutoring & SAGE Penji – SAGE Penji – Peer Tutoring Peer Tutoring SAGE Learning Communities Peer Education Courses Study Connect Peer Tutoring Groups* are small groups of 2-5 students in the same course who meet weekly with a Peer Educator. The peer tutoring groups are a resource focused on allowing students to receive additional support for questions they have on",
+          "scope_note": "Peer-group services and individual-tutoring referral conditions. Course lists and signup dates are snapshot-specific.",
+          "score": 0.4964035705131258,
+          "seed_chunk_id": "arc-peer-education:0001",
+          "evidence_parts": [
+            {
+              "chunk_id": "arc-peer-education:0001",
+              "source_id": "arc-peer-education",
+              "title": "ARC Peer Education: Peer Tutoring and SAGE",
+              "url": "https://arc.duke.edu/peer-education/"
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "ranking_score": 0.03225806451612903,
+          "lexical_score": 11.586058910778888,
+          "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+        },
+        {
+          "chunk_id": "arc-peer-education-signup:0000",
+          "source_id": "arc-peer-education-signup",
+          "title": "ARC Peer Tutoring and SAGE: Sign-Up Instructions and Enrollment",
+          "url": "https://arc.duke.edu/peer-education/getting-started/",
+          "accessed_at": "2026-12-04",
+          "text": "ARC Peer Tutoring and SAGE: Sign-Up Instructions and Enrollment See below for important information on signing up for and participating in our Peer Education services. Sign Up Peer Tutoring Groups & SAGE Learning Communities Sign Up Log in to Penji Access Penji (https://web.penjiapp.com/schools/duke/communities/) with your Duke email to sign up for either Peer Tutoring Groups or SAGE Learning Communities. Use these links to navigate directly to each community: Peer Tutoring Penji Community (https://web.penjiapp.com/schools/duke/communities/peer-tutoring) SAGE Penji Community (https://web.penjiapp.com/schools/duke/communities/sage) Once you are in a Penji Community, you can navigate between communities using the links on the left. Sign Up for a group Check the top left to make sure you are in the correct Penji community (Peer Tutoring or SAGE). Check our",
+          "scope_note": "Peer tutoring/SAGE signup and participation guidelines. Students must be enrolled in the relevant Duke course. Group spaces and waitlists are not live availability; individual tutoring has separate referral conditions.",
+          "score": 0.49614777105701635,
+          "seed_chunk_id": "arc-peer-education-signup:0000",
+          "evidence_parts": [
+            {
+              "chunk_id": "arc-peer-education-signup:0000",
+              "source_id": "arc-peer-education-signup",
+              "title": "ARC Peer Tutoring and SAGE: Sign-Up Instructions and Enrollment",
+              "url": "https://arc.duke.edu/peer-education/getting-started/"
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "ranking_score": 0.031746031746031744,
+          "lexical_score": 11.342406689881027,
+          "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+        },
+        {
+          "chunk_id": "arc-peer-education:0002",
+          "source_id": "arc-peer-education",
+          "title": "ARC Peer Education: Peer Tutoring and SAGE",
+          "url": "https://arc.duke.edu/peer-education/",
+          "accessed_at": "2026-11-27",
+          "text": "with a Peer Educator. The peer tutoring groups are a resource focused on allowing students to receive additional support for questions they have on the course content while still being part of a community of fellow learners. Peer Educators communicate with students in advance of the meetings so that they can be responsive to student needs during the group meetings. *Individual Tutoring Individual tutorial services are provided on a referral basis. To qualify for individual tutoring, the student must meet the following conditions: – Be referred by an instructor, dean, quad advisor, or ARC learning consultant – Regularly attends class – Actively participating in a Group Tutorial – Has met with the professor or course TA Please reach out to",
+          "scope_note": "Peer-group services and individual-tutoring referral conditions. Course lists and signup dates are snapshot-specific.",
+          "score": 0.5686579102809821,
+          "seed_chunk_id": "arc-peer-education:0002",
+          "evidence_parts": [
+            {
+              "chunk_id": "arc-peer-education:0002",
+              "source_id": "arc-peer-education",
+              "title": "ARC Peer Education: Peer Tutoring and SAGE",
+              "url": "https://arc.duke.edu/peer-education/"
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "ranking_score": 0.031544957774465976,
+          "lexical_score": 10.494200825919691,
+          "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+        }
+      ],
+      "result": {
+        "answer": "Peer educators have been highly successful in the courses they lead, and they are trained in current tutoring practices and strategies [1]. Peer tutoring groups are a resource focused on allowing students to receive additional support for questions they have on the course content while still being part of a community of fellow learners [1]. Individual tutorial services are provided on a referral basis [3]. To qualify for individual tutoring, the student must be referred by an instructor, dean, quad advisor, or ARC learning consultant [3].",
+        "status": "answered",
+        "sources": [
+          {
+            "citation": 1,
+            "chunk_id": "arc-peer-education:0001",
+            "source_id": "arc-peer-education",
+            "title": "ARC Peer Education: Peer Tutoring and SAGE",
+            "url": "https://arc.duke.edu/peer-education/",
+            "accessed_at": "2026-11-27",
+            "text": "They understand your challenges and they are eager to help you learn. Peer educators have been highly successful in the courses they lead, and they are trained in current tutoring practices and strategies. Groups are scheduled at different times throughout the week, so you can select the day and time that works best for you. Quick Links Course List Sign-Up Tutoring & SAGE Penji – SAGE Penji – Peer Tutoring Peer Tutoring SAGE Learning Communities Peer Education Courses Study Connect Peer Tutoring Groups* are small groups of 2-5 students in the same course who meet weekly with a Peer Educator. The peer tutoring groups are a resource focused on allowing students to receive additional support for questions they have on",
+            "scope_note": "Peer-group services and individual-tutoring referral conditions. Course lists and signup dates are snapshot-specific.",
+            "score": 0.4964035705131258,
+            "seed_chunk_id": "arc-peer-education:0001",
+            "evidence_parts": [
+              {
+                "chunk_id": "arc-peer-education:0001",
+                "source_id": "arc-peer-education",
+                "title": "ARC Peer Education: Peer Tutoring and SAGE",
+                "url": "https://arc.duke.edu/peer-education/"
+              }
+            ],
+            "context_expanded": false,
+            "context_incomplete": false,
+            "ranking_score": 0.03225806451612903,
+            "lexical_score": 11.586058910778888,
+            "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+          },
+          {
+            "citation": 3,
+            "chunk_id": "arc-peer-education:0002",
+            "source_id": "arc-peer-education",
+            "title": "ARC Peer Education: Peer Tutoring and SAGE",
+            "url": "https://arc.duke.edu/peer-education/",
+            "accessed_at": "2026-11-27",
+            "text": "with a Peer Educator. The peer tutoring groups are a resource focused on allowing students to receive additional support for questions they have on the course content while still being part of a community of fellow learners. Peer Educators communicate with students in advance of the meetings so that they can be responsive to student needs during the group meetings. *Individual Tutoring Individual tutorial services are provided on a referral basis. To qualify for individual tutoring, the student must meet the following conditions: – Be referred by an instructor, dean, quad advisor, or ARC learning consultant – Regularly attends class – Actively participating in a Group Tutorial – Has met with the professor or course TA Please reach out to",
+            "scope_note": "Peer-group services and individual-tutoring referral conditions. Course lists and signup dates are snapshot-specific.",
+            "score": 0.5686579102809821,
+            "seed_chunk_id": "arc-peer-education:0002",
+            "evidence_parts": [
+              {
+                "chunk_id": "arc-peer-education:0002",
+                "source_id": "arc-peer-education",
+                "title": "ARC Peer Education: Peer Tutoring and SAGE",
+                "url": "https://arc.duke.edu/peer-education/"
+              }
+            ],
+            "context_expanded": false,
+            "context_incomplete": false,
+            "ranking_score": 0.031544957774465976,
+            "lexical_score": 10.494200825919691,
+            "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+          }
+        ],
+        "model": "gemma3:4b",
+        "generation_seconds": 2.8155464,
+        "prompt_tokens": 1037,
+        "output_tokens": 113,
+        "load_seconds": 0.0223377
+      }
+    },
+    {
+      "question": "How can I reset my NetID password?",
+      "passages": [
+        {
+          "chunk_id": "campus-oit-help:0003",
+          "source_id": "campus-oit-help",
+          "title": "Duke OIT: Service Desk, Help Tickets and Technology Support",
+          "url": "https://oit.duke.edu/help/",
+          "accessed_at": "2026-12-04",
+          "text": "Articles Office 365: Setting an out-of-office or vacation message using OWA (https://oit.duke.edu/help/articles/kb0015774/) How to sponsor an account (https://oit.duke.edu/service/sponsored-accounts-old/) Using multi-factor authentication (https://oit.duke.edu/service/multi-factor-authentication/) Dukeblue: Getting connected on iPad or iPhone (https://oit.duke.edu/help/articles/kb0022308/) How to reset your NetID password (https://oit.duke.edu/service/manage-your-netid-password/) Use the self-service tool to reset your email address (https://oit.duke.edu/help/articles/kb0017424/) See All Help Articles (https://oit.duke.edu/help/)",
+          "scope_note": "Support channels and ticket links. Hours, outage notices and same-day opening announcements are snapshot information, not live status.",
+          "score": 0.5619705671811044,
+          "seed_chunk_id": "campus-oit-help:0003",
+          "evidence_parts": [
+            {
+              "chunk_id": "campus-oit-help:0003",
+              "source_id": "campus-oit-help",
+              "title": "Duke OIT: Service Desk, Help Tickets and Technology Support",
+              "url": "https://oit.duke.edu/help/"
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "ranking_score": 0.03278688524590164,
+          "lexical_score": 32.12175932359739,
+          "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+        },
+        {
+          "chunk_id": "campus-oit-students:0000-t001",
+          "source_id": "campus-oit-students",
+          "title": "Duke OIT: Student Technology, Software, Printing and Labs",
+          "url": "https://oit.duke.edu/resources/students/",
+          "accessed_at": "2026-12-04",
+          "text": "u/) . NetID (https://oit.duke.edu/service/manage-your-netid-password/) Your “NetID” is",
+          "scope_note": "Student IT services, software, printing and account setup. Do not infer live availability, current prices or access to private accounts.",
+          "score": 0.5321428578876417,
+          "seed_chunk_id": "campus-oit-students:0000-t001",
+          "evidence_parts": [
+            {
+              "chunk_id": "campus-oit-students:0000-t001",
+              "source_id": "campus-oit-students",
+              "title": "Duke OIT: Student Technology, Software, Printing and Labs",
+              "url": "https://oit.duke.edu/resources/students/"
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "ranking_score": 0.03225806451612903,
+          "lexical_score": 24.27497464179503,
+          "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+        },
+        {
+          "chunk_id": "campus-oit-help:0001-t002",
+          "source_id": "campus-oit-help",
+          "title": "Duke OIT: Service Desk, Help Tickets and Technology Support",
+          "url": "https://oit.duke.edu/help/",
+          "accessed_at": "2026-12-04",
+          "text": "com/app/builder/app/64a5e5a447fa4800f96bce71/run) Image Help Articles Find answers to common questions with step-by-step instructions. Manage NetID and password (https://oit.duke.edu/service/manage-your-netid-password/) Configure Office 365 (https://oit.duke.edu/help/articles/kb0018074/) Login to Canvas (https://go.canvas.duke.edu/) View All Help Articles (https://oit.duke.edu/help/articles/) Image GradUATE/Professional STUDENT ONELINK Help Duke graduate/professional school applicants can get help with OneLink, a service that allows sign in to select Duke online systems. OneLink Help",
+          "scope_note": "Support channels and ticket links. Hours, outage notices and same-day opening announcements are snapshot information, not live status.",
+          "score": 0.35351143556381237,
+          "seed_chunk_id": "campus-oit-help:0001-t002",
+          "evidence_parts": [
+            {
+              "chunk_id": "campus-oit-help:0001-t002",
+              "source_id": "campus-oit-help",
+              "title": "Duke OIT: Service Desk, Help Tickets and Technology Support",
+              "url": "https://oit.duke.edu/help/"
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "ranking_score": 0.03125763125763126,
+          "lexical_score": 19.971694967994825,
+          "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+        }
+      ],
+      "result": {
+        "answer": "You can reset your NetID password using the self-service tool or by following the instructions at https://oit.duke.edu/service/manage-your-netid-password/ [2, 3]",
+        "status": "answered",
+        "sources": [
+          {
+            "citation": 2,
+            "chunk_id": "campus-oit-students:0000-t001",
+            "source_id": "campus-oit-students",
+            "title": "Duke OIT: Student Technology, Software, Printing and Labs",
+            "url": "https://oit.duke.edu/resources/students/",
+            "accessed_at": "2026-12-04",
+            "text": "u/) . NetID (https://oit.duke.edu/service/manage-your-netid-password/) Your “NetID” is",
+            "scope_note": "Student IT services, software, printing and account setup. Do not infer live availability, current prices or access to private accounts.",
+            "score": 0.5321428578876417,
+            "seed_chunk_id": "campus-oit-students:0000-t001",
+            "evidence_parts": [
+              {
+                "chunk_id": "campus-oit-students:0000-t001",
+                "source_id": "campus-oit-students",
+                "title": "Duke OIT: Student Technology, Software, Printing and Labs",
+                "url": "https://oit.duke.edu/resources/students/"
+              }
+            ],
+            "context_expanded": false,
+            "context_incomplete": false,
+            "ranking_score": 0.03225806451612903,
+            "lexical_score": 24.27497464179503,
+            "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+          },
+          {
+            "citation": 3,
+            "chunk_id": "campus-oit-help:0001-t002",
+            "source_id": "campus-oit-help",
+            "title": "Duke OIT: Service Desk, Help Tickets and Technology Support",
+            "url": "https://oit.duke.edu/help/",
+            "accessed_at": "2026-12-04",
+            "text": "com/app/builder/app/64a5e5a447fa4800f96bce71/run) Image Help Articles Find answers to common questions with step-by-step instructions. Manage NetID and password (https://oit.duke.edu/service/manage-your-netid-password/) Configure Office 365 (https://oit.duke.edu/help/articles/kb0018074/) Login to Canvas (https://go.canvas.duke.edu/) View All Help Articles (https://oit.duke.edu/help/articles/) Image GradUATE/Professional STUDENT ONELINK Help Duke graduate/professional school applicants can get help with OneLink, a service that allows sign in to select Duke online systems. OneLink Help",
+            "scope_note": "Support channels and ticket links. Hours, outage notices and same-day opening announcements are snapshot information, not live status.",
+            "score": 0.35351143556381237,
+            "seed_chunk_id": "campus-oit-help:0001-t002",
+            "evidence_parts": [
+              {
+                "chunk_id": "campus-oit-help:0001-t002",
+                "source_id": "campus-oit-help",
+                "title": "Duke OIT: Service Desk, Help Tickets and Technology Support",
+                "url": "https://oit.duke.edu/help/"
+              }
+            ],
+            "context_expanded": false,
+            "context_incomplete": false,
+            "ranking_score": 0.03125763125763126,
+            "lexical_score": 19.971694967994825,
+            "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+          }
+        ],
+        "model": "gemma3:4b",
+        "generation_seconds": 1.7778566,
+        "prompt_tokens": 956,
+        "output_tokens": 57,
+        "load_seconds": 0.0276473
+      }
+    },
+    {
+      "question": "How do I book a writing consultation?",
+      "passages": [
+        {
+          "chunk_id": "writing-appointments:0004",
+          "source_id": "writing-appointments",
+          "title": "Writing and Communication Center: Schedule an Appointment",
+          "url": "https://wrp.duke.edu/twp-writing-studio/appointments/appointment",
+          "accessed_at": "2026-11-27",
+          "text": "to your writing consultant to generate an appropriate plan. Dissertating writers are welcome to visit more than three times for the dissertation as a whole. You and your consultant will make a plan for the number of appointments that are appropriate for each section or chapter. Appointments are marked as no-shows when the writer is 10 minutes late to the consultation.",
+          "scope_note": "Appointment process, synchronous and asynchronous eligibility, and appointment policies.",
+          "score": 0.5488821337841281,
+          "seed_chunk_id": "writing-appointments:0004",
+          "evidence_parts": [
+            {
+              "chunk_id": "writing-appointments:0004",
+              "source_id": "writing-appointments",
+              "title": "Writing and Communication Center: Schedule an Appointment",
+              "url": "https://wrp.duke.edu/twp-writing-studio/appointments/appointment"
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "ranking_score": 0.03200204813108039,
+          "lexical_score": 10.70401599935586,
+          "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+        },
+        {
+          "chunk_id": "writing-communication-center:0003",
+          "source_id": "writing-communication-center",
+          "title": "Writing and Rhetoric Program: Writing and Communication Center",
+          "url": "https://wrp.duke.edu/wcc",
+          "accessed_at": "2026-11-27",
+          "text": "before you reach the field. You'll find the WCC in the center section of the building, upstairs. For online appointments, when it's time for your appointment, log into the scheduling software, click on your appointment slot, and click \"start or join online consultation.\" You'll be able to share any writing you've done so far and video-chat with your consultant. The Graduate Writing Lab reopens for fall Tuesday, September 1! The Graduate Writing Lab, a partnership between the Writing & Communication Center and The Graduate School, is an in-person writing group that offers regular accountability and catered feedback for graduate-student writers. In FalI 2026, the GWL will be meeting: On Tuesdays from 2 - 5 pm and Thursdays 10am-1pm in Murthy",
+          "scope_note": "Writing support, consultation types, and user eligibility. Hours may change.",
+          "score": 0.4301267772099644,
+          "seed_chunk_id": "writing-communication-center:0003",
+          "evidence_parts": [
+            {
+              "chunk_id": "writing-communication-center:0003",
+              "source_id": "writing-communication-center",
+              "title": "Writing and Rhetoric Program: Writing and Communication Center",
+              "url": "https://wrp.duke.edu/wcc"
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "ranking_score": 0.026838432635534086,
+          "lexical_score": 9.78420452583493,
+          "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+        },
+        {
+          "chunk_id": "arc-learning-consultations:0001",
+          "source_id": "arc-learning-consultations",
+          "title": "ARC Learning Consultations",
+          "url": "https://arc.duke.edu/learning-consultations/",
+          "accessed_at": "2026-11-27",
+          "text": "how you can learn better and think smarter! Make an Appointment View Drop-in Hours Meet Our Consultants Graduate School Consultations What to Expect What Happens in a Learning Consultation? A learning consultation is a one-on-one meeting with a professional ARC staff member. The default length of a learning consultation is 45 minutes. Need more or less time? No problem! Let us know and we will work with you so you get the amount of time you need. We start by asking a few questions to learn more about you. We’ll talk about why you’re meeting with us, and identify what you want and how we can work with you to achieve that. Even if you aren’t sure, we know how",
+          "scope_note": "Undergraduate learning strategies and consultation process; not course-content tutoring.",
+          "score": 0.4524220625570334,
+          "seed_chunk_id": "arc-learning-consultations:0001",
+          "evidence_parts": [
+            {
+              "chunk_id": "arc-learning-consultations:0001",
+              "source_id": "arc-learning-consultations",
+              "title": "ARC Learning Consultations",
+              "url": "https://arc.duke.edu/learning-consultations/"
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "ranking_score": 0.02538152610441767,
+          "lexical_score": 8.642109063786156,
+          "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+        }
+      ],
+      "result": {
+        "answer": "To book a writing consultation, you can schedule an appointment through the Writing and Communication Center [1]. Dissertating writers are welcome to visit more than three times for the dissertation [1]. For online appointments, you log into the scheduling software, click on your appointment slot, and click \"start or join online consultation\" [2].",
+        "status": "answered",
+        "sources": [
+          {
+            "citation": 1,
+            "chunk_id": "writing-appointments:0004",
+            "source_id": "writing-appointments",
+            "title": "Writing and Communication Center: Schedule an Appointment",
+            "url": "https://wrp.duke.edu/twp-writing-studio/appointments/appointment",
+            "accessed_at": "2026-11-27",
+            "text": "to your writing consultant to generate an appropriate plan. Dissertating writers are welcome to visit more than three times for the dissertation as a whole. You and your consultant will make a plan for the number of appointments that are appropriate for each section or chapter. Appointments are marked as no-shows when the writer is 10 minutes late to the consultation.",
+            "scope_note": "Appointment process, synchronous and asynchronous eligibility, and appointment policies.",
+            "score": 0.5488821337841281,
+            "seed_chunk_id": "writing-appointments:0004",
+            "evidence_parts": [
+              {
+                "chunk_id": "writing-appointments:0004",
+                "source_id": "writing-appointments",
+                "title": "Writing and Communication Center: Schedule an Appointment",
+                "url": "https://wrp.duke.edu/twp-writing-studio/appointments/appointment"
+              }
+            ],
+            "context_expanded": false,
+            "context_incomplete": false,
+            "ranking_score": 0.03200204813108039,
+            "lexical_score": 10.70401599935586,
+            "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+          },
+          {
+            "citation": 2,
+            "chunk_id": "writing-communication-center:0003",
+            "source_id": "writing-communication-center",
+            "title": "Writing and Rhetoric Program: Writing and Communication Center",
+            "url": "https://wrp.duke.edu/wcc",
+            "accessed_at": "2026-11-27",
+            "text": "before you reach the field. You'll find the WCC in the center section of the building, upstairs. For online appointments, when it's time for your appointment, log into the scheduling software, click on your appointment slot, and click \"start or join online consultation.\" You'll be able to share any writing you've done so far and video-chat with your consultant. The Graduate Writing Lab reopens for fall Tuesday, September 1! The Graduate Writing Lab, a partnership between the Writing & Communication Center and The Graduate School, is an in-person writing group that offers regular accountability and catered feedback for graduate-student writers. In FalI 2026, the GWL will be meeting: On Tuesdays from 2 - 5 pm and Thursdays 10am-1pm in Murthy",
+            "scope_note": "Writing support, consultation types, and user eligibility. Hours may change.",
+            "score": 0.4301267772099644,
+            "seed_chunk_id": "writing-communication-center:0003",
+            "evidence_parts": [
+              {
+                "chunk_id": "writing-communication-center:0003",
+                "source_id": "writing-communication-center",
+                "title": "Writing and Rhetoric Program: Writing and Communication Center",
+                "url": "https://wrp.duke.edu/wcc"
+              }
+            ],
+            "context_expanded": false,
+            "context_incomplete": false,
+            "ranking_score": 0.026838432635534086,
+            "lexical_score": 9.78420452583493,
+            "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+          }
+        ],
+        "model": "gemma3:4b",
+        "generation_seconds": 2.140714,
+        "prompt_tokens": 896,
+        "output_tokens": 81,
+        "load_seconds": 0.0238264
+      }
+    },
+    {
+      "question": "What does ECE 230L cover?",
+      "passages": [
+        {
+          "chunk_id": "ece230l:0000",
+          "source_id": "ece230l",
+          "title": "ECE230L - Introduction to Microelectronic Devices and Circuits (2026-27)",
+          "url": "https://undergraduate.bulletins.duke.edu/courses/0174281",
+          "accessed_at": "2026-11-27",
+          "text": "ECE230L - Introduction to Microelectronic Devices and Circuits (2026-27) ECE230L Download as PDF Introduction to Microelectronic Devices and Circuits Electrical & Computer Engineering Department EGR - School of Engineering Subject ECE Catalog Number 230L Title Introduction to Microelectronic Devices and Circuits Course Description Introduction to semiconductor materials and their corresponding electronic devices and circuits. In lab, students will perform photolithography and characterize devices and circuits. Lecture will cover: underlying physics of semiconductor materials; operation of semiconductor devices, including diodes and transistors (MOSFETs); and application of MOSFETs into digital circuits. Students will understand basic operation of semiconductor devices in a way that is foundational for the expansive semiconductor industry. Units 1 Grading Basis Graded Course Typically Offered Fall and/or Spring Consent (Permission Number) No Special Consent Required Component(s) Lecture",
+          "score": 0.36021922754903707,
+          "seed_chunk_id": "ece230l:0000",
+          "evidence_parts": [
+            {
+              "chunk_id": "ece230l:0000",
+              "source_id": "ece230l",
+              "title": "ECE230L - Introduction to Microelectronic Devices and Circuits (2026-27)",
+              "url": "https://undergraduate.bulletins.duke.edu/courses/0174281"
+            },
+            {
+              "chunk_id": "ece230l:0001",
+              "source_id": "ece230l",
+              "title": "ECE230L - Introduction to Microelectronic Devices and Circuits (2026-27)",
+              "url": "https://undergraduate.bulletins.duke.edu/courses/0174281"
+            }
+          ],
+          "context_expanded": true,
+          "context_incomplete": false,
+          "ranking_score": 0.014853713428357089,
+          "lexical_score": 11.952581080105137,
+          "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+        },
+        {
+          "chunk_id": "ece-duke-ece-ugrad-handbook-newest-p032:0001",
+          "source_id": "ece-duke-ece-ugrad-handbook-newest-p032",
+          "title": "ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 32)",
+          "url": "https://ece.duke.edu/students/bse-degree-planning/",
+          "accessed_at": "2026-11-27",
+          "text": "ECE 230L or 280L ECE 230L or 250D or 280L COMPSCI 201 Data Structures and Algorithms MATH 219 Multivariable Calculus (if not already taken to replace EGR 105L) MATH 218D-2 Matrices and Vectors PHYSICS 152L Intro Electricity, Magnetism, Opticsc Liberal Arts Elective 1d Liberal Arts Elective 2d Junior Year Fall Semester Spring Semester ECE 230L or 250D or 270DL or 280L ECE 230L or 250D or 270DL or 280L ECE Area Elective 1e ECE Electivef MATH 353 Ordinary & Partial Differential Equations ECE Area Elective 2e ECE Extension Electiveg ENRGYEGR Elec. 2 ENRGYEGR Elec. 1: ME 331L Thermodynamics Liberal Arts Elective 3d Statistics Electiveh Senior Year Fall Semester Spring Semester ECE Area Elective 3e or ECE Design Electivei or ECE",
+          "academic_year": "2026-2027",
+          "pdf_url": "https://duke.box.com/v/Duke-ECE-ugrad-handbook-newest",
+          "pdf_page": 32,
+          "cohort": "Students matriculating Fall 2025 or later",
+          "score": 0.4985164624097534,
+          "seed_chunk_id": "ece-duke-ece-ugrad-handbook-newest-p032:0001",
+          "evidence_parts": [
+            {
+              "chunk_id": "ece-duke-ece-ugrad-handbook-newest-p032:0001",
+              "source_id": "ece-duke-ece-ugrad-handbook-newest-p032",
+              "title": "ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 32)",
+              "url": "https://ece.duke.edu/students/bse-degree-planning/",
+              "pdf_url": "https://duke.box.com/v/Duke-ECE-ugrad-handbook-newest",
+              "pdf_page": 32
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "ranking_score": 0.03055037313432836,
+          "lexical_score": 13.918801831645624,
+          "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+        },
+        {
+          "chunk_id": "ece-curricular-areas:0013",
+          "source_id": "ece-curricular-areas",
+          "title": "Duke ECE: Undergraduate Curricular Areas and Approved Area Courses",
+          "url": "https://ece.duke.edu/academics/undergrad/areas/",
+          "accessed_at": "2026-11-27",
+          "text": "displays, which underlie a large array of consumer products (televisions, tablets, touch-screen systems). It also encompasses the burgeoning field of microelectromechanical, micromechanical and microfluidic devices made possible by the fabrication techniques underlying integrated circuit manufacture. Courses ECE 331L Fundamentals of Microelectronic Circuits (F, Sp) [ECE 230L] ECE 431 Power Electronic Circuits for Energy Conversion (Occasionally) (C/L ENERGYEGR 431/531) [ECE 230L or EGR 224L] ECE 461 Ocean Engineering (F) (C/L ENVIRON 461, ME 426) [ECE 230L or ECE 250D or ECE 270DL or ECE 280L] ECE 511 Foundations of Nanoscale Science and Technology (Sp) (C/L CHEM 611, NANOSCI 511) [PHYSICS 152L and CHEM 101DL] ECE 512 Emerging Nanoelectronic Devices (Sp) [ECE 230L] ECE 516 Thin-Film Photovoltaic Technology (Sp) (C/L ME 516)",
+          "scope_note": "Approved ECE area courses, prerequisites, and dormant/formerly offered courses; snapshot lists update as of October 19, 2026. Typical terms are not guaranteed live offerings.",
+          "score": 0.45940161639251254,
+          "seed_chunk_id": "ece-curricular-areas:0013",
+          "evidence_parts": [
+            {
+              "chunk_id": "ece-curricular-areas:0013",
+              "source_id": "ece-curricular-areas",
+              "title": "Duke ECE: Undergraduate Curricular Areas and Approved Area Courses",
+              "url": "https://ece.duke.edu/academics/undergrad/areas/"
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "ranking_score": 0.02844551282051282,
+          "lexical_score": 14.267134928806746,
+          "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+        }
+      ],
+      "result": {
+        "answer": "ECE230L covers introduction to semiconductor materials and their corresponding electronic devices and circuits [1]. Lecture will cover: underlying physics of semiconductor materials; operation of semiconductor devices, including diodes and transistors (MOSFETs); and application of MOSFETs into digital circuits [1]. Students will perform photolithography and characterize devices and circuits in lab [1].",
+        "status": "answered",
+        "sources": [
+          {
+            "citation": 1,
+            "chunk_id": "ece230l:0000",
+            "source_id": "ece230l",
+            "title": "ECE230L - Introduction to Microelectronic Devices and Circuits (2026-27)",
+            "url": "https://undergraduate.bulletins.duke.edu/courses/0174281",
+            "accessed_at": "2026-11-27",
+            "text": "ECE230L - Introduction to Microelectronic Devices and Circuits (2026-27) ECE230L Download as PDF Introduction to Microelectronic Devices and Circuits Electrical & Computer Engineering Department EGR - School of Engineering Subject ECE Catalog Number 230L Title Introduction to Microelectronic Devices and Circuits Course Description Introduction to semiconductor materials and their corresponding electronic devices and circuits. In lab, students will perform photolithography and characterize devices and circuits. Lecture will cover: underlying physics of semiconductor materials; operation of semiconductor devices, including diodes and transistors (MOSFETs); and application of MOSFETs into digital circuits. Students will understand basic operation of semiconductor devices in a way that is foundational for the expansive semiconductor industry. Units 1 Grading Basis Graded Course Typically Offered Fall and/or Spring Consent (Permission Number) No Special Consent Required Component(s) Lecture",
+            "score": 0.36021922754903707,
+            "seed_chunk_id": "ece230l:0000",
+            "evidence_parts": [
+              {
+                "chunk_id": "ece230l:0000",
+                "source_id": "ece230l",
+                "title": "ECE230L - Introduction to Microelectronic Devices and Circuits (2026-27)",
+                "url": "https://undergraduate.bulletins.duke.edu/courses/0174281"
+              },
+              {
+                "chunk_id": "ece230l:0001",
+                "source_id": "ece230l",
+                "title": "ECE230L - Introduction to Microelectronic Devices and Circuits (2026-27)",
+                "url": "https://undergraduate.bulletins.duke.edu/courses/0174281"
+              }
+            ],
+            "context_expanded": true,
+            "context_incomplete": false,
+            "ranking_score": 0.014853713428357089,
+            "lexical_score": 11.952581080105137,
+            "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+          }
+        ],
+        "model": "gemma3:4b",
+        "generation_seconds": 2.5680754,
+        "prompt_tokens": 1286,
+        "output_tokens": 91,
+        "load_seconds": 0.0243978
+      }
+    },
+    {
+      "question": "How can I enroll in free peer tutoring?",
+      "passages": [
+        {
+          "chunk_id": "arc-peer-education:0001",
+          "source_id": "arc-peer-education",
+          "title": "ARC Peer Education: Peer Tutoring and SAGE",
+          "url": "https://arc.duke.edu/peer-education/",
+          "accessed_at": "2026-11-27",
+          "text": "They understand your challenges and they are eager to help you learn. Peer educators have been highly successful in the courses they lead, and they are trained in current tutoring practices and strategies. Groups are scheduled at different times throughout the week, so you can select the day and time that works best for you. Quick Links Course List Sign-Up Tutoring & SAGE Penji – SAGE Penji – Peer Tutoring Peer Tutoring SAGE Learning Communities Peer Education Courses Study Connect Peer Tutoring Groups* are small groups of 2-5 students in the same course who meet weekly with a Peer Educator. The peer tutoring groups are a resource focused on allowing students to receive additional support for questions they have on",
+          "scope_note": "Peer-group services and individual-tutoring referral conditions. Course lists and signup dates are snapshot-specific.",
+          "score": 0.6636941739074813,
+          "seed_chunk_id": "arc-peer-education:0001",
+          "evidence_parts": [
+            {
+              "chunk_id": "arc-peer-education:0001",
+              "source_id": "arc-peer-education",
+              "title": "ARC Peer Education: Peer Tutoring and SAGE",
+              "url": "https://arc.duke.edu/peer-education/"
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "ranking_score": 0.03225806451612903,
+          "lexical_score": 22.02463993064494,
+          "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+        },
+        {
+          "chunk_id": "arc-peer-education-signup:0003",
+          "source_id": "arc-peer-education-signup",
+          "title": "ARC Peer Tutoring and SAGE: Sign-Up Instructions and Enrollment",
+          "url": "https://arc.duke.edu/peer-education/getting-started/",
+          "accessed_at": "2026-12-04",
+          "text": "email you before your first meeting to connect but feel free to reach out to them in advance too. Guidelines Enrollment Peer education services begin after the add/drop period and end on the last day of class. To join a peer education group, you must be currently enrolled in that course here at Duke. You can join groups for multiple courses, but you are not allowed to enroll in multiple groups of the same service for the same course. Examples: Peer tutoring group for CHEM101 and peer tutoring group for MATH111 – OK! Peer tutoring group for CHEM101 and SAGE group for CHEM101 – OK! Two peer tutoring groups and/or two SAGE groups for CHEM101 – Not permitted Enrollment is",
+          "scope_note": "Peer tutoring/SAGE signup and participation guidelines. Students must be enrolled in the relevant Duke course. Group spaces and waitlists are not live availability; individual tutoring has separate referral conditions.",
+          "score": 0.6558480557503014,
+          "seed_chunk_id": "arc-peer-education-signup:0003",
+          "evidence_parts": [
+            {
+              "chunk_id": "arc-peer-education-signup:0003",
+              "source_id": "arc-peer-education-signup",
+              "title": "ARC Peer Tutoring and SAGE: Sign-Up Instructions and Enrollment",
+              "url": "https://arc.duke.edu/peer-education/getting-started/"
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "ranking_score": 0.032018442622950824,
+          "lexical_score": 29.28988284118039,
+          "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+        },
+        {
+          "chunk_id": "arc-peer-education:0002",
+          "source_id": "arc-peer-education",
+          "title": "ARC Peer Education: Peer Tutoring and SAGE",
+          "url": "https://arc.duke.edu/peer-education/",
+          "accessed_at": "2026-11-27",
+          "text": "with a Peer Educator. The peer tutoring groups are a resource focused on allowing students to receive additional support for questions they have on the course content while still being part of a community of fellow learners. Peer Educators communicate with students in advance of the meetings so that they can be responsive to student needs during the group meetings. *Individual Tutoring Individual tutorial services are provided on a referral basis. To qualify for individual tutoring, the student must meet the following conditions: – Be referred by an instructor, dean, quad advisor, or ARC learning consultant – Regularly attends class – Actively participating in a Group Tutorial – Has met with the professor or course TA Please reach out to",
+          "scope_note": "Peer-group services and individual-tutoring referral conditions. Course lists and signup dates are snapshot-specific.",
+          "score": 0.7025152946733048,
+          "seed_chunk_id": "arc-peer-education:0002",
+          "evidence_parts": [
+            {
+              "chunk_id": "arc-peer-education:0002",
+              "source_id": "arc-peer-education",
+              "title": "ARC Peer Education: Peer Tutoring and SAGE",
+              "url": "https://arc.duke.edu/peer-education/"
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "ranking_score": 0.03131881575727918,
+          "lexical_score": 20.073121134900386,
+          "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+        }
+      ],
+      "result": {
+        "answer": "To join a peer education group, you must be currently enrolled in that course here at Duke [2]. You can join groups for multiple courses, but you are not allowed to enroll in multiple groups of the same service for the same course [2]. Enrollment is with a Peer Educator [1].",
+        "status": "answered",
+        "sources": [
+          {
+            "citation": 1,
+            "chunk_id": "arc-peer-education:0001",
+            "source_id": "arc-peer-education",
+            "title": "ARC Peer Education: Peer Tutoring and SAGE",
+            "url": "https://arc.duke.edu/peer-education/",
+            "accessed_at": "2026-11-27",
+            "text": "They understand your challenges and they are eager to help you learn. Peer educators have been highly successful in the courses they lead, and they are trained in current tutoring practices and strategies. Groups are scheduled at different times throughout the week, so you can select the day and time that works best for you. Quick Links Course List Sign-Up Tutoring & SAGE Penji – SAGE Penji – Peer Tutoring Peer Tutoring SAGE Learning Communities Peer Education Courses Study Connect Peer Tutoring Groups* are small groups of 2-5 students in the same course who meet weekly with a Peer Educator. The peer tutoring groups are a resource focused on allowing students to receive additional support for questions they have on",
+            "scope_note": "Peer-group services and individual-tutoring referral conditions. Course lists and signup dates are snapshot-specific.",
+            "score": 0.6636941739074813,
+            "seed_chunk_id": "arc-peer-education:0001",
+            "evidence_parts": [
+              {
+                "chunk_id": "arc-peer-education:0001",
+                "source_id": "arc-peer-education",
+                "title": "ARC Peer Education: Peer Tutoring and SAGE",
+                "url": "https://arc.duke.edu/peer-education/"
+              }
+            ],
+            "context_expanded": false,
+            "context_incomplete": false,
+            "ranking_score": 0.03225806451612903,
+            "lexical_score": 22.02463993064494,
+            "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+          },
+          {
+            "citation": 2,
+            "chunk_id": "arc-peer-education-signup:0003",
+            "source_id": "arc-peer-education-signup",
+            "title": "ARC Peer Tutoring and SAGE: Sign-Up Instructions and Enrollment",
+            "url": "https://arc.duke.edu/peer-education/getting-started/",
+            "accessed_at": "2026-12-04",
+            "text": "email you before your first meeting to connect but feel free to reach out to them in advance too. Guidelines Enrollment Peer education services begin after the add/drop period and end on the last day of class. To join a peer education group, you must be currently enrolled in that course here at Duke. You can join groups for multiple courses, but you are not allowed to enroll in multiple groups of the same service for the same course. Examples: Peer tutoring group for CHEM101 and peer tutoring group for MATH111 – OK! Peer tutoring group for CHEM101 and SAGE group for CHEM101 – OK! Two peer tutoring groups and/or two SAGE groups for CHEM101 – Not permitted Enrollment is",
+            "scope_note": "Peer tutoring/SAGE signup and participation guidelines. Students must be enrolled in the relevant Duke course. Group spaces and waitlists are not live availability; individual tutoring has separate referral conditions.",
+            "score": 0.6558480557503014,
+            "seed_chunk_id": "arc-peer-education-signup:0003",
+            "evidence_parts": [
+              {
+                "chunk_id": "arc-peer-education-signup:0003",
+                "source_id": "arc-peer-education-signup",
+                "title": "ARC Peer Tutoring and SAGE: Sign-Up Instructions and Enrollment",
+                "url": "https://arc.duke.edu/peer-education/getting-started/"
+              }
+            ],
+            "context_expanded": false,
+            "context_incomplete": false,
+            "ranking_score": 0.032018442622950824,
+            "lexical_score": 29.28988284118039,
+            "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+          }
+        ],
+        "model": "gemma3:4b",
+        "generation_seconds": 2.1393893,
+        "prompt_tokens": 988,
+        "output_tokens": 73,
+        "load_seconds": 0.0265429
+      }
+    }
+  ]
+}

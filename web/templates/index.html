@@ -1,0 +1,64 @@
+<!doctype html>
+<!-- AI-generated with OpenAI Codex; see ATTRIBUTION.md, Bluebook web interface. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#092d68">
+  <meta name="description" content="A student-built Duke companion for academic questions and campus support, with sources you can explore.">
+  <title>Bluebook — Your Duke companion</title>
+  <link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/static/app.css">
+  <script src="/static/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#question">Skip to question</a>
+  <button class="nav-scrim" id="nav-scrim" aria-label="Close navigation" hidden></button>
+  <aside class="sidebar" id="sidebar" aria-label="Workspace">
+    <a class="brand" href="/" aria-label="Bluebook home"><span class="brand-mark"><svg><use href="/static/icons.svg#book"/></svg></span><span>bluebook<span class="brand-period">.</span></span></a>
+    <p class="brand-caption">YOUR DUKE COMPANION</p>
+    <button class="new-chat" id="new-chat"><svg><use href="/static/icons.svg#plus"/></svg>New conversation<span class="shortcut">↗</span></button>
+    <p class="nav-label">YOUR WORKSPACE</p>
+    <div class="nav-current"><svg><use href="/static/icons.svg#message"/></svg>Ask Bluebook<span class="nav-dot"></span></div>
+    <button class="nav-link" id="about-nav"><svg><use href="/static/icons.svg#compass"/></svg>About &amp; sources</button>
+    <div class="conversation-label" id="conversation-label" hidden><span>THIS CONVERSATION</span><p id="conversation-title"></p></div>
+    <div class="sidebar-bottom">
+      <div class="source-note"><span class="note-eyebrow">A GOOD PLACE TO START</span><p>Your questions.<br>A clearer path.</p><a href="https://undergraduate.bulletins.duke.edu/" target="_blank" rel="noopener noreferrer">Explore Duke’s bulletin <svg><use href="/static/icons.svg#external"/></svg></a></div>
+      <div class="project-credit"><span class="tiny-monogram">B</span><div>Made for student life<span>An independent student project</span></div></div>
+    </div>
+  </aside>
+  <main class="main">
+    <header class="topbar">
+      <div class="topbar-left"><button class="icon-button mobile-menu" id="menu-button" aria-label="Open navigation" aria-expanded="false"><svg><use href="/static/icons.svg#menu"/></svg></button><span class="breadcrumb">Your workspace<span>/</span><strong>New conversation</strong></span><span class="mobile-brand">bluebook.</span></div>
+      <div class="topbar-right"><span class="connection" id="connection"><span></span><span id="connection-text">Checking availability</span></span><button class="icon-button" id="about-top" aria-label="About this assistant"><svg><use href="/static/icons.svg#info"/></svg></button><button class="icon-button mobile-new" id="mobile-new" aria-label="New conversation"><svg><use href="/static/icons.svg#plus"/></svg></button></div>
+    </header>
+    <section class="stage" id="stage" aria-label="Conversation">
+      <div class="welcome" id="welcome">
+        <div class="hero">
+          <div><p class="eyebrow"><span></span>A LITTLE CLARITY GOES A LONG WAY</p><h1>Your guide<br>to Duke.</h1><p class="hero-copy">Big plans. Small questions. Find your next step<br class="desktop-break"> with guidance grounded in Duke sources.</p></div>
+          <img class="campus-art" src="/static/duke-chapel.svg" alt="Line illustration of Duke Chapel">
+        </div>
+        <div class="starter-heading"><span>A few places to begin</span><span>Or ask something of your own</span></div>
+        <div class="starters">
+          <button class="starter" data-question="Where can I get free tutoring?"><span class="starter-icon sage"><svg><use href="/static/icons.svg#spark"/></svg></span><span class="starter-category">CAMPUS SUPPORT</span><strong>Find a little extra <span class="card-line">academic support.</span></strong><span class="starter-bottom">Where can I get free tutoring?<svg><use href="/static/icons.svg#arrow"/></svg></span></button>
+          <button class="starter" data-question="What does ECE 230L cover?"><span class="starter-icon sky"><svg><use href="/static/icons.svg#book"/></svg></span><span class="starter-category">COURSE EXPLORATION</span><strong>Get to know your <span class="card-line">next class.</span></strong><span class="starter-bottom">What does ECE 230L cover?<svg><use href="/static/icons.svg#arrow"/></svg></span></button>
+          <button class="starter" data-question="How does S/U grading work at Duke?"><span class="starter-icon sand"><svg><use href="/static/icons.svg#compass"/></svg></span><span class="starter-category">ACADEMIC POLICIES</span><strong>Make sense of <span class="card-line">the fine print.</span></strong><span class="starter-bottom">How does S/U grading work?<svg><use href="/static/icons.svg#arrow"/></svg></span></button>
+        </div>
+        <p class="welcome-footnote"><svg><use href="/static/icons.svg#link"/></svg>Less searching. More understanding. Sources included.</p>
+      </div>
+      <div class="messages" id="messages" aria-label="Messages" hidden></div>
+    </section>
+    <footer class="composer-area">
+      <form class="composer" id="chat-form" method="post" action="/api/chat">
+        <label class="sr-only" for="question">Ask a question about Duke</label>
+        <textarea id="question" name="question" placeholder="What would you like to know about Duke?" rows="2" maxlength="800" required></textarea>
+        <div class="composer-bottom"><span class="composer-hint"><svg><use href="/static/icons.svg#message"/></svg><span>Ask a follow-up. I’ll keep the thread.</span></span><div class="composer-actions"><span class="character-count" id="character-count" hidden></span><button class="send-button" id="send" type="submit" disabled aria-label="Send question"><svg><use href="/static/icons.svg#up"/></svg></button></div></div>
+      </form>
+      <div class="composer-footnote"><span>Thoughtful guidance, not a final authority. Check sources for dates and eligibility.</span><span class="enter-hint"><kbd>↵</kbd> to send</span></div>
+      <p class="page-alert" id="page-alert" role="status" hidden></p>
+    </footer>
+  </main>
+  <dialog class="about-dialog" id="about-dialog" aria-labelledby="about-title"><button class="icon-button dialog-close" id="close-about" aria-label="Close about panel"><svg><use href="/static/icons.svg#close"/></svg></button><span class="dialog-eyebrow">A LITTLE ABOUT BLUEBOOK</span><h2 id="about-title">Built for your<br>next question.</h2><p>A student-built companion for exploring Duke academics and campus support.</p><div class="about-section"><h3>Sources you can open</h3><p>Answers use saved official Duke pages, bulletins, and departmental materials. Open the source cards to inspect the exact passages, dates, and school or entry-year qualifications.</p></div><div class="about-section"><h3>A conversation, with limits</h3><p>The three most recent turns help interpret follow-ups. A new conversation or a page refresh starts fresh. Bluebook cannot see your grades, personal degree audit, or live appointment availability.</p></div><div class="about-section"><h3>Made by a Duke student</h3><p>ECE 386 · Applied Machine Learning<br>An independent course project, not an official Duke advising service. Answers can be incomplete or wrong; check important decisions with the cited source or an advisor.</p></div><button class="primary-button" id="about-done">Back to the conversation<svg><use href="/static/icons.svg#arrow"/></svg></button></dialog>
+  <noscript><div class="noscript">Please enable JavaScript to use this chat interface. The terminal version is also available.</div></noscript>
+</body>
+</html>

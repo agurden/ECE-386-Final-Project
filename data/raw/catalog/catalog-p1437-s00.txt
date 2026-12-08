@@ -1,0 +1,15 @@
+2026-27 Undergraduate Bulletin: FECON413 - Forecasting Financial Markets (PDF page 1437)
+
+FECON413 - Forecasting Financial Markets
+Course Description
+Introduces statistical models for financial price and risk. ARMA, GARCH, Value-at-Risk. Covers both theory underlying these models and practical
+implementation using statistical software (MATLAB). Prerequisite: (Mathematics 202, 212, 216, 221, or 222) and (Economics 204D or 208D, or Statistics 111
+or 130, or Statistics 230/Mathematics 230, or Statistics 250/Mathematics 342).
+Grading Basis
+Graded
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+QC - (QC) Quant & Comp Reasoning: A&S Curriculum, SB - (SB) Social & Behavioral Analysis: A&S Curriculum, QS - (QS) Quantitative Studies, SS -
+(SS) Social Sciences

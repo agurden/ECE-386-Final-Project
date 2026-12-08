@@ -1,0 +1,28 @@
+{
+  "answer": "Students have until the withdrawal deadline (usually set four weeks before the end of courses) to request to switch a course to a Satisfactory/Unsatisfactory grading basis [2].",
+  "status": "answered",
+  "sources": [
+    {
+      "citation": 2,
+      "score": 0.6839734231854917,
+      "chunk_id": "bulletin-c2-p043:0003",
+      "source_id": "bulletin-c2-p043",
+      "title": "2026-27 C.2. Courses & Registration (PDF page 43)",
+      "url": "https://undergraduate.bulletins.duke.edu/policies-procedures/courses-registration",
+      "accessed_at": "2026-11-27",
+      "text": "to request to switch a course to a Satisfactory/Unsatisfactory grading basis. Once approved, this decision will not be reversed. An S grade earned in a course may not be converted subsequently to a letter grade, and the course may not be retaken. After the Drop/Add period, students permitted to withdraw receive a designation of W on their academic record. Coursework discontinued without the dean’s permission will result in a grade of F. When students note errors in their course schedules, they should immediately consult with their academic deans during the schedule correction period that occurs immediately after Drop/Add ends. Summer Terms. Courses may be added before or during the first three days of the term. After the third day of",
+      "academic_year": "2026-2027",
+      "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+      "pdf_page": 43
+    }
+  ],
+  "model": "gemma3:4b",
+  "generation_seconds": 10.6155533,
+  "question": "What is the deadline for switching a course to S/U grading?",
+  "retrieved_chunks": [
+    "bulletin-c3-p045:0006",
+    "bulletin-c2-p043:0003",
+    "bulletin-c2-p043:0002"
+  ],
+  "total_seconds": 26.997
+}

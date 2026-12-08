@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-05",
+  "note": "Software/web plumbing verification; factual limitations remain in degree_breakdown_check.md. Web chat check uses the existing private-record guard, not Gemma generation.",
+  "run": "degree-breakdown-v4.json",
+  "software_tests_passed": 99,
+  "run_hashes_match": {
+    "evaluation\\degree_breakdown_cases.json": true,
+    "models\\gemma3.json": true,
+    "src\\chat.py": true,
+    "src\\answer.py": true,
+    "src\\retrieve.py": true,
+    "src\\evaluate_chat.py": true,
+    "data\\indexes\\embeddings.json": true,
+    "data\\processed\\chunks.jsonl": true
+  },
+  "answer_implementation_restored": true,
+  "web": {
+    "home": {
+      "status": 200,
+      "chapel_present": true
+    },
+    "health": {
+      "ready": true
+    },
+    "private_record_control": {
+      "http_status": 200,
+      "status": "insufficient_evidence",
+      "sources": []
+    }
+  },
+  "sha256": {
+    "src/retrieve.py": "2cfdd56c578efbf9b7243389b9e96b0311bfcae36fc1e8a5cf637ff23dfaa5d6",
+    "src/chat.py": "38ee7cf04774939f2ae8223851445c4ef6b505c34e639f09cec533668d395ff1",
+    "src/answer.py": "522592ee56431097f4ba9c929c8274393bddec3c296d54cd70abdba732ff47a9",
+    "tests/test_retrieve.py": "9a0a733ad3c08a8877356c8431bb939edd40057f9d914b0e881d08cdc18d1f4b",
+    "evaluation/degree_breakdown_cases.json": "f568bd7ea1d39687e573ab3c99c043a7f9163a7c193b4b402b86e16feb46a8c7"
+  }
+}

@@ -1,0 +1,39 @@
+ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 41)
+
+C.3. Solid-State Devices and Integrated Circuits
+This area is concerned with the properties and manufacture of building-block devices (diodes,
+transistors, lasers) used in integrated circuits to build electronic and photonic systems. Exam-
+ple applications include: digital computer components (CPUs, RAM, GPUs), telecommunications
+equipment components (parts essential for cell phones, digital switches, wifi routers), and displays,
+which underlie a large array of consumer products (televisions, tablets, touch-screen systems).  It
+also encompasses the burgeoning field of microelectromechanical, micromechanical and microfluidic
+devices made possible by the fabrication techniques underlying integrated circuit manufacture.
+
+
+     Table C.3: Approved Microelectronics, Photonics, and Nanotechnology Area Courses
+   • ECE 331L Fundamentals of Microelectronic Circuits [ECE 230L]
+   • ECE 431 Power Electronic Circuits for Energy Conversion (C/L ENERGYEGR 431/531) [ECE 230L
+      or EGR 224L]
+   • ECE 461 Ocean Engineering (C/L ENVIRON 461, ME 426) [ECE 230L or ECE 250D or ECE 270DL
+      or ECE 280L]
+   • ECE 511 Foundations of Nanoscale Science & Technology (C/L CHEM 611, NANOSCI 511) [Physics
+     152L & Chem 101DL]
+   • ECE 512 Emerging Nanoelectronic Devices [ECE 230L]
+   • ECE 516 Thin-Film Photovoltaic Technology (C/L ME 516) [Recommended: ECE 230L]
+   • ECE 524 Introduction to Solid State Physics [ECE 521 or Phys 264L]
+   • ECE 526 Devices for Integrated Circuits [ECE 230L]
+   • ECE 528 Nanoscale Integrated Circuit Chip Technology [ECE 230L and Chem 101DL]
+   • ECE 529 Digital Integrated Circuits [ECE 331L]
+   • ECE 532 Analog Integrated Circuit Design [ECE 330L or ECE 331L]
+   • ECE 539 Full Custom VLSI Design [ECE 350L and ECE 331L]
+   • Dormant courses (count if previously taken; have not been offered recently)
+     ◦ECE 330L Microelectronic Devices [ECE 230L]
+     ◦ECE 527 Analog Integrated Circuits [ECE 526]
+   • Formerly offered courses (count if previously taken; terminal semester given in parentheses)
+     ◦ECE 538 VLSI System Testing [ECE 350L] (S2026)
+
+
+
+
+
+Duke ECE Undergraduate Handbook 2026-2027 v1.1 for Fall 2025 Matriculants and After     41

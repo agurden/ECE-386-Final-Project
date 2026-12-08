@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-07",
+  "file": "SELF_ASSESSMENT_WITH_LINES.docx",
+  "sha256": "2977043278a9c48b09bda9eacf4240cfc16afd3b45279989d7d2d58ec08d7c7e",
+  "following_directions": 15,
+  "raw_following_directions": 16,
+  "category_cap": 15,
+  "updated_checkboxes": [
+    "README direct video links",
+    "Demo video",
+    "Technical walkthrough",
+    "Self-assessment ready for intended submission, as directed by student"
+  ],
+  "basis": "User supplied both recordings after following the planned demo/walkthrough; durations verified from MP4 headers. These are proposed self-assessment claims, not awarded points or independent AI content review.",
+  "ml_claims_scores_and_evidence_unchanged": true,
+  "self_assessment_submission_checkbox_checked_at_student_direction": true,
+  "gradescope_upload_performed_by_assistant": false,
+  "student_direction": "ok well we can call the self assessment completed because i am going to submiut uit",
+  "group_contributions_not_applicable": true,
+  "rendered_pages": 5,
+  "all_pages_visually_inspected": true
+}

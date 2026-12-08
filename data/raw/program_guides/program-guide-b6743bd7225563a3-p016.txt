@@ -1,0 +1,37 @@
+ECE Undergraduate Handbook (2025-2026 Academic Year, Fall) (duke.app.box.com; applicability unverified) (PDF page 16)
+
+6.2. Transcripted Concentration in Software Engineering
+
+    Requirements (5 courses):
+      1. ECE 351: Software Engineering [ECE Area Elective #1 - CEDS]
+      2. One of the following [ECE Area Elective #2 – CEDS]
+          • ECE 653/COMPSCI 653: Human-Centered Computing
+          • ECE 657/COMPSCI 586: Usable Security and Privacy
+          • ECE 590: Cross Platform Mobile Application Development
+          • ECE 490/495/496/590: Special Topic courses on HCI/UX (with DUS approval and
+            approved as a CEDS area course)
+      3. One of the following [ECE Area Elective #3 – any area, including CEDS]:
+          • ECE 353/COMPSCI 310: Introduction to Operating Systems
+          • ECE 356/COMPSCI 356: Computer Network Architecture
+          • ECE 553/COMPSCI 553: Compiler Construction
+          • ECE 560: Computer and Information Security
+          • ECE 566: Enterprise Storage Architecture
+      4. One of the following [ECE Free Elective]:
+          • Any course not already taken from Requirement #2
+          • Any course not already taken from Requirement #3
+          • ECE 458: Engineering Software for Maintainability
+          • ECE 568: Engineering Robust Server Software
+          • ECE 661: Computer Engineering Machine Learning and Deep Neural Nets
+          • ECE 490/495/496/590: Special Topic courses on Software Engineering (with DUS
+             approval)
+      5. One of the following [ECE Extension Elective]:
+          • Any course not already taken from Requirement #2
+          • Any course not already taken from Requirement #3
+          • Any course not already taken from Requirement #4
+          • Other software-focused computer science classes with DUS approval
+
+
+
+
+
+Duke ECE Undergraduate Handbook 2025-2026 v2.0 for Fall 2025 Matriculants and After     16

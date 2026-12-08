@@ -1,0 +1,57 @@
+{
+  "answer": "ECE 331L has Electrical and Computer Engineering 230L [1].",
+  "status": "answered",
+  "sources": [
+    {
+      "citation": 1,
+      "source_id": "catalog-p1029-s02",
+      "title": "2026-27 Undergraduate Bulletin: ECE331L - Fundamentals of Microelectronic Circuits (PDF page 1029)",
+      "url": "https://undergraduate.bulletins.duke.edu/",
+      "accessed_at": "2026-11-27",
+      "file": "catalog/catalog-p1029-s02.txt",
+      "academic_year": "2026-2027",
+      "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+      "pdf_page": 1029,
+      "catalog_kind": "course",
+      "catalog_heading": "ECE331L - Fundamentals of Microelectronic Circuits",
+      "collector": "bulletin-full-v1",
+      "text_sha256": "7a663525ddac53583c55773245864a61f2333211962952365f19f3a65e915891",
+      "chunk_id": "structured:catalog-p1029-s02",
+      "text": "Target course: ECE331L\nRelationship type: Prerequisite\nRequired before target course: Electrical and Computer Engineering 230L.\nVerbatim source field: Prerequisite: Electrical and Computer Engineering 230L.",
+      "scope_note": "Course-specific catalog field; preserve prerequisite versus prerequisite/corequisite label and every alternative.",
+      "context_incomplete": false,
+      "retrieval_method": "structured_source_pilot",
+      "evidence_parts": []
+    }
+  ],
+  "model": "gemma3:4b",
+  "generation_seconds": 1.7619642,
+  "question": "What prerequisites does ECE 331L have?",
+  "evidence_pipeline": "structured_source_pilot",
+  "retrieved_chunks": [
+    "structured:catalog-p1029-s02"
+  ],
+  "retrieved_passages": [
+    {
+      "source_id": "catalog-p1029-s02",
+      "title": "2026-27 Undergraduate Bulletin: ECE331L - Fundamentals of Microelectronic Circuits (PDF page 1029)",
+      "url": "https://undergraduate.bulletins.duke.edu/",
+      "accessed_at": "2026-11-27",
+      "file": "catalog/catalog-p1029-s02.txt",
+      "academic_year": "2026-2027",
+      "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+      "pdf_page": 1029,
+      "catalog_kind": "course",
+      "catalog_heading": "ECE331L - Fundamentals of Microelectronic Circuits",
+      "collector": "bulletin-full-v1",
+      "text_sha256": "7a663525ddac53583c55773245864a61f2333211962952365f19f3a65e915891",
+      "chunk_id": "structured:catalog-p1029-s02",
+      "text": "Target course: ECE331L\nRelationship type: Prerequisite\nRequired before target course: Electrical and Computer Engineering 230L.\nVerbatim source field: Prerequisite: Electrical and Computer Engineering 230L.",
+      "scope_note": "Course-specific catalog field; preserve prerequisite versus prerequisite/corequisite label and every alternative.",
+      "context_incomplete": false,
+      "retrieval_method": "structured_source_pilot",
+      "evidence_parts": []
+    }
+  ],
+  "total_seconds": 1.891
+}

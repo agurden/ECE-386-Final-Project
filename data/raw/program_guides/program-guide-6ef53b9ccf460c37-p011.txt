@@ -1,0 +1,49 @@
+ECE Undergraduate Handbook (2023-2024 Academic Year, Fall) (duke.app.box.com; applicability unverified) (PDF page 11)
+
+Requirements for a Minor in Electrical and Computer Engineering
+A Minor in Electrical and Computer Engineering provides Duke undergraduates with a creditable
+exposure to ECE that complements the program of study in their first major. It is designed to
+provide students with a broad, fundamental foundation in ECE, coupled with the opportunity to
+explore advanced topics tailored to a student’s specific interests.
+
+The minor in ECE requires a minimum of five technical courses. Three courses must be drawn
+from the set of “core courses” required of all ECE majors and two must be upper-level ECE
+courses.
+
+ Core courses (3): Choose 3 from the following 5 core ECE courses1:
+         ECE 110L Fundamentals of ECE2
+         ECE 230L Microelectronic Devices & Circuits
+         ECE 250D Computer Architecture
+         ECE 270DL Fields & Waves
+         ECE 280L Signals & Systems
+
+ 1 Students with credit for any of these courses (e.g., exact or equivalent course taken to satisfy a requirement of
+    their major(s)) may substitute additional upper-level ECE courses. The DUS in ECE must approve such
+   exceptions.
+ 2 Note that ECE 110L is a prerequisite for the other core courses.
+
+ Upper-level courses (2): Two ECE courses at or above the 300-level
+         At most, one ECE Independent Study (supervised by an ECE faculty member) can be
+          used toward satisfying this requirement.
+         At most, one 300-level (or above) course cross-listed between ECE and the major
+          department can be used toward satisfying this requirement. This course may not be
+          double-counted toward the major.
+
+
+Courses that are used to fulfill the student’s major(s) may not be double-counted toward the
+minor. In addition, ECE courses with content substantially equivalent to courses in the student's
+major(s) may not be counted toward the minor
+
+It is expected that a student pursuing a minor in ECE will satisfy all pre-requisites for each course
+selected for their minor program. This will typically involve completion of courses in Math,
+Physics and/or Computer Science, which are pre-requisites for many of the core ECE courses.
+See Appendix C: Major-specific Requirements for the Minor in ECE for major-specific course
+and pre-requisite equivalents.
+
+Students interested in pursuing a Minor in ECE are advised to discuss their plan of study with
+the Director of Undergraduate Studies in ECE (Dr. Lisa Huettel, lisa.huettel@duke.edu).
+
+
+
+
+Version F23 10.25.2023                                                           11

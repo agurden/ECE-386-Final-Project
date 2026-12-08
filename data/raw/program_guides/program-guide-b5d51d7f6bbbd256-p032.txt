@@ -1,0 +1,55 @@
+Download Handbook (duke.app.box.com; applicability unverified) (PDF page 32)
+
+Table 1b: BME Major planning for medical school (matriculating class of 2026)
+  First Year
+  Fall Semester                                   Spring Semester
+ EGR 101L Engineering Design and Communication    Bio 201L Gateway to Biol: Molecular Biology or, with
+                                                Bio AP=5, Bio 203L
+ Chem 101DL Core Concepts in Chemistry or Chem    Academic Writing 120
+ 110DL or Chem
+
+ Math 111L Laboratory Calculus I or Math 21        Math 112L Lab Calculus II or Math 22
+ EGR 105L Computing for Engineers or, with AP CS   Physics 151L Intro Mechanics or Phy 25
+  credit, CS 201 Data Structures & Algorithms
+
+
+ Sophomore Year
+  Fall Semester                                   Spring Semester
+ BME 244L Quant Physiology with Biostat Appl     BME 253L Biomedical Electronic Measurements
+ EGR 201L Mechanics of Solids                Chem 210DL Modern Appl Chem Principles
+                                            Math 219 Multivariable Calculus1
+ Math 218D-2 Matrices and Vectors1           BME 221L Biomaterials
+  Liberal Arts Elective                                 Physics 152L Intro Electr Magn Opt or Phy 262
+ Unless a student has AP credits, Organic Chemistry should be taken in the summer after the first or sophomore
+ year
+ Chem 201DL Organic Chemistry               Chem 202DL Organic Chemistry
+
+ Junior Year
+  Fall Semester                                   Spring Semester
+ BME 260L Modeling Cellul and Molecul Systems   BME 354L Intro to Medical Instrumentation
+ BME 271D Signals & Systems              BME Area Core Class I4
+ Biochem 301 Biochemistry                BME Area Core Class II4
+ Math 353 Ordinary and Partial Differential Eqn1        Liberal Arts Elective
+
+ Senior Year
+  Fall Semester                                   Spring Semester
+ BME Design5 or 1st course of 2-semester BME Design BME Advanced Elective7 or 2nd course of 2-semester
+  (counts as an Advanced Elective)6            BME Design (counts as the Design Requirement)6
+ BME Advanced Elective7                 BME General Elective8
+ BME Advanced Elective7                              Liberal Arts Elective
+  Liberal Arts Elective                                   Liberal Arts Elective
+    1. Students with BME/Math Second-major need to take Math 221+(212 or 222)+356 in place of Math 218D-
+    2+219+353.
+    2. See also the Physics requirements on p. 12.
+    3. Recommended: Psychology 101 and Sociology 110 or similar courses.
+    4. Selected from the Area Core classes listed in Table 7.
+    5. For 1-semester Design, select from the following list: BME 432L Biomechanics of Vehicle Safety Engineering BME
+    436L Biophotonics Instrumentation
+   BME 462L Design for the Developing World BME 464L Medical Instrument Design BME 490L Special Topics in
+   BME Design
+    6. For details of 2-semester design options consisting of a specific Advanced Elective + Design class pairing, see p. 15.
+    7. Two of the Advanced Electives must have the same Area of Focus (Tables 7-8).
+    8. The BME General Elective can be at any level. A fourth Advanced Elective can be taken instead.
+     Please note: Students considering medical school should speak directly to their prehealth advisor for the most current
+     information and visit the prehealth website for details: http://prehealth.duke.edu/prepare. Students may find that
+Version 2026-2027                                                                      31

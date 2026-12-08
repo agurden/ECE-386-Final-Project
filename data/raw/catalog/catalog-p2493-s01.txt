@@ -1,0 +1,18 @@
+2026-27 Undergraduate Bulletin: NEUROSCI103L - Computing and the Brain (PDF page 2493)
+
+NEUROSCI103L - Computing and the Brain
+Course Description
+Introductory programming based on problems in neuroscience. Provides foundational skills for using computers to collect and analyze neuroscience data.
+Study of how computational processes are implemented by information-processing entities: both brains and computers. Python programming to generate
+sensory stimuli and collect/analyze behavioral and neural data. Scientific and Software Engineering best practices for conducting and verifying neuroscience
+experiments. Not open to students who have taken Computer Science 101. Prerequisite: Neuroscience 101/Psychology 106 or Neuroscience 102/Psychology
+107.
+Grading Basis                                 Course Typically Offered
+Graded                                                                 Spring Only
+Units
+Min Units:                               Max Units:
+1                                                               1
+Crosslisted Courses
+PSY113L COMPUTING AND THE BRAIN, COMPSCI103L COMPUTING AND THE BRAIN
+General Education Curriculum Codes
+(NS) Natural Sciences, (QS) Quantitative Studies

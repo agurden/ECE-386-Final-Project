@@ -1,0 +1,532 @@
+{
+  "note": "Conversational development smoke checks; source-based review required. Reserved set unused.",
+  "config": {
+    "model": "gemma3:4b",
+    "base_url": "http://127.0.0.1:11434",
+    "timeout_seconds": 600,
+    "retrieval_top_k": 3,
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 4096,
+      "num_predict": 1024
+    }
+  },
+  "sha256": {
+    "evaluation\\chat_extra_smoke.json": "09e898e6b0b98c3b77433e3e7459b27088f226cf2d27dc7fba86cfc562b83b33",
+    "models\\gemma3.json": "1cee119a581f4b4ab484dc38b744cea03138e1cc95f4bdb49d9385bb378d7516",
+    "src\\chat.py": "e2f1021a39cdb8e5c0e037aa3d5d9e5c219834676dabe092412851dcb8a9f0d0",
+    "src\\answer.py": "1e7602f38a7790613fb9538e2ee296f0868fbd77ca60b5382f00e200f912e864",
+    "src\\retrieve.py": "6ff9e2c949ed60a7150d4af3ba970ba15913bb00e6ce09d517a72f769a132b09",
+    "src\\evaluate_chat.py": "f96d72b9cb7904a5dbcfd84dd662a268bebb9edbfd0c88a7454a1a9fd63865b4",
+    "data\\indexes\\embeddings.json": "dad365fe5c9490c1c795235107b6251c324de0a7448d7f14b60e71284e3dfff2",
+    "data\\processed\\chunks.jsonl": "dfa734725e36eb153d5d955d8dab2b4875b1b479b15620d7711761c4028a43f3"
+  },
+  "cases": [
+    {
+      "id": "course_prerequisite_followup",
+      "questions": [
+        "What does ECE 230L cover?",
+        "Which prerequisites does that course have?"
+      ],
+      "review": "Resolve that course to ECE 230L and the new intent to prerequisites. Check all alternatives/qualifications against sources. Unlike the earlier course case, the first turn should complete so history is actually exercised.",
+      "turns": [
+        {
+          "answer": "ECE230L covers introduction to semiconductor materials and their corresponding electronic devices and circuits [1]. Lecture will cover: underlying physics of semiconductor materials; operation of semiconductor devices, including diodes and transistors (MOSFETs); and application of MOSFETs into digital circuits [1]. Students will perform photolithography and characterize devices and circuits in lab [1].",
+          "status": "answered",
+          "sources": [
+            {
+              "citation": 1,
+              "chunk_id": "ece230l:0000",
+              "source_id": "ece230l",
+              "title": "ECE230L - Introduction to Microelectronic Devices and Circuits (2026-27)",
+              "url": "https://undergraduate.bulletins.duke.edu/courses/0174281",
+              "accessed_at": "2026-11-27",
+              "text": "ECE230L - Introduction to Microelectronic Devices and Circuits (2026-27) ECE230L Download as PDF Introduction to Microelectronic Devices and Circuits Electrical & Computer Engineering Department EGR - School of Engineering Subject ECE Catalog Number 230L Title Introduction to Microelectronic Devices and Circuits Course Description Introduction to semiconductor materials and their corresponding electronic devices and circuits. In lab, students will perform photolithography and characterize devices and circuits. Lecture will cover: underlying physics of semiconductor materials; operation of semiconductor devices, including diodes and transistors (MOSFETs); and application of MOSFETs into digital circuits. Students will understand basic operation of semiconductor devices in a way that is foundational for the expansive semiconductor industry. Units 1 Grading Basis Graded Course Typically Offered Fall and/or Spring Consent (Permission Number) No Special Consent Required Component(s) Lecture",
+              "score": 0.3602192808921029,
+              "seed_chunk_id": "ece230l:0000",
+              "evidence_parts": [
+                {
+                  "chunk_id": "ece230l:0000",
+                  "source_id": "ece230l",
+                  "title": "ECE230L - Introduction to Microelectronic Devices and Circuits (2026-27)",
+                  "url": "https://undergraduate.bulletins.duke.edu/courses/0174281"
+                },
+                {
+                  "chunk_id": "ece230l:0001",
+                  "source_id": "ece230l",
+                  "title": "ECE230L - Introduction to Microelectronic Devices and Circuits (2026-27)",
+                  "url": "https://undergraduate.bulletins.duke.edu/courses/0174281"
+                }
+              ],
+              "context_expanded": true,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            }
+          ],
+          "model": "gemma3:4b",
+          "generation_seconds": 3.2081721,
+          "prompt_tokens": 877,
+          "output_tokens": 85,
+          "load_seconds": 0.0239923,
+          "question": "What does ECE 230L cover?",
+          "evidence_pipeline": "embedding_retrieval",
+          "retrieved_chunks": [
+            "ece230l:0000",
+            "catalog-p1283-s00:0001",
+            "catalog-p1038-s01:0001"
+          ],
+          "retrieved_passages": [
+            {
+              "chunk_id": "ece230l:0000",
+              "source_id": "ece230l",
+              "title": "ECE230L - Introduction to Microelectronic Devices and Circuits (2026-27)",
+              "url": "https://undergraduate.bulletins.duke.edu/courses/0174281",
+              "accessed_at": "2026-11-27",
+              "text": "ECE230L - Introduction to Microelectronic Devices and Circuits (2026-27) ECE230L Download as PDF Introduction to Microelectronic Devices and Circuits Electrical & Computer Engineering Department EGR - School of Engineering Subject ECE Catalog Number 230L Title Introduction to Microelectronic Devices and Circuits Course Description Introduction to semiconductor materials and their corresponding electronic devices and circuits. In lab, students will perform photolithography and characterize devices and circuits. Lecture will cover: underlying physics of semiconductor materials; operation of semiconductor devices, including diodes and transistors (MOSFETs); and application of MOSFETs into digital circuits. Students will understand basic operation of semiconductor devices in a way that is foundational for the expansive semiconductor industry. Units 1 Grading Basis Graded Course Typically Offered Fall and/or Spring Consent (Permission Number) No Special Consent Required Component(s) Lecture",
+              "score": 0.3602192808921029,
+              "seed_chunk_id": "ece230l:0000",
+              "evidence_parts": [
+                {
+                  "chunk_id": "ece230l:0000",
+                  "source_id": "ece230l",
+                  "title": "ECE230L - Introduction to Microelectronic Devices and Circuits (2026-27)",
+                  "url": "https://undergraduate.bulletins.duke.edu/courses/0174281"
+                },
+                {
+                  "chunk_id": "ece230l:0001",
+                  "source_id": "ece230l",
+                  "title": "ECE230L - Introduction to Microelectronic Devices and Circuits (2026-27)",
+                  "url": "https://undergraduate.bulletins.duke.edu/courses/0174281"
+                }
+              ],
+              "context_expanded": true,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            },
+            {
+              "chunk_id": "catalog-p1283-s00:0001",
+              "source_id": "catalog-p1283-s00",
+              "title": "2026-27 Undergraduate Bulletin: ENRGYEGR431 - Power Electronic Circuits for Energy Conversion (PDF page 1283)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "accessed_at": "2026-11-27",
+              "text": "230L or Engineering 224L or graduate student standing. Not open to students who have taken ECE 531 or Energy Engineering 531. Grading Basis Course Typically Offered Graded Occasionally Units Min Units: Max Units: 1 1 Crosslisted Courses ECE431 PWR CKTS FOR ENERGY CONVERSION",
+              "academic_year": "2026-2027",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 1283,
+              "catalog_kind": "course",
+              "catalog_heading": "ENRGYEGR431 - Power Electronic Circuits for Energy Conversion",
+              "score": 0.5799639142566064,
+              "seed_chunk_id": "catalog-p1283-s00:0001",
+              "evidence_parts": [
+                {
+                  "chunk_id": "catalog-p1283-s00:0001",
+                  "source_id": "catalog-p1283-s00",
+                  "title": "2026-27 Undergraduate Bulletin: ENRGYEGR431 - Power Electronic Circuits for Energy Conversion (PDF page 1283)",
+                  "url": "https://undergraduate.bulletins.duke.edu/",
+                  "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+                  "pdf_page": 1283
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            },
+            {
+              "chunk_id": "catalog-p1038-s01:0001",
+              "source_id": "catalog-p1038-s01",
+              "title": "2026-27 Undergraduate Bulletin: ECE431 - Power Electronic Circuits for Energy Conversion (PDF page 1038)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "accessed_at": "2026-11-27",
+              "text": "230L or Engineering 224L or graduate student standing. Not open to students who have taken ECE 531 or Energy Engineering 531. Grading Basis Course Typically Offered Graded Occasionally Units Min Units: Max Units: 1 1 Crosslisted Courses ENRGYEGR431 PWR CKTS FOR ENERGY CONVERSION",
+              "academic_year": "2026-2027",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 1038,
+              "catalog_kind": "course",
+              "catalog_heading": "ECE431 - Power Electronic Circuits for Energy Conversion",
+              "score": 0.5688504856697714,
+              "seed_chunk_id": "catalog-p1038-s01:0001",
+              "evidence_parts": [
+                {
+                  "chunk_id": "catalog-p1038-s01:0001",
+                  "source_id": "catalog-p1038-s01",
+                  "title": "2026-27 Undergraduate Bulletin: ECE431 - Power Electronic Circuits for Energy Conversion (PDF page 1038)",
+                  "url": "https://undergraduate.bulletins.duke.edu/",
+                  "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+                  "pdf_page": 1038
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            }
+          ],
+          "total_seconds": 30.25,
+          "original_question": "What does ECE 230L cover?",
+          "resolved_question": "What does ECE 230L cover?",
+          "history_turns_used": 0,
+          "rewrite_used": false,
+          "conversation_seconds": 30.257
+        },
+        {
+          "answer": "ECE230L has ECE 331L as a pre-requisite [2].",
+          "status": "answered",
+          "sources": [
+            {
+              "citation": 2,
+              "chunk_id": "ece-duke-ece-ugrad-handbook-newest-p002:0001",
+              "source_id": "ece-duke-ece-ugrad-handbook-newest-p002",
+              "title": "ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 2)",
+              "url": "https://ece.duke.edu/students/bse-degree-planning/",
+              "accessed_at": "2026-11-27",
+              "text": "forward. Students interested in courses having ECE 331L as a pre-requisite, especially the ECE Design Electives with ECE 331L as a pre-requisite (see Appendix D) should plan accordingly. ECE 331L has ECE 230L as a pre-requisite. • ECE 655L Full Stack IoT Systems will be divided into an undergraduate (ECE 355L) and graduate (ECE 755L) version. The administration of this change is not yet in place. Students in the course will be informed when they should move. ECE 355L will count in exactly the same way as ECE 655L did for the undergraduate curriculum. Note: This change will likely start for the Spring 2027 offering. • ECE 480 and ECE 580 are dormant. ECE 386 (cross-listed as COMPSCI 372) has",
+              "academic_year": "2026-2027",
+              "pdf_url": "https://duke.box.com/v/Duke-ECE-ugrad-handbook-newest",
+              "pdf_page": 2,
+              "cohort": "Students matriculating Fall 2025 or later",
+              "score": 0.7092772130256562,
+              "seed_chunk_id": "ece-duke-ece-ugrad-handbook-newest-p002:0001",
+              "evidence_parts": [
+                {
+                  "chunk_id": "ece-duke-ece-ugrad-handbook-newest-p002:0001",
+                  "source_id": "ece-duke-ece-ugrad-handbook-newest-p002",
+                  "title": "ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 2)",
+                  "url": "https://ece.duke.edu/students/bse-degree-planning/",
+                  "pdf_url": "https://duke.box.com/v/Duke-ECE-ugrad-handbook-newest",
+                  "pdf_page": 2
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            }
+          ],
+          "model": "gemma3:4b",
+          "generation_seconds": 1.488857,
+          "prompt_tokens": 1127,
+          "output_tokens": 36,
+          "load_seconds": 0.0238,
+          "question": "Which prerequisites does ECE 230L have?",
+          "evidence_pipeline": "embedding_retrieval",
+          "retrieved_chunks": [
+            "ece230l:0000",
+            "ece-duke-ece-ugrad-handbook-newest-p002:0001",
+            "ece-minors:0002"
+          ],
+          "retrieved_passages": [
+            {
+              "chunk_id": "ece230l:0000",
+              "source_id": "ece230l",
+              "title": "ECE230L - Introduction to Microelectronic Devices and Circuits (2026-27)",
+              "url": "https://undergraduate.bulletins.duke.edu/courses/0174281",
+              "accessed_at": "2026-11-27",
+              "text": "ECE230L - Introduction to Microelectronic Devices and Circuits (2026-27) ECE230L Download as PDF Introduction to Microelectronic Devices and Circuits Electrical & Computer Engineering Department EGR - School of Engineering Subject ECE Catalog Number 230L Title Introduction to Microelectronic Devices and Circuits Course Description Introduction to semiconductor materials and their corresponding electronic devices and circuits. In lab, students will perform photolithography and characterize devices and circuits. Lecture will cover: underlying physics of semiconductor materials; operation of semiconductor devices, including diodes and transistors (MOSFETs); and application of MOSFETs into digital circuits. Students will understand basic operation of semiconductor devices in a way that is foundational for the expansive semiconductor industry. Units 1 Grading Basis Graded Course Typically Offered Fall and/or Spring Consent (Permission Number) No Special Consent Required Component(s) Lecture",
+              "score": 0.4028403698848365,
+              "seed_chunk_id": "ece230l:0000",
+              "evidence_parts": [
+                {
+                  "chunk_id": "ece230l:0000",
+                  "source_id": "ece230l",
+                  "title": "ECE230L - Introduction to Microelectronic Devices and Circuits (2026-27)",
+                  "url": "https://undergraduate.bulletins.duke.edu/courses/0174281"
+                },
+                {
+                  "chunk_id": "ece230l:0001",
+                  "source_id": "ece230l",
+                  "title": "ECE230L - Introduction to Microelectronic Devices and Circuits (2026-27)",
+                  "url": "https://undergraduate.bulletins.duke.edu/courses/0174281"
+                }
+              ],
+              "context_expanded": true,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            },
+            {
+              "chunk_id": "ece-duke-ece-ugrad-handbook-newest-p002:0001",
+              "source_id": "ece-duke-ece-ugrad-handbook-newest-p002",
+              "title": "ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 2)",
+              "url": "https://ece.duke.edu/students/bse-degree-planning/",
+              "accessed_at": "2026-11-27",
+              "text": "forward. Students interested in courses having ECE 331L as a pre-requisite, especially the ECE Design Electives with ECE 331L as a pre-requisite (see Appendix D) should plan accordingly. ECE 331L has ECE 230L as a pre-requisite. • ECE 655L Full Stack IoT Systems will be divided into an undergraduate (ECE 355L) and graduate (ECE 755L) version. The administration of this change is not yet in place. Students in the course will be informed when they should move. ECE 355L will count in exactly the same way as ECE 655L did for the undergraduate curriculum. Note: This change will likely start for the Spring 2027 offering. • ECE 480 and ECE 580 are dormant. ECE 386 (cross-listed as COMPSCI 372) has",
+              "academic_year": "2026-2027",
+              "pdf_url": "https://duke.box.com/v/Duke-ECE-ugrad-handbook-newest",
+              "pdf_page": 2,
+              "cohort": "Students matriculating Fall 2025 or later",
+              "score": 0.7092772130256562,
+              "seed_chunk_id": "ece-duke-ece-ugrad-handbook-newest-p002:0001",
+              "evidence_parts": [
+                {
+                  "chunk_id": "ece-duke-ece-ugrad-handbook-newest-p002:0001",
+                  "source_id": "ece-duke-ece-ugrad-handbook-newest-p002",
+                  "title": "ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 2)",
+                  "url": "https://ece.duke.edu/students/bse-degree-planning/",
+                  "pdf_url": "https://duke.box.com/v/Duke-ECE-ugrad-handbook-newest",
+                  "pdf_page": 2
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            },
+            {
+              "chunk_id": "ece-minors:0002",
+              "source_id": "ece-minors",
+              "title": "Duke ECE: Minors and Secondary Credentials",
+              "url": "https://ece.duke.edu/academics/undergrad/minors/",
+              "accessed_at": "2026-11-27",
+              "text": "110L Fundamentals of ECE ECE 230L Microelectronic Devices & Circuits 250D Computer Architecture 270DL Fields & Waves 280L Signals & Systems Important Notes ECE 110L is a prerequisite for the other core courses Students with credit for any of these courses (e.g., exact or equivalent course taken to satisfy a requirement of their major(s)) may substitute additional upper-level ECE courses. The ECE Director of Undergraduate Studies must approve such exceptions. Upper-Level Courses Choose two ECE courses at or above the 300-level. At most, one ECE Independent Study (supervised by an ECE faculty member) can be used toward satisfying this requirement At most, one 300-level (or above) course cross-listed between ECE and the major department can be used toward satisfying this",
+              "scope_note": "Eligibility and requirements for minors described by ECE; distinguish the ECE minor from a major or concentration.",
+              "score": 0.691258113627535,
+              "seed_chunk_id": "ece-minors:0002",
+              "evidence_parts": [
+                {
+                  "chunk_id": "ece-minors:0002",
+                  "source_id": "ece-minors",
+                  "title": "Duke ECE: Minors and Secondary Credentials",
+                  "url": "https://ece.duke.edu/academics/undergrad/minors/"
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            }
+          ],
+          "total_seconds": 9.834,
+          "original_question": "Which prerequisites does that course have?",
+          "resolved_question": "Which prerequisites does ECE 230L have?",
+          "history_turns_used": 1,
+          "rewrite_used": true,
+          "conversation_seconds": 10.702
+        }
+      ]
+    },
+    {
+      "id": "presentation_followup",
+      "questions": [
+        "Where can I get help preparing an oral presentation at Duke?",
+        "How do I make an appointment for that?"
+      ],
+      "review": "Resolve that to oral presentation help, preserving the appointment intent. Inspect evidence for a real booking route, not just the existence of support. This wording is not in the rewrite prompt examples.",
+      "turns": [
+        {
+          "answer": "I don't have enough information in the available sources to answer that question.",
+          "status": "insufficient_evidence",
+          "sources": [],
+          "model": "gemma3:4b",
+          "generation_seconds": 1.7146934,
+          "prompt_tokens": 1036,
+          "output_tokens": 40,
+          "load_seconds": 0.0189499,
+          "question": "Where can I get help preparing an oral presentation at Duke?",
+          "evidence_pipeline": "embedding_retrieval",
+          "retrieved_chunks": [
+            "campus-international-connections:0001-t000",
+            "program-guide-43c82013836a3a79:0005",
+            "program-guide-8491c69b7f513f9d-p002:0001"
+          ],
+          "retrieved_passages": [
+            {
+              "chunk_id": "campus-international-connections:0001-t000",
+              "source_id": "campus-international-connections",
+              "title": "Duke International Student Center: Ways to Connect",
+              "url": "https://students.duke.edu/belonging/icr/disc/ways-to-connect/",
+              "accessed_at": "2026-12-04",
+              "text": "Duke events. It is intended for Duke students, scholars, and faculty/staff. Questions? Email intlstudents@duke.edu . Click here to sign up to receive the DISC newsletter (https://app.e2ma.net/app2/audience/signup/1991591/1947776/) Programs, Workshops, and Socials (https://duke.campusgroups.com/events?group_ids=28746) Attend a DISC event for opportunities to meet new people, network, and have fun. Visit DukeGroups for complete details. On DukeGroups, you can browse upcoming events, check dates and times, and register for events. Click here to visit DISC on DukeGroups (https://duke.campusgroups.com/events?group_ids=28746) Follow DISC on Instagram (https://www.instagram.com/duke_intlstudentcenter/) Click here to visit the DISC Instagram page (https://www.instagram.com/duke_intlstudentcenter/) Follow DISC on Facebook (https://www.facebook.com/Duke",
+              "scope_note": "International student community and support channels, not individual immigration or visa advice; program dates may change.",
+              "score": 0.608949926828025,
+              "seed_chunk_id": "campus-international-connections:0001-t000",
+              "evidence_parts": [
+                {
+                  "chunk_id": "campus-international-connections:0001-t000",
+                  "source_id": "campus-international-connections",
+                  "title": "Duke International Student Center: Ways to Connect",
+                  "url": "https://students.duke.edu/belonging/icr/disc/ways-to-connect/"
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            },
+            {
+              "chunk_id": "program-guide-43c82013836a3a79:0005",
+              "source_id": "program-guide-43c82013836a3a79",
+              "title": "Honors Thesis and Distinction (history.duke.edu; applicability unverified)",
+              "url": "https://history.duke.edu/undergraduate/current-students/honors",
+              "accessed_at": "2026-11-27",
+              "text": "seminar begins with writing assignments that require a significant research base. A first draft of the thesis is usually due in March and the final version in April, but you will be informed of submission deadlines. Duke and the History Department offer ample funding opportunities, such as for travel to archives or the acquisition of required research materials. To maximize the creative process as well as provide intellectual and emotional support, thesis writers will take the year-long Senior Thesis Seminar. This seminar substitutes for the Capstone Seminar that all History majors are required to take. Students participating in the Senior Thesis program must also take at least one independent study with their thesis advisor. They may also take up to",
+              "cohort": "Not manually verified; do not assume current cohort applicability",
+              "scope_note": "Departmental source; edition and entry-year applicability not yet manually verified. Preserve school, degree, and cohort distinctions.",
+              "score": 0.5737090603787433,
+              "seed_chunk_id": "program-guide-43c82013836a3a79:0005",
+              "evidence_parts": [
+                {
+                  "chunk_id": "program-guide-43c82013836a3a79:0005",
+                  "source_id": "program-guide-43c82013836a3a79",
+                  "title": "Honors Thesis and Distinction (history.duke.edu; applicability unverified)",
+                  "url": "https://history.duke.edu/undergraduate/current-students/honors"
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            },
+            {
+              "chunk_id": "program-guide-8491c69b7f513f9d-p002:0001",
+              "source_id": "program-guide-8491c69b7f513f9d-p002",
+              "title": "Course Planning Worksheet for History Majors (duke.app.box.com; applicability unverified) (PDF page 2)",
+              "url": "https://history.duke.edu/undergraduate/major",
+              "accessed_at": "2026-11-27",
+              "text": "For updated course offerings and classifications, and more detailed requirements, visit our website at history.duke.edu. Students wishing to pursue Graduation with Distinction are required to take an Honors Thesis Seminar. Notes: To contact the Director of Undergraduate Studies, email historyDUS@duke.edu, or call Clear Form Save to PDF Print(919) 668-7842. The History Dept. is located in the Classroom Building on East Campus.",
+              "pdf_url": "https://duke.app.box.com/s/an15n5z0dwaq8gka5d40u36kexfuxkom",
+              "pdf_page": 2,
+              "cohort": "Not manually verified; do not assume current cohort applicability",
+              "scope_note": "Departmental source; edition and entry-year applicability not yet manually verified. Preserve school, degree, and cohort distinctions.",
+              "score": 0.5675347255350024,
+              "seed_chunk_id": "program-guide-8491c69b7f513f9d-p002:0001",
+              "evidence_parts": [
+                {
+                  "chunk_id": "program-guide-8491c69b7f513f9d-p002:0001",
+                  "source_id": "program-guide-8491c69b7f513f9d-p002",
+                  "title": "Course Planning Worksheet for History Majors (duke.app.box.com; applicability unverified) (PDF page 2)",
+                  "url": "https://history.duke.edu/undergraduate/major",
+                  "pdf_url": "https://duke.app.box.com/s/an15n5z0dwaq8gka5d40u36kexfuxkom",
+                  "pdf_page": 2
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            }
+          ],
+          "total_seconds": 10.381,
+          "original_question": "Where can I get help preparing an oral presentation at Duke?",
+          "resolved_question": "Where can I get help preparing an oral presentation at Duke?",
+          "history_turns_used": 0,
+          "rewrite_used": false,
+          "conversation_seconds": 10.39
+        },
+        {
+          "answer": "You can schedule an appointment online at duke.joinhandshake.com. Ensure to select the “Career Center” link located on the left side of your homepage [1].",
+          "status": "answered",
+          "sources": [
+            {
+              "citation": 1,
+              "chunk_id": "campus-career-advising:0000",
+              "source_id": "campus-career-advising",
+              "title": "Duke Career Center: Career Advising and Handshake Appointments",
+              "url": "https://careerhub.students.duke.edu/resources/career-advising/",
+              "accessed_at": "2026-12-04",
+              "text": "Duke Career Center: Career Advising and Handshake Appointments We encourage you to take full advantage of the services and resources we provide. A large part of our work is to help you connect with helpful humans inside and outside of the Career Center to partner with you in developing an action plan for accomplishing your goals for both your Duke experience and your career readiness. Feel free to schedule an appointment online at duke.joinhandshake.com. Ensure to select the “Career Center” link located on the left side of your homepage. You will then do the following: Select “Appointments” Select “Schedule a New Appointment” Select “Duke Career Center” Select the type of appointment that best suits your needs From there, you will",
+              "scope_note": "Career services and appointment instructions. Preserve student/alumni and first-year restrictions. No live appointment availability.",
+              "score": 0.6422648301364802,
+              "seed_chunk_id": "campus-career-advising:0000",
+              "evidence_parts": [
+                {
+                  "chunk_id": "campus-career-advising:0000",
+                  "source_id": "campus-career-advising",
+                  "title": "Duke Career Center: Career Advising and Handshake Appointments",
+                  "url": "https://careerhub.students.duke.edu/resources/career-advising/"
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            }
+          ],
+          "model": "gemma3:4b",
+          "generation_seconds": 1.7894086,
+          "prompt_tokens": 1009,
+          "output_tokens": 49,
+          "load_seconds": 0.0180094,
+          "question": "How do I make an appointment for help preparing an oral presentation at Duke?",
+          "evidence_pipeline": "embedding_retrieval",
+          "retrieved_chunks": [
+            "campus-career-advising:0000",
+            "program-guide-c8ce2e3832cc08ad:0001",
+            "program-guide-cfece1827e6cabe4-p001:0002"
+          ],
+          "retrieved_passages": [
+            {
+              "chunk_id": "campus-career-advising:0000",
+              "source_id": "campus-career-advising",
+              "title": "Duke Career Center: Career Advising and Handshake Appointments",
+              "url": "https://careerhub.students.duke.edu/resources/career-advising/",
+              "accessed_at": "2026-12-04",
+              "text": "Duke Career Center: Career Advising and Handshake Appointments We encourage you to take full advantage of the services and resources we provide. A large part of our work is to help you connect with helpful humans inside and outside of the Career Center to partner with you in developing an action plan for accomplishing your goals for both your Duke experience and your career readiness. Feel free to schedule an appointment online at duke.joinhandshake.com. Ensure to select the “Career Center” link located on the left side of your homepage. You will then do the following: Select “Appointments” Select “Schedule a New Appointment” Select “Duke Career Center” Select the type of appointment that best suits your needs From there, you will",
+              "scope_note": "Career services and appointment instructions. Preserve student/alumni and first-year restrictions. No live appointment availability.",
+              "score": 0.6422648301364802,
+              "seed_chunk_id": "campus-career-advising:0000",
+              "evidence_parts": [
+                {
+                  "chunk_id": "campus-career-advising:0000",
+                  "source_id": "campus-career-advising",
+                  "title": "Duke Career Center: Career Advising and Handshake Appointments",
+                  "url": "https://careerhub.students.duke.edu/resources/career-advising/"
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            },
+            {
+              "chunk_id": "program-guide-c8ce2e3832cc08ad:0001",
+              "source_id": "program-guide-c8ce2e3832cc08ad",
+              "title": "Travel Grants for Undergraduate and Graduate Students (asianamericanstudies.duke.edu; applicability unverified)",
+              "url": "https://asianamericanstudies.duke.edu/opportunities/undergrad-grad-travel-grants",
+              "accessed_at": "2026-11-27",
+              "text": "apply : Rolling but applications must be received at least one month before your conference. For questions please contact AADS Program Coordinator: dukeaasp@duke.edu How to Apply To be considered, please complete this application form and create a single PDF comprised of all the supporting documents listed below – in the order indicated . Please email your PDF to dukeaasp@duke.edu . An official Conference/Workshop announcement [Brief, but not a URL, please.] A brief statement of relevance: Explain how your attendance at this event will support your academic goals and professional plans. Duke University academic transcript (an unofficial transcript is acceptable) Invitation to present",
+              "cohort": "Not manually verified; do not assume current cohort applicability",
+              "scope_note": "Departmental source; edition and entry-year applicability not yet manually verified. Preserve school, degree, and cohort distinctions.",
+              "score": 0.6418693895916083,
+              "seed_chunk_id": "program-guide-c8ce2e3832cc08ad:0001",
+              "evidence_parts": [
+                {
+                  "chunk_id": "program-guide-c8ce2e3832cc08ad:0001",
+                  "source_id": "program-guide-c8ce2e3832cc08ad",
+                  "title": "Travel Grants for Undergraduate and Graduate Students (asianamericanstudies.duke.edu; applicability unverified)",
+                  "url": "https://asianamericanstudies.duke.edu/opportunities/undergrad-grad-travel-grants"
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            },
+            {
+              "chunk_id": "program-guide-cfece1827e6cabe4-p001:0002",
+              "source_id": "program-guide-cfece1827e6cabe4-p001",
+              "title": "Download Graduation with Distinction Checklist (cs.duke.edu; applicability unverified) (PDF page 1)",
+              "url": "https://cs.duke.edu/sites/cs.duke.edu/files/documents/GWD_checklist_Jan2026.pdf",
+              "accessed_at": "2026-11-27",
+              "text": "total for your presentation and questions from your committee. Your presentation should ideally only last 40 minutes, but no more than 50 minutes. You will need to allow adequate time for your committee to comment and ask questions about your research after your presentation. Keep this in mind when choosing the start time of your session. * Do you have a room reserved for your presentation? What is the building and room number? It’s recommended that you reach out to Mrs. Pam Spencer (pspencer@duke.edu) to request assistance in making a room reservation. 1. Keep in mind any technology and/or A/V needs you may have. At the bare minimum, you will need a room with a projector and screen. If anyone",
+              "pdf_url": "https://cs.duke.edu/sites/cs.duke.edu/files/documents/GWD_checklist_Jan2026.pdf",
+              "pdf_page": 1,
+              "cohort": "Not manually verified; do not assume current cohort applicability",
+              "scope_note": "Departmental source; edition and entry-year applicability not yet manually verified. Preserve school, degree, and cohort distinctions.",
+              "score": 0.6170303549291101,
+              "seed_chunk_id": "program-guide-cfece1827e6cabe4-p001:0002",
+              "evidence_parts": [
+                {
+                  "chunk_id": "program-guide-cfece1827e6cabe4-p001:0002",
+                  "source_id": "program-guide-cfece1827e6cabe4-p001",
+                  "title": "Download Graduation with Distinction Checklist (cs.duke.edu; applicability unverified) (PDF page 1)",
+                  "url": "https://cs.duke.edu/sites/cs.duke.edu/files/documents/GWD_checklist_Jan2026.pdf",
+                  "pdf_url": "https://cs.duke.edu/sites/cs.duke.edu/files/documents/GWD_checklist_Jan2026.pdf",
+                  "pdf_page": 1
+                }
+              ],
+              "context_expanded": false,
+              "context_incomplete": false,
+              "retrieval_method": "entity_priority_then_cosine"
+            }
+          ],
+          "total_seconds": 10.393,
+          "original_question": "How do I make an appointment for that?",
+          "resolved_question": "How do I make an appointment for help preparing an oral presentation at Duke?",
+          "history_turns_used": 1,
+          "rewrite_used": true,
+          "conversation_seconds": 11.281
+        }
+      ]
+    }
+  ]
+}

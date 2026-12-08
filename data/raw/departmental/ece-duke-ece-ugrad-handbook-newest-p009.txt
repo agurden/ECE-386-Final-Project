@@ -1,0 +1,44 @@
+ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 9)
+
+Students in the Pratt School of Engineering who matriculated Fall 2025 and later are required
+to complete a minimum of 5 full-credit (1.0) courses from a set of categories that includes
+Creating & Engaging with Art (CE), Humanistic Inquiry (HI), Interpreting Institutions, Justice &
+Power (IJ), Social & Behavioral Analysis (SB), and Language (LG). More specifically:
+
+   • Students must take five courses that each carry at least one code of CE, HI, IJ, SB,
+     or LG and that do not otherwise count towards the requirements of their Pratt School of
+     Engineering major(s).
+   • Students must complete courses that cumulatively cover at least four of the five codes
+    (CE, HI, IJ, SB, LG).
+   • A Century Course that has two different codes may cover both of those codes, but
+        still only counts as one of the five required courses. For example, DANCE 165CC Let’s Move!
+     would satisfy both the CE and HI codes but you would still need four more courses total;
+      these courses would each need at least one code and collectively would need to cover two of
+     the three codes of IJ, SB, and LG.
+   • All courses taken to fulfill the Liberal Arts requirement (courses or codes) must be satisfied
+    by taking courses post-matriculation.
+   • Any course taken to satisfy the Liberal Arts requirement must be taken on a graded
+      basis, unless the course is only offered on a mandatory Satisfactory/Unsatisfactory grading
+      basis. For courses only offered on an S/U grading basis, up to two such S/U-only courses may
+      contribute (course and/or code) to the Liberal Arts requirement.
+
+➢One Digital Computation Course
+
+All ECE students must take COMPSCI 201. Students coming to Duke with limited programming
+experience are also expected to take EGR 105. Students who place into COMPSCI 201 (e.g., by
+having COMPSCI AP credit) are not required to take EGR 105L. Either EGR 105L or COMPSCI
+201 must be taken by the end of the first year. There is a Guided Self-placement form available at
+https://duke.is/computing-placement.
+
+➢One Engineering Design & Communication Course
+
+EGR 101L is required of all Pratt students in their first year. Students transferring to Pratt who
+did not take EGR 101L in their first year must take an additional 300-level or higher ECE course
+that is approved by the ECE DUS in lieu of EGR 101L. ECE 300+ level independent study courses
+can count to satisfy this requirement.
+
+
+
+
+
+Duke ECE Undergraduate Handbook 2026-2027 v1.1 for Fall 2025 Matriculants and After      9

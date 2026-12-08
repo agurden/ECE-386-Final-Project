@@ -1,0 +1,40 @@
+ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 42)
+
+C.4. Engineering Physics
+The discipline concerned with the underlying laws of nature (specifically those governing electro-
+magnetic, optical, and quantum phenomena) and how those laws can be applied. Application areas
+for electromagnetics, optics, and quantum mechanics are extremely broad and include communica-
+tion systems, radar, radio astronomy, transmission lines, waveguides, optical fibers, cameras, remote
+sensing, quantum-based communication encryption, and quantum computing.
+
+
+                Table C.4: Approved Engineering Physics Area Courses
+   • ECE 340L Optics and Photonics (C/L PHY 320L) [ECE 270DL]
+   • ECE 370D Intermediate Electromagnetic Theory [ECE 270DL]
+   • ECE 420/520 (Grad) Intro to Quantum Engineering [ECE 270DL and ECE 280L and Math 218D-2]
+   • ECE 521 Quantum Mechanics [Math 216 or Math 218D-2]
+   • ECE 522 Quantum Engineering with Atoms [ECE 521 or PHY 464] (course taught as ECE 590 S23
+      also counts)
+   • ECE 523 Quantum Computing (C/L PHY 627) [ECE 521 or PHYSICS 464]
+   • ECE 524 Introduction to Solid State Physics [ECE 521 or PHYSICS 264L]
+   • ECE 541 Advanced Optics (C/L PHY 621) [ECE 340L]
+   • ECE 571 Electromagnetic Theory [ECE 270DL]
+   • ECE 621 Quantum Error Correction (C/L PHY 628) [ECE 420 or ECE 520 or ECE 523]
+   • ECE 623 Quantum Information Theory (C/L PHY 623) [ECE 521 or PHYSICS 464 or (MATH 216
+      or 218D-2)]
+   • Dormant courses (count if previously taken; have not been offered recently)
+     ◦ECE 542 Holography and Coherent Imaging [ECE 270DL]
+     ◦ECE 543 Statistical Optics [ECE 270DL]
+     ◦ECE 572 Electromagnetic Communication Systems [ECE 270DL]
+     ◦ECE 573 Optical Communication Systems [ECE 270DL and ECE 280L]
+     ◦ECE 574 Waves in Matter [ECE 270DL]
+     ◦ECE 575 Microwave Electronic Circuits [ECE 270DL]
+     ◦ECE 577 Computational Electromagnetics [ECE 270DL]
+   • Formerly offered courses (count if previously taken; terminal semester given in parentheses)
+       ◦None.
+
+
+
+
+
+Duke ECE Undergraduate Handbook 2026-2027 v1.1 for Fall 2025 Matriculants and After     42

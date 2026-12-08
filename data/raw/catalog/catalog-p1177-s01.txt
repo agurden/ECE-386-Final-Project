@@ -1,0 +1,14 @@
+2026-27 Undergraduate Bulletin: EGR103L - Computational Methods in Engineering (PDF page 1177)
+
+EGR103L - Computational Methods in Engineering
+Course Description
+Introduction to computer methods and algorithms for analysis and solution of engineering problems using numerical methods in a workstation environment.
+Topics include; numerical integration, roots of equations, simultaneous equation solving, finite difference methods, matrix analysis, linear programming,
+dynamic programming, and heuristic solutions used in engineering practice. This course does not require any prior knowledge of computer programming.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall and/or Spring
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+QS - (QS) Quantitative Studies

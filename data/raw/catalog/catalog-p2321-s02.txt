@@ -1,0 +1,13 @@
+2026-27 Undergraduate Bulletin: MATH333 - Complex Analysis (PDF page 2321)
+
+MATH333 - Complex Analysis
+Course Description
+Complex numbers, analytic functions, complex integration, Taylor and Laurent series, theory of residues, argument and maximum principles, conformal
+mapping. Recommended prerequisite: MATH 212, 219 or 222 as well as MATH 218 or 221, or consent of instructor.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall Only
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

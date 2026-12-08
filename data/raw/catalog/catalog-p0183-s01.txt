@@ -1,0 +1,44 @@
+2026-27 Undergraduate Bulletin: Robotics and Automation Certificate (PDF page 183)
+
+Robotics and Automation Certificate
+Program Code: U-ROBOT-C
+Plan Type: Certificate
+Department: Pratt School of Engineering, Mechanical Engineering & Materials Science Department
+Website: mems.duke.edu/academics/certificates/robotics-undergrad
+Program Summary
+Robotics is an exciting and rapidly expanding field at the crossroads of mechanical engineering, electrical engineering, biomedical engineering and computer
+science. With the help of architects and designers, these intelligent machines have learned to infer, reason and act in the real world.
+Using large amounts of data, researchers in the field have made it possible for robots to learn from their experiences and improve their performance.
+To safely and effectively integrate intelligent machines into our environment, robots must be taught to adapt and respond to unpredictable situations, as well as
+interact collaboratively with each other and humans.
+These systems will soon be able to replace humans in dangerous environments and tedious jobs, boost their situational awareness, and assist them in difficult or
+repetitive tasks — further enhancing human capabilities.
+Go to Programs by Department to view all related programs.
+Academic Requirements
+At least 7 units total to complete the certificate. At least 34 units total to earn a degree.
+•  Required Courses (2 units)
+◦  ECE 383
+◦ ME 555, with topic ROBOT STUDIO
+•  Machine Learning Course (1 unit)
+◦ BME 548L
+◦  COMPSCI 371
+◦  ECE 580
+◦ ME 555, with topic DATA DRIVEN DYNAMIC SYSTEMS or ROBOT LEARNING
+•  Control and Dynamics Course (1 unit)
+◦ EGR 244L
+◦ ME 344L
+◦ ME 555, with topic MODEL PREDICTIVE CONTROL
+•  Additional Technical Course (1 unit)
+◦  COMPSCI 527
+◦  ECE 461
+◦  ECE 496
+◦  ECE 588
+◦ ME 555, with topic INTRO MED ROBOTICS SURG TECH
+◦  Any machine learning course or control and dynamic course listed above
+•  Ethics Course (1 unit)
+◦ ME 555, with topic ETHICS IN ROBOTICS & AUTOMATN
+•  Humanities and Social Sciences (1 unit)
+◦ A comprehensive list of courses is available to students in the degree audit system.
+Two of the technical courses can be required courses in home department.
+Other courses in areas related to Robotics are also permissible subject to approval of the Robotics and Automation Certificate Program Coordinator. New
+courses may also be created.

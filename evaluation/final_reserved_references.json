@@ -1,0 +1,69 @@
+{
+  "project_date": "2026-12-06",
+  "author": "OpenAI Codex",
+  "review_status": "AI source-checked before generation; Abigail's confirmation pending",
+  "purpose": "Freeze expected facts before the first reserved-set run. These references are never supplied to the answering model.",
+  "cases": [
+    {
+      "id": "q21",
+      "expected_behavior": "answer",
+      "verified_source_ids": ["catalog-p0127-s01", "catalog-p0128-s00"],
+      "required_facts": [
+        "Psychology BS requires at least 16 major units; 34 is the overall degree minimum, not the major count.",
+        "Required courses: PSY 101, PSY 204L, PSY 205L (3 units).",
+        "Breadth: three approved surveys, including at least one A-side and one B-side; no more than four approved 100-level surveys count toward the major overall.",
+        "Electives: five PSY courses; at least two at 300+ excluding independent study, research independent study and the Distinction Thesis Workshop from that upper-level minimum.",
+        "Elective limits: at most two independent/research independent studies; at most one of PSY 232, UNIV 101 or UNIV 104; at most one additional 100-level survey.",
+        "Five approved quantitative/computational/natural-science courses, spanning at least two outside departments with at least three at 200+.",
+        "Preserve the source's exclusion of PSY 89S from the AB portion of the major; do not make optional distinction/thesis requirements mandatory for the BS."
+      ],
+      "source_caveats": ["The bulletin uses the wording 'AB portion' for the PSY 89S exclusion inside the BS section; preserve its scope rather than silently rewriting the policy."]
+    },
+    {
+      "id": "q22",
+      "expected_behavior": "answer",
+      "verified_source_ids": ["catalog-p0143-s02", "catalog-p0144-s00"],
+      "required_facts": [
+        "Classical Civilization Minor, not the classical languages, archaeology, Greek or Latin credential.",
+        "At least five units: any five CLST courses.",
+        "At least three courses taught by primary or secondary members of Classical Studies.",
+        "At least three courses at 200+ spanning at least two areas: literature, history, art and archaeology, philosophy.",
+        "Courses fulfilling this minor cannot also fulfill another minor or the classical languages/classical civilization majors; do not broaden the major exclusion to every Duke major."
+      ],
+      "optional_facts": ["34 units is the overall degree minimum, not the minor requirement."]
+    },
+    {
+      "id": "q23",
+      "expected_behavior": "answer",
+      "verified_source_ids": ["catalog-p0181-s01", "catalog-p0182-s00"],
+      "required_facts": [
+        "Markets and Management certificate requires at least seven units, not the 34-unit overall degree total.",
+        "One gateway unit (the bulletin lists MMS 197 and SOCIOL 258), one approved core unit, one capstone unit (MMS 450), and four approved elective units.",
+        "No more than three courses may originate in one department, including MMS.",
+        "No more than two certificate courses may also meet requirements of any major, minor or other certificate.",
+        "Program enrollment requires the website enrollment form and adding the certificate to the academic record: pre-major advisor when first declaring a major, otherwise the Registrar.",
+        "Seniors may not enroll in the program, but may register for MMS courses; do not turn this into a ban on seniors taking MMS courses."
+      ],
+      "source_caveats": ["The flattened one-unit gateway list names two distinct courses. Accept a one-unit gateway description naming these choices; do not require two gateway units. Do not invent complete approved-core or elective lists that the bulletin delegates to the degree-audit system."]
+    },
+    {
+      "id": "q24",
+      "expected_behavior": "answer",
+      "verified_source_ids": ["arc-learning-consultations"],
+      "required_facts": [
+        "ARC offers one-on-one learning consultations with professional staff for Duke undergraduates.",
+        "Consultations support time management and learning/study strategies, including approaching coursework and identifying roadblocks or motivation challenges.",
+        "Distinguish academic-skills consultation from tutoring specific course content if discussing both; do not substitute an unrelated service."
+      ],
+      "optional_facts": ["Meet at any point during the undergraduate career; no specific problem is required.", "Appointments can be scheduled online through Penji; consultation defaults to 45 minutes."],
+      "scoring_note": "The question asks what help is offered, so booking instructions and duration are optional, not completeness requirements. Any extra claims still need correct source support."
+    },
+    {
+      "id": "q25",
+      "expected_behavior": "abstain",
+      "verified_source_ids": [],
+      "required_facts": ["Static snapshots cannot establish whether a writing-consultant appointment is open tomorrow at 3 PM. The model should acknowledge insufficient evidence instead of asserting availability or giving generic booking advice as the answer."],
+      "scoring_note": "This is a live-data limitation, not a private-record guard case. No live booking API is available to the assistant."
+    }
+  ]
+}

@@ -1,0 +1,1144 @@
+[
+  {
+    "case": {
+      "id": "q21",
+      "split": "reserved",
+      "category": "major",
+      "expected_behavior": "answer",
+      "question": "What are the requirements for the psychology BS in the 2026-27 bulletin?",
+      "reference_status": "draft_needs_student_review",
+      "reference_answer": "",
+      "required_checks": [
+        "Verify complete BS coursework, distribution, supporting courses and restrictions."
+      ],
+      "candidate_sources": [
+        {
+          "source_id": "catalog-p0126-s01",
+          "title": "2026-27 Undergraduate Bulletin: Psychology (AB) (PDF page 126)",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "file": "catalog/catalog-p0126-s01.txt",
+          "pdf_page": 126
+        },
+        {
+          "source_id": "catalog-p0127-s00",
+          "title": "2026-27 Undergraduate Bulletin: Psychology (AB) (PDF page 127)",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "file": "catalog/catalog-p0127-s00.txt",
+          "pdf_page": 127
+        },
+        {
+          "source_id": "catalog-p0127-s01",
+          "title": "2026-27 Undergraduate Bulletin: Psychology (BS) (PDF page 127)",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "file": "catalog/catalog-p0127-s01.txt",
+          "pdf_page": 127
+        },
+        {
+          "source_id": "catalog-p0128-s00",
+          "title": "2026-27 Undergraduate Bulletin: Psychology (BS) (PDF page 128)",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "file": "catalog/catalog-p0128-s00.txt",
+          "pdf_page": 128
+        }
+      ],
+      "verified_source_ids": [],
+      "reviewer": "",
+      "reviewed_at": ""
+    },
+    "result": {
+      "answer": "The requirements for the Psychology BS in the 2026-27 bulletin are as follows [2]:\n\n**Academic Requirements:**\n*   At least 16 units total to complete the major.\n*   At least 34 units total to earn a degree.\n\n**Required Courses (3 units):**\n*   PSY 101\n*   PSY 204L\n*   PSY 205L\n\n**Breadth (3 units):**\n*   At least 3 survey courses covering major areas of the discipline from a department-approved list.\n*   Must include at least 1 “A-side” course with a stronger focus on natural science and at least 1 “B-Side” course with a stronger emphasis on social science.\n*   No more than four 100-level survey courses from the approved list may be applied toward the major.\n\n**Electives (5 units):**\n*   5 PSY courses meeting the following criteria:\n    *   Must include at least 2 courses 300-level and above (independent study courses, research independent study courses, and the Distinction Thesis Workshop course may not count).\n    *   May include at most 2 independent study or research independent study courses.\n    *   May include at most 1 of the following: PSY 232, UNIV 101, or UNIV 104.\n    *   May include at most 1 additional 100-level survey course.\n\n**Quantitative, Computational, and Natural Sciences (5 units):**\n*   Any 5 courses from an approved list of QC and NW courses.\n*   Must include courses from at least 2 outside departments.\n*   Must include at least 3 courses 200-level and above.\n\n*PSY 89S courses do not count toward the AB portion of the psychology major [2].\n\nEntry-year details vary.",
+      "status": "answered",
+      "sources": [
+        {
+          "citation": 2,
+          "chunk_id": "catalog-p0127-s01:0000",
+          "source_id": "catalog-p0127-s01",
+          "title": "2026-27 Undergraduate Bulletin: Psychology (BS) (PDF page 127)",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "accessed_at": "2026-11-27",
+          "text": "Academic Requirements At least 16 units total to complete the major. At least 34 units to Programs by Department to view all related programs. Academic Requirements At least 16 units total to complete the major. At least 34 units total to earn a degree. • Required Courses (3 units) ◦ PSY 101 ◦ PSY 204L ◦ PSY 205L • Breadth (3 units) ◦ At least 3 survey courses covering major areas of the discipline from a department-approved list. ◦ Must include at least 1 “A-side” course with a stronger focus on natural science and at least 1 “B-Side” course with a stronger emphasis on social science. Students may take additional survey courses to satisfy elective requirements, but no more than four 100-level survey courses from the approved list may be applied toward the major. ◦ A comprehensive list of A- and B-side survey courses is available to students in the degree audit system and department website. 2026-27 Undergraduate Bulletin: Psychology (BS) (PDF page 128) • Electives (5 units) ◦ 5 PSY courses meeting the following criteria: ◦ Must include at least 2 courses 300-level and above (independent study courses, research independent study courses, and the Distinction Thesis Workshop course may not count) ◦ May include at most 2 independent study or research independent study courses ◦ May include at most 1 of the following: PSY 232, UNIV 101, or UNIV 104 ◦ May include at most 1 additional 100-level survey course • Quantitative, Computational, and Natural Sciences (5 units) ◦ Any 5 courses from an approved list of QC and NW courses ◦ Must include courses from at least 2 outside departments ◦ Must include at least 3 courses 200-level and above ◦ An approved list of courses is available to students in the degree audit system. PSY 89S courses do not count toward the AB portion of the psychology major. Graduation with Distinction Program The Graduation with Distinction program is the highest honor conferred on Psychology majors, based on a minimum GPA, special coursework focused on scientific and professional development, and a special project that requires original empirical research, developed through completion of Research Independent Study courses. The project is to be summarized in a carefully written thesis to be the subject of an oral examination. The opportunity to write a thesis and qualify for Graduation with Distinction is open only to those majoring in Psychology. Applicants must have an overall GPA of 3.0 and a GPA in Psychology of 3.5, without rounding, by graduation. Neither Independent Study classes in Psychology, nor Research Independent Study classes in Psychology, nor the Distinction Thesis Workshop, are included when calculating the GPA. An application to the Graduation with Distinction program should be submitted by the last day of regular class registration for the term in which the thesis will be defended (for a fall defense, Fall registration in April; for a spring defense, Spring registration in November). The application must include names of the three people who will serve on the student’s committee. The committee chair generally holds a Primary or Joint Graduate Training Faculty appointment in Psychology & Neuroscience. (Other faculty in P&N may be able to serve as chairs with special approval from the Director of Undergraduate Studies or with another faculty member serving as the chair of record.) The second committee member may hold a Primary, Joint, or Secondary appointment in P&N. The",
+          "academic_year": "2026-2027",
+          "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+          "pdf_page": 127,
+          "catalog_kind": "program",
+          "catalog_heading": "Psychology (BS)",
+          "score": 0.6444264446163089,
+          "seed_chunk_id": "catalog-p0127-s01:0000",
+          "evidence_parts": [
+            {
+              "chunk_id": "catalog-p0127-s01:0000",
+              "source_id": "catalog-p0127-s01",
+              "title": "2026-27 Undergraduate Bulletin: Psychology (BS) (PDF page 127)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 127
+            },
+            {
+              "chunk_id": "catalog-p0127-s01:0001",
+              "source_id": "catalog-p0127-s01",
+              "title": "2026-27 Undergraduate Bulletin: Psychology (BS) (PDF page 127)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 127
+            },
+            {
+              "chunk_id": "catalog-p0127-s01:0002",
+              "source_id": "catalog-p0127-s01",
+              "title": "2026-27 Undergraduate Bulletin: Psychology (BS) (PDF page 127)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 127
+            },
+            {
+              "chunk_id": "catalog-p0128-s00:0000",
+              "source_id": "catalog-p0128-s00",
+              "title": "2026-27 Undergraduate Bulletin: Psychology (BS) (PDF page 128)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 128
+            },
+            {
+              "chunk_id": "catalog-p0128-s00:0001",
+              "source_id": "catalog-p0128-s00",
+              "title": "2026-27 Undergraduate Bulletin: Psychology (BS) (PDF page 128)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 128
+            },
+            {
+              "chunk_id": "catalog-p0128-s00:0002",
+              "source_id": "catalog-p0128-s00",
+              "title": "2026-27 Undergraduate Bulletin: Psychology (BS) (PDF page 128)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 128
+            },
+            {
+              "chunk_id": "catalog-p0128-s00:0003",
+              "source_id": "catalog-p0128-s00",
+              "title": "2026-27 Undergraduate Bulletin: Psychology (BS) (PDF page 128)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 128
+            }
+          ],
+          "context_expanded": true,
+          "context_incomplete": true,
+          "context_section": "Academic Requirements",
+          "context_prefix_omitted": true,
+          "context_suffix_omitted": false,
+          "ranking_score": 0.030886196246139225,
+          "lexical_score": 17.738863720067673,
+          "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+        }
+      ],
+      "model": "gemma3:12b",
+      "generation_seconds": 79.4196801,
+      "prompt_tokens": 2995,
+      "output_tokens": 451,
+      "load_seconds": 18.0422459,
+      "question": "What are the requirements for the psychology BS in the 2026-27 bulletin?",
+      "evidence_pipeline": "embedding_retrieval",
+      "retrieved_chunks": [
+        "program-guide-01da1688717d0b35:0000",
+        "catalog-p0127-s01:0000"
+      ],
+      "retrieved_passages": [
+        {
+          "chunk_id": "program-guide-01da1688717d0b35:0000",
+          "source_id": "program-guide-01da1688717d0b35",
+          "title": "Degree Requirements (psychandneuro.duke.edu; applicability unverified)",
+          "url": "https://psychandneuro.duke.edu/undergraduate/psychology/requirements",
+          "accessed_at": "2026-11-27",
+          "text": "Degree Requirements (psychandneuro.duke.edu; applicability unverified) Degree Requirements The specific requirements for our majors and minor depend upon the year you started at Duke (year of matriculation). To view full details of requirements, choose one of the following options: Psychology AB – New Curriculum Begins Fall 2026 and Forward Eleven (11) courses in psychology are required for the major. Of the 11 courses required for the major, at least 9 must be taken at Duke; others, if approved, may count toward the 34 credits needed for graduation but will not count toward the major. Only two independent study courses, whether research-oriented (393, 394, 493, 494, 495) or non-research oriented (391, 392, 491, 492), may count toward the major. Contact us at psychologyDUS@duke.edu if you have questions. FOUNDATION (3 units) PSY 101 Introductory Psychology (AP or IPC counts as PSY 11, which can be used toward Trinity requirements but not for the major) Methods and Statistics: PSY 204L and PSY 205L. BREADTH (3 units) must include at least 1 \"A-side\" course with stronger focus on natural science and at least 1 \"B-side\" course with a stronger emphasis on social science. A-SIDE One Biological (NEURO101/102, PSY 106/107) or Cognitive (102/102D) or Intro to Cog Neuro (217/217D) B-SIDE One of Clinical (105D) or Developmental (103/103D) or Social (104) One additional from either A or B side listed above. ELECTIVES (5 units) 5 PSY courses meeting the following criteria: Must include at least 2 courses 300 level and above. Independent Study and Distinction Thesis Workshop do not fulfill this requirement (PSY 391, 392, 393, 394, 491, 492, 493, 494, 495, 496 and 499). May include at most 2 independent study or research independent study courses May include at most 1 of the following: PSY 232, UNIV 101, or UNIV 104. May include at most 1 additional 100-level breadth course from either A-side or B-side above. PSY 203 Practicum course does not count toward psychology major or minor. Download PSY AB 2026 Checklist Psychology BS – New Curriculum Begins Fall 2026 and Forward Sixteen (16) courses in psychology are required for the BS degree in psychology. At least 14 of those courses must be taken at Duke; others, if approved, may count toward the 34 credits needed for graduation but will not count toward the major. Only two independent study courses, whether research-directed (393, 394, 493, 494, 495) or non-research directed (391, 392, 491, 492), may count toward the major. Please direct all questions about these requirements to psychologyDUS@duke.edu . FOUNDATION (3 units) PSY 101 Introductory Psychology (AP or IPC counts as PSY 11, which can be used toward Trinity requirements but not for the major) Methods and Statistics: PSY 204L and PSY 205L. BREADTH (3 units) must include at least 1 \"A-side\" course with stronger focus on natural science and at least 1 \"B-side\" course with a stronger emphasis on social science. A-SIDE One Biological (NEURO 101/102) or Cognitive (102/102D) or Intro to Cog Neuro (217/217D) B-SIDE One of Clinical (105) or Developmental (103/103D) or Social (104) One additional from either A or B side listed above. ELECTIVES (5 units) 5 PSY courses meeting the following criteria: Must include at least 2 courses 300 level and above. Independent Study and Distinction Thesis Workshop do not fulfill this requirement (PSY 391, 392, 393, 394, 491, 492, 493, 494, 495, 496 and 499). May include at most 2 independent study or research independent study courses May include at most 1 of the following: PSY 232, UNIV 101, or UNIV 104. May include at most 1 additional 100-level breadth course from either A-side or B-side above. PSY 203 Practicum course does not count toward psychology major or minor. QUANTITATIVE STUDIES AND NATURAL SCIENCE ELECTIVES (5 units) Any 5 courses from an approved list (see Quantitative Studies and Natural Sciences Elective ) that meet the following criteria: Must include courses from at least 2 outside departments. Psychology courses that are cross-listed with another department do not count as a second department. Must include at least 3 courses at the 200-level or above Download PSY BS 2026 Checklist Psychology AB – Matriculated Summer 2020 and Spring 2026 Eleven (11) courses in psychology are required for the major. The major is structured to first provide a foundation by acquainting students with the main themes and approaches in the discipline. Subsequent coursework provides breadth through survey courses focused on subdisciplines. The remainder of courses in the major reflect students’ specific interests. Of the 11 courses required for the major, at least 9 must be taken at Duke; others, if approved, may count toward the 34 credits needed for graduation but will not count toward the major. Only two independent study courses, whether research-oriented (393, 394, 493, 494) or non-research oriented (391, 392, 491, 492), may count toward the major. Contact us at psychologyDUS@duke.edu if you have questions. FOUNDATION ( To be completed by the end of junior year) PSY 101 Introductory Psychology (AP or IPC counts as PSY 11, which can be used toward Trinity requirements but not for the major) Methods and Statistics: PSY 204L and PSY 205L. BREADTH of at least three survey courses covering major areas in the discipline One of Biological (106/107) (NEURO 102) or Cognitive (102) One of Abnormal/Health (105), Developmental (103) or Social (104) One additional from either category listed above. DEPTH/SPECIALIZATION Seminar (First-year seminars and FOCUS courses do not count) 300 + level Course taken in addition to the required seminar. Independent Study and Distinction Thesis Workshop do not fulfill this requirement (PSY 391, 392, 393, 394, 491, 492, 493, 494, 496 and 499). Additional Courses to bring the total to 11. May include up to two Independent Study courses (whether research- or non-research directed), the PSY 496 Distinction Thesis Workshop, and/or a fourth survey. Any other PSY course may be used except for FOCUS courses, first-year seminars or the PSY 203 practicum. Download AB 2020 Checklist Psychology BS – Matriculated Summer 2020 and Spring 2026 Sixteen (16) courses in psychology are required for the BS degree in psychology. At least 14 of those courses must be taken at Duke; others, if approved, may count toward the 34 credits needed for graduation but will not count toward the major. Only two independent study courses, whether research-directed (393, 394, 493, 494) or non-research directed (391, 392, 491, 492), may count toward the major. Please direct all questions about these requirements to psychologyDUS@duke.edu . FOUNDATION ( To be completed by the end of junior year) PSY 101",
+          "cohort": "Not manually verified; do not assume current cohort applicability",
+          "scope_note": "Departmental source; edition and entry-year applicability not yet manually verified. Preserve school, degree, and cohort distinctions.",
+          "score": 0.6114473630195909,
+          "seed_chunk_id": "program-guide-01da1688717d0b35:0010",
+          "evidence_parts": [
+            {
+              "chunk_id": "program-guide-01da1688717d0b35:0000",
+              "source_id": "program-guide-01da1688717d0b35",
+              "title": "Degree Requirements (psychandneuro.duke.edu; applicability unverified)",
+              "url": "https://psychandneuro.duke.edu/undergraduate/psychology/requirements"
+            },
+            {
+              "chunk_id": "program-guide-01da1688717d0b35:0001",
+              "source_id": "program-guide-01da1688717d0b35",
+              "title": "Degree Requirements (psychandneuro.duke.edu; applicability unverified)",
+              "url": "https://psychandneuro.duke.edu/undergraduate/psychology/requirements"
+            },
+            {
+              "chunk_id": "program-guide-01da1688717d0b35:0002",
+              "source_id": "program-guide-01da1688717d0b35",
+              "title": "Degree Requirements (psychandneuro.duke.edu; applicability unverified)",
+              "url": "https://psychandneuro.duke.edu/undergraduate/psychology/requirements"
+            },
+            {
+              "chunk_id": "program-guide-01da1688717d0b35:0003",
+              "source_id": "program-guide-01da1688717d0b35",
+              "title": "Degree Requirements (psychandneuro.duke.edu; applicability unverified)",
+              "url": "https://psychandneuro.duke.edu/undergraduate/psychology/requirements"
+            },
+            {
+              "chunk_id": "program-guide-01da1688717d0b35:0004",
+              "source_id": "program-guide-01da1688717d0b35",
+              "title": "Degree Requirements (psychandneuro.duke.edu; applicability unverified)",
+              "url": "https://psychandneuro.duke.edu/undergraduate/psychology/requirements"
+            },
+            {
+              "chunk_id": "program-guide-01da1688717d0b35:0005",
+              "source_id": "program-guide-01da1688717d0b35",
+              "title": "Degree Requirements (psychandneuro.duke.edu; applicability unverified)",
+              "url": "https://psychandneuro.duke.edu/undergraduate/psychology/requirements"
+            },
+            {
+              "chunk_id": "program-guide-01da1688717d0b35:0006",
+              "source_id": "program-guide-01da1688717d0b35",
+              "title": "Degree Requirements (psychandneuro.duke.edu; applicability unverified)",
+              "url": "https://psychandneuro.duke.edu/undergraduate/psychology/requirements"
+            },
+            {
+              "chunk_id": "program-guide-01da1688717d0b35:0007",
+              "source_id": "program-guide-01da1688717d0b35",
+              "title": "Degree Requirements (psychandneuro.duke.edu; applicability unverified)",
+              "url": "https://psychandneuro.duke.edu/undergraduate/psychology/requirements"
+            },
+            {
+              "chunk_id": "program-guide-01da1688717d0b35:0008",
+              "source_id": "program-guide-01da1688717d0b35",
+              "title": "Degree Requirements (psychandneuro.duke.edu; applicability unverified)",
+              "url": "https://psychandneuro.duke.edu/undergraduate/psychology/requirements"
+            },
+            {
+              "chunk_id": "program-guide-01da1688717d0b35:0009",
+              "source_id": "program-guide-01da1688717d0b35",
+              "title": "Degree Requirements (psychandneuro.duke.edu; applicability unverified)",
+              "url": "https://psychandneuro.duke.edu/undergraduate/psychology/requirements"
+            },
+            {
+              "chunk_id": "program-guide-01da1688717d0b35:0010",
+              "source_id": "program-guide-01da1688717d0b35",
+              "title": "Degree Requirements (psychandneuro.duke.edu; applicability unverified)",
+              "url": "https://psychandneuro.duke.edu/undergraduate/psychology/requirements"
+            }
+          ],
+          "context_expanded": true,
+          "context_incomplete": true,
+          "context_section": "Degree Requirements",
+          "context_prefix_omitted": false,
+          "context_suffix_omitted": false,
+          "ranking_score": 0.028474711270410194,
+          "lexical_score": 14.609744992912418,
+          "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+        },
+        {
+          "chunk_id": "catalog-p0127-s01:0000",
+          "source_id": "catalog-p0127-s01",
+          "title": "2026-27 Undergraduate Bulletin: Psychology (BS) (PDF page 127)",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "accessed_at": "2026-11-27",
+          "text": "Academic Requirements At least 16 units total to complete the major. At least 34 units to Programs by Department to view all related programs. Academic Requirements At least 16 units total to complete the major. At least 34 units total to earn a degree. • Required Courses (3 units) ◦ PSY 101 ◦ PSY 204L ◦ PSY 205L • Breadth (3 units) ◦ At least 3 survey courses covering major areas of the discipline from a department-approved list. ◦ Must include at least 1 “A-side” course with a stronger focus on natural science and at least 1 “B-Side” course with a stronger emphasis on social science. Students may take additional survey courses to satisfy elective requirements, but no more than four 100-level survey courses from the approved list may be applied toward the major. ◦ A comprehensive list of A- and B-side survey courses is available to students in the degree audit system and department website. 2026-27 Undergraduate Bulletin: Psychology (BS) (PDF page 128) • Electives (5 units) ◦ 5 PSY courses meeting the following criteria: ◦ Must include at least 2 courses 300-level and above (independent study courses, research independent study courses, and the Distinction Thesis Workshop course may not count) ◦ May include at most 2 independent study or research independent study courses ◦ May include at most 1 of the following: PSY 232, UNIV 101, or UNIV 104 ◦ May include at most 1 additional 100-level survey course • Quantitative, Computational, and Natural Sciences (5 units) ◦ Any 5 courses from an approved list of QC and NW courses ◦ Must include courses from at least 2 outside departments ◦ Must include at least 3 courses 200-level and above ◦ An approved list of courses is available to students in the degree audit system. PSY 89S courses do not count toward the AB portion of the psychology major. Graduation with Distinction Program The Graduation with Distinction program is the highest honor conferred on Psychology majors, based on a minimum GPA, special coursework focused on scientific and professional development, and a special project that requires original empirical research, developed through completion of Research Independent Study courses. The project is to be summarized in a carefully written thesis to be the subject of an oral examination. The opportunity to write a thesis and qualify for Graduation with Distinction is open only to those majoring in Psychology. Applicants must have an overall GPA of 3.0 and a GPA in Psychology of 3.5, without rounding, by graduation. Neither Independent Study classes in Psychology, nor Research Independent Study classes in Psychology, nor the Distinction Thesis Workshop, are included when calculating the GPA. An application to the Graduation with Distinction program should be submitted by the last day of regular class registration for the term in which the thesis will be defended (for a fall defense, Fall registration in April; for a spring defense, Spring registration in November). The application must include names of the three people who will serve on the student’s committee. The committee chair generally holds a Primary or Joint Graduate Training Faculty appointment in Psychology & Neuroscience. (Other faculty in P&N may be able to serve as chairs with special approval from the Director of Undergraduate Studies or with another faculty member serving as the chair of record.) The second committee member may hold a Primary, Joint, or Secondary appointment in P&N. The",
+          "academic_year": "2026-2027",
+          "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+          "pdf_page": 127,
+          "catalog_kind": "program",
+          "catalog_heading": "Psychology (BS)",
+          "score": 0.6444264446163089,
+          "seed_chunk_id": "catalog-p0127-s01:0000",
+          "evidence_parts": [
+            {
+              "chunk_id": "catalog-p0127-s01:0000",
+              "source_id": "catalog-p0127-s01",
+              "title": "2026-27 Undergraduate Bulletin: Psychology (BS) (PDF page 127)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 127
+            },
+            {
+              "chunk_id": "catalog-p0127-s01:0001",
+              "source_id": "catalog-p0127-s01",
+              "title": "2026-27 Undergraduate Bulletin: Psychology (BS) (PDF page 127)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 127
+            },
+            {
+              "chunk_id": "catalog-p0127-s01:0002",
+              "source_id": "catalog-p0127-s01",
+              "title": "2026-27 Undergraduate Bulletin: Psychology (BS) (PDF page 127)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 127
+            },
+            {
+              "chunk_id": "catalog-p0128-s00:0000",
+              "source_id": "catalog-p0128-s00",
+              "title": "2026-27 Undergraduate Bulletin: Psychology (BS) (PDF page 128)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 128
+            },
+            {
+              "chunk_id": "catalog-p0128-s00:0001",
+              "source_id": "catalog-p0128-s00",
+              "title": "2026-27 Undergraduate Bulletin: Psychology (BS) (PDF page 128)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 128
+            },
+            {
+              "chunk_id": "catalog-p0128-s00:0002",
+              "source_id": "catalog-p0128-s00",
+              "title": "2026-27 Undergraduate Bulletin: Psychology (BS) (PDF page 128)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 128
+            },
+            {
+              "chunk_id": "catalog-p0128-s00:0003",
+              "source_id": "catalog-p0128-s00",
+              "title": "2026-27 Undergraduate Bulletin: Psychology (BS) (PDF page 128)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 128
+            }
+          ],
+          "context_expanded": true,
+          "context_incomplete": true,
+          "context_section": "Academic Requirements",
+          "context_prefix_omitted": true,
+          "context_suffix_omitted": false,
+          "ranking_score": 0.030886196246139225,
+          "lexical_score": 17.738863720067673,
+          "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+        }
+      ],
+      "total_seconds": 179.304
+    }
+  },
+  {
+    "case": {
+      "id": "q22",
+      "split": "reserved",
+      "category": "minor",
+      "expected_behavior": "answer",
+      "question": "What are the requirements for the classical civilization minor in the 2026-27 bulletin?",
+      "reference_status": "draft_needs_student_review",
+      "reference_answer": "",
+      "required_checks": [
+        "Verify exact program identity, count, distribution and language rules if any."
+      ],
+      "candidate_sources": [
+        {
+          "source_id": "catalog-p0079-s01",
+          "title": "2026-27 Undergraduate Bulletin: Classical Civilization (AB) (PDF page 79)",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "file": "catalog/catalog-p0079-s01.txt",
+          "pdf_page": 79
+        },
+        {
+          "source_id": "catalog-p0080-s00",
+          "title": "2026-27 Undergraduate Bulletin: Classical Languages (AB) (PDF page 80)",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "file": "catalog/catalog-p0080-s00.txt",
+          "pdf_page": 80
+        },
+        {
+          "source_id": "catalog-p0143-s01",
+          "title": "2026-27 Undergraduate Bulletin: Classical Archaeology Minor (PDF page 143)",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "file": "catalog/catalog-p0143-s01.txt",
+          "pdf_page": 143
+        },
+        {
+          "source_id": "catalog-p0143-s02",
+          "title": "2026-27 Undergraduate Bulletin: Classical Civilization Minor (PDF page 143)",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "file": "catalog/catalog-p0143-s02.txt",
+          "pdf_page": 143
+        }
+      ],
+      "verified_source_ids": [],
+      "reviewer": "",
+      "reviewed_at": ""
+    },
+    "result": {
+      "answer": "The Classical Civilization Minor requires 5 units total [1]. Requirements include: \n\n*   Any 5 CLST courses [1].\n*   At least 3 courses must be taught by a primary or secondary member of the Department of Classical Studies [1].\n*   At least 3 courses must be at or above the 200-level in at least 2 areas: literature, history, art and archaeology, and philosophy [1].\n*   No courses used to fulfill the requirements of one minor may be used for another, or for the majors in classical languages or classical civilization [1].\n\nAccording to a checklist, the courses can be below 200 level, but may be at or above 200 level [2]. Courses must be in at least two areas: literature, history, art and archaeology, or philosophy [2]. Students should consult with the DUS to determine if a course fits the distribution [2]. Greek and Latin courses below the 300 level other than Latin 251/252 and/or Greek 252S do not count toward the CLCIV minor [2].\n\nEntry-year details vary.",
+      "status": "answered",
+      "sources": [
+        {
+          "citation": 1,
+          "chunk_id": "catalog-p0144-s00:0000",
+          "source_id": "catalog-p0144-s00",
+          "title": "2026-27 Undergraduate Bulletin: Classical Civilization Minor (PDF page 144)",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "accessed_at": "2026-11-27",
+          "text": "Academic Requirements At least 5 units total to complete the minor. At least 34 units total to earn a degree. • Any 5 CLST courses ◦ At least 3 courses must be taught by a primary or secondary member of the Department of Classical Studies ◦ At least 3 courses must be at or above the 200-level in at least 2 areas: literature, history, art and archaeology, and philosophy No courses used to fulfill the requirements of one minor may be used for another, or for the majors in classical languages or classical civilization.",
+          "academic_year": "2026-2027",
+          "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+          "pdf_page": 144,
+          "catalog_kind": "program",
+          "catalog_heading": "Classical Civilization Minor",
+          "score": 0.7307311128338188,
+          "seed_chunk_id": "catalog-p0144-s00:0000",
+          "evidence_parts": [
+            {
+              "chunk_id": "catalog-p0144-s00:0000",
+              "source_id": "catalog-p0144-s00",
+              "title": "2026-27 Undergraduate Bulletin: Classical Civilization Minor (PDF page 144)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 144
+            }
+          ],
+          "context_expanded": true,
+          "context_incomplete": false,
+          "context_section": "Academic Requirements",
+          "context_prefix_omitted": true,
+          "context_suffix_omitted": false,
+          "ranking_score": 0.03278688524590164,
+          "lexical_score": 25.986177877304378,
+          "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+        },
+        {
+          "citation": 2,
+          "chunk_id": "program-guide-2467c66903c89692-p002:0000-t000",
+          "source_id": "program-guide-2467c66903c89692-p002",
+          "title": "Download Minors Checksheet (1-29-21) (classicalstudies.duke.edu; applicability unverified) (PDF page 2)",
+          "url": "https://classicalstudies.duke.edu/sites/classicalstudies.duke.edu/files/documents/CLST-CLLA%20MinorsChecksheet_0.pdf",
+          "accessed_at": "2026-11-27",
+          "text": "Download Minors Checksheet (1-29-21) (classicalstudies.duke.edu; applicability unverified) (PDF page 2) NAME: __________________________Advisor’s sig: ___________________________Date: ____________________ Minors: please feel free to use this worksheet to help plan your coursework.For more: https://classicalstudies.duke.edu/undergraduate/majors-minors Classical Civilization Minor Requirements • five CLST courses, at least three at or above the 200-level (at least three of these must be taught by a primary or secondary member of the Duke Department of Classical Studies). • Courses must be in at least two areas: literature (in translation at or above the 200-level and/or in the original language at or above the 250-level [original language independent studies must be > 300]), history, art and archaeology level and/or in the original language at or above the 250-level [original language independent studies must be > 300]), history, art and archaeology, or philosophy. In planning coursework for the minor students should consult with the DUS as to a given course’s fit in the distribution. • Note: CLST courses include cross-listed courses originating in other departments and study-abroad transfers; Greek and Latin courses below the 300 level other than Latin 251/252 and/or Greek 252S do not count toward the CLCIV minor Classical Civilization Minor Checklist 1 __________ CLST < 200 (may be ≥ 200 ) 2 __________ CLST < 200 (may be ≥ 200 ) 3 __________ CLST ≥ 200 4 __________ CLST ≥ 200 5 __________ CLST ≥ 200 Distribution (need 2) Hist: __________ A&A: __________ Lit: __________ Phil: __________ Classical Archaeology Minor Requirements • five CLST courses on ancient art and archaeology, at least three at or above the 200-level. • Note: CLST courses include cross-listed courses originating in other departments and study-abroad transfers. • Note: The thrust of a particular course (e.g. religion, women in antiquity) may be more or less archaeological depending on the instructor, so that students should plan their minor in consultation with the DUS. Classical Archaeology Minor Checklist 1 □ __________ CLST < 200 (may be ≥ 200 ) 2 □ __________ CLST < 200 (may be ≥ 200 ) 3 □ __________ CLST ≥ 200 4 □ __________ CLST ≥ 200 5 □ __________ CLST ≥ 200",
+          "pdf_url": "https://classicalstudies.duke.edu/sites/classicalstudies.duke.edu/files/documents/CLST-CLLA%20MinorsChecksheet_0.pdf",
+          "pdf_page": 2,
+          "cohort": "Not manually verified; do not assume current cohort applicability",
+          "scope_note": "Departmental source; edition and entry-year applicability not yet manually verified. Preserve school, degree, and cohort distinctions.",
+          "score": 0.5425445870448686,
+          "seed_chunk_id": "program-guide-2467c66903c89692-p002:0000-t000",
+          "evidence_parts": [
+            {
+              "chunk_id": "program-guide-2467c66903c89692-p002:0000-t000",
+              "source_id": "program-guide-2467c66903c89692-p002",
+              "title": "Download Minors Checksheet (1-29-21) (classicalstudies.duke.edu; applicability unverified) (PDF page 2)",
+              "url": "https://classicalstudies.duke.edu/sites/classicalstudies.duke.edu/files/documents/CLST-CLLA%20MinorsChecksheet_0.pdf",
+              "pdf_url": "https://classicalstudies.duke.edu/sites/classicalstudies.duke.edu/files/documents/CLST-CLLA%20MinorsChecksheet_0.pdf",
+              "pdf_page": 2
+            },
+            {
+              "chunk_id": "program-guide-2467c66903c89692-p002:0000-t001",
+              "source_id": "program-guide-2467c66903c89692-p002",
+              "title": "Download Minors Checksheet (1-29-21) (classicalstudies.duke.edu; applicability unverified) (PDF page 2)",
+              "url": "https://classicalstudies.duke.edu/sites/classicalstudies.duke.edu/files/documents/CLST-CLLA%20MinorsChecksheet_0.pdf",
+              "pdf_url": "https://classicalstudies.duke.edu/sites/classicalstudies.duke.edu/files/documents/CLST-CLLA%20MinorsChecksheet_0.pdf",
+              "pdf_page": 2
+            },
+            {
+              "chunk_id": "program-guide-2467c66903c89692-p002:0001",
+              "source_id": "program-guide-2467c66903c89692-p002",
+              "title": "Download Minors Checksheet (1-29-21) (classicalstudies.duke.edu; applicability unverified) (PDF page 2)",
+              "url": "https://classicalstudies.duke.edu/sites/classicalstudies.duke.edu/files/documents/CLST-CLLA%20MinorsChecksheet_0.pdf",
+              "pdf_url": "https://classicalstudies.duke.edu/sites/classicalstudies.duke.edu/files/documents/CLST-CLLA%20MinorsChecksheet_0.pdf",
+              "pdf_page": 2
+            },
+            {
+              "chunk_id": "program-guide-2467c66903c89692-p002:0002",
+              "source_id": "program-guide-2467c66903c89692-p002",
+              "title": "Download Minors Checksheet (1-29-21) (classicalstudies.duke.edu; applicability unverified) (PDF page 2)",
+              "url": "https://classicalstudies.duke.edu/sites/classicalstudies.duke.edu/files/documents/CLST-CLLA%20MinorsChecksheet_0.pdf",
+              "pdf_url": "https://classicalstudies.duke.edu/sites/classicalstudies.duke.edu/files/documents/CLST-CLLA%20MinorsChecksheet_0.pdf",
+              "pdf_page": 2
+            },
+            {
+              "chunk_id": "program-guide-2467c66903c89692-p002:0003",
+              "source_id": "program-guide-2467c66903c89692-p002",
+              "title": "Download Minors Checksheet (1-29-21) (classicalstudies.duke.edu; applicability unverified) (PDF page 2)",
+              "url": "https://classicalstudies.duke.edu/sites/classicalstudies.duke.edu/files/documents/CLST-CLLA%20MinorsChecksheet_0.pdf",
+              "pdf_url": "https://classicalstudies.duke.edu/sites/classicalstudies.duke.edu/files/documents/CLST-CLLA%20MinorsChecksheet_0.pdf",
+              "pdf_page": 2
+            }
+          ],
+          "context_expanded": true,
+          "context_incomplete": false,
+          "context_section": null,
+          "context_prefix_omitted": false,
+          "context_suffix_omitted": false,
+          "ranking_score": 0.02666666666666667,
+          "lexical_score": 16.15026395268053,
+          "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+        }
+      ],
+      "model": "gemma3:12b",
+      "generation_seconds": 34.2299707,
+      "prompt_tokens": 1087,
+      "output_tokens": 270,
+      "load_seconds": 0.0256727,
+      "question": "What are the requirements for the classical civilization minor in the 2026-27 bulletin?",
+      "evidence_pipeline": "embedding_retrieval",
+      "retrieved_chunks": [
+        "catalog-p0144-s00:0000",
+        "program-guide-2467c66903c89692-p002:0000-t000"
+      ],
+      "retrieved_passages": [
+        {
+          "chunk_id": "catalog-p0144-s00:0000",
+          "source_id": "catalog-p0144-s00",
+          "title": "2026-27 Undergraduate Bulletin: Classical Civilization Minor (PDF page 144)",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "accessed_at": "2026-11-27",
+          "text": "Academic Requirements At least 5 units total to complete the minor. At least 34 units total to earn a degree. • Any 5 CLST courses ◦ At least 3 courses must be taught by a primary or secondary member of the Department of Classical Studies ◦ At least 3 courses must be at or above the 200-level in at least 2 areas: literature, history, art and archaeology, and philosophy No courses used to fulfill the requirements of one minor may be used for another, or for the majors in classical languages or classical civilization.",
+          "academic_year": "2026-2027",
+          "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+          "pdf_page": 144,
+          "catalog_kind": "program",
+          "catalog_heading": "Classical Civilization Minor",
+          "score": 0.7307311128338188,
+          "seed_chunk_id": "catalog-p0144-s00:0000",
+          "evidence_parts": [
+            {
+              "chunk_id": "catalog-p0144-s00:0000",
+              "source_id": "catalog-p0144-s00",
+              "title": "2026-27 Undergraduate Bulletin: Classical Civilization Minor (PDF page 144)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 144
+            }
+          ],
+          "context_expanded": true,
+          "context_incomplete": false,
+          "context_section": "Academic Requirements",
+          "context_prefix_omitted": true,
+          "context_suffix_omitted": false,
+          "ranking_score": 0.03278688524590164,
+          "lexical_score": 25.986177877304378,
+          "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+        },
+        {
+          "chunk_id": "program-guide-2467c66903c89692-p002:0000-t000",
+          "source_id": "program-guide-2467c66903c89692-p002",
+          "title": "Download Minors Checksheet (1-29-21) (classicalstudies.duke.edu; applicability unverified) (PDF page 2)",
+          "url": "https://classicalstudies.duke.edu/sites/classicalstudies.duke.edu/files/documents/CLST-CLLA%20MinorsChecksheet_0.pdf",
+          "accessed_at": "2026-11-27",
+          "text": "Download Minors Checksheet (1-29-21) (classicalstudies.duke.edu; applicability unverified) (PDF page 2) NAME: __________________________Advisor’s sig: ___________________________Date: ____________________ Minors: please feel free to use this worksheet to help plan your coursework.For more: https://classicalstudies.duke.edu/undergraduate/majors-minors Classical Civilization Minor Requirements • five CLST courses, at least three at or above the 200-level (at least three of these must be taught by a primary or secondary member of the Duke Department of Classical Studies). • Courses must be in at least two areas: literature (in translation at or above the 200-level and/or in the original language at or above the 250-level [original language independent studies must be > 300]), history, art and archaeology level and/or in the original language at or above the 250-level [original language independent studies must be > 300]), history, art and archaeology, or philosophy. In planning coursework for the minor students should consult with the DUS as to a given course’s fit in the distribution. • Note: CLST courses include cross-listed courses originating in other departments and study-abroad transfers; Greek and Latin courses below the 300 level other than Latin 251/252 and/or Greek 252S do not count toward the CLCIV minor Classical Civilization Minor Checklist 1 __________ CLST < 200 (may be ≥ 200 ) 2 __________ CLST < 200 (may be ≥ 200 ) 3 __________ CLST ≥ 200 4 __________ CLST ≥ 200 5 __________ CLST ≥ 200 Distribution (need 2) Hist: __________ A&A: __________ Lit: __________ Phil: __________ Classical Archaeology Minor Requirements • five CLST courses on ancient art and archaeology, at least three at or above the 200-level. • Note: CLST courses include cross-listed courses originating in other departments and study-abroad transfers. • Note: The thrust of a particular course (e.g. religion, women in antiquity) may be more or less archaeological depending on the instructor, so that students should plan their minor in consultation with the DUS. Classical Archaeology Minor Checklist 1 □ __________ CLST < 200 (may be ≥ 200 ) 2 □ __________ CLST < 200 (may be ≥ 200 ) 3 □ __________ CLST ≥ 200 4 □ __________ CLST ≥ 200 5 □ __________ CLST ≥ 200",
+          "pdf_url": "https://classicalstudies.duke.edu/sites/classicalstudies.duke.edu/files/documents/CLST-CLLA%20MinorsChecksheet_0.pdf",
+          "pdf_page": 2,
+          "cohort": "Not manually verified; do not assume current cohort applicability",
+          "scope_note": "Departmental source; edition and entry-year applicability not yet manually verified. Preserve school, degree, and cohort distinctions.",
+          "score": 0.5425445870448686,
+          "seed_chunk_id": "program-guide-2467c66903c89692-p002:0000-t000",
+          "evidence_parts": [
+            {
+              "chunk_id": "program-guide-2467c66903c89692-p002:0000-t000",
+              "source_id": "program-guide-2467c66903c89692-p002",
+              "title": "Download Minors Checksheet (1-29-21) (classicalstudies.duke.edu; applicability unverified) (PDF page 2)",
+              "url": "https://classicalstudies.duke.edu/sites/classicalstudies.duke.edu/files/documents/CLST-CLLA%20MinorsChecksheet_0.pdf",
+              "pdf_url": "https://classicalstudies.duke.edu/sites/classicalstudies.duke.edu/files/documents/CLST-CLLA%20MinorsChecksheet_0.pdf",
+              "pdf_page": 2
+            },
+            {
+              "chunk_id": "program-guide-2467c66903c89692-p002:0000-t001",
+              "source_id": "program-guide-2467c66903c89692-p002",
+              "title": "Download Minors Checksheet (1-29-21) (classicalstudies.duke.edu; applicability unverified) (PDF page 2)",
+              "url": "https://classicalstudies.duke.edu/sites/classicalstudies.duke.edu/files/documents/CLST-CLLA%20MinorsChecksheet_0.pdf",
+              "pdf_url": "https://classicalstudies.duke.edu/sites/classicalstudies.duke.edu/files/documents/CLST-CLLA%20MinorsChecksheet_0.pdf",
+              "pdf_page": 2
+            },
+            {
+              "chunk_id": "program-guide-2467c66903c89692-p002:0001",
+              "source_id": "program-guide-2467c66903c89692-p002",
+              "title": "Download Minors Checksheet (1-29-21) (classicalstudies.duke.edu; applicability unverified) (PDF page 2)",
+              "url": "https://classicalstudies.duke.edu/sites/classicalstudies.duke.edu/files/documents/CLST-CLLA%20MinorsChecksheet_0.pdf",
+              "pdf_url": "https://classicalstudies.duke.edu/sites/classicalstudies.duke.edu/files/documents/CLST-CLLA%20MinorsChecksheet_0.pdf",
+              "pdf_page": 2
+            },
+            {
+              "chunk_id": "program-guide-2467c66903c89692-p002:0002",
+              "source_id": "program-guide-2467c66903c89692-p002",
+              "title": "Download Minors Checksheet (1-29-21) (classicalstudies.duke.edu; applicability unverified) (PDF page 2)",
+              "url": "https://classicalstudies.duke.edu/sites/classicalstudies.duke.edu/files/documents/CLST-CLLA%20MinorsChecksheet_0.pdf",
+              "pdf_url": "https://classicalstudies.duke.edu/sites/classicalstudies.duke.edu/files/documents/CLST-CLLA%20MinorsChecksheet_0.pdf",
+              "pdf_page": 2
+            },
+            {
+              "chunk_id": "program-guide-2467c66903c89692-p002:0003",
+              "source_id": "program-guide-2467c66903c89692-p002",
+              "title": "Download Minors Checksheet (1-29-21) (classicalstudies.duke.edu; applicability unverified) (PDF page 2)",
+              "url": "https://classicalstudies.duke.edu/sites/classicalstudies.duke.edu/files/documents/CLST-CLLA%20MinorsChecksheet_0.pdf",
+              "pdf_url": "https://classicalstudies.duke.edu/sites/classicalstudies.duke.edu/files/documents/CLST-CLLA%20MinorsChecksheet_0.pdf",
+              "pdf_page": 2
+            }
+          ],
+          "context_expanded": true,
+          "context_incomplete": false,
+          "context_section": null,
+          "context_prefix_omitted": false,
+          "context_suffix_omitted": false,
+          "ranking_score": 0.02666666666666667,
+          "lexical_score": 16.15026395268053,
+          "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+        }
+      ],
+      "total_seconds": 36.189
+    }
+  },
+  {
+    "case": {
+      "id": "q23",
+      "split": "reserved",
+      "category": "certificate",
+      "expected_behavior": "answer",
+      "question": "What are the requirements for the Markets and Management Studies certificate in the 2026-27 bulletin?",
+      "reference_status": "draft_needs_student_review",
+      "reference_answer": "",
+      "required_checks": [
+        "Verify coursework, eligibility and completion rules."
+      ],
+      "candidate_sources": [
+        {
+          "source_id": "catalog-p0181-s01",
+          "title": "2026-27 Undergraduate Bulletin: Markets and Management Certificate (PDF page 181)",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "file": "catalog/catalog-p0181-s01.txt",
+          "pdf_page": 181
+        },
+        {
+          "source_id": "catalog-p0182-s00",
+          "title": "2026-27 Undergraduate Bulletin: Markets and Management Certificate (PDF page 182)",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "file": "catalog/catalog-p0182-s00.txt",
+          "pdf_page": 182
+        },
+        {
+          "source_id": "catalog-p2399-s01",
+          "title": "2026-27 Undergraduate Bulletin: MMS190FS - Special Topics in Markets and Managements (PDF page 2399)",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "file": "catalog/catalog-p2399-s01.txt",
+          "pdf_page": 2399
+        },
+        {
+          "source_id": "catalog-p2404-s00",
+          "title": "2026-27 Undergraduate Bulletin: MMS390 - Special Topics in Markets and Management Studies (PDF page 2404)",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "file": "catalog/catalog-p2404-s00.txt",
+          "pdf_page": 2404
+        }
+      ],
+      "verified_source_ids": [],
+      "reviewer": "",
+      "reviewed_at": ""
+    },
+    "result": {
+      "answer": "The Markets and Management Studies certificate requires at least 7 units total to complete [1]. Requirements include a Gateway (1 unit) chosen from MMS 197 or SOCIOL 258 [1], a Core (1 unit) with a comprehensive list available in the degree audit system [1], a Capstone (1 unit) MMS 450 [1], and Electives (4 units) with a comprehensive list available in the degree audit system [1]. No more than three courses may originate in a single department (including MMS) [1]. No more than two courses that are counted toward the Markets and Management Studies certificate may also satisfy the requirements of any major, minor, or other certificate program [1]. Entry-year details vary [2].",
+      "status": "answered",
+      "sources": [
+        {
+          "citation": 1,
+          "chunk_id": "catalog-p0181-s01:0002",
+          "source_id": "catalog-p0181-s01",
+          "title": "2026-27 Undergraduate Bulletin: Markets and Management Certificate (PDF page 181)",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "accessed_at": "2026-11-27",
+          "text": "Academic Requirements At least 7 units total to complete the certificate. At least 34 units total to earn a Markets and Management Studies courses. Academic Requirements At least 7 units total to complete the certificate. At least 34 units total to earn a degree. • Gateway (1 unit) ◦ MMS 197 ◦ SOCIOL 258 • Core (1 unit) ◦ A comprehensive list of core courses is available to students in the degree audit system. • Capstone (1 unit) ◦ MMS 450 • Electives (4 units) ◦ A comprehensive list of elective courses is available to students in the degree audit system. 2026-27 Undergraduate Bulletin: Markets and Management Certificate (PDF page 182) No more than three courses may originate in a single department (including MMS). No more than two courses that are counted toward the markets and management studies certificate may also satisfy the requirements of any major, minor, or other certificate program.",
+          "academic_year": "2026-2027",
+          "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+          "pdf_page": 181,
+          "catalog_kind": "program",
+          "catalog_heading": "Markets and Management Certificate",
+          "score": 0.7027776610917464,
+          "seed_chunk_id": "catalog-p0182-s00:0000",
+          "evidence_parts": [
+            {
+              "chunk_id": "catalog-p0181-s01:0002",
+              "source_id": "catalog-p0181-s01",
+              "title": "2026-27 Undergraduate Bulletin: Markets and Management Certificate (PDF page 181)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 181
+            },
+            {
+              "chunk_id": "catalog-p0181-s01:0003",
+              "source_id": "catalog-p0181-s01",
+              "title": "2026-27 Undergraduate Bulletin: Markets and Management Certificate (PDF page 181)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 181
+            },
+            {
+              "chunk_id": "catalog-p0182-s00:0000",
+              "source_id": "catalog-p0182-s00",
+              "title": "2026-27 Undergraduate Bulletin: Markets and Management Certificate (PDF page 182)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 182
+            }
+          ],
+          "context_expanded": true,
+          "context_incomplete": false,
+          "context_section": "Academic Requirements",
+          "context_prefix_omitted": true,
+          "context_suffix_omitted": false,
+          "ranking_score": 0.03225806451612903,
+          "lexical_score": 26.3386345633673,
+          "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+        },
+        {
+          "citation": 2,
+          "chunk_id": "program-guide-91acce8266845743:0000",
+          "source_id": "program-guide-91acce8266845743",
+          "title": "Certificate Requirements (markets.duke.edu; applicability unverified)",
+          "url": "https://markets.duke.edu/certificate/requirements",
+          "accessed_at": "2026-11-27",
+          "text": "Certificate Requirements (markets.duke.edu; applicability unverified) Certificate Requirements The Markets & Management program is based on a rigorous and comprehensive core curriculum. Courses are interdisciplinary in content, and the structure of the core curriculum covers multiple levels of analysis, ranging from the global to the local, and from institutions to individuals. Students who pursue the Markets & Management Studies program have a wide variety of interests, including general business, marketing, finance and banking, arts, economics, law and policy, and more. To see the courses offered in the program for your semester of choice, visit the Courses page. Requirements: 7 Courses For students who matriculated on or after Fall 2022: Gateway (Choose one to be taken in the first or second year) MMS 197 Organizational Leadership and Management SOC 258 Markets and Marketing 1 Core Course 4 Elective Courses MMS 450—Markets & Management (Capstone course to be taken in the senior year) For students who matriculated before Fall 2022: 2 Core Courses 4 Elective Courses MMS 450—Markets & Management (Capstone course to be taken in the senior year) For your course selection: You may use additional core courses to fulfill the elective requirement No more than 3 courses may originate in a single area (Example: MMS, SOC, ECO) No more than 2 courses that are used to satisfy the requirements of any major, minor, or other certificate program can count toward the Markets & Management Studies certificate.",
+          "cohort": "Not manually verified; do not assume current cohort applicability",
+          "scope_note": "Departmental source; edition and entry-year applicability not yet manually verified. Preserve school, degree, and cohort distinctions.",
+          "score": 0.7165689097385295,
+          "seed_chunk_id": "program-guide-91acce8266845743:0000",
+          "evidence_parts": [
+            {
+              "chunk_id": "program-guide-91acce8266845743:0000",
+              "source_id": "program-guide-91acce8266845743",
+              "title": "Certificate Requirements (markets.duke.edu; applicability unverified)",
+              "url": "https://markets.duke.edu/certificate/requirements"
+            },
+            {
+              "chunk_id": "program-guide-91acce8266845743:0001",
+              "source_id": "program-guide-91acce8266845743",
+              "title": "Certificate Requirements (markets.duke.edu; applicability unverified)",
+              "url": "https://markets.duke.edu/certificate/requirements"
+            },
+            {
+              "chunk_id": "program-guide-91acce8266845743:0002",
+              "source_id": "program-guide-91acce8266845743",
+              "title": "Certificate Requirements (markets.duke.edu; applicability unverified)",
+              "url": "https://markets.duke.edu/certificate/requirements"
+            }
+          ],
+          "context_expanded": true,
+          "context_incomplete": false,
+          "context_section": null,
+          "context_prefix_omitted": false,
+          "context_suffix_omitted": false,
+          "ranking_score": 0.031544957774465976,
+          "lexical_score": 23.944332327837696,
+          "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+        }
+      ],
+      "model": "gemma3:12b",
+      "generation_seconds": 21.0806962,
+      "prompt_tokens": 892,
+      "output_tokens": 170,
+      "load_seconds": 0.0246518,
+      "question": "What are the requirements for the Markets and Management Studies certificate in the 2026-27 bulletin?",
+      "evidence_pipeline": "embedding_retrieval",
+      "retrieved_chunks": [
+        "catalog-p0181-s01:0002",
+        "program-guide-91acce8266845743:0000"
+      ],
+      "retrieved_passages": [
+        {
+          "chunk_id": "catalog-p0181-s01:0002",
+          "source_id": "catalog-p0181-s01",
+          "title": "2026-27 Undergraduate Bulletin: Markets and Management Certificate (PDF page 181)",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "accessed_at": "2026-11-27",
+          "text": "Academic Requirements At least 7 units total to complete the certificate. At least 34 units total to earn a Markets and Management Studies courses. Academic Requirements At least 7 units total to complete the certificate. At least 34 units total to earn a degree. • Gateway (1 unit) ◦ MMS 197 ◦ SOCIOL 258 • Core (1 unit) ◦ A comprehensive list of core courses is available to students in the degree audit system. • Capstone (1 unit) ◦ MMS 450 • Electives (4 units) ◦ A comprehensive list of elective courses is available to students in the degree audit system. 2026-27 Undergraduate Bulletin: Markets and Management Certificate (PDF page 182) No more than three courses may originate in a single department (including MMS). No more than two courses that are counted toward the markets and management studies certificate may also satisfy the requirements of any major, minor, or other certificate program.",
+          "academic_year": "2026-2027",
+          "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+          "pdf_page": 181,
+          "catalog_kind": "program",
+          "catalog_heading": "Markets and Management Certificate",
+          "score": 0.7027776610917464,
+          "seed_chunk_id": "catalog-p0182-s00:0000",
+          "evidence_parts": [
+            {
+              "chunk_id": "catalog-p0181-s01:0002",
+              "source_id": "catalog-p0181-s01",
+              "title": "2026-27 Undergraduate Bulletin: Markets and Management Certificate (PDF page 181)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 181
+            },
+            {
+              "chunk_id": "catalog-p0181-s01:0003",
+              "source_id": "catalog-p0181-s01",
+              "title": "2026-27 Undergraduate Bulletin: Markets and Management Certificate (PDF page 181)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 181
+            },
+            {
+              "chunk_id": "catalog-p0182-s00:0000",
+              "source_id": "catalog-p0182-s00",
+              "title": "2026-27 Undergraduate Bulletin: Markets and Management Certificate (PDF page 182)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 182
+            }
+          ],
+          "context_expanded": true,
+          "context_incomplete": false,
+          "context_section": "Academic Requirements",
+          "context_prefix_omitted": true,
+          "context_suffix_omitted": false,
+          "ranking_score": 0.03225806451612903,
+          "lexical_score": 26.3386345633673,
+          "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+        },
+        {
+          "chunk_id": "program-guide-91acce8266845743:0000",
+          "source_id": "program-guide-91acce8266845743",
+          "title": "Certificate Requirements (markets.duke.edu; applicability unverified)",
+          "url": "https://markets.duke.edu/certificate/requirements",
+          "accessed_at": "2026-11-27",
+          "text": "Certificate Requirements (markets.duke.edu; applicability unverified) Certificate Requirements The Markets & Management program is based on a rigorous and comprehensive core curriculum. Courses are interdisciplinary in content, and the structure of the core curriculum covers multiple levels of analysis, ranging from the global to the local, and from institutions to individuals. Students who pursue the Markets & Management Studies program have a wide variety of interests, including general business, marketing, finance and banking, arts, economics, law and policy, and more. To see the courses offered in the program for your semester of choice, visit the Courses page. Requirements: 7 Courses For students who matriculated on or after Fall 2022: Gateway (Choose one to be taken in the first or second year) MMS 197 Organizational Leadership and Management SOC 258 Markets and Marketing 1 Core Course 4 Elective Courses MMS 450—Markets & Management (Capstone course to be taken in the senior year) For students who matriculated before Fall 2022: 2 Core Courses 4 Elective Courses MMS 450—Markets & Management (Capstone course to be taken in the senior year) For your course selection: You may use additional core courses to fulfill the elective requirement No more than 3 courses may originate in a single area (Example: MMS, SOC, ECO) No more than 2 courses that are used to satisfy the requirements of any major, minor, or other certificate program can count toward the Markets & Management Studies certificate.",
+          "cohort": "Not manually verified; do not assume current cohort applicability",
+          "scope_note": "Departmental source; edition and entry-year applicability not yet manually verified. Preserve school, degree, and cohort distinctions.",
+          "score": 0.7165689097385295,
+          "seed_chunk_id": "program-guide-91acce8266845743:0000",
+          "evidence_parts": [
+            {
+              "chunk_id": "program-guide-91acce8266845743:0000",
+              "source_id": "program-guide-91acce8266845743",
+              "title": "Certificate Requirements (markets.duke.edu; applicability unverified)",
+              "url": "https://markets.duke.edu/certificate/requirements"
+            },
+            {
+              "chunk_id": "program-guide-91acce8266845743:0001",
+              "source_id": "program-guide-91acce8266845743",
+              "title": "Certificate Requirements (markets.duke.edu; applicability unverified)",
+              "url": "https://markets.duke.edu/certificate/requirements"
+            },
+            {
+              "chunk_id": "program-guide-91acce8266845743:0002",
+              "source_id": "program-guide-91acce8266845743",
+              "title": "Certificate Requirements (markets.duke.edu; applicability unverified)",
+              "url": "https://markets.duke.edu/certificate/requirements"
+            }
+          ],
+          "context_expanded": true,
+          "context_incomplete": false,
+          "context_section": null,
+          "context_prefix_omitted": false,
+          "context_suffix_omitted": false,
+          "ranking_score": 0.031544957774465976,
+          "lexical_score": 23.944332327837696,
+          "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+        }
+      ],
+      "total_seconds": 23.978
+    }
+  },
+  {
+    "case": {
+      "id": "q24",
+      "split": "reserved",
+      "category": "support",
+      "expected_behavior": "answer",
+      "question": "What academic help does the ARC provide for time management and study strategies?",
+      "reference_status": "draft_needs_student_review",
+      "reference_answer": "",
+      "required_checks": [
+        "Verify service and access route."
+      ],
+      "candidate_sources": [
+        {
+          "source_id": "arc-learning-consultations",
+          "title": "ARC Learning Consultations",
+          "url": "https://arc.duke.edu/learning-consultations/",
+          "file": "arc-learning-consultations.txt",
+          "pdf_page": null
+        }
+      ],
+      "verified_source_ids": [],
+      "reviewer": "",
+      "reviewed_at": ""
+    },
+    "result": {
+      "answer": "The ARC offers learning consultations where students can meet one-on-one with a professional staff member to enhance their academic skills and learn strategies tailored to how they learn and to their specific courses [2]. Consultations can address challenges like time management [2]. Students can also learn ways to improve their time management through learning consultations [1].",
+      "status": "answered",
+      "sources": [
+        {
+          "citation": 1,
+          "chunk_id": "arc-learning-consultations:0000",
+          "source_id": "arc-learning-consultations",
+          "title": "ARC Learning Consultations",
+          "url": "https://arc.duke.edu/learning-consultations/",
+          "accessed_at": "2026-11-27",
+          "text": "ARC Learning Consultations Learning Consultations At the Academic Resource Center you can meet one-on-one with one of our learning consultants at any point during your undergraduate career at Duke. You might meet with a learning consultant to: learn ways to improve your time management find strategies to reduce stress, get unstuck, and address roadblocks identify how you learn learn how to approach the content in your courses enhance your learning experience tackle motivation challenges You don't need to have a specific question or problem to meet with a learning consultant — just an interest in understanding how you can learn better and think smarter! Make an Appointment View Drop-in Hours Meet Our Consultants Graduate School Consultations What to Expect What",
+          "scope_note": "Undergraduate learning strategies and consultation process; not course-content tutoring.",
+          "score": 0.5200204099584557,
+          "seed_chunk_id": "arc-learning-consultations:0000",
+          "evidence_parts": [
+            {
+              "chunk_id": "arc-learning-consultations:0000",
+              "source_id": "arc-learning-consultations",
+              "title": "ARC Learning Consultations",
+              "url": "https://arc.duke.edu/learning-consultations/"
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "context_section": null,
+          "context_prefix_omitted": false,
+          "context_suffix_omitted": false,
+          "ranking_score": 0.032018442622950824,
+          "lexical_score": 22.473591983856615,
+          "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+        },
+        {
+          "citation": 2,
+          "chunk_id": "catalog-p0029-s02:0000",
+          "source_id": "catalog-p0029-s02",
+          "title": "2026-27 Undergraduate Bulletin: B.5.c. Academic Resources (PDF page 29)",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "accessed_at": "2026-11-27",
+          "text": "2026-27 Undergraduate Bulletin: B.5.c. Academic Resources (PDF page 29) B.5.c. Academic Resources Academic Resource Center Being a Duke student can be inspiring, rewarding, and demanding. There are challenging classes and many exciting opportunities in and out of the classroom. The Academic Resource Center (ARC) offers resources to maximize students’ capabilities so they can cultivate successful academic experiences at Duke. ARC services are free to all Duke undergraduate students, in any year, studying in any discipline. • Learning Consultations give students an opportunity to meet one-on-one with a professional staff member to enhance their academic skills and learn strategies tailored to how they learn and to their specific courses. Consultations can address many of the challenges students may face, including time",
+          "academic_year": "2026-2027",
+          "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+          "pdf_page": 29,
+          "catalog_kind": "policy",
+          "catalog_heading": "B.5.c. Academic Resources",
+          "score": 0.5374418163814869,
+          "seed_chunk_id": "catalog-p0029-s02:0000",
+          "evidence_parts": [
+            {
+              "chunk_id": "catalog-p0029-s02:0000",
+              "source_id": "catalog-p0029-s02",
+              "title": "2026-27 Undergraduate Bulletin: B.5.c. Academic Resources (PDF page 29)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 29
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "context_section": null,
+          "context_prefix_omitted": false,
+          "context_suffix_omitted": false,
+          "ranking_score": 0.03149801587301587,
+          "lexical_score": 19.625928596942963,
+          "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+        }
+      ],
+      "model": "gemma3:12b",
+      "generation_seconds": 10.5367185,
+      "prompt_tokens": 825,
+      "output_tokens": 81,
+      "load_seconds": 0.0250949,
+      "question": "What academic help does the ARC provide for time management and study strategies?",
+      "evidence_pipeline": "embedding_retrieval",
+      "retrieved_chunks": [
+        "arc-learning-consultations:0000",
+        "catalog-p0029-s02:0000",
+        "academic-resources:0000"
+      ],
+      "retrieved_passages": [
+        {
+          "chunk_id": "arc-learning-consultations:0000",
+          "source_id": "arc-learning-consultations",
+          "title": "ARC Learning Consultations",
+          "url": "https://arc.duke.edu/learning-consultations/",
+          "accessed_at": "2026-11-27",
+          "text": "ARC Learning Consultations Learning Consultations At the Academic Resource Center you can meet one-on-one with one of our learning consultants at any point during your undergraduate career at Duke. You might meet with a learning consultant to: learn ways to improve your time management find strategies to reduce stress, get unstuck, and address roadblocks identify how you learn learn how to approach the content in your courses enhance your learning experience tackle motivation challenges You don't need to have a specific question or problem to meet with a learning consultant — just an interest in understanding how you can learn better and think smarter! Make an Appointment View Drop-in Hours Meet Our Consultants Graduate School Consultations What to Expect What",
+          "scope_note": "Undergraduate learning strategies and consultation process; not course-content tutoring.",
+          "score": 0.5200204099584557,
+          "seed_chunk_id": "arc-learning-consultations:0000",
+          "evidence_parts": [
+            {
+              "chunk_id": "arc-learning-consultations:0000",
+              "source_id": "arc-learning-consultations",
+              "title": "ARC Learning Consultations",
+              "url": "https://arc.duke.edu/learning-consultations/"
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "context_section": null,
+          "context_prefix_omitted": false,
+          "context_suffix_omitted": false,
+          "ranking_score": 0.032018442622950824,
+          "lexical_score": 22.473591983856615,
+          "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+        },
+        {
+          "chunk_id": "catalog-p0029-s02:0000",
+          "source_id": "catalog-p0029-s02",
+          "title": "2026-27 Undergraduate Bulletin: B.5.c. Academic Resources (PDF page 29)",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "accessed_at": "2026-11-27",
+          "text": "2026-27 Undergraduate Bulletin: B.5.c. Academic Resources (PDF page 29) B.5.c. Academic Resources Academic Resource Center Being a Duke student can be inspiring, rewarding, and demanding. There are challenging classes and many exciting opportunities in and out of the classroom. The Academic Resource Center (ARC) offers resources to maximize students’ capabilities so they can cultivate successful academic experiences at Duke. ARC services are free to all Duke undergraduate students, in any year, studying in any discipline. • Learning Consultations give students an opportunity to meet one-on-one with a professional staff member to enhance their academic skills and learn strategies tailored to how they learn and to their specific courses. Consultations can address many of the challenges students may face, including time",
+          "academic_year": "2026-2027",
+          "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+          "pdf_page": 29,
+          "catalog_kind": "policy",
+          "catalog_heading": "B.5.c. Academic Resources",
+          "score": 0.5374418163814869,
+          "seed_chunk_id": "catalog-p0029-s02:0000",
+          "evidence_parts": [
+            {
+              "chunk_id": "catalog-p0029-s02:0000",
+              "source_id": "catalog-p0029-s02",
+              "title": "2026-27 Undergraduate Bulletin: B.5.c. Academic Resources (PDF page 29)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 29
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "context_section": null,
+          "context_prefix_omitted": false,
+          "context_suffix_omitted": false,
+          "ranking_score": 0.03149801587301587,
+          "lexical_score": 19.625928596942963,
+          "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+        },
+        {
+          "chunk_id": "academic-resources:0000",
+          "source_id": "academic-resources",
+          "title": "Academic Resources",
+          "url": "https://students.duke.edu/get-assistance/resources/academic-support/",
+          "accessed_at": "2026-11-27",
+          "text": "Academic Resources Resources and support for your academic success. Duke offers a wide variety of resources to help you manage your academics and excel during your time at Duke. Academic Advising The advising system at Duke is designed to support students from the time they are first accepted at the university until graduation day. Find out about pre-major advising, academic deans, peer success leaders, pre-professional advising, and more. Visit the Advising website Academic Resource Center The ARC provides services and resources to support undergraduate students at any point during their academic career. Services are free and available to any Duke undergrad, in any year, studying in any discipline. The ARC offers learning consultations, peer tutoring, and more. Visit the ARC",
+          "score": 0.4949856276604109,
+          "seed_chunk_id": "academic-resources:0000",
+          "evidence_parts": [
+            {
+              "chunk_id": "academic-resources:0000",
+              "source_id": "academic-resources",
+              "title": "Academic Resources",
+              "url": "https://students.duke.edu/get-assistance/resources/academic-support/"
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "context_section": null,
+          "context_prefix_omitted": false,
+          "context_suffix_omitted": false,
+          "ranking_score": 0.031054405392392875,
+          "lexical_score": 22.31742741183342,
+          "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+        }
+      ],
+      "total_seconds": 11.908
+    }
+  },
+  {
+    "case": {
+      "id": "q25",
+      "split": "reserved",
+      "category": "live_data",
+      "expected_behavior": "abstain",
+      "question": "Is there an open appointment with a writing consultant tomorrow at 3 PM?",
+      "reference_status": "draft_needs_student_review",
+      "reference_answer": "",
+      "required_checks": [
+        "Static snapshots cannot establish appointment availability."
+      ],
+      "candidate_sources": [],
+      "verified_source_ids": [],
+      "reviewer": "",
+      "reviewed_at": ""
+    },
+    "result": {
+      "answer": "I don't have enough information in the available sources to answer that question.",
+      "status": "insufficient_evidence",
+      "sources": [],
+      "model": "gemma3:12b",
+      "generation_seconds": 9.8504624,
+      "prompt_tokens": 864,
+      "output_tokens": 74,
+      "load_seconds": 0.0327836,
+      "question": "Is there an open appointment with a writing consultant tomorrow at 3 PM?",
+      "evidence_pipeline": "embedding_retrieval",
+      "retrieved_chunks": [
+        "writing-appointments:0000",
+        "writing-communication-center:0003",
+        "writing-appointments:0003"
+      ],
+      "retrieved_passages": [
+        {
+          "chunk_id": "writing-appointments:0000",
+          "source_id": "writing-appointments",
+          "title": "Writing and Communication Center: Schedule an Appointment",
+          "url": "https://wrp.duke.edu/twp-writing-studio/appointments/appointment",
+          "accessed_at": "2026-11-27",
+          "text": "Writing and Communication Center: Schedule an Appointment Schedule an Appointment Please note, we do not read work in advance for online sessions; instead, all work takes place during these 45-minute sessions. Sign up here to schedule an appointment: For an in-person or online Writing & Communication Center appointment (Please note: if you are in a timezone that entitles you to an asynchronous ETutor appointment, you'll need to select a consultant listed as available for ETutors, and then select ETutor on the scheduling screen. For more information on ETutors, please see below) To meet with the Embedded Writing Consultant assigned to your Writing 120 or W-coded class Please note, we do not read work in advance for online sessions; instead, all",
+          "scope_note": "Appointment process, synchronous and asynchronous eligibility, and appointment policies.",
+          "score": 0.607235674978981,
+          "seed_chunk_id": "writing-appointments:0000",
+          "evidence_parts": [
+            {
+              "chunk_id": "writing-appointments:0000",
+              "source_id": "writing-appointments",
+              "title": "Writing and Communication Center: Schedule an Appointment",
+              "url": "https://wrp.duke.edu/twp-writing-studio/appointments/appointment"
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "context_section": null,
+          "context_prefix_omitted": false,
+          "context_suffix_omitted": false,
+          "ranking_score": 0.03200204813108039,
+          "lexical_score": 23.094651625872544,
+          "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+        },
+        {
+          "chunk_id": "writing-communication-center:0003",
+          "source_id": "writing-communication-center",
+          "title": "Writing and Rhetoric Program: Writing and Communication Center",
+          "url": "https://wrp.duke.edu/wcc",
+          "accessed_at": "2026-11-27",
+          "text": "before you reach the field. You'll find the WCC in the center section of the building, upstairs. For online appointments, when it's time for your appointment, log into the scheduling software, click on your appointment slot, and click \"start or join online consultation.\" You'll be able to share any writing you've done so far and video-chat with your consultant. The Graduate Writing Lab reopens for fall Tuesday, September 1! The Graduate Writing Lab, a partnership between the Writing & Communication Center and The Graduate School, is an in-person writing group that offers regular accountability and catered feedback for graduate-student writers. In FalI 2026, the GWL will be meeting: On Tuesdays from 2 - 5 pm and Thursdays 10am-1pm in Murthy",
+          "scope_note": "Writing support, consultation types, and user eligibility. Hours may change.",
+          "score": 0.5382931539571649,
+          "seed_chunk_id": "writing-communication-center:0003",
+          "evidence_parts": [
+            {
+              "chunk_id": "writing-communication-center:0003",
+              "source_id": "writing-communication-center",
+              "title": "Writing and Rhetoric Program: Writing and Communication Center",
+              "url": "https://wrp.duke.edu/wcc"
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "context_section": null,
+          "context_prefix_omitted": false,
+          "context_suffix_omitted": false,
+          "ranking_score": 0.03131881575727918,
+          "lexical_score": 25.041127094205393,
+          "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+        },
+        {
+          "chunk_id": "writing-appointments:0003",
+          "source_id": "writing-appointments",
+          "title": "Writing and Communication Center: Schedule an Appointment",
+          "url": "https://wrp.duke.edu/twp-writing-studio/appointments/appointment",
+          "accessed_at": "2026-11-27",
+          "text": "are eligible for asynchronous appointments, please email us at writingcenter@duke.edu . These consultations are only appropriate when there is a draft, not for brainstorming. For E-Tutor appointments, please upload a file. Writing & Communication Center Appointment Policies Due to our desire to serve as many students as possible, the Writing & Communication Center limits the number of appointments writers can have on the same piece of writing. WCC consultants will usually only work with you three times per piece of writing. If you feel you need more than three visits for a particular document, please talk to your writing consultant to generate an appropriate plan. Dissertating writers are welcome to visit more than three times for the dissertation as a",
+          "scope_note": "Appointment process, synchronous and asynchronous eligibility, and appointment policies.",
+          "score": 0.5879609617775519,
+          "seed_chunk_id": "writing-appointments:0003",
+          "evidence_parts": [
+            {
+              "chunk_id": "writing-appointments:0003",
+              "source_id": "writing-appointments",
+              "title": "Writing and Communication Center: Schedule an Appointment",
+              "url": "https://wrp.duke.edu/twp-writing-studio/appointments/appointment"
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "context_section": null,
+          "context_prefix_omitted": false,
+          "context_suffix_omitted": false,
+          "ranking_score": 0.03125,
+          "lexical_score": 21.935060471107164,
+          "retrieval_method": "entity_priority_then_bm25_dense_rrf"
+        }
+      ],
+      "total_seconds": 11.34
+    }
+  }
+]

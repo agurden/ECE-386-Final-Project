@@ -1,0 +1,59 @@
+ECE Undergraduate Handbook (2025-2026 Academic Year, Fall) (duke.app.box.com; applicability unverified) (PDF page 29)
+
+Table A.4: ECE Major w/ BME Second Major (matric ≥Fall 2025)
+   Note: The ECE Extension Elective, two the ECE Area Electives, and the ECE Design Elective are
+      satisfied by specific BME courses with significant Electrical & Computer Engineering content.
+                                First Year
+  Fall Semester                                 Spring Semester
+ EGR 101L Engineering Design & Communication     BIO 201L Molecular Biology
+ EGR 105L Computing for Engineers or            WRITING 120
+ COMPSCI 201 Data Structures & Algorithmsa
+ MATH 111L Introductory Calculus I            MATH 112L Introductory Calculus II
+ CHEM 101DL Core Concepts in Chemistryb         PHYSICS 151L Introductory Mechanicsc
+                      Sophomore Year
+  Fall Semester                                 Spring Semester
+ ECE 110L Fundamentals of ECE               ECE 230L or 250D or 280Ld
+ EGR 201L Mechanics of Solids                 ECE 230L or 250D or 280Ld
+ MATH 218D-2 Matrices and Vectors            MATH 219 Multivariable Calculus
+ BME 244L Quantitative Physiology               PHYSICS 152L Intro Electricity, Magnetism, Opticsc
+ COMPSCI 201 Data Structures and Algorithms     CHEM 210DL Modern Apps Chem Principles or
+   (if not already taken to replace EGR 105L)        CHEM 201DL Organic Chemistry
+                            Junior Year
+  Fall Semester                                 Spring Semester
+ ECE 230L or 250D or 270DL or 280Ld            ECE 230L or 250D or 270DL
+ ECE Area Elective 1e                    BME 354L Intro to Medical Instrumentation
+ BME 221L Biomaterials or                 BME 301L Bioelectricity or
+ ME 221L Structure and Proiperties of Solids       BME 303 Modern Diagnostic Systems
+ MATH 353 Ordinary & Partial Differential Equations    Statistics Electivef
+ BME 260L Modeling Cell & Molecular Systems          Liberal Arts Elective 1g
+                            Senior Year
+  Fall Semester                                 Spring Semester
+ ECE Electiveh or ECE Area Elective 2e           ECE Area Elective 2e or ECE Electiveh
+ BME Design: BME 436L or 464L or 473L+474Li     BME General Electivei
+ BME Advanced Electivej                                Liberal Arts Elective 4g
+  Liberal Arts Elective 2g                                 Liberal Arts Elective 5g
+  Liberal Arts Elective 3g
+
+
+
+
+ aStudents who place into COMPSCI 201 are not required to take EGR 105L.
+ bAP credit for CHEM 21 is also acceptable; for students also completing a BME major, CHEM 20 credit is not.
+ cSee Physics requirements on page 10.
+ dECE 280L is a prerequisite for BME 354L
+ eSee ECE Approved Curricular Area Electives requirements on page 12 and Appendix C ECE Approved Curricular
+   Area Elective Courses starting on page 38 for a complete course listing. For students also completing a BME
+   major, only two ECE Area Electives are required and they must be from the same area.
+  fSee Statistics requirements on page 10 and Table D.3 on page 44 for a list of all currently approved statistics
+    courses.
+ gSee Liberal Arts requirements on page 11.
+ hECE Elective: Any ECE course at the 300 level or above.
+ iBME 473L and 474L comprise a two-course design sequence; students pursuing this option will take BME 473L
+   as a BME General Elective in the fall and BME 474L as a BME Design Elective in the spring.
+  jIf BME 301L is taken, the Advanced Elective must be in the Electrobiology (EL) Area of Focus.  If BME 303
+    is taken, the Advanced Elective must be in the Imaging and Measurements (IM) Area of Focus. See the BME
+   Undergraduate Program Handbook for details.
+
+
+
+Duke ECE Undergraduate Handbook 2025-2026 v2.0 for Fall 2025 Matriculants and After     29

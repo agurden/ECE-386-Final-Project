@@ -1,0 +1,14 @@
+[
+  {
+    "source_id": "arc-peer-education-signup",
+    "url": "https://arc.duke.edu/peer-education/getting-started/",
+    "requested_url": "https://arc.duke.edu/peer-education/getting-started/",
+    "accessed_at": "2026-12-04",
+    "html_sha256": "eaf540ec3a43b419892d2a321acae9c40bfdcb821ee1d1bd70e806ae4a950c5c",
+    "text_sha256": "715ab2f46647aff1a3e1f7b2a8bcf876c63a1e690430f6d6d72248c6d7386bc1",
+    "html_file": "arc-peer-education-signup.html",
+    "links_retained": true,
+    "words": 760,
+    "scope_note": "Peer tutoring/SAGE signup and participation guidelines. Students must be enrolled in the relevant Duke course. Group spaces and waitlists are not live availability; individual tutoring has separate referral conditions."
+  }
+]

@@ -1,0 +1,14 @@
+2026-27 Undergraduate Bulletin: ME419 - Molecular Modeling of Soft Matter (PDF page 2339)
+
+ME419 - Molecular Modeling of Soft Matter
+Course Description
+Fundamentals and application of statistical mechanics and molecular simulations towards modeling biological and soft materials. Students will learn a variety
+of computational techniques including energy minimization, molecular dynamics simulations, Monte Carlo simulations, and stochastic dynamics simulations.
+Students will obtain valuable hands on experience in using molecular simulation software, visualizing molecular systems, and analyzing simulation data for
+computing material properties. Prerequisites: Basic programming skills in C, MATLAB, Fortran, or Python. Basic undergraduate-level understanding of
+concepts in mathematics, physics, and chemistry.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall Only
+Units
+Min Units:                               Max Units:
+1                                                               1

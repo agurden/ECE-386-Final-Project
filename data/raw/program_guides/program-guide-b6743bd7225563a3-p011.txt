@@ -1,0 +1,46 @@
+ECE Undergraduate Handbook (2025-2026 Academic Year, Fall) (duke.app.box.com; applicability unverified) (PDF page 11)
+
+➢Five Liberal Arts Courses
+
+The Trinity College of Arts and Sciences changed its curriculum in the Fall of 2025, so Pratt has
+changed its policies on arts and sciences courses accordingly. The policy for students matriculating
+in Fall of 2025 (or after) is presented below. Students who matriculated before Fall of 2025 should
+consult the updated version of the previous handbook.
+
+Students in the Pratt School of Engineering who matriculated Fall 2025 and later are required
+to complete a minimum of 5 full-credit (1.0) courses from a set of categories that includes
+Creating & Engaging with Art (CE), Humanistic Inquiry (HI), Interpreting Institutions, Justice &
+Power (IJ), Social & Behavioral Analysis (SB), and Language (LG). More specifically:
+
+   • Students must take five courses that each carry at least one code of CE, HI, IJ, SB,
+     or LG and that do not otherwise count towards the requirements of their Pratt School of
+     Engineering major(s).
+   • Students must complete courses that cumulatively cover at least four of the five codes
+    (CE, HI, IJ, SB, LG).
+   • A Century Course that has two different codes may cover both of those codes, but
+        still only counts as one of the five required courses.
+   • All courses taken to fulfill the Liberal Arts requirement (courses or codes) must be satisfied
+    by taking courses post-matriculation.
+   • Any course taken to satisfy the Liberal Arts requirement must be taken on a graded
+      basis, unless the course is only offered on a mandatory Satisfactory/Unsatisfactory grading
+      basis. For courses only offered on an S/U grading basis, up to two such S/U-only courses may
+      contribute (course and/or code) to the Liberal Arts requirement.
+
+➢One Digital Computation Course
+
+All ECE students must take COMPSCI 201. Students coming to Duke with limited programming
+experience are also expected to take EGR 105. Students who place into COMPSCI 201 (e.g., by
+having COMPSCI AP credit) are not required to take EGR 105L. Either EGR 105L or COMPSCI
+201 must be taken by the end of the first year.
+
+➢One Engineering Design & Communication Course
+
+EGR 101L is required of all Pratt students in their first year. Students transferring to Pratt who
+did not take EGR 101L in their first year must take an additional 300-level or higher ECE course
+that is approved by the ECE DUS in lieu of EGR 101L.
+
+
+
+
+
+Duke ECE Undergraduate Handbook 2025-2026 v2.0 for Fall 2025 Matriculants and After     11

@@ -1,0 +1,12 @@
+2026-27 Undergraduate Bulletin: EGR121L - Engineering Innovation (PDF page 1178)
+
+EGR121L - Engineering Innovation
+Course Description
+Introduces first years to the process of team-based creative conceptualization, visualization prototyping, and product realization. Students use computer-aided
+design tools to create custom circuit boards and computer numerically controlled (CNC) machined components to produce prototype systems. Design concepts
+are introduced and supported through hands-on assignments.
+Grading Basis
+Graded
+Units
+Min Units:                               Max Units:
+1                                                               1

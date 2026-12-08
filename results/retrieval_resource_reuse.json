@@ -1,0 +1,52 @@
+{
+  "note": "Retrieval-only local CPU timings, cached model files in offline mode; no Gemma calls. First load includes imports/model/index setup. Not a 149.8-second end-to-end comparison.",
+  "sha256": {
+    "src/retrieve.py": "cf63ebb5ffaad4c4d99be8d8fd35417ed31a84ced64a13541dad6a1342d24ed5",
+    "src/answer.py": "1e7602f38a7790613fb9538e2ee296f0868fbd77ca60b5382f00e200f912e864",
+    "src/chat.py": "e1188598ca234eb53eeb4c5f5c771e17d674e9f74d2a38b4af7a3e6cd535dbc3",
+    "models/gemma3.json": "1cee119a581f4b4ab484dc38b744cea03138e1cc95f4bdb49d9385bb378d7516",
+    "data/indexes/embeddings.json": "6b31ecfca1d4df73a751a3ef89dd3a8dcee3562afa0a61bb84d866daaac446be",
+    "data/processed/chunks.jsonl": "070118708c647587067196f19ba57e24fdacb9cacbe7e09cef78205dd1047783"
+  },
+  "cases": [
+    {
+      "label": "first_load",
+      "question": "How do I sign up for free tutoring at Duke?",
+      "retrieval_seconds": 89.4746,
+      "chunk_ids": [
+        "arc-peer-education-signup:0000",
+        "arc-peer-education-signup:0003",
+        "arc-peer-education-signup:0006"
+      ],
+      "same_answer_model_messages_as_before": true
+    },
+    {
+      "label": "warm_different_question",
+      "question": "How can I reset my NetID password?",
+      "retrieval_seconds": 2.1839,
+      "chunk_ids": [
+        "campus-oit-help:0003",
+        "campus-oit-students:0000-t001",
+        "campus-oit-help:0001-t002"
+      ],
+      "same_answer_model_messages_as_before": true
+    },
+    {
+      "label": "warm_repeated_question",
+      "question": "How do I sign up for free tutoring at Duke?",
+      "retrieval_seconds": 2.1648,
+      "chunk_ids": [
+        "arc-peer-education-signup:0000",
+        "arc-peer-education-signup:0003",
+        "arc-peer-education-signup:0006"
+      ],
+      "same_answer_model_messages_as_before": true
+    }
+  ],
+  "resource_cache": {
+    "hits": 2,
+    "misses": 1,
+    "maxsize": 1,
+    "currsize": 1
+  }
+}

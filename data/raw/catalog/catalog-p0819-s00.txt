@@ -1,0 +1,15 @@
+2026-27 Undergraduate Bulletin: COMPSCI351 - Introduction to Computer Security (PDF page 819)
+
+COMPSCI351 - Introduction to Computer Security
+Course Description
+Principles of securing the creation, storage, and transmission of data and ensuring its integrity, confidentiality, and availability. Topics include access control
+and authentication in distributed systems; cryptography and cryptographic protocols (mainly key exchange protocols); user authentication; software
+vulnerabilities and software engineering to reduce vulnerabilities; firewalls and related technologies; technologies to support online privacy; and selected
+advanced topics. Prerequisite: Computer Science 210D or 250D and Computer Science 230, 231 or 232.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall and/or Spring
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

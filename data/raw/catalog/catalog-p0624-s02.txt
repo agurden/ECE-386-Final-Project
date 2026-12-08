@@ -1,0 +1,11 @@
+2026-27 Undergraduate Bulletin: CEE421L - Matrix Structural Analysis (PDF page 624)
+
+CEE421L - Matrix Structural Analysis
+Course Description
+Development of stiffness matrix methods from first principles. Superposition of loads and elements. Linear analysis by hand and computer of plane and space
+structures comprising one-dimensional truss and beam elements. Prerequisites: Engineering 201L and Mathematics 216.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall Only
+Units
+Min Units:                               Max Units:
+1                                                               1

@@ -1,0 +1,59 @@
+ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 30)
+
+Table A.5: ECE Major w/ COMPSCI Second Major (matric ≥Fall 2025)
+    Students are advised to consult with the Computer Science regarding major requirements.
+                                First Year
+  Fall Semester                                 Spring Semester
+ EGR 101L Engineering Design & Communication     ECE 110L Fundamentals of ECE
+ EGR 105L Computing for Engineers or            WRITING 120
+ COMPSCI 201 Data Structures & Algorithmsa
+ MATH 111L Introductory Calculus I            MATH 112L Introductory Calculus II
+ CHEM 101DL Core Concepts in Chemistryb         PHYSICS 151L Introductory Mechanicsc
+                      Sophomore Year
+  Fall Semester                                 Spring Semester
+ ECE 230L Intro. to Microelectronic Dev. and Ckts. or  ECE 280L Signals and Systems
+ ECE 280L Signals and Systems or               ECE 230L Intro. to Microelectronic Dev. and Circuits
+ COMPSCI 201 Data Structures and Algorithms      ECE 250D Computer Architecture
+   (if not already taken to replace EGR 105L)
+ MATH 218D-2 Matrices and Vectors            MATH 219 Multivariable Calculus
+  Liberal Arts Elective 1d                       PHYSICS 152L Intro Electricity, Magnetism, Opticsc
+                                                          Liberal Arts Elective 2d
+                            Junior Year
+  Fall Semester                                 Spring Semester
+ ECE 270DL Fields and Waves                 ECE Area Elective 1e
+ COMPSCI Sys. Electivef or Electiveg             COMPSCI Electiveg or Sys. Electivef
+ MATH 353 Ordinary & Partial Differential Equations    Statistics Electiveh
+  Liberal Arts Elective 3d                                 Liberal Arts Elective 4d
+                            Senior Year
+  Fall Semester                                 Spring Semester
+ ECE Area Elective 2e or ECE Electivei           ECE Electivei or ECE Area Elective 2e
+ ECE Area Elective 3e or ECE Design Electivej       ECE Design Electivej or ECE Area Elective 3e
+ ECE Extension Elective:                     COMPSCI Electiveg
+ COMPSCI 330 Design & Analysis of Algorithms
+ ECE Area Elective 4e or COMPSCI Electiveg       COMPSCI Electiveg or ECE Area Elective 4e
+  Liberal Arts Elective 5d
+
+
+
+
+
+ aStudents who place into COMPSCI 201 are not required to take EGR 105L.
+ bAP credit for CHEM 20 or 21 is also acceptable.
+ cSee Physics requirements on page 8.
+ dSee Liberal Arts requirements on page 8.
+ eSee ECE Approved Curricular Area Electives requirements on page 10 and Appendix C ECE Approved Curricular
+   Area Elective Courses starting on page 38 for a complete course listing.
+ fCOMPSCI Systems Elective: Selected from one of the approved systems elective courses (consult with Computer
+   Science for current list).
+ gCOMPSCI Elective: Any COMPSCI elective at the 200 level or above, except may not be an independent study
+   course. If a COMPSCI course is cross-listed in ECE, the course may satisfy both a COMPSCI elective requirement
+   and either an ECE Area Elective (if the ECE course is approved as one) or ECE Elective (if 300-level or higher).
+   The COMPSCI elective then becomes a Free Elective. Enrollment should be under the ECE course number.
+ hSee Statistics requirements on page 8 and Table D.3 on page 45 for a list of all currently approved statistics courses.
+ iECE Elective: Any ECE course at the 300 level or above.
+  jSee ECE Design Elective requirements on page 11 and Table D.1 on page 44 for a list of all currently approved
+   design elective courses.
+
+
+
+Duke ECE Undergraduate Handbook 2026-2027 v1.1 for Fall 2025 Matriculants and After     30

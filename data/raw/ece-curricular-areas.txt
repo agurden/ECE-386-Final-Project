@@ -1,0 +1,152 @@
+Duke ECE: Undergraduate Curricular Areas and Approved Area Courses
+
+Undergraduate Curricular Areas
+Add depth, focus and career preparation
+ECE majors must select a minimum of four upper-level courses from the departmental curricular areas.
+To provide depth, at least two of these courses must be selected from the same area. To provide breadth, courses from at least two different areas must be chosen.
+Curricular Area Benefits
+For students expecting to enter the engineering profession after graduation, a two-course or three-course sequence prepares the student for professional work in that area.
+For all students, including those expecting to enter fields such as medicine, law, or business management, these upper-level courses reinforce the broad relevance of the powerful problem-solving methodologies of engineering and illuminate enabling technologies for breathtaking applications of technology.
+Curricular Areas
+Important Notes
+Prerequisite courses are indicated by square brackets: […]
+Classes are up to date as of 10/19/2026
+Computer Engineering & Digital Systems
+This discipline is concerned with the operation and design of computers and computer-based systems. Although analog computers, in which electrical signals directly represent physical quantities, were historically important in the development of modern computers (and continue to be used in some systems), digital computers are today predominant and are the primary focus of the computer engineering effort in the Department of Electrical and Computer Engineering in the Pratt School. The Computer Engineering curriculum begins with a course in logic design that studies the binary language of digital systems, and the means for manipulating and storing ones and zeroes to accomplish useful functions. Students can then study computer architecture (how modern computers work, and how to design them), computer networking, VLSI chip design, and other advanced topics. Computer engineering interfaces strongly with many other areas of electrical engineering (electronics, electromagnetics, signal processing, and control theory) as well as with computer science.
+Courses
+ECE 350L Digital Systems (Sp) (C/L COMPSCI 350L) [ECE 250D & COMPSCI 201]
+ECE 351 Software Engineering (F, Sp) [ECE 250D & COMPSCI 201] (ECE 495/496 version before Fall of 2025 also counts)
+ECE 353 Intro to Operating Systems (F, Sp) (C/L COMPSCI 310) [ECE 250D or COMPSCI 250D]
+ECE 356 Computer Network Architecture (F) (C/L COMPSCI 356) [ECE 250D or COMPSCI 250D]
+ECE 459 Introduction to Embedded System (F) [ECE 330L or ECE 331L or ECE 350L]
+ECE 536 Synthesis & Verification of VLSI Systems (F) [ECE 350L]
+ECE 539 Full Custom VLSI Design (F) [ECE 350L and ECE 331L]
+ECE 552 Advanced Computer Architecture I (F) (C/L COMPSCI 550) [ECE 250D or COMPSCI 250D]
+ECE 553 Compiler Construction (Sp) (C/L COMPSCI 553) [ECE 250D or COMPSCI 250D]
+ECE 554 Fault-Tolerant and Testable Computer Systems (F) (C/L COMPSCI 554) [ECE 250D or COMPSCI 250D]
+ECE 557 Computer Architecture and Hardware Acceleration (F) (C/L COMPSCI 557) [(COMPSCI 250D/ECE 250 or COMPSCI 550/ECE 552) and (COMPSCI 350/ECE 350 or ECE 550)]
+ECE 558 Computer Networks and Distributed Systems (F) (C/L COMPSCI 514)
+ECE 560 Computer & Information Security (F) [COMPSCI 310/ECE 353]
+ECE 564 Mobile Application Development (F, Sp) [COMPSCI 307D or COMPSCI 308 or ECE 651]
+ECE 565 Performance Optimization and Parallelism (F) [ECE 250D and COMPSCI 310 and ECE 552]
+ECE 566 Enterprise Storage Architecture (F) [COMPSCI 310/ECE 353]
+ECE 567 Cyberphysical System Design (Sp) [ECE 350L and ECE 353/COMPSCI 310]
+ECE 590 Cross-Platform Mobile App. Programming (F24, F25) [CS 307D or CS 308 or ECE 651]
+ECE 652 Advanced Computer Architecture II (Sp) (C/L COMPSCI 650) [ECE 552 or COMPSCI 550]
+ECE 653 Human-Centered Computing (F) (C/L COMPSCI 653) [COMPSCI 307D or COMPSCI 308 or ECE 651]
+ECE 654 Edge Computing (Sp) (C/L COMPSCI 564) [ECE/CS 350L or ECE/CS 356 or CS 310/ECE 353]
+ECE 655L Full-Stack IoT Systems (C/L COMPSCI 655L) [ECE 250D or COMPSCI 250D] (ECE 495/496/590 version before Spring of 2025 also counts)
+ECE 657 Usable Security and Privacy (Sp) (C/L COMPSCI 586) [Recommended: COMPSCI 201]
+ECE 661 Computer Engineering Machine Learning and Deep Neural Networks (F) [CS 201]
+ECE 662 Machine Learning Acceleration & Neuromorphic Computing [ECE 250D or ECE 552]
+Dormant courses
+(count if previously taken; have not been offered recently)
+ECE 556 Wireless Networking and Mobile Computing (C/L COMPSCI 515) [ECE 356 or COMPSCI 310]
+ECE 561 Datacenter Architecture [ECE 250D or COMPSCI 250D]
+Formerly offered courses
+(count if previously taken; terminal semester given in parentheses)
+ECE 538 VLSI System Testing [ECE 350L] (S2026)
+ECE 555 Probability for Electrical and Computer Engineers (C/L COMPSCI 555) [MATH 216] (S2026)
+ECE 559 Advanced Digital System Design [co-req ECE 331L and pre-req 350L] (S2026)
+ECE 562 Energy-Efficient Computer Systems [ECE 250D or COMPSCI 250D] (F2025)
+ECE 611 Nanoscale and Molecular Scale Computing [ECE 350L and ECE 511] (F2025)
+ECE 663 Machine Learning in Adversarial Settings [ECE 580 or ECE 687D or COMPSCI 371]
+Signal Processing, Communications & Control Systems
+The disciplines concerned with representing, storing, interpreting, and transmitting information in systems of finite capacity in the presence of interference and noise; with extracting information from speech, image, video, radar, sonar, and medical data signals; and with using information, including feedback information comparing actual and desired system states, for controlling, shaping and stabilizing system performance in the presence of noise, delay, and inertia. Applications include telecommunications, intra- and inter-system communications, remote sensing, imaging, robotics, feed-back stabilized electronics, and the remote control of electro-mechanical systems, both large and small
+Courses
+ECE 381 Fundamentals of Digital Signal Processing (F) [ECE 280L]
+ECE 382L Linear Control Systems (F, Sp) (C/L ME 344L) [ECE 280L]
+ECE 383L Introduction to Robotics and Automation (F) (C/L ME 442L) [ECE 280L or ME 224L]
+ECE 386 Introduction to Applied Machine Learning (starting Fall 2026) (C/L COMPSCI 372) [COMPSCI 201]
+ECE 485 Digital Audio and Acoustic Signal Processing (Sp) [ECE 280L and statistics]
+ECE 495 Intro to Natural Language Processing (F24, F25) [MATH 218D-2 and (EGR 103L or EGR 105L or COMPSCI 201) and statistics]
+ECE 590 The Fourier Transform and Applications (S23, S25) [ECE 280L or ECE 270DL]
+ECE 661 Computer Engineering Machine Learning and Deep Neural Networks (F) [COMPSCI 201]
+ECE 682D Probabilistic Machine Learning (C/L STA 561) [(MATH 216 or MATH 218D-2) and (STA 250 or STA 611)]
+ECE 684 Natural Language Processing (F) [ECE 480 or ECE 580 or ECE 581 or ECE 682D]
+ECE 685D Introduction to Deep Learning (F) (C/L COMPSCI 675D) [ECE 580 or ECE 681 or ECE 682D/STA 561D/COMPSCI 571D]
+ECE 687D Theory & Algorithms for Machine Learning (F) (C/L COMPSCI 671D) [ECE 580 or ECE 681 or ECE 682D/STA 561D/COMPSCI 571D]
+Dormant courses
+(count if previously taken; have not been offered recently)
+ECE 480 Applied Probability for Statistical Learning [MATH 216 or MATH 218D-2, and statistics]
+ECE 483 Introduction to Digital Communication Systems [ECE 280L and statistics]
+ECE 488 Digital Image and Multidimensional Signal Processing [ECE 280L and statistics]
+ECE 580 Introduction to Machine Learning [(MATH 216 or MATH 218D-2) and COMPSCI 201 and ECE 480]
+ECE 588 Image and Video Processing [ECE 280L and (MATH 216 or MATH 218D-2) and statistics]
+ECE 681 Pattern Classification and Recognition Technology [ECE 280L and (MATH 216 or MATH 218D-2) and statistics]
+Formerly offered courses
+(count if previously taken; terminal semester given in parentheses)
+ECE 486 Wireless Communication Systems (F2025)
+Solid-State Devices & Integrated Circuits
+This area is concerned with the properties and manufacture of building-block devices (diodes, transistors, lasers) used in integrated circuits to build electronic and photonic systems. Example applications include: digital computer components (CPUs, RAM, GPUs), telecommunications equipment components (parts essential for cell phones, digital switches, wifi routers), and displays, which underlie a large array of consumer products (televisions, tablets, touch-screen systems). It also encompasses the burgeoning field of microelectromechanical, micromechanical and microfluidic devices made possible by the fabrication techniques underlying integrated circuit manufacture.
+Courses
+ECE 331L Fundamentals of Microelectronic Circuits (F, Sp) [ECE 230L]
+ECE 431 Power Electronic Circuits for Energy Conversion (Occasionally) (C/L ENERGYEGR 431/531) [ECE 230L or EGR 224L]
+ECE 461 Ocean Engineering (F) (C/L ENVIRON 461, ME 426) [ECE 230L or ECE 250D or ECE 270DL or ECE 280L]
+ECE 511 Foundations of Nanoscale Science and Technology (Sp) (C/L CHEM 611, NANOSCI 511) [PHYSICS 152L and CHEM 101DL]
+ECE 512 Emerging Nanoelectronic Devices (Sp) [ECE 230L]
+ECE 516 Thin-Film Photovoltaic Technology (Sp) (C/L ME 516) [Recommended: ECE 230L]
+ECE 524 Introduction to Solid State Physics [ECE 521 or PHYSICS 264L]
+ECE 526 Devices for Integrated Circuits (F) [ECE 230L]
+ECE 528 Nanoscale Integrated Circuit Chip Technology (Sp) [ECE 230L and CHEM 101DL]
+ECE 529 Digital Integrated Circuits (Sp) [ECE 331L]
+ECE 532 Analog Integrated Circuit Design (Sp) [ECE 330L or ECE 331L]
+ECE 539 Full Custom VLSI Design (F) [ECE 350L and ECE 331L]
+Dormant courses
+(count if previously taken; have not been offered recently)
+ECE 330L Microelectronic Devices [ECE 230L]
+ECE 527 Analog Integrated Circuits [ECE 526]
+Formerly offered courses
+(count if previously taken; terminal semester given in parentheses)
+ECE 538 VLSI System Testing [ECE 350L] (S2026)
+Engineering Physics
+Formerly “Electromagnetic Fields.”
+The discipline concerned with the underlying laws of nature (specifically those governing electromagnetic, optical, and quantum phenomena) and how those laws can be applied. Application areas for electromagnetics, optics, and quantum mechanics are extremely broad and include communication systems, radar, radio astronomy, transmission lines, waveguides, optical fibers, cameras, remote sensing, quantum-based communication encryption, and quantum computing.
+Courses
+ECE 340L Optics and Photonics (F) (C/L PHY 320L) [ECE 270DL]
+ECE 370D Intermediate Electromagnetic Theory (F) [ECE 270DL]
+ECE 420/520 (Grad) Introduction to Quantum Engineering (F) [ECE 270DL and ECE 280L and MATH 218D-2]
+ECE 521 Quantum Mechanics [MATH 216 or MATH 218D-2]
+ECE 522 Quantum Engineering with Atoms (Sp) [ECE 521 or PHYSICS 464] (course taught as ECE 590 S23 also counts)
+ECE 523 Quantum Computing (Sp) (C/L PHY 627) [ECE 521 or PHYSICS 464]
+ECE 524 Introduction to Solid State Physics [ECE 521 or PHYSICS 264L]
+ECE 541 Advanced Optics (C/L PHY 621) [ECE 340L]
+ECE 571 Electromagnetic Theory (alt F) [ECE 270DL]
+ECE 621 Quantum Error Correction (C/L PHY 628) [ECE 420 or ECE 520 or ECE 523]
+ECE 623 Quantum Information Theory (C/L PHY 623) [ECE 521 or PHYSICS 464 or (MATH 216 or MATH 218D-2)]
+Dormant courses
+(count if previously taken; have not been offered recently)
+ECE 542 Holography and Coherent Imaging [ECE 270DL]
+ECE 543 Statistical Optics [ECE 270DL]
+ECE 572 Electromagnetic Communication Systems (Sp) [ECE 270DL]
+ECE 573 Optical Communication Systems [ECE 270DL and ECE 280L]
+ECE 574 Waves in Matter (Sp) [ECE 270DL]
+ECE 575 Microwave Electronic Circuits (Sp) [ECE 270DL]
+ECE 577 Computational Electromagnetics (F) [ECE 270DL]
+Formerly offered courses
+(count if previously taken; terminal semester given in parentheses)
+None.
+Photonics
+The discipline concerned with the application of optical and optoelectronic technologies in information science. Photonic applications include information transmission on fiber and free space networks, data storage on disks and volume media, visible and infrared imaging systems, and displays. The Duke photonics program emphasizes hands-on experience with optical systems in communications, sensing, and display applications. Photonic engineering at Duke spans experiences as diverse as logical layer analysis of network protocols over fiber systems, analysis and testing of fiber dispersion, materials studies for optical memory, design of 3D microscopes for biomedical imaging, testing of liquid crystal materials and interfaces, analysis and construction of quantum dynamic systems, and explorations of laser-material and laser-tissue interactions.
+Courses
+ECE 340L Optics & Photonics (F) (C/L PHY 320L) [ECE 270DL]
+ECE 449 Sensors and Sensor Interface Design (Sp) [ECE core courses and one of (ECE 330L or ECE 331L or ECE 340L or ECE 350L)]
+ECE 523 Quantum Computing (alt Sp) (C/L PHY 627) [ECE 521 or PHYSICS 464]
+ECE 545 Foundations of Nanoelectronics and Nanophotonics (Sp) [ECE 230L and ECE 270DL]
+Dormant courses
+(count if previously taken; have not been offered recently)
+ECE 341L Solar Cells (Sp) [PHYSICS 152L or equivalent]
+ECE 546 Optoelectronic Devices for Optical Fiber Networks (F) [ECE 526]
+Formerly offered courses
+(count if previously taken; terminal semester given in parentheses)
+None.
+Undergraduate Contacts
+Maranda Burwell Profile Photo
+Maranda Burwell
+Assistant to the Director of Undergraduate Studies
+Michael Richard Gustafson Profile Photo
+Michael Richard Gustafson
+ECE Director of Undergraduate Studies, Associate Professor of the Practice
+Rabih Younes Profile Photo
+Rabih Younes
+Associate Director of Undergraduate Studies, Associate Professor of the Practice in the Department of ECE

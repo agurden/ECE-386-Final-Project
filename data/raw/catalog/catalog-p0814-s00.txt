@@ -1,0 +1,15 @@
+2026-27 Undergraduate Bulletin: COMPSCI320D - Numerical Data Analysis and Methods (PDF page 814)
+
+COMPSCI320D - Numerical Data Analysis and Methods
+Course Description
+This course introduces numerical analysis and methods that are fundamental and relevant to modern data analysis. The students will get familiar with (1) the
+basic concepts and methods for data fitting or matching with linear and nonlinear models of continuous variables, (2) the basic numerical solution approaches
+(direct or iterative) for model solutions (or model-based simulation) and their analysis in approximation and stability, and (3) get numerical computation
+experience.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall and/or Spring
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+QS - (QS) Quantitative Studies

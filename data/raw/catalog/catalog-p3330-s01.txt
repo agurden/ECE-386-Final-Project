@@ -1,0 +1,16 @@
+2026-27 Undergraduate Bulletin: STA221L - Regression Analysis: Theory and Applications (PDF page 3330)
+
+STA221L - Regression Analysis: Theory and Applications
+Course Description
+In depth study of regression modeling with emphasis on applications and theoretical underpinnings. Linear and logistic regression, analysis of variance, model
+diagnostics, and selection. Maximum likelihood and least squares estimation of regression parameters. Examples from a variety of fields. Prerequisite: Either
+any STA 100-level course or STA 230, 231, or 240L and MATH 216, 218, or 221. Recommended co-requisite: STA 230, 231, or 240L. Interested students
+with different backgrounds should seek instructor consent. This course is required for Statistical Science majors and students interested in taking STA 360.
+Students interested in an applied-only regression course should take STA 210.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall and/or Spring
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+R - (R) Research, QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

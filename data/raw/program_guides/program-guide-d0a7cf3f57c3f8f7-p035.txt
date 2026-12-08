@@ -1,0 +1,56 @@
+Download (cee.duke.edu; applicability unverified) (PDF page 35)
+
+CE Requirements
+
+BSE Common Core
+
+All CE majors must complete the BSE common core courses specified above.
+
+CE Intro
+
+All CE majors must take the following course
+
+CEE 132L     Engineering the Planet
+
+Substitution: CEE 132L may be replaced with an upper-level CEE course (1.0 unit) and CEE 205
+(0.5 unit), for a total of 1.5 units. If not taken in the first- or sophomore-year then CEE 132L
+must be replaced.
+
+CE Core
+
+All CE majors must take the following courses:
+
+Matriculation in Fall 2024, or later:
+EGR 101L     Engineering Design and Communication
+EGR 201L    Mechanics of Solids
+EGR 244L    Dynamics
+CEE 251L     Uncertainty, Design, and Optimization        (or CEE 201L, Spring 2023 or 2024)
+CEE 301L     Fluid Mechanics
+CEE 302L     Introduction to Soil Mechanics
+CEE 351      Engineering Economics, Risk, and Decision-Making       (or EGR 305, Fall 2023)
+
+
+EGR 101L: If EGR 101L is not taken in the first-year then it must be replaced with an upper-level
+CEE course.
+
+Matriculation prior to Fall 2024:
+EGR 101L     Engineering Design and Communication
+EGR 201L    Mechanics of Solids
+EGR 244L    Dynamics
+EGR 305      Engineering Systems Optimization and Economics                   (or CEE 351)
+CEE 201L     Uncertainty, Design, and Optimization                               (or CEE 251L)
+CEE 301L     Fluid Mechanics
+CEE 302L     Introduction to Soil Mechanics
+STA 130       Probability and Statistics in Engineering                     (see STA 130 note)
+
+EGR 101L: If EGR 101L is not taken in the first-year then it must be replaced with an upper-level
+CEE course.
+
+STA 130: The Statistics Department has opted to no longer offer STA 130 after Fall 2019.
+Further, MATH 238L will not be offered Spring 2025—and perhaps beyond. To complete this
+requirement take one of the following courses in lieu of STA 130:
+
+
+
+
+2025-26 Edition v1                                                               19

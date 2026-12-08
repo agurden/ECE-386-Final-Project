@@ -1,0 +1,16 @@
+2026-27 Undergraduate Bulletin: PHYSICS151L - Introductory Mechanics (PDF page 2621)
+
+PHYSICS151L - Introductory Mechanics
+Course Description
+The fundamentals of classic physics. Topics include: vectors, units, Newton's Laws, static equilibrium, motion in one and two dimensions, rotation,
+conservation of momentum, work and energy, gravity, simple and chaotic oscillations. Numerical methods used to solve problems in a workstation
+environment. Intended principally for non-physics majors in the physical sciences and engineering. Students planning a major in physics should enroll instead
+in Physics 161L, 162L in their first year. Closed to students having credit for Physics 141L or 161L. Prerequisites: Mathematics 21, 122, or equivalent;
+Mathematics 122 may be taken concurrently with Physics 151L.
+Grading Basis                                 Course Typically Offered
+Graded                                                                 Spring Only
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+NW - (NW) Investigating Natural World: A&S Curriculum, NS - (NS) Natural Sciences, QS - (QS) Quantitative Studies

@@ -1,0 +1,12 @@
+2026-27 Undergraduate Bulletin: ME321L - Mechanical Engineering Analysis for Design (PDF page 2336)
+
+ME321L - Mechanical Engineering Analysis for Design
+Course Description
+Calculation of 3D stresses, strains, and deflections encountered in mechanical designs. Types of problems include: curved beams, contact stresses, press/shrink
+fits, etc. Reliability and uncertainty analysis, failure theories, fatigue, and fracture mechanics. Computational methods of analysis, such as finite elements
+analysis are covered. Prerequisite: EGR 121L, 201L, 244L, and ME 221L.
+Grading Basis
+Graded
+Units
+Min Units:                               Max Units:
+1                                                               1

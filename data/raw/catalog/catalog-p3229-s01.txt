@@ -1,0 +1,16 @@
+2026-27 Undergraduate Bulletin: SOCIOL232 - Data Visualization for Social Science (PDF page 3229)
+
+SOCIOL232 - Data Visualization for Social Science
+Course Description
+This course introduces modern methods and tools for the visualization of social-scientific data. The course has a theoretical and practical element. We will
+explore the theory and history of efforts to visualize social data, and society more generally, examining the nature and politics of data generation and
+consumption, and about the implications of choosing to represent it in different ways. Practically, we will learn how to use R and related tools to produce
+insightful, beautiful, reproducible data visualizations.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall and/or Spring
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+STS - (STS) Science, Technology, and Society, SB - (SB) Social & Behavioral Analysis: A&S Curriculum, QS - (QS) Quantitative Studies, SS - (SS) Social
+Sciences

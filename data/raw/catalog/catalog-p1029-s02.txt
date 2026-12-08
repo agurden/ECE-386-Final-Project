@@ -1,0 +1,13 @@
+2026-27 Undergraduate Bulletin: ECE331L - Fundamentals of Microelectronic Circuits (PDF page 1029)
+
+ECE331L - Fundamentals of Microelectronic Circuits
+Course Description
+Analysis and design of electronic circuits in bipolar and MOS technologies, with emphasis on both large-signal and small-signal methods. Circuits for logic
+gates, latches, and memories. Single-stage and multistage amplifiers and op amps. Circuits with feedback, including stability and frequency response
+considerations. Analog and mixed analog/digital circuit applications. Extensive use of SPICE for circuit simulation. Prerequisite: Electrical and Computer
+Engineering 230L.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall and/or Spring
+Units
+Min Units:                               Max Units:
+1                                                               1

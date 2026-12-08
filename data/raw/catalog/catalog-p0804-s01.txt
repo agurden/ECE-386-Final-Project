@@ -1,0 +1,14 @@
+2026-27 Undergraduate Bulletin: COMPSCI230 - Discrete Math for Computer Science (PDF page 804)
+
+COMPSCI230 - Discrete Math for Computer Science
+Course Description
+Mathematical notations, logic, and proof; linear and matrix algebra; graphs, digraphs, trees, representations, and algorithms; counting, permutations,
+combinations, discrete probability, Markov models; advanced topics from algebraic structures, geometric structures, combinatorial optimization, number
+theory. Pre/corequisite: Computer Science 201. Not open to students who have taken CompSci 232.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall and/or Spring
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

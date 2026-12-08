@@ -1,0 +1,67 @@
+ECE Undergraduate Handbook (2024-2025 Academic Year, Fall) (duke.app.box.com; applicability unverified) (PDF page 24)
+
+Table A.5a
+
+   ECE Major with Energy Engineering Minor (ME 331L as Ext. Elec) (matric ≥ 2021)
+
+                                           First Year
+Fall Semester                                       Spring Semester
+EGR 101L Engineering Design & Communication       ECE 110L Fundamentals of ECE
+Math 111L Introductory Calculus I                    Math 112L Introductory Calculus II
+EGR 103L Computational Methods in Engineering or
+EGR 105L Computing for Engineers or CS 201 Data        Physics 151L Introductory Mechanics3
+Structures & Algorithms1
+Writing 101 / Chem 101DL Core Concepts in Chemistry2   Chem 101DL Core Concepts in Chemistry / Writing 101
+
+                              Sophomore Year
+Fall Semester                                       Spring Semester
+ECE 280L Signals and Systems                   ECE 230L
+COMPSCI 201 Data Structures and Algorithms (if not
+                                       ECE 250D / ECE 270DL
+already taken to replace EGR 103L or EGR 105L)
+Math 218D-2 Matrices and Vectors                    Math 219 Multivariable Calculus
+Physics 152L Intro Electricity, Magnetism, Optics3          Social Science or Humanities Elective 2
+Social Science or Humanities Elective 1
+
+                                     Junior Year
+Fall Semester                                       Spring Semester
+ECE 250D / ECE 270DL                       ECE Elective6
+ECE Concentration Elective 14                   ECE Concentration Elective 2
+Math 353 Ordinary & Partial Differential Equations          Statistics Elective7
+ECE Extension Elective5 [ME 331L Thermodynamics
+                                    ENRGYEGR Elective 2
+(ENRGYEGR Elective 1, C&E area)]
+Social Science or Humanities Elective 3                    Social Science or Humanities Elective 4
+
+                                      Senior Year
+Fall Semester                                       Spring Semester
+ECE Concentration Elective 3 or ECE Design Elective8    ECE Design Elective8 or ECE Concentration Elective 3
+ME 461 Energy Engineering and the Environment
+                                       ECE Concentration Elective 4
+(ENRGYEGR Core)
+ENRGYEGR Elective 3                      ENRGYEGR Elective 4
+Bass Connections 395 (0.5 cr., prereq for EGR 424L)     EGR 424L (ENRGYEGR capstone)
+Social Science or Humanities Elective 5
+
+       1.   Students who place into CompSci 201 are not required to take EGR 103L or EGR 105L.
+
+       2.  AP credit for Chem 20 or 21 is also acceptable.
+
+       3.   See also the Physics requirements.
+
+       4.  ECE Concentration Electives: Four courses selected from the set approved for the ECE program. Courses must be
+            selected from at least two areas, and at least two courses must be from the same area. See Appendix D: Approved ECE
+           Concentration Elective Areas and Courses for a complete course listing.
+       5.  ECE Extension Elective: ME 331L may be used to satisfy the ECE Extension Elective requirement.
+
+       6.  ECE Elective: Any ECE course at the 300 level or above.
+
+       7.   Statistics Elective selected from the list of approved Statistics electives, found in Appendix E.
+
+       8.   Approved ECE Design Elective: Approved Electrical & Computer Engineering Design Elective taken after meeting all
+          Math, Science, and ECE Core curriculum requirements. In addition, each approved design elective has one or more pre-
+            requisite upper-level ECE courses. The elected design course may not simultaneously also count as an ECE Concentration
+            Elective, ECE Extension Elective, or ECE Elective. See Appendix E for a list of all currently approved Design courses.
+
+
+ Version F24.2 10.25.2024                                                       24

@@ -1,0 +1,13 @@
+2026-27 Undergraduate Bulletin: MATH421 - Differential Geometry (PDF page 2329)
+
+MATH421 - Differential Geometry
+Course Description
+Geometry of curves and surfaces, the Serret-Frenet frame of a space curve, Gauss curvature, Cadazzi-Mainardi equations, the Gauss-Bonnet formula.
+Prerequisite: Mathematics 221 and one of 202, 212, or 222.
+Grading Basis                                 Course Typically Offered
+Graded                                                                 Spring Only
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

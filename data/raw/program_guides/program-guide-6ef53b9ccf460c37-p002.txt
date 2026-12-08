@@ -1,0 +1,48 @@
+ECE Undergraduate Handbook (2023-2024 Academic Year, Fall) (duke.app.box.com; applicability unverified) (PDF page 2)
+
+Highlights of Important Changes from the F22 Version
+
+   Added Sample Plan and Checksheet for ECE Major with Minor in Energy Engineering.
+    (F23)
+
+   Due to an administrative change in DukeHub, advisement reports for students pursing a
+    second major in Computer Science are now organized such that ECE major requirements
+    and Computer Science major requirements are tracked separately. Students pursuing a
+    second major in Computer Science are encouraged to track their progress toward completion
+    of each major separately using the ECE checklist and consulting with Computer Science
+    regarding their CompSci major requirements, rather than using the ECE-CS checklist
+    (which is still valid, but constrained). (S23)
+
+  ECE 684: Natural Language Processing has been approved as an elective for the
+    concentration in Machine Learning and has also been approved as a concentration elective
+     in Signal Processing, Communications, and Controls. (F22)
+
+  ECE 524: Introduction to Solid State Physics has been approved as a concentration elective
+     in Solid State Devices & Integrated Circuits and as a concentration elective in Engineering
+     Physics. (F22)
+
+
+
+           Other Recent Important Changes
+
+  ECE 365: Rainforest Engineering has been assigned a permanent number. (F22)
+
+  ECE 528: Nanoscale IC Chip Technology has had a title, prerequisite, and description
+    update. (F22)
+
+  ECE 656: Cryptography has been assigned a permanent number and is crosslisted with CS
+    582. (F22)
+
+  ECE 663: Machine Learning in Adversarial Settings has been assigned a permanent number
+    and has been approved as a concentration elective in Computer Engineering and Digital
+    Systems and has been approved as an elective for the concentration in Machine Learning.
+    (F22)
+
+  ECE 689: Advanced Topics in Deep Learning has been assigned a permanent number and
+    has been approved as an elective for the concentration in Machine Learning. (F22)
+
+
+
+
+
+Version F23 10.25.2023                                                          2

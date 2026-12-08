@@ -1,0 +1,14 @@
+2026-27 Undergraduate Bulletin: MATH453 - Introduction to Partial Differential Equations (PDF page 2330)
+
+MATH453 - Introduction to Partial Differential Equations
+Course Description
+Heat, wave, and potential equations: scientific context, derivation, techniques of solution, and qualitative properties. Topics to include Fourier series and
+transforms, eigenvalue problems, maximum principles, Green's functions, and characteristics. Intended primarily for mathematics majors and those with
+similar backgrounds. Prerequisite: Mathematics 353 or 356 or consent of instructor.
+Grading Basis                                 Course Typically Offered
+Graded                                                                 Spring Only
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

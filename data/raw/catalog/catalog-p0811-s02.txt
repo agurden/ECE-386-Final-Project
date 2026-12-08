@@ -1,0 +1,12 @@
+2026-27 Undergraduate Bulletin: COMPSCI307D - Software Design and Implementation (PDF page 811)
+
+COMPSCI307D - Software Design and Implementation
+Course Description
+Techniques for design and construction of reliable, maintainable and useful software systems development in teams. Programming paradigms and tools for
+small to medium projects: revision control, GUI, software engineering, testing, documentation. Prerequisite: COMPSCI 201 and (COMPSCI 210 or 250). Not
+open to students who have taken COMPSCI 308.
+Grading Basis                                 Course Typically Offered
+Graded                                                                 Spring Only
+Units
+Min Units:                               Max Units:
+1                                                               1

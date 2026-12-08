@@ -1,0 +1,51 @@
+ECE Undergraduate Handbook (2025-2026 Academic Year, Fall) (duke.app.box.com; applicability unverified) (PDF page 10)
+
+➢Two Physics Courses
+
+Engineering students must take at least one physics course post-matriculation. Students with no
+AP credit will take the following:
+
+   • PHYSICS 151L + PHYSICS 152L
+
+Students with a 4 or 5 on the AP Physics C exam(s) earn Physics 25-Mechanics; and/or Physics
+26-Electricity & Magnetism. The following options are available:
+
+   • No AP credit or AP<4: PHYSICS 151L and PHYSICS 152L
+   • PHYSICS 25 (AP≥4 on Physics C Mech) only: PHYSICS 152L
+   • PHYSICS 26 (AP≥4 on Physics C E&M) only: PHYSICS 151L
+   • PHYSICS 25 and PHYSICS 26: A Physics course at Duke (see below)
+
+If you have AP credit for PHYSICS 25 and PHYSICS 26, choose one of the following options as
+your physics course post-matriculation:
+
+   •  If you are interested in a second major or a minor in physics, it is suggested that you follow
+     the recommendations for potential physics majors at the Physics Department Introductory
+     Course Placement for Majors/Minors website.
+   •  If you are not planning a second major or a minor in physics, and you have credit for multi-
+      variable calculus, it is suggested that you take PHYSICS 264L: Optics & Modern Physics.
+   •  If you do not have credit for multivariable calculus and are not planning a second major or
+     minor in physics, we recommend that you take one of the following:
+     ◦PHYSICS 152L, or
+     ◦an Intermediate Core Physics course, selected from: PHYSICS 361, 362D, 363, 464, or
+           513, or
+     ◦a Gateway Core Physics course, selected from: PHYSICS 305, 320L, 380, or 414
+
+Further notes on physics requirement:
+
+   • You do not have the option of taking PHYSICS 151L and then using AP for PHYSICS
+     26–unless the only AP Physics credit you have is for PHYSICS 26.
+   •  If you enroll in a course that uses AP Physics as a prerequisite, you are then unable to take the
+   AP equivalent course as your one physics class post-matriculation. For example, if you enroll
+      in a course that uses PHYSICS 26 AP as a prerequisite, you can no longer take PHYSICS
+     152L as your one physics post-matriculation after that particular semester.
+
+➢One Mathematics or Natural Science Elective
+
+All ECE majors must satisfy this elective with a course on statistics and/or probability.  The
+approved options can be found in Table D.3.
+
+
+
+
+
+Duke ECE Undergraduate Handbook 2025-2026 v2.0 for Fall 2025 Matriculants and After     10

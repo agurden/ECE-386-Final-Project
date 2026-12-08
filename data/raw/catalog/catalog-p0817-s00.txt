@@ -1,0 +1,16 @@
+2026-27 Undergraduate Bulletin: COMPSCI342 - Technical and Social Analysis of Information and the Internet (PDF page 817)
+
+COMPSCI342 - Technical and Social Analysis of Information and the Internet
+Course Description
+The development of technical and social standards governing the Internet and information technology in general. The role of software as it relates to law,
+patents, intellectual property, and IETF (Internet Engineering Task Force) standards. Written analysis of issues from a technical perspective with an emphasis
+on the role of software and on how standards relate to social and ethical issues. Current events as a driver for writing in traditional and online formats related
+to technology and policy. Open only to students with declared Computer Science major. Prerequisite: Computer Science 201.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall and/or Spring
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+EI - (EI) Ethical Inquiry, R - (R) Research, W - (W) Writing, SB - (SB) Social & Behavioral Analysis: A&S Curriculum, WR - (WR) Writing: A&S
+Curriculum, SS - (SS) Social Sciences

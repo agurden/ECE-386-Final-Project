@@ -1,0 +1,14 @@
+2026-27 Undergraduate Bulletin: STA402L - Bayesian Statistical Modeling and Data Analysis (PDF page 3339)
+
+STA402L - Bayesian Statistical Modeling and Data Analysis
+Course Description
+Principles of data analysis and advanced statistical modeling. Bayesian inference, prior and posterior distributions. Linear, multivariate, and multi-level
+models. Model checking and selection. Stochastic simulation by Markov Chain Monte Carlo. Prerequisites: Regression (STA 221L) and Statistical Inference
+(STA 332). Not open to students with credit for STA 360L, STA 602L, or STA 702L.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall and/or Spring
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

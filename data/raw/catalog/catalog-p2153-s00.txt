@@ -1,0 +1,18 @@
+2026-27 Undergraduate Bulletin: LINGUIST399 - Computational Approaches to Human Language (PDF page 2153)
+
+LINGUIST399 - Computational Approaches to Human Language
+Course Description
+Natural Language Processing (NLP) has emerged as the cornerstone of generative artificial intelligence, bringing attention to a once niche domain. NLP
+applications are everywhere because language is everywhere. In this course we will explore and discuss a range of techniques designed to help machines
+perform tasks involving human language. This course follows the evolution of NLP from statistical approaches to deep learning based NLP, including a focus
+on large language transformer models. We will discuss modern developments and trends in NLP and LLMs. Students will learn about real world applications
+of NLP technologies and the complexities, ethics, and challenges faced in deploying them in enterprise scenarios.
+Grading Basis                                 Course Typically Offered
+Graded                                                                 Spring Only
+Units
+Min Units:                               Max Units:
+1                                                               1
+Crosslisted Courses
+COMPSCI376 COMP APP TO HUMAN LANGUAGE
+General Education Curriculum Codes
+QC - (QC) Quant & Comp Reasoning: A&S Curriculum, SB - (SB) Social & Behavioral Analysis: A&S Curriculum, QS - (QS) Quantitative Studies

@@ -1,0 +1,50 @@
+Download Decision Sciences Certificate Founding Document (decisionsciences.trinity.duke.edu; applicability unverified) (PDF page 2)
+
+•  The faculty teaching in Neuroscience have a strong research presence in the biological basis of
+        decision making in both neuroscience and genetics, but the major offers minimal coursework
+       with a decision-­‐making focus. Its curriculum does not provide coursework training that could
+      complement the research training its students can receive in a laboratory setting.
+    •  Computer Science offers a number of courses that teach relevant techniques, but few of these
+       courses focus on human decision-­‐making and observational data.
+
+Thus, the certificate we propose is a naturally complementary experience for these students and many
+others (e.g., those doing research on disorders of decision making like addiction). The proposed
+certificate will enhance their experiences considerably by linking their applied research experiences to a
+focused curricular background.
+
+Curriculum1
+
+The goal of the curriculum is to provide a shared methodological and substantive framework that will
+allow students to participate in the interdisciplinary study of decision making. Our expectation, though,
+is that students will arrive from and return to different departments and conduct research in their home
+departments. The cohorts produced by the certificate will provide these students with support and
+criticism from a variety of perspectives, however, and the hope is that this will result in stronger student
+research.
+
+Prerequisites (the number of courses depends on AP credit / QS requirements)@:
+Math foundations: Math 112L or 122L (Calculus)^
+Stat 230 or Stat 111 or Stat 130 or Stat 101 (intro probability)#
+@ These courses count as general curriculum QS courses and thus are not an additional burden.
+^ Students may substitute AP credit for this course; see http://www.math.duke.edu/first_year/placement.html.
+# If students wish to do more advanced coursework in the Statistics dept., they should take Stat 230 for probability.
+
+Students should complete these prerequisites during their first year of study at Duke.
+
+Gateway to the Certificate, Fundamentals of Decision Science (1 course): This will be a team-­‐taught,
+question-­‐driven introduction to the certificate. This will be a hands-­‐on course and problem-­‐focused
+course designed to connect students to research as early as possible. Because of this, the substantive
+topics will change from semester to semester due to changing faculty interests. This course will typically
+be taken in the Fall semester of the sophomore year.
+
+Methods Foundations (4 courses): Students are expected to take each the following coursework in
+methods. The goal of this coursework is two-­‐fold. First, students will be exposed to the core classes in
+applied modeling and neuroscience. Each of these courses has a high payoff without lengthy
+prerequisites. Second, by combining skills, students will be able to engage more readily in
+interdisciplinary work. Students should complete these courses during their first five semesters at Duke
+and in general, more advanced classes may be used as substitutes for the classes listed here (with
+advance permission of the certificate director).
+
+
+
+1 Per existing rules, only two courses may count toward both the certificate and any other major, minor, or
+certificate.

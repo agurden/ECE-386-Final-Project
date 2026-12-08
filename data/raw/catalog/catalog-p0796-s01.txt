@@ -1,0 +1,17 @@
+2026-27 Undergraduate Bulletin: COMPSCI102L - Interdisciplinary Introduction to Computer Science (PDF page 796)
+
+COMPSCI102L - Interdisciplinary Introduction to Computer Science
+Course Description
+Introduction to the practices and principles of computer science and programming and their impact on and potential to change the world motivated by
+problems drawn from natural science, social science, engineering, and humanities. Programming using Python, appropriate libraries, and APIs to process,
+analyze, and visualize data. Design, implementation, and analysis emphasizing abstraction, encapsulation, and problem decomposition. No previous
+programming experience required.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall Only
+Units
+Min Units:                               Max Units:
+1                                                               1
+Crosslisted Courses
+NEUROSCI104L INTERDISCIPLINARY COMPUTING
+General Education Curriculum Codes
+(QS) Quantitative Studies

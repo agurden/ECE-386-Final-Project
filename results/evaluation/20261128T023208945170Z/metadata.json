@@ -1,0 +1,26 @@
+{
+  "created_at": "2026-11-28T02:32:08.953108+00:00",
+  "split": "development",
+  "top_k": 3,
+  "config": {
+    "model": "gemma3:4b",
+    "base_url": "http://127.0.0.1:11434",
+    "timeout_seconds": 600,
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 4096,
+      "num_predict": 384
+    }
+  },
+  "sha256": {
+    "C:\\Users\\agurd\\OneDrive\\Documents\\ChatGPT\\ECE 386 Final Project\\evaluation\\questions.json": "be5d8378e60cbc4f7a2d1d5df4c0c57259870f551a04b5495b8cb5edca103513",
+    "models\\gemma3.json": "77bf5460b205c18c6fa537643c0b6cd250dafda243d8f51633f897ed354d0db1",
+    "data\\sources.json": "4606933a827ae1da8eb75e9a769c835cf70cc2902370c34b71e8ff055128c458",
+    "data\\processed\\chunks.jsonl": "ecb645e2b59938b8fd46765e774435b2bb07ae9a6cab22e2e281d5a3193468d2",
+    "data\\indexes\\embeddings.json": "b284e44092fb18996a695de078c0ea70a47df317435773f37b9b14e501ed0192",
+    "src\\answer.py": "a50924d9ba0b0dab76a37b3ea3dde8e89a5c36b7ff68a9ee621be0be2c3af698",
+    "src\\retrieve.py": "9c3d2d948d598ee7147a9c9b43cc3fdb4bfd27865bde1d4c6550404563d3aada",
+    "src\\scope.py": "00848c2bb8b1a3659825f277e032472e5f3caa305d01c7f1623df3470de3f31c"
+  }
+}

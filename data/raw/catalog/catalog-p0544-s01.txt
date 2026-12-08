@@ -1,0 +1,18 @@
+2026-27 Undergraduate Bulletin: BIOLOGY218 - Biological Clocks: How Organisms Keep Time (PDF page 544)
+
+BIOLOGY218 - Biological Clocks: How Organisms Keep Time
+Course Description
+From sleep/wake cycles to flower openings to cell division and malaria infections, all organisms and cells display rhythmic behaviors. The course will focus
+on genetic and molecular networks that comprise clocks regulating cell division and circadian rhythms. Quantitative aspects of clock networks will be
+examined from the perspective of data analysis and dynamical systems models. Class will include lectures, primary literature readings, and in-class projects.
+Previously offered as Math 183. Recommended prerequisite: Math 112L or equivalent, and Biology 20, 21, 201L, or 203L.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall Only
+Units
+Min Units:                               Max Units:
+1                                                               1
+Crosslisted Courses
+MATH270 BIOLOGICAL CLOCKS
+General Education Curriculum Codes
+NW - (NW) Investigating Natural World: A&S Curriculum, QC - (QC) Quant & Comp Reasoning: A&S Curriculum, NS - (NS) Natural Sciences, QS - (QS)
+Quantitative Studies

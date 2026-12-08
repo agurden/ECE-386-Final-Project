@@ -1,0 +1,12 @@
+{
+  "question": "What courses are still missing for my ECE degree?",
+  "answer": "I don't have enough information in the available sources to answer that question.",
+  "status": "insufficient_evidence",
+  "reason": "private_record_unavailable",
+  "sources": [],
+  "retrieved_chunks": [],
+  "retrieved_passages": [],
+  "model": "gemma3:4b",
+  "generation_seconds": 0,
+  "total_seconds": 0.0
+}

@@ -1,0 +1,28 @@
+{
+  "evaluation_mode": "deterministic_source_rendering",
+  "config": {
+    "model": "gemma3:4b",
+    "base_url": "http://127.0.0.1:11434",
+    "timeout_seconds": 600,
+    "structured_pilot": true,
+    "structured_output": "render",
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 4096,
+      "num_predict": 1024
+    }
+  },
+  "note": "Seven existing development questions; historical baseline and structured-RAG arms reused. No new model inference.",
+  "sha256": {
+    "results\\evaluation\\structured-pilot-final\\answers.json": "20e18a5cf2bc743f3b7746ef64bce228479fbbf58ef30384ab7ab2196fa8d98b",
+    "models\\gemma3.json": "e288677723087ab56c6accd45942b4b2b4c878434ca05e545ccf38d16a2cb1db",
+    "data\\structured\\pilot.json": "62a8e7139598f835c09753a20da0f22a70154d9c4f751c68585a405a256a80e6",
+    "data\\structured_pilot_seeds.json": "0cd52d7de44c7b5cfa1365a518ce502b95eccd1a1f437fd8277f9e1d57ee5f77",
+    "evaluation\\structured_pilot_questions.json": "930b11870ed7bea15b2e8966935ecc032c1d90a546b65466d9eb1b7fb6ca526a",
+    "src\\answer.py": "5cde3b3a6b8c20193cd6064eebe0d97ffd7d7b73396aa23959fac2130efbd190",
+    "src\\structured.py": "e8a1a1d00077c7f234fa9e4f31b9720dc1c9db57c5dc8423417f865ee3890fe1",
+    "src\\render_rules.py": "5291363cdd25283c68f09488b0f60896c2f1a7d80818ac21b4e2137cfd7a09ce",
+    "C:\\Users\\agurd\\OneDrive\\Documents\\ChatGPT\\ECE 386 Final Project\\src\\check_rendered.py": "1ab818d25bad7ae8537299713a628570c73d8817940a0673dde05e95890caf67"
+  }
+}

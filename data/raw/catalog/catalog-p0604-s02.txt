@@ -1,0 +1,13 @@
+2026-27 Undergraduate Bulletin: BME436L - Biophotonic Instrumentation (DR) (PDF page 604)
+
+BME436L - Biophotonic Instrumentation (DR)
+Course Description
+Design of optical instruments for biomedical applications. Section I focuses on basic optics theory and laboratory practice. Section II focuses on deeper
+understanding of selected biophotonic instruments, including laboratory work. Section III comprises the design component of the course. Student teams are
+presented with a design challenge and work through the steps of engineering design, culminating in building a prototype solution. Lecture topics include
+engineering design, intellectual property protection, engineering ethics, and safety. Prerequisite: BME 354L; senior standing.
+Grading Basis                                 Course Typically Offered
+Graded                                                                 Spring Only
+Units
+Min Units:                               Max Units:
+1                                                               1

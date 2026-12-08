@@ -1,0 +1,64 @@
+{
+  "answer": "You should use the ECE Undergraduate Handbook (2026-2027 Academic Year, Fall) [1].",
+  "status": "answered",
+  "sources": [
+    {
+      "citation": 1,
+      "score": 0.841325919388539,
+      "chunk_id": "ece-duke-ece-ugrad-handbook-newest-p001:0000",
+      "source_id": "ece-duke-ece-ugrad-handbook-newest-p001",
+      "title": "ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 1)",
+      "url": "https://ece.duke.edu/students/bse-degree-planning/",
+      "accessed_at": "2026-11-27",
+      "text": "ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 1) Undergraduate Program Handbook For Students Matriculating Fall 2025 or Later v1.1 Academic Year 2026–2027 Published 10/19/2026 The handbook is updated at least once per year. Students and faculty should always use the latest version of the handbook. Students matriculating Summer 2025 or earlier should use the updated version of the Undergraduate Program Handbook for Students Matriculating Summer 2025 or Before.",
+      "academic_year": "2026-2027",
+      "pdf_url": "https://duke.box.com/v/Duke-ECE-ugrad-handbook-newest",
+      "pdf_page": 1,
+      "cohort": "Students matriculating Fall 2025 or later"
+    }
+  ],
+  "model": "gemma3:4b",
+  "generation_seconds": 2.3056973,
+  "question": "I matriculated in Fall 2026. Which ECE undergraduate handbook should I use?",
+  "retrieved_chunks": [
+    "ece-duke-ece-ugrad-handbook-newest-p001:0000",
+    "ece-degree-planning:0008",
+    "ece-degree-planning:0009"
+  ],
+  "retrieved_passages": [
+    {
+      "score": 0.841325919388539,
+      "chunk_id": "ece-duke-ece-ugrad-handbook-newest-p001:0000",
+      "source_id": "ece-duke-ece-ugrad-handbook-newest-p001",
+      "title": "ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 1)",
+      "url": "https://ece.duke.edu/students/bse-degree-planning/",
+      "accessed_at": "2026-11-27",
+      "text": "ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 1) Undergraduate Program Handbook For Students Matriculating Fall 2025 or Later v1.1 Academic Year 2026–2027 Published 10/19/2026 The handbook is updated at least once per year. Students and faculty should always use the latest version of the handbook. Students matriculating Summer 2025 or earlier should use the updated version of the Undergraduate Program Handbook for Students Matriculating Summer 2025 or Before.",
+      "academic_year": "2026-2027",
+      "pdf_url": "https://duke.box.com/v/Duke-ECE-ugrad-handbook-newest",
+      "pdf_page": 1,
+      "cohort": "Students matriculating Fall 2025 or later"
+    },
+    {
+      "score": 0.7753632818352938,
+      "chunk_id": "ece-degree-planning:0008",
+      "source_id": "ece-degree-planning",
+      "title": "Duke ECE: BSE Degree Planning, Handbooks and Checksheets",
+      "url": "https://ece.duke.edu/students/bse-degree-planning/",
+      "accessed_at": "2026-11-27",
+      "text": "of four years and a Master’s degree at the end of a fifth year. Interested students should work with the Director of Undergraduate Studies and the Director of Graduate Studies to develop an appropriate academic plan. More about 4+1 » 2021-2026 Handbook Archives Students matriculating Fall of 2025 or after: Fall 2026: ECE Undergraduate Handbook (2026-2027 Academic Year, Fall) Fall 2025: ECE Undergraduate Handbook (2025-2026 Academic Year, Fall) Students matriculating Summer of 2025 or earlier: Fall 2026: ECE Undergraduate Handbook (2026-2027 Academic Year, Fall) for students matriculating Summer 2025 or Earlier (TBA) Fall 2025: ECE Undergraduate Handbook (2025-2026 Academic Year, Fall) for students matriculating Summer 2025 or Earlier Fall 2024: ECE Undergraduate Handbook (2024-2025 Academic Year, Fall) Fall 2023: ECE",
+      "scope_note": "ECE requirements, sample plans, and document links. Distinguish Fall 2025 onward from Summer 2025 and earlier matriculants; sample plans are illustrative."
+    },
+    {
+      "score": 0.7312039306038811,
+      "chunk_id": "ece-degree-planning:0009",
+      "source_id": "ece-degree-planning",
+      "title": "Duke ECE: BSE Degree Planning, Handbooks and Checksheets",
+      "url": "https://ece.duke.edu/students/bse-degree-planning/",
+      "accessed_at": "2026-11-27",
+      "text": "Handbook (2025-2026 Academic Year, Fall) for students matriculating Summer 2025 or Earlier Fall 2024: ECE Undergraduate Handbook (2024-2025 Academic Year, Fall) Fall 2023: ECE Undergraduate Handbook (2023-2024 Academic Year, Fall) Fall 2022: ECE Undergraduate Handbook (2022-2023 Academic Year, Fall) Fall 2021: ECE Undergraduate Handbook (2021-2022 Academic Year, Fall) Undergraduate Contacts Maranda Burwell Profile Photo Maranda Burwell Assistant to the Director of Undergraduate Studies Michael Richard Gustafson Profile Photo Michael Richard Gustafson ECE Director of Undergraduate Studies, Associate Professor of the Practice Rabih Younes Profile Photo Rabih Younes Associate Director of Undergraduate Studies, Associate Professor of the Practice in the Department of ECE",
+      "scope_note": "ECE requirements, sample plans, and document links. Distinguish Fall 2025 onward from Summer 2025 and earlier matriculants; sample plans are illustrative."
+    }
+  ],
+  "total_seconds": 22.762
+}

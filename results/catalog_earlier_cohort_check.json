@@ -1,0 +1,65 @@
+{
+  "answer": "You should use the Handbook Fall 2025 matriculants and later [2].",
+  "status": "answered",
+  "sources": [
+    {
+      "citation": 2,
+      "score": 0.746886054582225,
+      "chunk_id": "ece-duke-ece-ugrad-handbook-newest-p042:0003",
+      "source_id": "ece-duke-ece-ugrad-handbook-newest-p042",
+      "title": "ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 42)",
+      "url": "https://ece.duke.edu/students/bse-degree-planning/",
+      "accessed_at": "2026-11-27",
+      "text": "[ECE 270DL] • Formerly offered courses (count if previously taken; terminal semester given in parentheses) ◦None. Duke ECE Undergraduate Handbook 2026-2027 v1.1 for Fall 2025 Matriculants and After 42",
+      "academic_year": "2026-2027",
+      "pdf_url": "https://duke.box.com/v/Duke-ECE-ugrad-handbook-newest",
+      "pdf_page": 42,
+      "cohort": "Students matriculating Fall 2025 or later"
+    }
+  ],
+  "model": "gemma3:4b",
+  "generation_seconds": 2.0881827,
+  "question": "I started Duke in Fall 2024. Which ECE undergraduate handbook should I use?",
+  "retrieved_chunks": [
+    "program-guide-6d3742aed2b7160c:0001",
+    "ece-duke-ece-ugrad-handbook-newest-p042:0003",
+    "ece-degree-planning:0000"
+  ],
+  "retrieved_passages": [
+    {
+      "score": 0.7538766368277035,
+      "chunk_id": "program-guide-6d3742aed2b7160c:0001",
+      "source_id": "program-guide-6d3742aed2b7160c",
+      "title": "Undergraduate Degree (ece.duke.edu; applicability unverified)",
+      "url": "https://ece.duke.edu/academics/undergrad/",
+      "accessed_at": "2026-11-27",
+      "text": "Abounds Customize your degree to your interests. Options include: Approved Curricular Areas Transcriptable Concentrations Independent Study 4+1: Bachelor’s & Master’s Program Duke ECE Undergraduate Handbook Starting in Fall of 2025 there are two different handbooks! If you started your undergraduate career in Summer of 2025 or before, please use the left button. If you started in Fall of 2025 or after, use the right button. Last update: October 15, 2025 Download Handbook Summer 2025 matriculants and earlier Download Handbook Fall 2025 matriculants and later Undergraduate Contacts Maranda Burwell Profile Photo Maranda Burwell Assistant to the Director of Undergraduate Studies Michael Richard Gustafson Profile Photo Michael Richard Gustafson ECE Director of Undergraduate Studies, Associate Professor of the Practice Rabih Younes Profile",
+      "cohort": "Not manually verified; do not assume current cohort applicability",
+      "scope_note": "Departmental source; edition and entry-year applicability not yet manually verified. Preserve school, degree, and cohort distinctions."
+    },
+    {
+      "score": 0.746886054582225,
+      "chunk_id": "ece-duke-ece-ugrad-handbook-newest-p042:0003",
+      "source_id": "ece-duke-ece-ugrad-handbook-newest-p042",
+      "title": "ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 42)",
+      "url": "https://ece.duke.edu/students/bse-degree-planning/",
+      "accessed_at": "2026-11-27",
+      "text": "[ECE 270DL] • Formerly offered courses (count if previously taken; terminal semester given in parentheses) ◦None. Duke ECE Undergraduate Handbook 2026-2027 v1.1 for Fall 2025 Matriculants and After 42",
+      "academic_year": "2026-2027",
+      "pdf_url": "https://duke.box.com/v/Duke-ECE-ugrad-handbook-newest",
+      "pdf_page": 42,
+      "cohort": "Students matriculating Fall 2025 or later"
+    },
+    {
+      "score": 0.7355290911180186,
+      "chunk_id": "ece-degree-planning:0000",
+      "source_id": "ece-degree-planning",
+      "title": "Duke ECE: BSE Degree Planning, Handbooks and Checksheets",
+      "url": "https://ece.duke.edu/students/bse-degree-planning/",
+      "accessed_at": "2026-11-27",
+      "text": "Duke ECE: BSE Degree Planning, Handbooks and Checksheets BSE Degree Planning In the handbook, Duke ECE undergraduate students will find typical course sequences that outline the degree requirements semester by semester. More checksheets and degree flowcharts may be found below along with archived copies of the Undergraduate Handbook. Other useful pages include: Approved Curricular Area Courses Senior Design Independent Study / Graduation with Distinction Students contemplating second majors or other special goals should carefully choose courses that meet the minimum ECE requirements and the academic and scheduling requirements for any special goals. Questions about prerequisites, AP/IPC Credits, and course sequencing should be discussed with the student’s academic advisor, the ECE Director of Undergraduate Studies, or the student’s academic dean. Download",
+      "scope_note": "ECE requirements, sample plans, and document links. Distinguish Fall 2025 onward from Summer 2025 and earlier matriculants; sample plans are illustrative."
+    }
+  ],
+  "total_seconds": 30.733
+}

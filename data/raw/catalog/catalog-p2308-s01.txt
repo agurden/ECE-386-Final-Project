@@ -1,0 +1,14 @@
+2026-27 Undergraduate Bulletin: MATH202D - Multivariable Calculus for Economics (PDF page 2308)
+
+MATH202D - Multivariable Calculus for Economics
+Course Description
+Gaussian elimination, matrix algebra, determinants, linear independence. Calculus of several variables, chain rule, implicit differentiation. Optimization, first
+order conditions, Lagrange multipliers. Integration of functions of several variables. Prerequisite: Mathematics 22, 112L, 122, or 122L. Not open to students
+who have taken Mathematics 212, 216, 218D-1, 218D-2, 219, 221, or 222.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall and/or Spring
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

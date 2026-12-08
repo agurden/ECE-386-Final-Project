@@ -1,0 +1,16 @@
+2026-27 Undergraduate Bulletin: STA323L - Statistical Computing (PDF page 3335)
+
+STA323L - Statistical Computing
+Course Description
+A practical introduction to statistical programming focusing on the R programming language. Students will engage with the programming challenges inherent
+in the various stages of modern statistical analyses, including everything from data collection/aggregation/cleaning to visualization and exploratory analysis to
+statistical model building and evaluation. This course places an emphasis on modern approaches/best practices for programming, including source control,
+collaborative coding, literate and reproducible programming, and distributed and multicore computing. Prerequisite: STA 198CNL, 198L, 199CCL, 199L, or
+an STA course 200-level and above.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall and/or Spring
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+R - (R) Research, QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

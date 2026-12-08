@@ -1,0 +1,49 @@
+ECE Undergraduate Handbook (2025-2026 Academic Year, Fall) (duke.app.box.com; applicability unverified) (PDF page 25)
+
+Sample Programs of Study
+Appendix A
+               (Fall 2025 Matriculants and After)
+Notes:
+
+   • The sample programs below assume zero prematirculation or placement credits.  Students,
+      especially those entering with some college credits, can rearrange courses so long as prerequisite
+      conditions are met.
+   • The core (ECE 230L, 250D, 270DL, 280L) can be taken in any order as long as prerequisites
+      are met. For some sample programs, a core course may be a prerequisite for other required
+      courses and thus may need to be taken relatively earlier.
+   • Students who take COMPSCI 201 earlier than shown can also take ECE 250D earlier than
+     shown.
+   • The Department of Physics strongly recommended, and as of the Fall 2026 offering, requires
+     that MATH 219 be a pre- or co-req for PHYSICS 152L. Students who are able to take MATH
+     219 during their third semester (or before) may want to consider moving PHYSICS 152L to
+      their third semester. Taking PHYSICS 152L earlier will also allow ECE 270DL to be taken
+       earlier.
+   • Some programs require more than 34 courses:
+
+     ◦ECE with BME second major
+
+     ◦ECE major with Energy Engineering minor
+
+   A.1. Electrical and Computer Engineering (ECE) Major (matric ≥Fall 2025)   .  .  .  .  .  .   26
+
+   A.2. ECE Major w/ ML Concentration (matric ≥Fall 2025)  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .   27
+
+   A.3. ECE Major w/ Software Engineering Concentration (matric ≥Fall 2025)  .  .  .  .  .  .   28
+
+   A.4. ECE Major w/ BME Second Major (matric ≥Fall 2025)  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .   29
+
+   A.5. ECE Major w/ COMPSCI Second Major (matric ≥Fall 2025)  .  .  .  .  .  .  .  .  .  .  .  .   30
+
+   A.6. ECE Major w/ Physics Second Major (matric ≥Fall 2025)  .  .  .  .  .  .  .  .  .  .  .  .  .  .   31
+
+   A.7. ECE Major w/ Energy Engineering Minor (Option 1) (matric ≥Fall 2025)  .  .  .  .  .   32
+
+   A.8. ECE Major w/ Energy Engineering Minor (Option 2) (matric ≥Fall 2025)  .  .  .  .  .   33
+
+   A.9. ECE Major - Junior Spring semester at the Marine Lab (matric ≥Fall 2025)  .  .  .  .   34
+
+
+
+
+
+Duke ECE Undergraduate Handbook 2025-2026 v2.0 for Fall 2025 Matriculants and After     25

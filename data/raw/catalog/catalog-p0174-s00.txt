@@ -1,0 +1,28 @@
+2026-27 Undergraduate Bulletin: Decision Sciences Certificate (PDF page 174)
+
+•  Required Courses (3 units)
+◦  COMPSCI 101L
+◦  DECSCI 101
+◦  DECSCI 401S
+•  Applied Stats/Machine Learning Course (1 unit)
+◦  COMPSCI 216
+◦ ECON 204D
+◦  STA 199L
+◦  STA 210L
+• Game Theory Course (1 unit)
+◦  DECSCI 201
+◦ ECON 201D
+◦  POLSCI 631L
+•  Neuroscience Course (1 unit)
+◦  NEUROSCI 101D
+◦  NEUROSCI 102
+◦  NEUROSCI 201
+•  Integrated Modeling in Decision Sciences (1 unit)
+◦  COMPSCI 370D
+◦ ECON 368
+◦ ECON 462
+◦  NEUROSCI 258
+◦  NEUROSCI 382L
+◦  NEUROSCI 462S
+◦  NEUROSCI 478S
+◦  PHIL 213S

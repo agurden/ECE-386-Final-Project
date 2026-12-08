@@ -1,0 +1,16 @@
+2026-27 Undergraduate Bulletin: STA110FS - Focus Program - Introductory Special Topics in Statistics (PDF page 3326)
+
+STA110FS - Focus Program - Introductory Special Topics in Statistics
+Course Description
+In this course, students will learn about statistical modeling, with primary emphasis on developing critical thinking skills. Topics vary, but we often cover
+statistical genetics, agent-based modeling, Shannon's theory of communication, game theory, and mathematical models for epidemics. After completing this
+course, students will be able to design and analyze basic statistical studies, to understand and criticize statistical methods in journals and the media, and to
+appreciate the power and utility of statistical thinking. Examples and methods are drawn primarily from the behavioral, natural, and social sciences and public
+policy.
+Grading Basis                                 Course Typically Offered
+Graded                                                                   Occasionally
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

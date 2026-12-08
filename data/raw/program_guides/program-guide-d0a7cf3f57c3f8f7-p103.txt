@@ -1,0 +1,46 @@
+Download (cee.duke.edu; applicability unverified) (PDF page 103)
+
+EnvE + ENRENV Certificate
+
+Matriculation: F25
+
+
+                        Fall Semester                                       Spring Semester
+  First Year
+ MATH 111L Differential Calculus                 MATH 112L Integral Calculus
+ CHEM 101DL Core Concepts in Chemistry           PHYSICS 151L Mechanics
+ EGR 105L Computing for Engineers                WRITING 120 Academic Writing
+ EGR 101L, Engr Design & Communication          CEE 132L Engineering the Planet
+ Sophomore Year
+ MATH 218-2 Matrices and Vectors               MATH 219 Multivariable Calculus
+ EGR 201L Mechanics of Solids                   PHYSICS 152L Electricity, Magnetism, & Optics
+ BIOLOGY 201L Molecular Biology               EGR 244L Dynamics
+ ENVIRON 231 Energy and the Environment         CEE 251L Uncertainty, Design & Optimization
+                                                            Elective
+ Junior Year
+ MATH 353 Ordinary and Partial Differential Eqns      CEE 462L Biological Principles
+ CEE 301L Fluid Mechanics                  ME 331L Thermodynamics
+ CEE 461L Aquatic Chemistry                   CEE 560 Environmental Transport Phenomena
+ CEE 351 Engr Economics, Risk, and Decision-Making    Elective
+ Elective
+ Senior Year
+ CEE 463L Water Resources                   CEE 469 Integrated Environmental Design
+ ENERGY 395 [0.5 unit]                      ENERGY 396
+ Elective                                                   Elective
+ Elective                                                   Elective
+ Elective
+
+NOTES
+(1) Schedule, consisting of 35.5 units, assumes no AP credit
+(2) Course subject codes and numbers in bold font are typically only offered once a year—during the semester
+    indicated.
+(3) Electives are (a) 5 LA, (b) 1 Earth Science, (c) 2 Upper-level Environmental, (d) 1 Markets & Policy, (e) 1 Energy
+   Sci & Tech. (a) thru (c) pertain to EnvE; (d) thru (e) pertain to ENRENV
+(4) Assumed action: Choose Markets & Policy elective to also satisfy LA
+(5) Double counted courses: CEE 461L, CEE 462L.
+
+
+
+
+
+2025-26 Edition v1                 BSE Degree Check Sheet                       87

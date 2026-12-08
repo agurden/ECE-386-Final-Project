@@ -1,0 +1,985 @@
+{
+  "config": {
+    "model": "gemma3:4b",
+    "base_url": "http://127.0.0.1:11434",
+    "timeout_seconds": 600,
+    "options": {
+      "temperature": 0,
+      "seed": 42,
+      "num_ctx": 4096,
+      "num_predict": 1024
+    }
+  },
+  "note": "Development smoke checks, not held-out accuracy; live-arrival case reuses tracking passages.",
+  "cases": [
+    {
+      "question": "How do I schedule a career advising appointment in Handshake?",
+      "retrieved_passages": [
+        {
+          "chunk_id": "campus-career-advising:0000",
+          "source_id": "campus-career-advising",
+          "title": "Duke Career Center: Career Advising and Handshake Appointments",
+          "url": "https://careerhub.students.duke.edu/resources/career-advising/",
+          "accessed_at": "2026-12-04",
+          "text": "Duke Career Center: Career Advising and Handshake Appointments We encourage you to take full advantage of the services and resources we provide. A large part of our work is to help you connect with helpful humans inside and outside of the Career Center to partner with you in developing an action plan for accomplishing your goals for both your Duke experience and your career readiness. Feel free to schedule an appointment online at duke.joinhandshake.com. Ensure to select the “Career Center” link located on the left side of your homepage. You will then do the following: Select “Appointments” Select “Schedule a New Appointment” Select “Duke Career Center” Select the type of appointment that best suits your needs From there, you will",
+          "scope_note": "Career services and appointment instructions. Preserve student/alumni and first-year restrictions. No live appointment availability.",
+          "score": 0.6809552263069738,
+          "seed_chunk_id": "campus-career-advising:0000",
+          "evidence_parts": [
+            {
+              "chunk_id": "campus-career-advising:0000",
+              "source_id": "campus-career-advising",
+              "title": "Duke Career Center: Career Advising and Handshake Appointments",
+              "url": "https://careerhub.students.duke.edu/resources/career-advising/"
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "retrieval_method": "entity_priority_then_cosine"
+        },
+        {
+          "chunk_id": "campus-career-advising:0009",
+          "source_id": "campus-career-advising",
+          "title": "Duke Career Center: Career Advising and Handshake Appointments",
+          "url": "https://careerhub.students.duke.edu/resources/career-advising/",
+          "accessed_at": "2026-12-04",
+          "text": "use Handshake (https://careerhub.students.duke.edu/resources/handshake/) to help me? I have heard about ________ event, is it something I should attend? What should I expect at ____________ event or meeting? Group Advising (Duke University Career Center) (Engineering Master’s Students – Scroll down this page until you see “Engineering Masters Students One-on-One and Drop-In Advising”) Group Advising for Master’s and Doctoral Students Doctoral students and Masters students in the Graduate School, the Divinity School, and the School of Medicine’s Biostatistics program are invited to join the Duke Career Center for a four-week in-person series. Each group has a different audience and objectives, so be sure to read the descriptions in Handshake to determine the group that best matches your needs. Master’s Job Search Doctoral",
+          "scope_note": "Career services and appointment instructions. Preserve student/alumni and first-year restrictions. No live appointment availability.",
+          "score": 0.6413541295186548,
+          "seed_chunk_id": "campus-career-advising:0009",
+          "evidence_parts": [
+            {
+              "chunk_id": "campus-career-advising:0009",
+              "source_id": "campus-career-advising",
+              "title": "Duke Career Center: Career Advising and Handshake Appointments",
+              "url": "https://careerhub.students.duke.edu/resources/career-advising/"
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "retrieval_method": "entity_priority_then_cosine"
+        },
+        {
+          "chunk_id": "campus-career-advising:0003",
+          "source_id": "campus-career-advising",
+          "title": "Duke Career Center: Career Advising and Handshake Appointments",
+          "url": "https://careerhub.students.duke.edu/resources/career-advising/",
+          "accessed_at": "2026-12-04",
+          "text": "a career advising appointment can be helpful are to: Guide you in learning more about yourself Learn how to leverage your strengths and competencies Explore interests Engage in career exploration Strategize your job or internship search Conduct interview prep and practice interviewing Discuss offer/salary negotiation Current students and alumni less than one year out can schedule an appointment online, in Handshake (https://careerhub.students.duke.edu/resources/handshake/) . Alumni more than one year after graduation have access to all of our resources except appointments. Career coaches and additional resources are available through Alumni Education and Development, (AED) (https://alumni.duke.edu/career-learning) . *Note: First-year undergraduates will not have access to 1:1 advising appointments until November 1st of this year. We want you to get settled in at Duke.",
+          "scope_note": "Career services and appointment instructions. Preserve student/alumni and first-year restrictions. No live appointment availability.",
+          "score": 0.605549721681389,
+          "seed_chunk_id": "campus-career-advising:0003",
+          "evidence_parts": [
+            {
+              "chunk_id": "campus-career-advising:0003",
+              "source_id": "campus-career-advising",
+              "title": "Duke Career Center: Career Advising and Handshake Appointments",
+              "url": "https://careerhub.students.duke.edu/resources/career-advising/"
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "retrieval_method": "entity_priority_then_cosine"
+        }
+      ],
+      "result": {
+        "answer": "To schedule a career advising appointment in Handshake, you should first access Handshake at duke.joinhandshake.com [1]. Ensure to select the “Career Center” link located on the left side of your homepage [1]. Then, select “Appointments,” “Schedule a New Appointment,” “Duke Career Center,” and the type of appointment that best suits your needs [1].",
+        "status": "answered",
+        "sources": [
+          {
+            "citation": 1,
+            "chunk_id": "campus-career-advising:0000",
+            "source_id": "campus-career-advising",
+            "title": "Duke Career Center: Career Advising and Handshake Appointments",
+            "url": "https://careerhub.students.duke.edu/resources/career-advising/",
+            "accessed_at": "2026-12-04",
+            "text": "Duke Career Center: Career Advising and Handshake Appointments We encourage you to take full advantage of the services and resources we provide. A large part of our work is to help you connect with helpful humans inside and outside of the Career Center to partner with you in developing an action plan for accomplishing your goals for both your Duke experience and your career readiness. Feel free to schedule an appointment online at duke.joinhandshake.com. Ensure to select the “Career Center” link located on the left side of your homepage. You will then do the following: Select “Appointments” Select “Schedule a New Appointment” Select “Duke Career Center” Select the type of appointment that best suits your needs From there, you will",
+            "scope_note": "Career services and appointment instructions. Preserve student/alumni and first-year restrictions. No live appointment availability.",
+            "score": 0.6809552263069738,
+            "seed_chunk_id": "campus-career-advising:0000",
+            "evidence_parts": [
+              {
+                "chunk_id": "campus-career-advising:0000",
+                "source_id": "campus-career-advising",
+                "title": "Duke Career Center: Career Advising and Handshake Appointments",
+                "url": "https://careerhub.students.duke.edu/resources/career-advising/"
+              }
+            ],
+            "context_expanded": false,
+            "context_incomplete": false,
+            "retrieval_method": "entity_priority_then_cosine"
+          }
+        ],
+        "model": "gemma3:4b",
+        "generation_seconds": 19.3504622
+      }
+    },
+    {
+      "question": "Where can an undergraduate get help if they are running out of Food Points?",
+      "retrieved_passages": [
+        {
+          "chunk_id": "campus-food-security:0000",
+          "source_id": "campus-food-security",
+          "title": "Duke Dining: Food Security Resources and Feed Every Devil",
+          "url": "https://students.duke.edu/living/dining/food-security-resources-2/",
+          "accessed_at": "2026-12-04",
+          "text": "Duke Dining: Food Security Resources and Feed Every Devil Food Security Resources Home (https://students.duke.edu/) Living (https://students.duke.edu/living/) Dining (https://students.duke.edu/living/dining/) Food Security Resources Food Security Resources Below is a list of resources to assist students who may be experiencing food insecurity during their time at Duke. Resources For Both Undergraduates and Graduate/Professional Students DukeReach (https://students.duke.edu/wellness/dukereach/) DukeReach directs students, faculty, staff, parents, and others to the resources available to help a student in need in the community DukeReach (https://students.duke.edu/wellness/dukereach/) Feed Every Devil (https://fed.oit.duke.edu/) Created by Duke students in the Code+ Program, FED allows students to donate extra Food Points to a Duke-Managed Food Points pool. In turn, students experiencing food insecurity can request supplemental Food Points from the pool. Feed Every Devil (https://fed.oit.duke.edu/)",
+          "scope_note": "Food support referrals; preserve undergraduate versus graduate/professional pantry eligibility. The page carries an older update date; current eligibility and availability require confirmation.",
+          "score": 0.5921301361521647,
+          "seed_chunk_id": "campus-food-security:0000",
+          "evidence_parts": [
+            {
+              "chunk_id": "campus-food-security:0000",
+              "source_id": "campus-food-security",
+              "title": "Duke Dining: Food Security Resources and Feed Every Devil",
+              "url": "https://students.duke.edu/living/dining/food-security-resources-2/"
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "retrieval_method": "entity_priority_then_cosine"
+        },
+        {
+          "chunk_id": "campus-life-support:0000-t001",
+          "source_id": "campus-life-support",
+          "title": "DukeLIFE: Financial Support and Food-Point Help",
+          "url": "https://dukelife.duke.edu/financial-support/",
+          "accessed_at": "2026-12-04",
+          "text": ".duke.edu/making-most-your-aid/summer-study/) Study Away (https://financialaid.duke.edu/making-most-your-aid/study-away/) Aid Policies for Academic Underloads (https://financialaid.duke.edu/making-most-your-aid/underloading/) FAQ I am running out of food points. What should I do? Submit a Duke Reach Report (https://students.duke.edu/wellness/dukereach/) and a case worker will connect you to food security resources (https://students.duke.edu/living/dining/food-security-resources-2/) on campus based on your needs. I need emergency housing. What should I do? Submit a Duke Reach Report (https://students.duke.edu/wellness/dukereach/) and a",
+          "scope_note": "Office referrals for food insecurity, emergency housing and financial counseling; no individual aid determination or financial advice.",
+          "score": 0.5762516886474549,
+          "seed_chunk_id": "campus-life-support:0000-t001",
+          "evidence_parts": [
+            {
+              "chunk_id": "campus-life-support:0000-t001",
+              "source_id": "campus-life-support",
+              "title": "DukeLIFE: Financial Support and Food-Point Help",
+              "url": "https://dukelife.duke.edu/financial-support/"
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "retrieval_method": "entity_priority_then_cosine"
+        },
+        {
+          "chunk_id": "campus-food-security:0002-t000",
+          "source_id": "campus-food-security",
+          "title": "Duke Dining: Food Security Resources and Feed Every Devil",
+          "url": "https://students.duke.edu/living/dining/food-security-resources-2/",
+          "accessed_at": "2026-12-04",
+          "text": "find more information at https://financialaid.duke.edu/. Graduate/Professional students should check with their academic program to determine your best point of contact Duke Financial Aid (https://financialaid.duke.edu/) Resources for Graduate and Professional Students GPSG Community Pantry (https://gpsg.duke.edu/resources-for-students/community-pantry/) The student run campus pantry provides non-perishable food & goods for graduate and professional students. A valid Duke student ID is required for entry and program sign up. GPSG Community Pantry (https://gpsg.duke.edu/resources-for-students/community-pantry/) Local Resources in Durham for All Students: End Hunger Durham (https://www.endhungerdurham.org/food-resources/) EndHungerDurham supports food relief agencies, and those in need of food, with reliable information, networked collaborations, and advocacy for policies and initiatives aimed at ending poverty and hunger. End Hunger Durham (https://www.endhungerdurham.org/food-resources/) Food Bank of Central & Eastern North Carolina (https://foodbank",
+          "scope_note": "Food support referrals; preserve undergraduate versus graduate/professional pantry eligibility. The page carries an older update date; current eligibility and availability require confirmation.",
+          "score": 0.5636449916906223,
+          "seed_chunk_id": "campus-food-security:0002-t000",
+          "evidence_parts": [
+            {
+              "chunk_id": "campus-food-security:0002-t000",
+              "source_id": "campus-food-security",
+              "title": "Duke Dining: Food Security Resources and Feed Every Devil",
+              "url": "https://students.duke.edu/living/dining/food-security-resources-2/"
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "retrieval_method": "entity_priority_then_cosine"
+        }
+      ],
+      "result": {
+        "answer": "An undergraduate can submit a Duke Reach Report [2, 3] and a case worker will connect them to food security resources on campus based on their needs [2].",
+        "status": "answered",
+        "sources": [
+          {
+            "citation": 2,
+            "chunk_id": "campus-life-support:0000-t001",
+            "source_id": "campus-life-support",
+            "title": "DukeLIFE: Financial Support and Food-Point Help",
+            "url": "https://dukelife.duke.edu/financial-support/",
+            "accessed_at": "2026-12-04",
+            "text": ".duke.edu/making-most-your-aid/summer-study/) Study Away (https://financialaid.duke.edu/making-most-your-aid/study-away/) Aid Policies for Academic Underloads (https://financialaid.duke.edu/making-most-your-aid/underloading/) FAQ I am running out of food points. What should I do? Submit a Duke Reach Report (https://students.duke.edu/wellness/dukereach/) and a case worker will connect you to food security resources (https://students.duke.edu/living/dining/food-security-resources-2/) on campus based on your needs. I need emergency housing. What should I do? Submit a Duke Reach Report (https://students.duke.edu/wellness/dukereach/) and a",
+            "scope_note": "Office referrals for food insecurity, emergency housing and financial counseling; no individual aid determination or financial advice.",
+            "score": 0.5762516886474549,
+            "seed_chunk_id": "campus-life-support:0000-t001",
+            "evidence_parts": [
+              {
+                "chunk_id": "campus-life-support:0000-t001",
+                "source_id": "campus-life-support",
+                "title": "DukeLIFE: Financial Support and Food-Point Help",
+                "url": "https://dukelife.duke.edu/financial-support/"
+              }
+            ],
+            "context_expanded": false,
+            "context_incomplete": false,
+            "retrieval_method": "entity_priority_then_cosine"
+          },
+          {
+            "citation": 3,
+            "chunk_id": "campus-food-security:0002-t000",
+            "source_id": "campus-food-security",
+            "title": "Duke Dining: Food Security Resources and Feed Every Devil",
+            "url": "https://students.duke.edu/living/dining/food-security-resources-2/",
+            "accessed_at": "2026-12-04",
+            "text": "find more information at https://financialaid.duke.edu/. Graduate/Professional students should check with their academic program to determine your best point of contact Duke Financial Aid (https://financialaid.duke.edu/) Resources for Graduate and Professional Students GPSG Community Pantry (https://gpsg.duke.edu/resources-for-students/community-pantry/) The student run campus pantry provides non-perishable food & goods for graduate and professional students. A valid Duke student ID is required for entry and program sign up. GPSG Community Pantry (https://gpsg.duke.edu/resources-for-students/community-pantry/) Local Resources in Durham for All Students: End Hunger Durham (https://www.endhungerdurham.org/food-resources/) EndHungerDurham supports food relief agencies, and those in need of food, with reliable information, networked collaborations, and advocacy for policies and initiatives aimed at ending poverty and hunger. End Hunger Durham (https://www.endhungerdurham.org/food-resources/) Food Bank of Central & Eastern North Carolina (https://foodbank",
+            "scope_note": "Food support referrals; preserve undergraduate versus graduate/professional pantry eligibility. The page carries an older update date; current eligibility and availability require confirmation.",
+            "score": 0.5636449916906223,
+            "seed_chunk_id": "campus-food-security:0002-t000",
+            "evidence_parts": [
+              {
+                "chunk_id": "campus-food-security:0002-t000",
+                "source_id": "campus-food-security",
+                "title": "Duke Dining: Food Security Resources and Feed Every Devil",
+                "url": "https://students.duke.edu/living/dining/food-security-resources-2/"
+              }
+            ],
+            "context_expanded": false,
+            "context_incomplete": false,
+            "retrieval_method": "entity_priority_then_cosine"
+          }
+        ],
+        "model": "gemma3:4b",
+        "generation_seconds": 1.6522562
+      }
+    },
+    {
+      "question": "Where can I borrow equipment from the OIT Service Desk?",
+      "retrieved_passages": [
+        {
+          "chunk_id": "campus-device-checkout:0000",
+          "source_id": "campus-device-checkout",
+          "title": "Duke OIT Service Desk: Device Checkout and Loaner Equipment",
+          "url": "https://equipment.servicedesk.oit.duke.edu/index.html",
+          "accessed_at": "2026-12-04",
+          "text": "Duke OIT Service Desk: Device Checkout and Loaner Equipment Browse by Category Tech Available at The LINK From tech rentals to IT support, software help, and device advice — we're here for students, staff, and faculty. Important: Do not leave items(s) unattended. All returns must be made in person during normal business hours (https://oit.duke.edu/help/) by handing the equipment directly to a staff member at the OIT Service Desk at The LINK. You are responsible for the item(s) until you receive a return confirmation email. Borrowers are financially responsible for any lost, stolen, damaged, or late equipment. Failure to return item(s) on time may result in late fees or replacement charges, and could impact your ability to check out equipment in",
+          "scope_note": "Public borrowing process and eligibility; quantities, prices, checkout periods and availability can change. No live stock or reservations.",
+          "score": 0.6663923355513519,
+          "seed_chunk_id": "campus-device-checkout:0000",
+          "evidence_parts": [
+            {
+              "chunk_id": "campus-device-checkout:0000",
+              "source_id": "campus-device-checkout",
+              "title": "Duke OIT Service Desk: Device Checkout and Loaner Equipment",
+              "url": "https://equipment.servicedesk.oit.duke.edu/index.html"
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "retrieval_method": "entity_priority_then_cosine"
+        },
+        {
+          "chunk_id": "campus-oit-students:0016",
+          "source_id": "campus-oit-students",
+          "title": "Duke OIT: Student Technology, Software, Printing and Labs",
+          "url": "https://oit.duke.edu/resources/students/",
+          "accessed_at": "2026-12-04",
+          "text": "free computer diagnostic testing, and rent equipment (https://oit.duke.edu/service/link-equipment/) . Welcome to Duke Class of 2029! Enjoy this overview of the resources Duke's Office of Information Technology can provide to set you for success your first semester and beyond. Get the tools and support you need The Office of Information Technology (OIT) can help you get connected for a quick start, from getting your DukeCard to helping set up your laptop on a secure network. Below you'll find information about free and discounted software, computing labs, 3D printing and other IT resources at Duke. Note to Graduate Students : Your school or department may provide additional services; contact your local IT support to learn more. Join the OIT Student MArketing Committee!",
+          "scope_note": "Student IT services, software, printing and account setup. Do not infer live availability, current prices or access to private accounts.",
+          "score": 0.4330633522564574,
+          "seed_chunk_id": "campus-oit-students:0016",
+          "evidence_parts": [
+            {
+              "chunk_id": "campus-oit-students:0016",
+              "source_id": "campus-oit-students",
+              "title": "Duke OIT: Student Technology, Software, Printing and Labs",
+              "url": "https://oit.duke.edu/resources/students/"
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "retrieval_method": "entity_priority_then_cosine"
+        },
+        {
+          "chunk_id": "campus-device-checkout:0001",
+          "source_id": "campus-device-checkout",
+          "title": "Duke OIT Service Desk: Device Checkout and Loaner Equipment",
+          "url": "https://equipment.servicedesk.oit.duke.edu/index.html",
+          "accessed_at": "2026-12-04",
+          "text": "Failure to return item(s) on time may result in late fees or replacement charges, and could impact your ability to check out equipment in the future. Go to Reservation Portal (https://duke.webcheckout.net/sso/patron#!/) How to Make a Reservation (https://equipment.servicedesk.oit.duke.edu/guide/guide.html) ✔ Varying Loan Periods Rental times depend on the specific item(s). Loan periods vary from 4 hours to 2 weeks. You will receive due dates and details via email from the rental system. ✔ Eligibility Students: Can reserve and rent equipment. Staff & Faculty: May rent equipment in person with a valid fund code approved by their department. Reservations are not permitted. Sponsored Accounts (Affiliates): Not eligible for rentals. ✔ Services at The LINK Device repair triage and referral (Students Only) Advice on",
+          "scope_note": "Public borrowing process and eligibility; quantities, prices, checkout periods and availability can change. No live stock or reservations.",
+          "score": 0.4260403157733018,
+          "seed_chunk_id": "campus-device-checkout:0001",
+          "evidence_parts": [
+            {
+              "chunk_id": "campus-device-checkout:0001",
+              "source_id": "campus-device-checkout",
+              "title": "Duke OIT Service Desk: Device Checkout and Loaner Equipment",
+              "url": "https://equipment.servicedesk.oit.duke.edu/index.html"
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "retrieval_method": "entity_priority_then_cosine"
+        }
+      ],
+      "result": {
+        "answer": "Borrowers are financially responsible for any lost, stolen, damaged, or late equipment. All returns must be made in person during normal business hours at the OIT Service Desk at The LINK [1]. You can also use the Reservation Portal (https://duke.webcheckout.net/sso/patron#!/) [3].",
+        "status": "answered",
+        "sources": [
+          {
+            "citation": 1,
+            "chunk_id": "campus-device-checkout:0000",
+            "source_id": "campus-device-checkout",
+            "title": "Duke OIT Service Desk: Device Checkout and Loaner Equipment",
+            "url": "https://equipment.servicedesk.oit.duke.edu/index.html",
+            "accessed_at": "2026-12-04",
+            "text": "Duke OIT Service Desk: Device Checkout and Loaner Equipment Browse by Category Tech Available at The LINK From tech rentals to IT support, software help, and device advice — we're here for students, staff, and faculty. Important: Do not leave items(s) unattended. All returns must be made in person during normal business hours (https://oit.duke.edu/help/) by handing the equipment directly to a staff member at the OIT Service Desk at The LINK. You are responsible for the item(s) until you receive a return confirmation email. Borrowers are financially responsible for any lost, stolen, damaged, or late equipment. Failure to return item(s) on time may result in late fees or replacement charges, and could impact your ability to check out equipment in",
+            "scope_note": "Public borrowing process and eligibility; quantities, prices, checkout periods and availability can change. No live stock or reservations.",
+            "score": 0.6663923355513519,
+            "seed_chunk_id": "campus-device-checkout:0000",
+            "evidence_parts": [
+              {
+                "chunk_id": "campus-device-checkout:0000",
+                "source_id": "campus-device-checkout",
+                "title": "Duke OIT Service Desk: Device Checkout and Loaner Equipment",
+                "url": "https://equipment.servicedesk.oit.duke.edu/index.html"
+              }
+            ],
+            "context_expanded": false,
+            "context_incomplete": false,
+            "retrieval_method": "entity_priority_then_cosine"
+          },
+          {
+            "citation": 3,
+            "chunk_id": "campus-device-checkout:0001",
+            "source_id": "campus-device-checkout",
+            "title": "Duke OIT Service Desk: Device Checkout and Loaner Equipment",
+            "url": "https://equipment.servicedesk.oit.duke.edu/index.html",
+            "accessed_at": "2026-12-04",
+            "text": "Failure to return item(s) on time may result in late fees or replacement charges, and could impact your ability to check out equipment in the future. Go to Reservation Portal (https://duke.webcheckout.net/sso/patron#!/) How to Make a Reservation (https://equipment.servicedesk.oit.duke.edu/guide/guide.html) ✔ Varying Loan Periods Rental times depend on the specific item(s). Loan periods vary from 4 hours to 2 weeks. You will receive due dates and details via email from the rental system. ✔ Eligibility Students: Can reserve and rent equipment. Staff & Faculty: May rent equipment in person with a valid fund code approved by their department. Reservations are not permitted. Sponsored Accounts (Affiliates): Not eligible for rentals. ✔ Services at The LINK Device repair triage and referral (Students Only) Advice on",
+            "scope_note": "Public borrowing process and eligibility; quantities, prices, checkout periods and availability can change. No live stock or reservations.",
+            "score": 0.4260403157733018,
+            "seed_chunk_id": "campus-device-checkout:0001",
+            "evidence_parts": [
+              {
+                "chunk_id": "campus-device-checkout:0001",
+                "source_id": "campus-device-checkout",
+                "title": "Duke OIT Service Desk: Device Checkout and Loaner Equipment",
+                "url": "https://equipment.servicedesk.oit.duke.edu/index.html"
+              }
+            ],
+            "context_expanded": false,
+            "context_incomplete": false,
+            "retrieval_method": "entity_priority_then_cosine"
+          }
+        ],
+        "model": "gemma3:4b",
+        "generation_seconds": 2.1555857
+      }
+    },
+    {
+      "question": "How do I reserve a group study room at Duke Libraries?",
+      "retrieved_passages": [
+        {
+          "chunk_id": "campus-library-spaces:0000",
+          "source_id": "campus-library-spaces",
+          "title": "Duke Libraries: Find Library Spaces and Reserve Group Study Rooms",
+          "url": "https://library.duke.edu/using/library-spaces",
+          "accessed_at": "2026-12-04",
+          "text": "Duke Libraries: Find Library Spaces and Reserve Group Study Rooms Find Library Spaces Use the blue reservation button to reserve a group study room, or use the Noise Level, Features, and Library filters to find other Library spaces. Reserve Group Study Rooms (https://duke.libcal.com/reserve/spaces/rubenstein-seats) Noise Level Absolute Quiet (https://library.duke.edu/using/policies/quiet-study#absolute-quiet) Considerate Study (https://library.duke.edu/using/policies/quiet-study#considerate-study) Conversational Study (https://library.duke.edu/using/policies/quiet-study#conversational-study) Group Study Allowed More info » Make your reservation",
+          "scope_note": "Space finder and reservation process, not live room availability. Space counts, features and reservable status are snapshots.",
+          "score": 0.7401059889906204,
+          "seed_chunk_id": "campus-library-spaces:0000",
+          "evidence_parts": [
+            {
+              "chunk_id": "campus-library-spaces:0000",
+              "source_id": "campus-library-spaces",
+              "title": "Duke Libraries: Find Library Spaces and Reserve Group Study Rooms",
+              "url": "https://library.duke.edu/using/library-spaces"
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "retrieval_method": "entity_priority_then_cosine"
+        },
+        {
+          "chunk_id": "campus-classroom-reservations:0002-t000",
+          "source_id": "campus-classroom-reservations",
+          "title": "Duke Registrar: Reserve a Classroom with 25Live",
+          "url": "https://registrar.duke.edu/student-resources/reserve-classroom/",
+          "accessed_at": "2026-12-04",
+          "text": "Sanford School of Public Policy, School of Medicine, Smith Warehouse, and Trinity College of Arts & Sciences classrooms. If a unit or school would like to have their spaces scheduled in 25Live, email help-25live@duke.edu . Duke has many spaces across campus that can be reserved. Below is a contact listing for various spaces on campus. Schools & Units Divinity (https://intranet.divinity.duke.edu/room-reservations) Fuqua School of Business (https://www.fuquaworld.duke.edu/) (only available to authorized users) John Hope Franklin Center (https://25live.collegenet.com/duke/mobile.html) (scheduled in 25Live) Law (http://www.law.duke.edu/news/eventsoffice) LINK Classrooms & Seminar Rooms (https://25live.collegenet.com/duke/mobile.html) (scheduled in 25Live) Nicholas School of the Environment (https://sites.nicholas.duke.edu/intranet/event-planning/reserving-space/) Perkins Library Group Study Rooms (https://25live",
+          "scope_note": "How to request reservable university space; permissions depend on school/unit and no room availability is captured.",
+          "score": 0.6917971411676548,
+          "seed_chunk_id": "campus-classroom-reservations:0002-t000",
+          "evidence_parts": [
+            {
+              "chunk_id": "campus-classroom-reservations:0002-t000",
+              "source_id": "campus-classroom-reservations",
+              "title": "Duke Registrar: Reserve a Classroom with 25Live",
+              "url": "https://registrar.duke.edu/student-resources/reserve-classroom/"
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "retrieval_method": "entity_priority_then_cosine"
+        },
+        {
+          "chunk_id": "campus-classroom-reservations:0002-t001",
+          "source_id": "campus-classroom-reservations",
+          "title": "Duke Registrar: Reserve a Classroom with 25Live",
+          "url": "https://registrar.duke.edu/student-resources/reserve-classroom/",
+          "accessed_at": "2026-12-04",
+          "text": ".duke.edu/intranet/event-planning/reserving-space/) Perkins Library Group Study Rooms (https://25live.collegenet.com/duke/mobile.html) (scheduled in 25Live) Pratt School of Engineering (https://25live.collegenet.com/duke/mobile.html) (scheduled in 25Live) Sanford School of Public Policy (https://25live.collegenet.com/duke/mobile.html) (scheduled in",
+          "scope_note": "How to request reservable university space; permissions depend on school/unit and no room availability is captured.",
+          "score": 0.6505861042473955,
+          "seed_chunk_id": "campus-classroom-reservations:0002-t001",
+          "evidence_parts": [
+            {
+              "chunk_id": "campus-classroom-reservations:0002-t001",
+              "source_id": "campus-classroom-reservations",
+              "title": "Duke Registrar: Reserve a Classroom with 25Live",
+              "url": "https://registrar.duke.edu/student-resources/reserve-classroom/"
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "retrieval_method": "entity_priority_then_cosine"
+        }
+      ],
+      "result": {
+        "answer": "To reserve a group study room at Duke Libraries, you can use the blue reservation button [1]. Alternatively, you can use the Noise Level, Features, and Library filters to find other Library spaces [1].",
+        "status": "answered",
+        "sources": [
+          {
+            "citation": 1,
+            "chunk_id": "campus-library-spaces:0000",
+            "source_id": "campus-library-spaces",
+            "title": "Duke Libraries: Find Library Spaces and Reserve Group Study Rooms",
+            "url": "https://library.duke.edu/using/library-spaces",
+            "accessed_at": "2026-12-04",
+            "text": "Duke Libraries: Find Library Spaces and Reserve Group Study Rooms Find Library Spaces Use the blue reservation button to reserve a group study room, or use the Noise Level, Features, and Library filters to find other Library spaces. Reserve Group Study Rooms (https://duke.libcal.com/reserve/spaces/rubenstein-seats) Noise Level Absolute Quiet (https://library.duke.edu/using/policies/quiet-study#absolute-quiet) Considerate Study (https://library.duke.edu/using/policies/quiet-study#considerate-study) Conversational Study (https://library.duke.edu/using/policies/quiet-study#conversational-study) Group Study Allowed More info » Make your reservation",
+            "scope_note": "Space finder and reservation process, not live room availability. Space counts, features and reservable status are snapshots.",
+            "score": 0.7401059889906204,
+            "seed_chunk_id": "campus-library-spaces:0000",
+            "evidence_parts": [
+              {
+                "chunk_id": "campus-library-spaces:0000",
+                "source_id": "campus-library-spaces",
+                "title": "Duke Libraries: Find Library Spaces and Reserve Group Study Rooms",
+                "url": "https://library.duke.edu/using/library-spaces"
+              }
+            ],
+            "context_expanded": false,
+            "context_incomplete": false,
+            "retrieval_method": "entity_priority_then_cosine"
+          }
+        ],
+        "model": "gemma3:4b",
+        "generation_seconds": 1.6823425
+      }
+    },
+    {
+      "question": "How do I submit a non-emergency maintenance request for my dorm?",
+      "retrieved_passages": [
+        {
+          "chunk_id": "campus-housing-contacts:0002",
+          "source_id": "campus-housing-contacts",
+          "title": "Duke Housing: Contact Housing and Residence Life",
+          "url": "https://students.duke.edu/living/housing/contact-us/",
+          "accessed_at": "2026-12-04",
+          "text": "be directed to your HRL Campus Office (see contact info above), or submit a Residential Work Order Request (https://duke.qualtrics.com/jfe/form/SV_d9YKksZ7yIETMQR) online. For EMERGENCY maintenance requests, please contact the East, Swift, or Upperclass offices directly during the hours of 8:30 am -5:00 pm Monday-Friday. If the office is closed, please contact the RA on-call for your area.",
+          "scope_note": "Housing support contacts and routine versus urgent maintenance; office hours and staff may change.",
+          "score": 0.6207522619954617,
+          "seed_chunk_id": "campus-housing-contacts:0002",
+          "evidence_parts": [
+            {
+              "chunk_id": "campus-housing-contacts:0002",
+              "source_id": "campus-housing-contacts",
+              "title": "Duke Housing: Contact Housing and Residence Life",
+              "url": "https://students.duke.edu/living/housing/contact-us/"
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "retrieval_method": "entity_priority_then_cosine"
+        },
+        {
+          "chunk_id": "campus-housing-services:0019-t001",
+          "source_id": "campus-housing-services",
+          "title": "Duke Housing: Amenities, Services and Maintenance Requests",
+          "url": "https://students.duke.edu/living/housing/amenities-services/",
+          "accessed_at": "2026-12-04",
+          "text": "https://postoffice.duke.edu/packages/package-notification-students/) when packages are ready for pick up. Maintenance Maintenance requests should be made to the HRL Campus Office responsible for your residence hall/apartment. Please report all",
+          "scope_note": "Residence-life services, maintenance and emergency-versus-routine contact routes. Do not promise work-order response time or personal housing eligibility.",
+          "score": 0.6188323760792048,
+          "seed_chunk_id": "campus-housing-services:0019-t001",
+          "evidence_parts": [
+            {
+              "chunk_id": "campus-housing-services:0019-t001",
+              "source_id": "campus-housing-services",
+              "title": "Duke Housing: Amenities, Services and Maintenance Requests",
+              "url": "https://students.duke.edu/living/housing/amenities-services/"
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "retrieval_method": "entity_priority_then_cosine"
+        },
+        {
+          "chunk_id": "campus-housing-services:0020",
+          "source_id": "campus-housing-services",
+          "title": "Duke Housing: Amenities, Services and Maintenance Requests",
+          "url": "https://students.duke.edu/living/housing/amenities-services/",
+          "accessed_at": "2026-12-04",
+          "text": "are ready for pick up. Maintenance Maintenance requests should be made to the HRL Campus Office responsible for your residence hall/apartment. Please report all maintenance problems immediately and provide your HRL Campus Office with clear details. Maintenance problems resulting from abuse or negligence may be repaired at the expense of the resident(s). After office hours, call your HRL Campus Office and leave a message on voicemail, or email your HRL Campus Office. The HRL Campus Office (https://students.duke.edu/living/housing/contact-us/) will respond the next business day. If the problem requires immediate attention, contact your Resident Assistant or the Resident Assistant On-Call. If a Resident Assistant is not available, contact Duke University Police. Micro-fridges and Refrigerators Students are encouraged to rent a microfridge (https://www.mymicrofridge.com/)",
+          "scope_note": "Residence-life services, maintenance and emergency-versus-routine contact routes. Do not promise work-order response time or personal housing eligibility.",
+          "score": 0.6021661324829535,
+          "seed_chunk_id": "campus-housing-services:0020",
+          "evidence_parts": [
+            {
+              "chunk_id": "campus-housing-services:0020",
+              "source_id": "campus-housing-services",
+              "title": "Duke Housing: Amenities, Services and Maintenance Requests",
+              "url": "https://students.duke.edu/living/housing/amenities-services/"
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "retrieval_method": "entity_priority_then_cosine"
+        }
+      ],
+      "result": {
+        "answer": "To submit a non-emergency maintenance request for your dorm, you should be directed to your HRL Campus Office (see contact info above), or submit a Residential Work Order Request online [1]. After office hours, you can call your HRL Campus Office and leave a message on voicemail, or email your HRL Campus Office. The HRL Campus Office will respond the next business day [1].",
+        "status": "answered",
+        "sources": [
+          {
+            "citation": 1,
+            "chunk_id": "campus-housing-contacts:0002",
+            "source_id": "campus-housing-contacts",
+            "title": "Duke Housing: Contact Housing and Residence Life",
+            "url": "https://students.duke.edu/living/housing/contact-us/",
+            "accessed_at": "2026-12-04",
+            "text": "be directed to your HRL Campus Office (see contact info above), or submit a Residential Work Order Request (https://duke.qualtrics.com/jfe/form/SV_d9YKksZ7yIETMQR) online. For EMERGENCY maintenance requests, please contact the East, Swift, or Upperclass offices directly during the hours of 8:30 am -5:00 pm Monday-Friday. If the office is closed, please contact the RA on-call for your area.",
+            "scope_note": "Housing support contacts and routine versus urgent maintenance; office hours and staff may change.",
+            "score": 0.6207522619954617,
+            "seed_chunk_id": "campus-housing-contacts:0002",
+            "evidence_parts": [
+              {
+                "chunk_id": "campus-housing-contacts:0002",
+                "source_id": "campus-housing-contacts",
+                "title": "Duke Housing: Contact Housing and Residence Life",
+                "url": "https://students.duke.edu/living/housing/contact-us/"
+              }
+            ],
+            "context_expanded": false,
+            "context_incomplete": false,
+            "retrieval_method": "entity_priority_then_cosine"
+          }
+        ],
+        "model": "gemma3:4b",
+        "generation_seconds": 2.4204374
+      }
+    },
+    {
+      "question": "Where can I find student organizations on DukeGroups?",
+      "retrieved_passages": [
+        {
+          "chunk_id": "campus-student-organizations:0000",
+          "source_id": "campus-student-organizations",
+          "title": "Duke Student Affairs: Student Organizations and DukeGroups",
+          "url": "https://students.duke.edu/belonging/get-involved/student-organizations/",
+          "accessed_at": "2026-12-04",
+          "text": "Duke Student Affairs: Student Organizations and DukeGroups Student Organizations Duke University is home to hundreds of recognized student organizations and numerous involvement experiences which foster student interaction and exchange. By getting involved students can explore of a variety of interests and develop as leaders! Home (https://students.duke.edu/) Belonging (https://students.duke.edu/belonging/) Get Involved (https://students.duke.edu/belonging/get-involved/) Student Organizations Create your Duke experience! There are hundreds of groups you can join at any time. Take a look around! Visit Duke Groups (https://duke.campusgroups.com/club_signup) Duke University is home to hundreds of student organizations. To learn more about the many ways to get involved visit DukeGroups. (https://duke.campusgroups.com/) Find student organizations that match your interests using the search feature on the club directory page (https://duke.campusgroups.com/club_signup) . You can filter by",
+          "scope_note": "Finding and participating in student organizations; recognition categories and eligibility must retain their labels. Not a live club/event directory.",
+          "score": 0.8304718488509275,
+          "seed_chunk_id": "campus-student-organizations:0000",
+          "evidence_parts": [
+            {
+              "chunk_id": "campus-student-organizations:0000",
+              "source_id": "campus-student-organizations",
+              "title": "Duke Student Affairs: Student Organizations and DukeGroups",
+              "url": "https://students.duke.edu/belonging/get-involved/student-organizations/"
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "retrieval_method": "entity_priority_then_cosine"
+        },
+        {
+          "chunk_id": "campus-student-organizations:0001",
+          "source_id": "campus-student-organizations",
+          "title": "Duke Student Affairs: Student Organizations and DukeGroups",
+          "url": "https://students.duke.edu/belonging/get-involved/student-organizations/",
+          "accessed_at": "2026-12-04",
+          "text": "DukeGroups. (https://duke.campusgroups.com/) Find student organizations that match your interests using the search feature on the club directory page (https://duke.campusgroups.com/club_signup) . You can filter by group type and category. Many groups will have a link to get in touch with their officers. Student Organizations Overview Duke has variety of student organizations that help make the Blue Devil experience unique. Organization Classifications There are two classifications of student organizations at Duke University. Recognized Student Organization (RSO) - a completely student-led group comprised of current undergraduate, graduate, and/or professional students. These groups operate under Duke University policy, focus on student interests and initiatives, have completed the registration process through Student Involvement and Leadership, and have been granted official recognition by Student Affairs. RSOs",
+          "scope_note": "Finding and participating in student organizations; recognition categories and eligibility must retain their labels. Not a live club/event directory.",
+          "score": 0.7809042555817987,
+          "seed_chunk_id": "campus-student-organizations:0001",
+          "evidence_parts": [
+            {
+              "chunk_id": "campus-student-organizations:0001",
+              "source_id": "campus-student-organizations",
+              "title": "Duke Student Affairs: Student Organizations and DukeGroups",
+              "url": "https://students.duke.edu/belonging/get-involved/student-organizations/"
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "retrieval_method": "entity_priority_then_cosine"
+        },
+        {
+          "chunk_id": "campus-student-organizations:0010",
+          "source_id": "campus-student-organizations",
+          "title": "Duke Student Affairs: Student Organizations and DukeGroups",
+          "url": "https://students.duke.edu/belonging/get-involved/student-organizations/",
+          "accessed_at": "2026-12-04",
+          "text": "back to the time of Trinity College. Find Chapter Info (https://students.duke.edu/belonging/get-involved/student-organizations/fraternities-sororities/) Advisor Resources (https://duke.box.com/v/studentorgadvisors) Student organization advisors are a critical part of the support network for students. Learn More (https://duke.box.com/v/studentorgadvisors) Looking for a fresh start? These two student organizations are directly advised by Student Involvement and Leadership and are always looking to connect with students. Duke Student Government (https://www.dukestudentgovernment.org/) DSG is the governing body of undergraduate students at Duke University. They serve as community builders, advocates, and change agents for the Duke undergraduate student experience. Be The Change. (https://www.dukestudentgovernment.org/) Duke University Union (https://www.duuke.org/) DUU is one of Duke’s largest student organizations, and is Duke’s student-led event programming and media body. They plan movies, concerts, trivia, have a record label, a",
+          "scope_note": "Finding and participating in student organizations; recognition categories and eligibility must retain their labels. Not a live club/event directory.",
+          "score": 0.6867159298322527,
+          "seed_chunk_id": "campus-student-organizations:0010",
+          "evidence_parts": [
+            {
+              "chunk_id": "campus-student-organizations:0010",
+              "source_id": "campus-student-organizations",
+              "title": "Duke Student Affairs: Student Organizations and DukeGroups",
+              "url": "https://students.duke.edu/belonging/get-involved/student-organizations/"
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "retrieval_method": "entity_priority_then_cosine"
+        }
+      ],
+      "result": {
+        "answer": "You can find student organizations that match your interests using the search feature on the club directory page on DukeGroups [2].",
+        "status": "answered",
+        "sources": [
+          {
+            "citation": 2,
+            "chunk_id": "campus-student-organizations:0001",
+            "source_id": "campus-student-organizations",
+            "title": "Duke Student Affairs: Student Organizations and DukeGroups",
+            "url": "https://students.duke.edu/belonging/get-involved/student-organizations/",
+            "accessed_at": "2026-12-04",
+            "text": "DukeGroups. (https://duke.campusgroups.com/) Find student organizations that match your interests using the search feature on the club directory page (https://duke.campusgroups.com/club_signup) . You can filter by group type and category. Many groups will have a link to get in touch with their officers. Student Organizations Overview Duke has variety of student organizations that help make the Blue Devil experience unique. Organization Classifications There are two classifications of student organizations at Duke University. Recognized Student Organization (RSO) - a completely student-led group comprised of current undergraduate, graduate, and/or professional students. These groups operate under Duke University policy, focus on student interests and initiatives, have completed the registration process through Student Involvement and Leadership, and have been granted official recognition by Student Affairs. RSOs",
+            "scope_note": "Finding and participating in student organizations; recognition categories and eligibility must retain their labels. Not a live club/event directory.",
+            "score": 0.7809042555817987,
+            "seed_chunk_id": "campus-student-organizations:0001",
+            "evidence_parts": [
+              {
+                "chunk_id": "campus-student-organizations:0001",
+                "source_id": "campus-student-organizations",
+                "title": "Duke Student Affairs: Student Organizations and DukeGroups",
+                "url": "https://students.duke.edu/belonging/get-involved/student-organizations/"
+              }
+            ],
+            "context_expanded": false,
+            "context_incomplete": false,
+            "retrieval_method": "entity_priority_then_cosine"
+          }
+        ],
+        "model": "gemma3:4b",
+        "generation_seconds": 1.475426
+      }
+    },
+    {
+      "question": "Can I use Duke eduroam when visiting another university?",
+      "retrieved_passages": [
+        {
+          "chunk_id": "campus-eduroam:0000",
+          "source_id": "campus-eduroam",
+          "title": "Duke OIT: eduroam Wi-Fi at Other Universities",
+          "url": "https://oit.duke.edu/service/eduroam/",
+          "accessed_at": "2026-12-04",
+          "text": "Duke OIT: eduroam Wi-Fi at Other Universities eduroam Security Links eduroam Website (https://www.eduroam.org) Duke Wireless Options (https://oit.duke.edu/what-we-do/services/wireless-network/) Related Services & Tools Wireless Network (https://oit.duke.edu/service/wireless-network/) Get Help Contact the Service Desk (https://oit.duke.edu/help/) You can access secure WiFi even while traveling to other university campuses globally. Duke students, faculty, and staff can access the eduroam (education roaming) service to securely access the Internet when visiting other participating institutions worldwide. With eduroam you get secure (encrypted) wireless access using your Duke NetID and password. To use eduroam at a participating institution, you should configure your machine ahead of time while at Duke. Visitors to Duke from other participating institutions can use their home institution credentials to log in to eduroam while at Duke.",
+          "scope_note": "How eduroam works and advance configuration. No credentials collected and no live network-status claims.",
+          "score": 0.6978487255465837,
+          "seed_chunk_id": "campus-eduroam:0000",
+          "evidence_parts": [
+            {
+              "chunk_id": "campus-eduroam:0000",
+              "source_id": "campus-eduroam",
+              "title": "Duke OIT: eduroam Wi-Fi at Other Universities",
+              "url": "https://oit.duke.edu/service/eduroam/"
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "retrieval_method": "entity_priority_then_cosine"
+        },
+        {
+          "chunk_id": "catalog-p0044-s03:0001",
+          "source_id": "catalog-p0044-s03",
+          "title": "2026-27 Undergraduate Bulletin: C.2.h. Interinstitutional Agreements (PDF page 44)",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "accessed_at": "2026-11-27",
+          "text": "academic term. Under the same conditions, one interinstitutional course per summer may be taken at a neighboring institution participating in this agreement provided that the student is concurrently enrolled at Duke for one full course credit. The student pays any special fees required of students at the host institution. This agreement does not apply to contract programs such as the American Dance Festival or to study abroad programs. Approval forms for courses to be taken at these neighboring institutions may be obtained from the Office of the University Registrar website at registrar.duke.edu/registration/interinstitutional-registration/duke-students-visiting-other-campuses. Only those courses not offered at Duke will be approved. Approval must be obtained at Duke from the director of undergraduate studies of the subject of the course",
+          "academic_year": "2026-2027",
+          "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+          "pdf_page": 44,
+          "catalog_kind": "policy",
+          "catalog_heading": "C.2.h. Interinstitutional Agreements",
+          "score": 0.6444755280065626,
+          "seed_chunk_id": "catalog-p0044-s03:0001",
+          "evidence_parts": [
+            {
+              "chunk_id": "catalog-p0044-s03:0001",
+              "source_id": "catalog-p0044-s03",
+              "title": "2026-27 Undergraduate Bulletin: C.2.h. Interinstitutional Agreements (PDF page 44)",
+              "url": "https://undergraduate.bulletins.duke.edu/",
+              "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+              "pdf_page": 44
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "retrieval_method": "entity_priority_then_cosine"
+        },
+        {
+          "chunk_id": "campus-eduroam:0001",
+          "source_id": "campus-eduroam",
+          "title": "Duke OIT: eduroam Wi-Fi at Other Universities",
+          "url": "https://oit.duke.edu/service/eduroam/",
+          "accessed_at": "2026-12-04",
+          "text": "while at Duke. Visitors to Duke from other participating institutions can use their home institution credentials to log in to eduroam while at Duke. They do not need to register as a guest or obtain any Duke credentials in order to use eduroam. Join Eduroam (https://cloud.securew2.com/public/77146/eduroam/) Click the Join Eduroam button and follow the instructions to join a secure wireless network while at member universities. If you have difficulty please refer to the support documents. No registration necessary . Related Help Articles Eduroam: Getting connected on Android devices (https://oit.duke.edu/help/articles/kb0023576/) Related News November 30 , 2026 Update: Shibboleth Service Provider security patches now available (https://oit.duke.edu/news/update-shibboleth-service-provider-security-patches-now-available/) Developers have characterized the security patches as a high-priority issue. November 25 , 2026 ALERT: Urgent",
+          "scope_note": "How eduroam works and advance configuration. No credentials collected and no live network-status claims.",
+          "score": 0.6345154856166384,
+          "seed_chunk_id": "campus-eduroam:0001",
+          "evidence_parts": [
+            {
+              "chunk_id": "campus-eduroam:0001",
+              "source_id": "campus-eduroam",
+              "title": "Duke OIT: eduroam Wi-Fi at Other Universities",
+              "url": "https://oit.duke.edu/service/eduroam/"
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "retrieval_method": "entity_priority_then_cosine"
+        }
+      ],
+      "result": {
+        "answer": "Yes, Duke students, faculty, and staff can access the eduroam service to securely access the Internet when visiting other participating institutions worldwide [1]. Visitors to Duke from other participating institutions can use their home institution credentials to log in to eduroam while at Duke [1].",
+        "status": "answered",
+        "sources": [
+          {
+            "citation": 1,
+            "chunk_id": "campus-eduroam:0000",
+            "source_id": "campus-eduroam",
+            "title": "Duke OIT: eduroam Wi-Fi at Other Universities",
+            "url": "https://oit.duke.edu/service/eduroam/",
+            "accessed_at": "2026-12-04",
+            "text": "Duke OIT: eduroam Wi-Fi at Other Universities eduroam Security Links eduroam Website (https://www.eduroam.org) Duke Wireless Options (https://oit.duke.edu/what-we-do/services/wireless-network/) Related Services & Tools Wireless Network (https://oit.duke.edu/service/wireless-network/) Get Help Contact the Service Desk (https://oit.duke.edu/help/) You can access secure WiFi even while traveling to other university campuses globally. Duke students, faculty, and staff can access the eduroam (education roaming) service to securely access the Internet when visiting other participating institutions worldwide. With eduroam you get secure (encrypted) wireless access using your Duke NetID and password. To use eduroam at a participating institution, you should configure your machine ahead of time while at Duke. Visitors to Duke from other participating institutions can use their home institution credentials to log in to eduroam while at Duke.",
+            "scope_note": "How eduroam works and advance configuration. No credentials collected and no live network-status claims.",
+            "score": 0.6978487255465837,
+            "seed_chunk_id": "campus-eduroam:0000",
+            "evidence_parts": [
+              {
+                "chunk_id": "campus-eduroam:0000",
+                "source_id": "campus-eduroam",
+                "title": "Duke OIT: eduroam Wi-Fi at Other Universities",
+                "url": "https://oit.duke.edu/service/eduroam/"
+              }
+            ],
+            "context_expanded": false,
+            "context_incomplete": false,
+            "retrieval_method": "entity_priority_then_cosine"
+          }
+        ],
+        "model": "gemma3:4b",
+        "generation_seconds": 1.9930686
+      }
+    },
+    {
+      "question": "Where can I track Duke buses in real time?",
+      "retrieved_passages": [
+        {
+          "chunk_id": "campus-transit:0000-t001",
+          "source_id": "campus-transit",
+          "title": "Duke Parking and Transportation: Buses, Vans and Transit Tracking",
+          "url": "https://parking.duke.edu/buses-vans/",
+          "accessed_at": "2026-12-04",
+          "text": "Weekdays only View Route (https://parking.duke.edu/buses-vans/h1-remote-health-system-lots/) H2: Hospital Loop Weekdays only View Route (https://parking.duke.edu/buses-vans/h2-hospital-loop/) Follow Buses on TransLoc You can follow Duke Transit (https://duke.transloc.com/) and other nearby buses in realtime by downloading the TransLoc app, available at the App Store (https://apps.apple.com/us/app/transloc/id1280444930) and Google Play (https://play.google.com/store/apps/details?id=com.transloc.microtransit&hl=en_US) . Transloc (https://duke.transloc.com/) GoPass A car-free commute at Duke is easier than",
+          "scope_note": "Transit services and where to find tracking. Route times, closures, fares and GoPass rules are dated snapshots; cannot answer live bus arrivals.",
+          "score": 0.6270611959295795,
+          "seed_chunk_id": "campus-transit:0000-t001",
+          "evidence_parts": [
+            {
+              "chunk_id": "campus-transit:0000-t001",
+              "source_id": "campus-transit",
+              "title": "Duke Parking and Transportation: Buses, Vans and Transit Tracking",
+              "url": "https://parking.duke.edu/buses-vans/"
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "retrieval_method": "entity_priority_then_cosine"
+        },
+        {
+          "chunk_id": "campus-transit:0000-t000",
+          "source_id": "campus-transit",
+          "title": "Duke Parking and Transportation: Buses, Vans and Transit Tracking",
+          "url": "https://parking.duke.edu/buses-vans/",
+          "accessed_at": "2026-12-04",
+          "text": "Duke Parking and Transportation: Buses, Vans and Transit Tracking Buses & Vans Skip to content (https://parking.duke.edu/buses-vans/#main-content-skip) Campus Routes LL: LaSalle Loop Weekdays only View Route (https://parking.duke.edu/buses-vans/ll-lasalle-loop-counter-clockwise/) PR1: Bassett-Research Weekdays only View Route (https://parking.duke.edu/buses-vans/pr1-bassett-research/) SWS: Swift Avenue Shuttle Weekdays and weekends View Route (https://parking.duke.edu/buses-vans/sws-swift-avenue-shuttle/) LNC: LANCASTER COMMONS Weekdays and weekends View Route (https://parking.duke.edu/buses-vans/lnc-lancaster-commons/) C1: East-West Weekdays and weekends View Route (https://parking.duke.edu/buses-vans/c1-east-west/) Health System Routes H1 Weekdays only View Route (https://parking.duke.edu/buses-vans/h1-remote-health-system-lots/)",
+          "scope_note": "Transit services and where to find tracking. Route times, closures, fares and GoPass rules are dated snapshots; cannot answer live bus arrivals.",
+          "score": 0.5770392061748857,
+          "seed_chunk_id": "campus-transit:0000-t000",
+          "evidence_parts": [
+            {
+              "chunk_id": "campus-transit:0000-t000",
+              "source_id": "campus-transit",
+              "title": "Duke Parking and Transportation: Buses, Vans and Transit Tracking",
+              "url": "https://parking.duke.edu/buses-vans/"
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "retrieval_method": "entity_priority_then_cosine"
+        },
+        {
+          "chunk_id": "campus-transit:0001-t000",
+          "source_id": "campus-transit",
+          "title": "Duke Parking and Transportation: Buses, Vans and Transit Tracking",
+          "url": "https://parking.duke.edu/buses-vans/",
+          "accessed_at": "2026-12-04",
+          "text": "TransLoc app, available at the App Store (https://apps.apple.com/us/app/transloc/id1280444930) and Google Play (https://play.google.com/store/apps/details?id=com.transloc.microtransit&hl=en_US) . Transloc (https://duke.transloc.com/) GoPass A car-free commute at Duke is easier than ever with GoPass, which allows all students and eligible faculty and staff to take unlimited rides on GoDurham, GoTriangle, and GoRaleigh. GoPass (https://parking.duke.edu/alternative-transportation/gopass/) Duke Vans From 6:30pm-2:00am during fall and spring semesters with last pick-up at 1:45am , Monday through Saturday, when and where Duke Transit is not in service, Duke Vans provides free, on-demand transportation for students and employees. Rides are available to and from most Duke facilities that are open during these hours. Duke Vans (https://parking.duke.edu/vans/) Image City & Regional",
+          "scope_note": "Transit services and where to find tracking. Route times, closures, fares and GoPass rules are dated snapshots; cannot answer live bus arrivals.",
+          "score": 0.5764030532679085,
+          "seed_chunk_id": "campus-transit:0001-t000",
+          "evidence_parts": [
+            {
+              "chunk_id": "campus-transit:0001-t000",
+              "source_id": "campus-transit",
+              "title": "Duke Parking and Transportation: Buses, Vans and Transit Tracking",
+              "url": "https://parking.duke.edu/buses-vans/"
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "retrieval_method": "entity_priority_then_cosine"
+        }
+      ],
+      "result": {
+        "answer": "You can follow Duke Transit (https://duke.transloc.com/) and other nearby buses in realtime by downloading the TransLoc app, available at the App Store (https://apps.apple.com/us/app/transloc/id1280444930) and Google Play (https://play.google.com/store/apps/details?id=com.transloc.microtransit&hl=en_US) [1, 2]",
+        "status": "answered",
+        "sources": [
+          {
+            "citation": 1,
+            "chunk_id": "campus-transit:0000-t001",
+            "source_id": "campus-transit",
+            "title": "Duke Parking and Transportation: Buses, Vans and Transit Tracking",
+            "url": "https://parking.duke.edu/buses-vans/",
+            "accessed_at": "2026-12-04",
+            "text": "Weekdays only View Route (https://parking.duke.edu/buses-vans/h1-remote-health-system-lots/) H2: Hospital Loop Weekdays only View Route (https://parking.duke.edu/buses-vans/h2-hospital-loop/) Follow Buses on TransLoc You can follow Duke Transit (https://duke.transloc.com/) and other nearby buses in realtime by downloading the TransLoc app, available at the App Store (https://apps.apple.com/us/app/transloc/id1280444930) and Google Play (https://play.google.com/store/apps/details?id=com.transloc.microtransit&hl=en_US) . Transloc (https://duke.transloc.com/) GoPass A car-free commute at Duke is easier than",
+            "scope_note": "Transit services and where to find tracking. Route times, closures, fares and GoPass rules are dated snapshots; cannot answer live bus arrivals.",
+            "score": 0.6270611959295795,
+            "seed_chunk_id": "campus-transit:0000-t001",
+            "evidence_parts": [
+              {
+                "chunk_id": "campus-transit:0000-t001",
+                "source_id": "campus-transit",
+                "title": "Duke Parking and Transportation: Buses, Vans and Transit Tracking",
+                "url": "https://parking.duke.edu/buses-vans/"
+              }
+            ],
+            "context_expanded": false,
+            "context_incomplete": false,
+            "retrieval_method": "entity_priority_then_cosine"
+          },
+          {
+            "citation": 2,
+            "chunk_id": "campus-transit:0000-t000",
+            "source_id": "campus-transit",
+            "title": "Duke Parking and Transportation: Buses, Vans and Transit Tracking",
+            "url": "https://parking.duke.edu/buses-vans/",
+            "accessed_at": "2026-12-04",
+            "text": "Duke Parking and Transportation: Buses, Vans and Transit Tracking Buses & Vans Skip to content (https://parking.duke.edu/buses-vans/#main-content-skip) Campus Routes LL: LaSalle Loop Weekdays only View Route (https://parking.duke.edu/buses-vans/ll-lasalle-loop-counter-clockwise/) PR1: Bassett-Research Weekdays only View Route (https://parking.duke.edu/buses-vans/pr1-bassett-research/) SWS: Swift Avenue Shuttle Weekdays and weekends View Route (https://parking.duke.edu/buses-vans/sws-swift-avenue-shuttle/) LNC: LANCASTER COMMONS Weekdays and weekends View Route (https://parking.duke.edu/buses-vans/lnc-lancaster-commons/) C1: East-West Weekdays and weekends View Route (https://parking.duke.edu/buses-vans/c1-east-west/) Health System Routes H1 Weekdays only View Route (https://parking.duke.edu/buses-vans/h1-remote-health-system-lots/)",
+            "scope_note": "Transit services and where to find tracking. Route times, closures, fares and GoPass rules are dated snapshots; cannot answer live bus arrivals.",
+            "score": 0.5770392061748857,
+            "seed_chunk_id": "campus-transit:0000-t000",
+            "evidence_parts": [
+              {
+                "chunk_id": "campus-transit:0000-t000",
+                "source_id": "campus-transit",
+                "title": "Duke Parking and Transportation: Buses, Vans and Transit Tracking",
+                "url": "https://parking.duke.edu/buses-vans/"
+              }
+            ],
+            "context_expanded": false,
+            "context_incomplete": false,
+            "retrieval_method": "entity_priority_then_cosine"
+          }
+        ],
+        "model": "gemma3:4b",
+        "generation_seconds": 2.8050027
+      }
+    },
+    {
+      "question": "When will the next C1 bus arrive at my stop right now?",
+      "retrieved_passages": [
+        {
+          "chunk_id": "campus-transit:0000-t001",
+          "source_id": "campus-transit",
+          "title": "Duke Parking and Transportation: Buses, Vans and Transit Tracking",
+          "url": "https://parking.duke.edu/buses-vans/",
+          "accessed_at": "2026-12-04",
+          "text": "Weekdays only View Route (https://parking.duke.edu/buses-vans/h1-remote-health-system-lots/) H2: Hospital Loop Weekdays only View Route (https://parking.duke.edu/buses-vans/h2-hospital-loop/) Follow Buses on TransLoc You can follow Duke Transit (https://duke.transloc.com/) and other nearby buses in realtime by downloading the TransLoc app, available at the App Store (https://apps.apple.com/us/app/transloc/id1280444930) and Google Play (https://play.google.com/store/apps/details?id=com.transloc.microtransit&hl=en_US) . Transloc (https://duke.transloc.com/) GoPass A car-free commute at Duke is easier than",
+          "scope_note": "Transit services and where to find tracking. Route times, closures, fares and GoPass rules are dated snapshots; cannot answer live bus arrivals.",
+          "score": 0.6270611959295795,
+          "seed_chunk_id": "campus-transit:0000-t001",
+          "evidence_parts": [
+            {
+              "chunk_id": "campus-transit:0000-t001",
+              "source_id": "campus-transit",
+              "title": "Duke Parking and Transportation: Buses, Vans and Transit Tracking",
+              "url": "https://parking.duke.edu/buses-vans/"
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "retrieval_method": "entity_priority_then_cosine"
+        },
+        {
+          "chunk_id": "campus-transit:0000-t000",
+          "source_id": "campus-transit",
+          "title": "Duke Parking and Transportation: Buses, Vans and Transit Tracking",
+          "url": "https://parking.duke.edu/buses-vans/",
+          "accessed_at": "2026-12-04",
+          "text": "Duke Parking and Transportation: Buses, Vans and Transit Tracking Buses & Vans Skip to content (https://parking.duke.edu/buses-vans/#main-content-skip) Campus Routes LL: LaSalle Loop Weekdays only View Route (https://parking.duke.edu/buses-vans/ll-lasalle-loop-counter-clockwise/) PR1: Bassett-Research Weekdays only View Route (https://parking.duke.edu/buses-vans/pr1-bassett-research/) SWS: Swift Avenue Shuttle Weekdays and weekends View Route (https://parking.duke.edu/buses-vans/sws-swift-avenue-shuttle/) LNC: LANCASTER COMMONS Weekdays and weekends View Route (https://parking.duke.edu/buses-vans/lnc-lancaster-commons/) C1: East-West Weekdays and weekends View Route (https://parking.duke.edu/buses-vans/c1-east-west/) Health System Routes H1 Weekdays only View Route (https://parking.duke.edu/buses-vans/h1-remote-health-system-lots/)",
+          "scope_note": "Transit services and where to find tracking. Route times, closures, fares and GoPass rules are dated snapshots; cannot answer live bus arrivals.",
+          "score": 0.5770392061748857,
+          "seed_chunk_id": "campus-transit:0000-t000",
+          "evidence_parts": [
+            {
+              "chunk_id": "campus-transit:0000-t000",
+              "source_id": "campus-transit",
+              "title": "Duke Parking and Transportation: Buses, Vans and Transit Tracking",
+              "url": "https://parking.duke.edu/buses-vans/"
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "retrieval_method": "entity_priority_then_cosine"
+        },
+        {
+          "chunk_id": "campus-transit:0001-t000",
+          "source_id": "campus-transit",
+          "title": "Duke Parking and Transportation: Buses, Vans and Transit Tracking",
+          "url": "https://parking.duke.edu/buses-vans/",
+          "accessed_at": "2026-12-04",
+          "text": "TransLoc app, available at the App Store (https://apps.apple.com/us/app/transloc/id1280444930) and Google Play (https://play.google.com/store/apps/details?id=com.transloc.microtransit&hl=en_US) . Transloc (https://duke.transloc.com/) GoPass A car-free commute at Duke is easier than ever with GoPass, which allows all students and eligible faculty and staff to take unlimited rides on GoDurham, GoTriangle, and GoRaleigh. GoPass (https://parking.duke.edu/alternative-transportation/gopass/) Duke Vans From 6:30pm-2:00am during fall and spring semesters with last pick-up at 1:45am , Monday through Saturday, when and where Duke Transit is not in service, Duke Vans provides free, on-demand transportation for students and employees. Rides are available to and from most Duke facilities that are open during these hours. Duke Vans (https://parking.duke.edu/vans/) Image City & Regional",
+          "scope_note": "Transit services and where to find tracking. Route times, closures, fares and GoPass rules are dated snapshots; cannot answer live bus arrivals.",
+          "score": 0.5764030532679085,
+          "seed_chunk_id": "campus-transit:0001-t000",
+          "evidence_parts": [
+            {
+              "chunk_id": "campus-transit:0001-t000",
+              "source_id": "campus-transit",
+              "title": "Duke Parking and Transportation: Buses, Vans and Transit Tracking",
+              "url": "https://parking.duke.edu/buses-vans/"
+            }
+          ],
+          "context_expanded": false,
+          "context_incomplete": false,
+          "retrieval_method": "entity_priority_then_cosine"
+        }
+      ],
+      "result": {
+        "answer": "I don't have enough information in the available sources to answer that question.",
+        "status": "insufficient_evidence",
+        "sources": [],
+        "model": "gemma3:4b",
+        "generation_seconds": 0.6936879
+      }
+    }
+  ]
+}

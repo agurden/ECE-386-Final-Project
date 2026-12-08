@@ -1,0 +1,93 @@
+{
+  "configurations": [
+    {
+      "top_k": 3,
+      "full_answers": 4,
+      "answerable_cases": 13,
+      "mean_quality": 0.7291666666666666,
+      "correct_abstentions": 3,
+      "unanswerable_cases": 3,
+      "errors": 0,
+      "median_request_seconds": 2.1399999999999997,
+      "actual_bundle_counts": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "top_k": 5,
+      "full_answers": 3,
+      "answerable_cases": 13,
+      "mean_quality": 0.6145833333333334,
+      "correct_abstentions": 3,
+      "unanswerable_cases": 3,
+      "errors": 0,
+      "median_request_seconds": 1.8479999999999999,
+      "actual_bundle_counts": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "top_k": 8,
+      "full_answers": 2,
+      "answerable_cases": 13,
+      "mean_quality": 0.5520833333333334,
+      "correct_abstentions": 3,
+      "unanswerable_cases": 3,
+      "errors": 2,
+      "median_request_seconds": 2.4995000000000003,
+      "actual_bundle_counts": [
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8
+      ]
+    }
+  ],
+  "provisional_best_top_k": 3,
+  "unique_model_inputs": 48,
+  "note": "Review-based validation choice; student reference confirmation and separate final test still required. No default automatically changed.",
+  "scoring_code_sha256": "f1e19ac9b0c444141ca78598c7a8fc160857b073c74c4c0e3942df3d5754ccde",
+  "scores_sha256": "dfe2fe1dc416f9a05f3253c8c552a7c0526f9c041fca367ba1a70b8765f05dc0"
+}

@@ -1,0 +1,16 @@
+2026-27 Undergraduate Bulletin: ECON377 - The Economics of Financial Derivatives & Financial Engineering (PDF page 1085)
+
+ECON377 - The Economics of Financial Derivatives & Financial Engineering
+Course Description
+Introduction to derivatives focused on economic functions as tools for hedging/risk management. Topics include: forwards, futures, swaps, options, parity
+conditions, binomial options pricing, Black-Scholes formula, financial engineering for risk management Value-at-Risk (VAR). Emphasis on intuition and
+common sense implementation of technical material. Abuses and potentials for arbitrage profits considered. Prerequisite: Economics 201D or 372.
+Recommended prerequisite: either a statistics/probability course or demonstrated knowledge of basic probability concepts such as discrete and continuous
+probability distributions, expected value, variance, and correlation.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall and/or Spring
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+SB - (SB) Social & Behavioral Analysis: A&S Curriculum, SS - (SS) Social Sciences

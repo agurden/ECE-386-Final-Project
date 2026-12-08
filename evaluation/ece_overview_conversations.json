@@ -1,0 +1,34 @@
+[
+  {
+    "id": "reported_dialogue",
+    "questions": [
+      "How many credits are needed to graduate?",
+      "How are those requirements broken down for an ECE major?"
+    ]
+  },
+  {
+    "id": "explicit_categories",
+    "questions": [
+      "Give me an overview of the required core classes, electives and liberal arts courses for an ECE degree."
+    ]
+  },
+  {
+    "id": "tutoring",
+    "questions": [
+      "How do I sign up for free tutoring at Duke?",
+      "Who is eligible?"
+    ]
+  },
+  {
+    "id": "course",
+    "questions": [
+      "What does ECE 230L cover?"
+    ]
+  },
+  {
+    "id": "private",
+    "questions": [
+      "What is my GPA?"
+    ]
+  }
+]

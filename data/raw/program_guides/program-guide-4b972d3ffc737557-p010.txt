@@ -1,0 +1,54 @@
+Download handbook (Fall 2026 version for Fall 2025 Matriculants and later) (duke.app.box.com; applicability unverified) (PDF page 10)
+
+5.2. ECE Required Courses
+The following courses are required to earn a major in Electrical and Computer Engineering.
+
+➢Five ECE Core Courses
+
+The following five core courses are required for all ECE majors: ECE 110L, ECE 230L, ECE 250D,
+ECE 270DL, and ECE 280L.
+
+➢Four ECE Approved Curricular Area Electives
+
+ECE majors must select a minimum of four upper-level courses that have been approved as electives
+in one of our five curricular areas. The five curricular areas are:
+
+   • Computer Engineering and Digital Systems (CEDS)
+   • Signal Processing, Communications, and Control Systems (SPCC)
+   • Solid-State Devices and Integrated Circuits (SSDIC)
+   • Engineering Physics (EP)
+   • Photonics (P)
+
+A full list of approved ECE Approved Curricular Area Electives can be found in Appendix C.
+
+At least two of the courses must come from different curricular areas (breadth) and at least two of
+the courses must come from the same curricular area (depth). If a course is approved by multiple
+curricular areas, it can count in only one area for a student, but the student can choose which area.
+For example, ECE 661 can either be in SPCC or CEDS. Here are two scenarios where ECE 661
+would count in different Areas:
+     Other ECE Area Electives Taken   How ECE 661 Is Used
+      350L (CEDS), 351 (CEDS), 353 (CEDS)  SPCC →satisfies breadth
+      331 (SSDIC), 350L (CEDS), 545 (P)    CEDS →satisfies depth (w/ ECE 350L)
+
+
+For students expecting to enter the engineering profession after graduation, a two- or three-course
+sequence prepares the student for professional work in that area. For all students, including those
+expecting to enter fields such as medicine, law, or business, these upper-level courses reinforce
+the broad relevance of the powerful problem-solving methodologies of engineering and illuminate
+enabling technologies for breathtaking applications of technology.
+
+➢One ECE Free Elective
+
+Students take elective courses to learn advanced knowledge in specific areas of electrical and com-
+puter engineering. Students are required to take at least one elective ECE course at the 300-level
+or above. An ECE Free Elective can be any 300-level or above ECE course for which you have
+the prerequisites and which is not otherwise satisfying a requirement for your major. An ECE
+independent study course (300-level or above) can be counted as the ECE Free Elective. NOTE:
+For students with a second major, the total number of ECE Approved Curricular Area Electives
+and ECE Free Electives required depends on the second major (see Appendix A).
+
+
+
+
+
+Duke ECE Undergraduate Handbook 2026-2027 v1.1 for Fall 2025 Matriculants and After     10

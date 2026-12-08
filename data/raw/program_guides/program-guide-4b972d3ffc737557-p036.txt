@@ -1,0 +1,46 @@
+Download handbook (Fall 2026 version for Fall 2025 Matriculants and later) (duke.app.box.com; applicability unverified) (PDF page 36)
+
+B.2. BME Major/ECE Minor
+The Biomedical Engineering major requires ECE 110L Fundamentals of ECE and either ECE 280L
+Signals & Systems or BME 271L Signals & Systems.
+
+  BME Major / ECE Minor:
+     • Core courses: Take a minimum of one and up to three of the following core coursesab:
+      ◦ECE 230L Microelectronic Devices & Circuits
+      ◦ECE 250D Computer Architecture
+      ◦ECE 270DL Fields & Waves
+     • Upper-level courses: Take a minimum of two upper-level (300+) coursesc.  Students
+      may also choose to replace up to two (out of three) ECE core courses with additional
+        upper-level ECE courses to meet the minimum requirement of 5 ECE courses.
+
+  aECE 110L cannot count toward the ECE minor (ECE 110L is required for BME major)
+   bECE 280L cannot count toward the ECE minor (ECE 280L or BME 271L is required for the BME major)
+   cBecause the BME major requires ECE 110L and ECE 280L or their equivalents, a student majoring in BME
+     can choose to reduce the number of ECE core courses taken to fulfill ECE Minor requirements to as few as
+     one and take additional upper-level courses to meet the minimum requirement of 5 ECE courses.
+
+
+B.3. Computer Science Major/ECE Minor
+The Computer Science major requires ECE 250D Computer Architecture or its equivalent.
+
+   Computer Science Major / ECE Minor:
+     • Core courses: Take a minimum of two and up to three of the following core coursesa:
+      ◦ECE 110L Fundamentals of ECE
+      ◦ECE 230L Microelectronic Devices & Circuits
+      ◦ECE 270DL Fields & Waves
+      ◦ECE 280L Signals & Systems
+     • Upper-level courses: Take a minimum of two upper-level (300+) coursesb.  Students
+      may also choose to replace up to one (out of three) ECE core courses with additional
+        upper-level ECE courses to meet the minimum requirement of 5 ECE courses.
+
+  aECE 250D cannot count towards the ECE Minor (COMPSCI 250D is equivalent)
+   bBecause the Computer Science major requiresCOMPSCI 210 or COMPSCI 250D, a student majoring in
+     Computer Science can choose to reduce the number of ECE core courses taken to fulfill ECE Minor require-
+     ments to as few as two and take additional upper-level courses to meet the minimum requirement of 5 ECE
+      courses.
+
+
+
+
+
+Duke ECE Undergraduate Handbook 2026-2027 v1.1 for Fall 2025 Matriculants and After     36

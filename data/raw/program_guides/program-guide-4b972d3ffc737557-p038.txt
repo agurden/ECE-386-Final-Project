@@ -1,0 +1,20 @@
+Download handbook (Fall 2026 version for Fall 2025 Matriculants and later) (duke.app.box.com; applicability unverified) (PDF page 38)
+
+Appendix C ECE Approved Curricular Area Elective
+            Courses
+C.1. Computer Engineering and Digital Systems
+The discipline concerned with the operation and design of computers and computer-based systems.
+Although analog computers, in which electrical signals directly represent physical quantities, were
+historically important in the development of modern computers (and continue to be used in some
+systems), digital computers are predominant and are the primary focus of the computer engineer-
+ing in the ECE department in the Pratt School. The Computer Engineering and Digital Systems
+curriculum begins with a core course in computer architecture (ECE 250D). Students can then
+study logic design, computer networking, VLSI chip design, and other advanced topics. Com-
+puter engineering interfaces strongly with many other areas of electrical engineering (electronics,
+electromagnetics, signal processing, and control theory) as well as with computer science.
+
+
+
+
+
+Duke ECE Undergraduate Handbook 2026-2027 v1.1 for Fall 2025 Matriculants and After     38

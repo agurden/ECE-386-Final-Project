@@ -1,0 +1,54 @@
+Download (cee.duke.edu; applicability unverified) (PDF page 33)
+
+PHYSICS 152L              Introductory Electricity, Magnetism, and Optics
+
+subject to the constraint that at least one physics course must be taken post matriculation.
+
+Physics AP Credit: AP credit for PHYSICS 25 may be used in place of PHYSICS 151L.
+
+Physics AP Credit: AP credit for PHYSICS 26 may be used in place of PHYSICS 152L.
+
+Post-matriculation Physics Course: At least one (1) physics course must be taken post-
+matriculation to satisfy the physics requirement in the engineering curriculum. If you have AP
+credit for PHYSICS 25 and 26, choose one of the following options as your physics course post-
+matriculation:
+   •    If you are interested in a second major or a minor in physics, it is suggested that you
+       follow the recommendations for potential physics majors and minors16.
+   •    If you have credit for multivariable calculus and you are not planning a second major or
+      a minor in physics, it is suggested that you take PHYSICS 264L: Optics & Modern
+       Physics.
+   •    If you do not have credit for multivariable calculus and you are not planning a second
+      major or minor in physics, it is recommended that you take one of the following:
+       o  PHYSICS 152L, or
+       o  an intermediate core physics course: PHYSICS 361, 362D, 363, 464, or 513, or
+       o  a gateway physics course (which have notable prerequisites), selected from:
+           PHYSICS 305, 320L, 380, or 414.
+
+PHYSICS 152L & MATH 219: Starting in Fall 2025, PHYSICS 152L will have a co-requisite or
+pre-requisite of MATH 219. Prior to Fall 2025 it is advised to take MATH 219 concurrently, or
+prior, to PHYSICS 152L (note that PHYSICS 152L is not a prerequisite for any required course
+for either the CE or EnvE major).
+
+Mathematics
+
+All majors in Pratt must take the following math courses (unless second majoring in math, see
+below):
+
+Matriculation in Fall 2021, or later:
+MATH 111L         Laboratory Calculus I                                  (differential calculus)
+MATH 112L         Laboratory Calculus II                                    (integral calculus)
+MATH 218-2         Matrices and Vectors
+MATH 219           Multivariable Calculus
+MATH 353          Ordinary and Partial Differential Equations
+
+Matriculation prior to Fall 2021:
+MATH 111L         Laboratory Calculus I                                  (differential calculus)
+MATH 112L         Laboratory Calculus II                                    (integral calculus)
+MATH 212           Multivariable Calculus
+MATH 216           Linear Algebra and Differential Equations
+
+
+
+16 https://physics.duke.edu/undergraduate/course-selection/intro-placement
+
+2025-26 Edition v1                                                                       17

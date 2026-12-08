@@ -1,0 +1,15 @@
+2026-27 Undergraduate Bulletin: MATH106L - Laboratory Calculus and Functions II (PDF page 2301)
+
+MATH106L - Laboratory Calculus and Functions II
+Course Description
+A continuation of Mathematics 105L. Topics include zeros of functions, antidifferentiation, initial value problems, differential equations, Euler's method, slope
+fields, review of trigonometry, modeling with trigonometric functions, Riemann sums, the Fundamental Theorem of Calculus, integration by substitution,
+integration by parts, separation of variables, systems of differential equations. Students who complete this course can enroll in Mathematics 112L.
+Prerequisite: Mathematics 105L. Not open to students who have credit for Mathematics 21 or 111L or 121.
+Grading Basis                                 Course Typically Offered
+Satisfactory/Unsatisfactory                                               Spring Only
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

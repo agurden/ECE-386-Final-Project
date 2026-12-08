@@ -1,0 +1,13 @@
+2026-27 Undergraduate Bulletin: ECE381 - Fundamentals of Digital Signal Processing (PDF page 1035)
+
+ECE381 - Fundamentals of Digital Signal Processing
+Course Description
+An introduction to theory and applications of digital signal processing. Concepts, analytical tools and design techniques to process signals in digital form.
+Signal sampling and reconstruction, discrete-time transforms including the z-transform, discrete-time Fourier transform, and discrete Fourier transform.
+Discrete systems including the analysis and design of FIR and IIR filters. Introduction to applications of digital signal processing such as image processing,
+and optimal detection of signals in noise. Discrete system simulations using MATLAB. Prerequisite: Electrical and Computer Engineering 280L.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall Only
+Units
+Min Units:                               Max Units:
+1                                                               1

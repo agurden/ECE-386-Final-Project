@@ -1,0 +1,15 @@
+2026-27 Undergraduate Bulletin: MATH412 - Topological Data Analysis (PDF page 2329)
+
+MATH412 - Topological Data Analysis
+Course Description
+Introduction to topology from a computational view-point, with a focus on applications. Themes include: basic notions of point-set topology, persistent
+homology, finding multi-scale topological structure in point cloud data. Algorithmic considerations emphasized. Prerequisite: Mathematics 221 or equivalent.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall Only
+Units
+Min Units:                               Max Units:
+1                                                               1
+Crosslisted Courses
+COMPSCI434 TOPOLOGICAL DATA ANALYSIS
+General Education Curriculum Codes
+QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

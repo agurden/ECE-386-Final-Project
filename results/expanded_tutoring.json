@@ -1,0 +1,51 @@
+{
+  "answer": "Peer Tutoring and learning consultations are available through the Academic Resource Center (ARC) [3]. Peer Tutoring involves small groups of 2-5 students [1], while learning consultations provide tailored learning strategies for students with learning and attention challenges [2].",
+  "status": "answered",
+  "sources": [
+    {
+      "citation": 1,
+      "score": 0.4268485612612066,
+      "chunk_id": "bulletin-b5-p029:0007",
+      "source_id": "bulletin-b5-p029",
+      "title": "2026-27 B.5. Academic Guidance & Support (PDF page 29)",
+      "url": "https://undergraduate.bulletins.duke.edu/pages/SKHaL2QwEk8jLVfDdFtZ",
+      "accessed_at": "2026-11-27",
+      "text": "challenges students may face, including time management; procrastination and motivation; how to balance study, work, and co-curricular activities; effective note-taking; exam preparation; and more. • Peer Tutoring involves small groups of 2-5 students in the same course who meet weekly with a Peer Tutor to receive additional support for course content questions while being part of a community of fellow learners.",
+      "academic_year": "2026-2027",
+      "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+      "pdf_page": 29
+    },
+    {
+      "citation": 2,
+      "score": 0.3814022657121968,
+      "chunk_id": "bulletin-b5-p030:0000",
+      "source_id": "bulletin-b5-p030",
+      "title": "2026-27 B.5. Academic Guidance & Support (PDF page 30)",
+      "url": "https://undergraduate.bulletins.duke.edu/pages/SKHaL2QwEk8jLVfDdFtZ",
+      "accessed_at": "2026-11-27",
+      "text": "2026-27 B.5. Academic Guidance & Support (PDF page 30) • STEM Advancement through Group Engagement (SAGE) learning communities provide opportunities for students to enhance their course experience, build community, and develop scholarship and leadership skills in certain STEM courses. Students work in small groups facilitated by upper-level undergraduate students. Currently, SAGE learning communities support many introductory STEM courses. See the ARC website for the current course list. • Study Connect facilitates connecting students with their classmates to form course study groups. Students can also find other students for general study groups, the GRE and MCAT. • LD/ADHD Support for students with learning and attention challenges provides course specific and tailored learning strategies through learning consultations and ADHD coaching. For more",
+      "academic_year": "2026-2027",
+      "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+      "pdf_page": 30
+    },
+    {
+      "citation": 3,
+      "score": 0.349911836101641,
+      "chunk_id": "academic-resources:0000",
+      "source_id": "academic-resources",
+      "title": "Academic Resources",
+      "url": "https://students.duke.edu/get-assistance/resources/academic-support/",
+      "accessed_at": "2026-11-27",
+      "text": "Academic Resources Resources and support for your academic success. Duke offers a wide variety of resources to help you manage your academics and excel during your time at Duke. Academic Advising The advising system at Duke is designed to support students from the time they are first accepted at the university until graduation day. Find out about pre-major advising, academic deans, peer success leaders, pre-professional advising, and more. Visit the Advising website Academic Resource Center The ARC provides services and resources to support undergraduate students at any point during their academic career. Services are free and available to any Duke undergrad, in any year, studying in any discipline. The ARC offers learning consultations, peer tutoring, and more. Visit the ARC"
+    }
+  ],
+  "model": "gemma3:4b",
+  "generation_seconds": 2.6988849,
+  "question": "Where can I get free tutoring?",
+  "retrieved_chunks": [
+    "bulletin-b5-p029:0007",
+    "bulletin-b5-p030:0000",
+    "academic-resources:0000"
+  ],
+  "total_seconds": 19.197
+}

@@ -1,0 +1,27 @@
+Duke University (undergraduate.bulletins.duke.edu; applicability unverified)
+
+MATH403
+Download as PDF
+Advanced Linear Algebra
+Mathematics Department
+A&S - Arts and Sciences
+Subject
+MATH
+Catalog Number
+403
+Title
+Advanced Linear Algebra
+Course Description
+Topics in linear algebra beyond those in a first course. For example: principal component analysis and other decompositions (singular value, Cholesky, etc.); Perron-Frobenius theory; positive semi-definite matrices; linear programming and more general convexity and optimization; basic simplicial topology; Gerschgorin theory; classical matrix groups. Applications to computer science, statistics, image processing, economics, or other fields of mathematics and science. Prerequisite: Mathematics 212 or 222 and Mathematics 218 or 221.
+Units
+1
+Grading Basis
+Graded
+Course Typically Offered
+Spring Only
+Consent (Permission Number)
+No Special Consent Required
+Component(s)
+Lecture
+General Education Curriculum Codes
+QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

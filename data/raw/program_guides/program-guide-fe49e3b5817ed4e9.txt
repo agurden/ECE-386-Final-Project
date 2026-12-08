@@ -1,0 +1,11 @@
+Requirements & Timeline (decisionsciences.trinity.duke.edu; applicability unverified)
+
+Requirements & Timeline
+Year | Course Requirements
+| Foundations MATH 112L or AP credit STA 101 or higher
+1st Year (preferred) or 2nd Year | Gateway DECSCI 101 : Fundamentals of Decision Science (Available Spring 2022) Interdisciplinary Methods Applied Stats/Machine Learning: (choose 1) STA 199 STA 210 COMPSCI 216 ECON 204D Computer Science/Coding: COMPSCI 101L Game Theory: (choose 1) DECSCI 201 ECON 201 POLSCI 631L Neuroscience: (choose 1) NEUROSCI 101 NEUROSCI 201
+2nd or 3rd Year | Integrated Modeling in Decision Sciences (choose 1) COMPSCI 370D ECON 368 ECON 462 NEUROSCI 258 NEUROSCI 382 NEUROSCI 462S NEUROSCI 478S PHIL 213
+3rd Year | Research Capstone Students must complete an independent research project on a decision science topic via an independent study, honors in the major, DECSCI 401 , or from their membership in a lab.
+Note: course numbers often change and a particular course may not be taught. Contact the Director of the program, Scott de Marchi (
+demarchi@duke.edu
+), for information on substitute courses.

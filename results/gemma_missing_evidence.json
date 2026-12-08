@@ -1,0 +1,14 @@
+{
+  "answer": "I don't have enough information in the available sources to answer that question.",
+  "status": "insufficient_evidence",
+  "sources": [],
+  "model": "gemma3:4b",
+  "generation_seconds": 1.5398632,
+  "question": "What is the deadline to change my grading option?",
+  "retrieved_chunks": [
+    "ece230l:0000",
+    "ece110l:0000",
+    "academic-resources:0001"
+  ],
+  "total_seconds": 17.263
+}

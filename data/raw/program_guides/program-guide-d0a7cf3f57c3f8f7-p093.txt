@@ -1,0 +1,44 @@
+Download (cee.duke.edu; applicability unverified) (PDF page 93)
+
+CE-S/M + AE Certificate
+
+Matriculation: F25
+
+
+                        Fall Semester                                       Spring Semester
+  First Year
+ MATH 111L Differential Calculus                 MATH 112L Integral Calculus
+ CHEM 101DL Core Concepts in Chemistry           PHYSICS 151L Mechanics
+ EGR 105L Computing for Engineers                WRITING 120 Academic Writing
+ EGR 101L, Engr Design & Communication          CEE 132L Engineering the Planet
+ Sophomore Year
+ MATH 218-2 Matrices and Vectors               MATH 219 Multivariable Calculus
+ EGR 201L Mechanics of Solids                   PHYSICS 152L Electricity, Magnetism, & Optics
+ ARTHIST 285/285D/286D Modern Arch.           EGR 244L Dynamics
+ Elective                                 CEE 251L Uncertainty, Design & Optimization
+ Elective                                                   Elective
+ Junior Year
+ MATH 353 Ordinary and Partial Differential Eqns      CEE 302L Soil Mechanics
+ CEE 301L Fluid Mechanics                    CEE 422L Reinforced Concrete Design
+ CEE 421L Structural Analysis                             Elective
+ CEE 351 Engr Economics, Risk, and Decision-Making    Elective
+ Senior Year
+ CEE 423L Structural Steel Design                CEE 429 Integrated Structural Design
+ CEE 311 Architectural Engineering I              CEE 411 Architectural Engineering II
+ Elective                                                   Elective
+ Elective                                                   Elective
+
+NOTES
+(1) Schedule, consisting of 34 units, assumes no AP credit
+(2) Course subject codes and numbers in bold font are typically only offered once a year—during the semester
+    indicated.
+(3) Electives are (a) 4 LA, (b) 1 NS, (c) 1 E&AS, (d) 1 AE certificate elective, and (d) 1 upper-level CEE (e) 1 Free.
+(4) CEE 311 and CEE 411 are 2 upper-level CEE electives; it is assumed that architectural history requirement will
+    satisfy one of the LA electives.
+(5) Double counted courses: CEE 422L and CEE 423L
+
+
+
+
+
+2025-26 Edition v1                 BSE Degree Check Sheet                         77

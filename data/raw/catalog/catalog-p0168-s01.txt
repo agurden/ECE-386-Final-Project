@@ -1,0 +1,17 @@
+2026-27 Undergraduate Bulletin: Statistical Science Minor (PDF page 168)
+
+Statistical Science Minor
+Program Code: U-STA-MIN
+Plan Type: Minor
+Department: Statistical Science
+Website: stat.duke.edu/undergraduate/minor
+Program Summary
+The growth in digital data sources, powerful computation, and artificial intelligence has sparked a revolution in how scientists across all disciplines conduct
+research, how policy-makers and governments consider evidence-based policy, and how industry seeks to create value. The Department of Statistical Science
+is helping to lead this revolution through our research, teaching, and service. In its teaching and research, the department’s faculty members emphasize modern
+statistical methods, including computationally intensive stochastic modeling, coupled with interdisciplinary applications across many fields. The department
+also offers courses in basic statistical and data science methods, as well as advanced mathematical statistics.
+The minor is designed to provide students in other disciplines with opportunities to gain exposure and develop skills in advanced statistical methods. These
+are useful for conducting research in applied subjects and appealing to employers and graduate schools seeking students with quantitative skills. The minor is
+flexible, so students from most majors can find a path that serves their needs.
+Go to Programs by Department to view all related programs.

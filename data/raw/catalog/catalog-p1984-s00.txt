@@ -1,0 +1,17 @@
+2026-27 Undergraduate Bulletin: ISS270S - Constructing Immersive Virtual Worlds (PDF page 1984)
+
+ISS270S - Constructing Immersive Virtual Worlds
+Course Description
+Theory, practice, and creation of 3D virtual worlds. Hands-on design and development of online collaborative simulation environments. Introduction to
+graphics workflow for creating virtual world media assets. Critical exploration of state-of-the-art virtual world technologies; 3D graphics, chat, voice, video,
+and mixed reality systems. Topics include: history/culture of virtual worlds, identity and avatars; behavioral norms; self-organizing cultures; user-generated
+content, virtual world economies; architectural scalability.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall Only
+Units
+Min Units:                               Max Units:
+1                                                               1
+Crosslisted Courses
+VMS270S IMMERSIVE VIRTUAL WORLDS, CMAC270S IMMERSIVE VIRTUAL WORLDS
+General Education Curriculum Codes
+STS - (STS) Science, Technology, and Society

@@ -1,0 +1,49 @@
+Download (cee.duke.edu; applicability unverified) (PDF page 98)
+
+CE-E/W + BME Major
+
+Matriculation: F25
+
+
+                        Fall Semester                                       Spring Semester
+  First Year
+ MATH 111L Differential Calculus                 MATH 112L Integral Calculus
+ CHEM 101DL Core Concepts in Chemistry           PHYSICS 151L Mechanics
+ EGR 105L Computing for Engineers                WRITING 120 Academic Writing
+ EGR 101L, Engr Design & Communication           BIOLOGY 201L Molecular Biology
+ Sophomore Year
+ MATH 218-2 Matrices and Vectors               MATH 219 Multivariable Calculus
+ CHEM 201DL Organic Chemistry, or                                    EGR 244L Dynamics
+ CHEM 210DL Chemical Principles
+ EGR 201L Mechanics of Solids                  ECE 110L Fund. of Elect. & Comp. Engr.
+ BME 244L Quantitative Physiology              ME 221L Structure & Properties of Solids
+ Elective                                    PHYSICS 152L Electricity, Magnetism, & Optics
+ Junior Year
+ MATH 353 Ordinary and Partial Differential Eqns      CEE 462L Biological Principles
+ CEE 301L Fluid Mechanics                    CEE 251L Uncertainty, Design & Optimization
+                                     BME 302L Biomaterials & Biomechanics, or
+ CEE 461L Aquatic Chemistry                                     BME 307 Transport Phenomena in Bio Systems
+ BME 271 Signals & Systems, or                                     BME 354L Medical Instrumentation
+ ECE 280L Signals & Systems
+ BME 260L Cellular and Molecular Systems                Elective
+ Senior Year
+ CEE 463L Water Resources                   CEE 469 Integrated Environmental Design
+ CEE 351 Engr Economics, Risk, and Decision-Making    Elective
+ Elective                                                   Elective
+ Elective                                                   Elective
+ Elective                                                   Elective
+
+NOTES
+(1) Schedule, consisting of 38 units, assumes no AP credit; CHECK if BME will count EGR 101L as Life Sci elect
+(2) Course subject codes and numbers in bold font are typ. only offered once a year—during indicated semester.
+(3) Electives are (a) 5 LA, (b) 2 CEE electives (see note 4), (c) 1 BME area elective (see note 5), and (d) 1 Life
+   Science elective (see BME Handbook).
+(4) 1 CEE elective = CEE 561, 562, 563, 564, 571, 575, 581, 661L, 671, 672, or 685.
+(5) If BME 302L is taken then the BME area elective must come from the biomaterials/biomechanics area. If BME
+   307 is taken then the BME area elective must come from the Molecular, Cellular, and Tissue Engineering area.
+   See the BME Handbook for area elective options.
+
+
+
+
+82                        BSE Degree Check Sheet              2025-26 Edition v1

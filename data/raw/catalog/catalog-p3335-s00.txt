@@ -1,0 +1,16 @@
+2026-27 Undergraduate Bulletin: STA322 - Study Design: Design of Surveys and Causal Studies (PDF page 3335)
+
+STA322 - Study Design: Design of Surveys and Causal Studies
+Course Description
+Investigation of study designs collecting data and their implications for statistical inference. Design and analysis of surveys of populations, including
+stratification, clustering, multi-stage sampling, design-based inference, considerations when analyzing convenience samples, and big data. Design and analysis
+of causal studies, including A/B testing and randomized experiments, blocking, fractional factorial designs, non-randomized studies, and propensity score
+analysis. Applications involving health, policy, natural and social sciences, as well as examples relevant to big tech. Not open to students who have taken STA
+522. Recommended prerequisite or corequisite: STA 210L, 221L, 521L, or the equivalent.
+Grading Basis                                 Course Typically Offered
+Graded                                                                   Occasionally
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

@@ -1,0 +1,10 @@
+[
+  {
+    "source_id": "arc-peer-education-signup",
+    "title": "ARC Peer Tutoring and SAGE: Sign-Up Instructions and Enrollment",
+    "url": "https://arc.duke.edu/peer-education/getting-started/",
+    "exclude_selector": "[data-anchor-id=\"study-connect-sign-up\"]",
+    "required_text": "Log in to Penji",
+    "scope_note": "Peer tutoring/SAGE signup and participation guidelines. Students must be enrolled in the relevant Duke course. Group spaces and waitlists are not live availability; individual tutoring has separate referral conditions."
+  }
+]

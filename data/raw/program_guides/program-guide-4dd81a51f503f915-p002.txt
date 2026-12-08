@@ -1,0 +1,46 @@
+Download handbook (Fall 2025 version for Summer 2025 Matriculants and earler) (duke.app.box.com; applicability unverified) (PDF page 2)
+
+Highlights of Important Changes from F24 Version
+   •  The Trinity College of Arts and Sciences has approved a new curriculum, which
+       includes new curricular codes – given that, ECE has a handbook specifically for those
+       students. Students who matriculate in Fall 2025 or later should use that new
+      handbook, not this one. Students who matriculated before Fall of 2025 should use this
+      handbook.
+   •  The Physics Department strongly recommends MATH 219 as a pre-requisite or co-
+        requisite for PHYSICS 152.
+   •  The ECE Department has approved a Transcripted Concentration in Software
+       Engineering and a Minor in Software Engineering
+   •   Previously, the terms “ECE Concentration Elective” and “ECE Concentration Course”
+      were used to describe four courses that needed to be selected from specific lists among
+       the five curricular groups in ECE. Now that ECE has two transcripted concentrations, the
+       terms “ECE Approved Curricular Area Elective” and “ECE Approved Curricular Area
+      Course” will be used. These terms may show up in their shortened forms of “ECE Area
+       Elective” and “ECE Area Course.”
+   •  Several new ECE Area Electives have been approved:
+        o  Computer Engineering and Digital Systems:
+                  ECE 495 Software Development and Engineering
+                  ECE 557 Computer Architecture and Hardware Acceleration
+                  ECE 590 Cross-Platform Mobile Application Programming
+                  ECE 564 Mobile Application Programming
+                  ECE 657 Usable Security and Privacy
+                  ECE 653 Human-Centered Computing
+        o  Engineering Physics
+                  ECE 522 Quantum Engineering with Atoms
+        o  Solid-State Devices and Integrated Circuits
+                  ECE 431 Power Electronic Circuits for Energy Conversion
+                  ECE 516 (c/l ME 516) Thin-Film Photovoltaic Technology
+        o  Signal Processing, Communications, and Controls
+                  ECE 590 Neural Network Based Large Language Models
+                  ECE 661 Computer Engineering Machine Learning and Deep Neural
+                   Networks
+   •  The Computer Engineering & Digital Systems (CEDS) area no longer has a foundation
+       course. Students wishing to take multiple courses in CEDS are no longer required to take
+     ECE 350L for more than one CEDS course to count as an area course.
+   •  ECE 590 Neural Network Based Large Language Models has been approved as an
+      Option 3/4/5 course for the Transcripted Concentration and Minor in Machine Learning
+    & AI.
+
+
+
+
+Version F25.1 10.15.2025                                                        2

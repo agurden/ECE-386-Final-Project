@@ -1,0 +1,16 @@
+2026-27 Undergraduate Bulletin: ECON336 - Computational Microeconomics (PDF page 1079)
+
+ECON336 - Computational Microeconomics
+Course Description
+Use of computational techniques to operationalize basic concepts from economics. Expressive marketplaces: combinatorial auctions and exchanges, winner
+determination problem. Game theory: normal and extensive-form games, equilibrium notions, computing equilibria. Mechanism design: auction theory,
+automated mechanism design.
+Grading Basis                                 Course Typically Offered
+Graded                                                                 Spring Only
+Units
+Min Units:                               Max Units:
+1                                                               1
+Crosslisted Courses
+COMPSCI323 COMP MICROECONOMICS
+General Education Curriculum Codes
+QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

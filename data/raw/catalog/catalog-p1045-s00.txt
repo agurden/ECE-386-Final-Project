@@ -1,0 +1,13 @@
+2026-27 Undergraduate Bulletin: ECE230L9 - Introduction to Microelectronic Devices and Circuits-Lab (PDF page 1045)
+
+ECE230L9 - Introduction to Microelectronic Devices and Circuits-Lab
+Course Description
+Introduction to semiconductor materials and their corresponding electronic devices and circuits. In lab, students will perform photolithography and
+characterize devices and circuits. Lecture will cover: underlying physics of semiconductor materials; operation of semiconductor devices, including diodes and
+transistors (MOSFETs); and application of MOSFETs into digital circuits. Students will understand basic operation of semiconductor devices in a way that is
+foundational for the expansive semiconductor industry.
+Grading Basis                                 Course Typically Offered
+Unattached Labs                                                                 Fall and/or Spring
+Units
+Min Units:                               Max Units:
+0                                                               0

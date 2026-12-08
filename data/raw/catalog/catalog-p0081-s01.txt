@@ -1,0 +1,31 @@
+2026-27 Undergraduate Bulletin: Computer Science (AB) (PDF page 81)
+
+Computer Science (AB)
+Program Code: U-CPS-AB
+Degree Designation: Bachelor of Arts
+Department: Computer Science Department
+Website: cs.duke.edu/undergrad/ba
+Program Summary
+The Department of Computer Science provides courses on the concepts of computing and computers, their capabilities, and uses. In most courses students
+make extensive use of the available computing facilities. Students who wish to take a single introductory course as part of their general education usually elect
+Computer Science 94, 101, 102 or 116.
+Go to Programs by Department to view all related programs.
+Academic Requirements
+At least 11 units total to complete the major. At least 34 units total to earn a degree.
+•  Prerequisites (3 units)
+◦  Intro Course: COMPSCI 101L, or COMPSCI 102L, or COMPSCI 116 (COMPSCI 201 may also count)
+◦  Math: MATH 111L & 112L (MATH 21 & 22 and other equivalents may also count)
+•  Core Courses (5 units)
+◦  COMPSCI 201
+◦  COMPSCI 230, or COMPSCI 231D, or COMPSCI 232
+◦  COMPSCI 210D, or COMPSCI 250D
+◦  COMPSCI 270, or COMPSCI 372
+◦  COMPSCI 330
+•  Systems (1 unit)
+◦  COMPSCI 310 or 510
+◦  COMPSCI 316 or 516
+◦  COMPSCI 345
+◦  COMPSCI 350L or 550
+◦  COMPSCI 351 or 581
+◦  COMPSCI 356 or 514
+◦  COMPSCI 512

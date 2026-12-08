@@ -1,0 +1,12 @@
+2026-27 Undergraduate Bulletin: EGR244L - Dynamics (PDF page 1181)
+
+EGR244L - Dynamics
+Course Description
+Principles of dynamics of particles, rigid bodies, and selected nonrigid systems with emphasis on engineering applications. Kinematic and kinetic analysis of
+structural and machine elements in a plane and in space using graphical, computer, and analytical vector techniques. Absolute and relative motion analysis.
+Work-energy; impact and impulse-momentum. Laboratory experiments. Prerequisite: Engineering 201L and (Mathematics 212 or 219) or consent of instructor.
+Grading Basis                                 Course Typically Offered
+Graded                                                                                Fall, Spring and Summer
+Units
+Min Units:                               Max Units:
+1                                                               1

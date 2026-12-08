@@ -1,0 +1,51 @@
+Download handbook (Fall 2026 version for Fall 2025 Matriculants and later) (duke.app.box.com; applicability unverified) (PDF page 44)
+
+Appendix D Approved ECE Design, Natural Science, and
+               Statistics Electives
+
+                     Table D.1: Approved ECE Design Electives
+    All prerequisites must be satisfied before taking a design course. Prerequisites
+     include all ECE core as well as the physics, chemistry, math, and statistics
+     requirements, plus the specific courses listed for each design course below.
+   • Typically offered in Fall:
+     ◦ECE 449 Sensors and Sensor Interface Design
+             • Prerequisites: one of ECE 330L or 331L or 340L or 350L
+     ◦ECE 459 Embedded Systems Design
+             • Prerequisites: one of ECE 330L or 331L or 350L
+     ◦ECE 539 CMOS VLSI Design Methodologies
+             • Prerequisites: ECE 331L and ECE 350L
+   • Typically offered in Spring:
+     ◦ECE 458 Engineering Software for Maintainability
+             • Prerequisites: one of ECE 351 or COMPSCI 307D or 308
+     ◦ECE 469 Wearable & Ubiquitous Computing Systems Design
+             • Prerequisites: ECE 350L
+     ◦ECE 487 System Design for Machine Learning & Signal Processing
+             • Prerequisites: two Signal Processing, Communication, and Controls Area courses
+                (see Appendix C.2)
+     ◦ECE 532 Analog Integrated Circuit Design
+             • Prerequisites: one of ECE 330L or 331L
+
+
+
+
+                Table D.2: Approved 200-level ECE Extension Electives
+         AP/IPC credits may not be used to satisfy this requirement.
+   • BIOLOGY 201L Gateway to Biology: Molecular Biology
+   • BIOLOGY 202L Gateway to Biology: Genetics and Evolution
+   • BIOLOGY 203L Molecular Biology, Genetics, and Evolution (not offered as of Spring 2025)
+   • BIOLOGY 275A Biology for Engineers: Informing Engineering Decisions
+   • Chemistry 201DL Organic Chemistry I
+   • Chemistry 202DL Organic Chemistry II
+   • Chemistry 210DL Modern Applications of Chemical Principles
+   • Physics 264L Optics and Modern Physics
+
+
+
+
+
+ aIf ECE 380 is elected, it may not be double-counted as an ECE Elective.
+ bIf ECE 555 is elected, it may not be double-counted as an ECE Approved Curricular Area Elective or ECE Elective.
+
+
+
+Duke ECE Undergraduate Handbook 2026-2027 v1.1 for Fall 2025 Matriculants and After     44

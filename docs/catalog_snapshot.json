@@ -1,0 +1,16 @@
+{
+  "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+  "sha256": "6745d8cbd221444916c61940b91aeeccf91317e0e4ca57dee9ea216eede48366",
+  "accessed_at": "2026-11-27",
+  "pdf_pages": 3546,
+  "indexed_pdf_page_range": [
+    7,
+    3546
+  ],
+  "extracted_pages": 3540,
+  "source_records": 7881,
+  "retained_other_records": 13,
+  "unique_course_headings": 7467,
+  "unique_program_headings": 162,
+  "unique_policy_headings": 91
+}

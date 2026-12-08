@@ -1,0 +1,16 @@
+2026-27 Undergraduate Bulletin: COMPSCI93 - History of Computing, Cryptography, and Robotic Devices (PDF page 794)
+
+COMPSCI93 - History of Computing, Cryptography, and Robotic Devices
+Course Description
+Introduction to the history of many diverse devices invented for computation, cryptography, and robotics. These technologies include a wide variety of
+ingenious devices, including purely mechanical devices, hybrid devices, as well as purely electrical devices. The history includes many fascinating inventors
+including Babbage and Turing. This history begins in the Greek period and spans many historical periods, to the modern times. By use of models and
+simulators, students will learn the basics of the operation and programming of various historical mechanical computers, robots and cryptographic devices.
+Students will do projects on historical devices and/or device inventors.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall Only
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+(STS) Sci, Tech, and Society, (QS) Quantitative Studies

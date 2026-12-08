@@ -1,0 +1,69 @@
+ECE Undergraduate Handbook (2023-2024 Academic Year, Fall) (duke.app.box.com; applicability unverified) (PDF page 37)
+
+Electrical & Computer Engineering                       ________________________________
+ECE with COMPSCI Second Major (matric 2018 – 2020)              Name
+NOTE: Students are encouraged to use the ECE checksheet in lieu of this checksheet and separately consult with CS regarding CS requirements.
+                                                        Semester Taken    Grade    Notes
+        Writing
+     1.  Writing 101
+
+        Mathematics and Natural Science
+     2.  MATH 111L [or AP credit for Math 21]
+     3.  MATH 112L [or AP credit for Math 22]
+     4.  MATH 212
+     5.  MATH 216
+     6.  MATH 353
+     7.   Statistics elective  ________                                                                        Approved options: STA 130 or Stat 240L or Math 230
+                                                                                                                                            or Math 340 or EGR 238L or ECE 380 or ECE 555
+     8.  CHEM 101DL [or AP credit for Chem 20 or 21]
+     9.  PHY 151L [or AP credit for Physics 25]
+   10.  PHY 152L [or AP credit for Physics 26 + approved PHY course]1
+
+      ECE and COMPSCI Courses
+    11.  EGR 101L
+   12.  EGR 103L2
+   13.  ECE 110L
+   14.  ECE 230L
+   15.  ECE 250D
+   16.  ECE 270DL
+   17.  ECE 280L
+   18.  ECE 350L
+
+   19.  COMPSCI 201
+   20.  COMPSCI 307D or COMPSCI 308
+   21.  COMPSCI 310
+   22.  COMPSCI 330
+   23.  COMPSCI Elective                 ________                                   Any COMPSCI course at the 200-level or
+                                                                                                          above
+   24.  ECE Digital Systems Elective         ________                                      From list of approved Digital Systems
+                                                                                                                    Concentration courses
+   25.  ECE Concentration Elective3         ________
+   26.  ECE Extension Elective4             ________
+   27.  ECE Elective                      ________                                    Any ECE course at the 300-level or above
+   28.  ECE Design Elective               _________                                ECE 449, 458, 459, 469, 487, 489, 532, 539,
+                                                                                                                   559, or 496.01 (S20, S21) or 496.02 (S20, S21)
+
+        Humanities and Social Sciences5                              Area
+   29.  __________
+   30.  __________
+   31.  __________
+   32.  __________
+   33.  __________
+
+         Electives
+   34.  ____________________
+
+
+             1.  Students must take (or have AP credit for) PHY 151L and 152L, and at least one physics course must be taken post-matriculation. If a student has
+           AP credit for both 25 & 26, then one of PHY 153L, 163D, 264, 361, or 362 must be taken. Alternatively, AP credit for 26 can be waived by taking
+               152L.
+             2.  Students who place into CompSci 201 are not required to take EGR 103L.
+             3.  One course selected from the set of approved ECE Concentration Electives from outside the Computer Engineering and Digital Systems area.
+             4. A 300-level course from the departments of Bio, Chem, CompSci, EvAnth, Math, Physics, Psych & Neuro, or Stats that has an NS or QS code (and does
+                not have an SS code), or a 300-level course from ECE, BME, MEMS, CEE, or DUS-approved 200-level course (see App. E). AP credit and non-ECE
+               Independent Study cannot be used to satisfy ECE Extension Elective requirement.
+             5.  Five required. At least one SS and 2 from remaining areas of knowledge (FL, CZ, ALP). For depth, two must be from the same approved
+               department or program – and one course must be at the 200-level or above. See Pratt Policies & Procedures for detailed list of approved
+               departments and programs (http://www.pratt.duke.edu/undergrad/policies/3505#humanities).
+
+Version F23 10.25.2023                                                                     37

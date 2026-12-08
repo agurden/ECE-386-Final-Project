@@ -1,0 +1,12 @@
+2026-27 Undergraduate Bulletin: ME431L - Heat and Mass Transfer (PDF page 2341)
+
+ME431L - Heat and Mass Transfer
+Course Description
+A rigorous development of the laws of mass and energy transport as applied to a continuum. Energy transfer by conduction, convection, and radiation. Free
+and forced convection across boundary layers. Application to heat exchangers. Selected laboratory work. Prerequisite: Mechanical Engineering 331L,
+Mechanical Engineering 336L, and Mathematics 353.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall and/or Spring
+Units
+Min Units:                               Max Units:
+1                                                               1

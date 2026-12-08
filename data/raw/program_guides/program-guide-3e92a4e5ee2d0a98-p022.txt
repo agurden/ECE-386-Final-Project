@@ -1,0 +1,63 @@
+ECE Undergraduate Handbook (2024-2025 Academic Year, Fall) (duke.app.box.com; applicability unverified) (PDF page 22)
+
+Table A.3
+
+               ECE with BME Second Major (matric ≥ 2021)
+
+                                           First Year
+Fall Semester                                       Spring Semester
+                                                     Biology 201L Molecular Biology or, with Bio AP=5, Bio
+EGR 101L Engineering Design & Communication
+                                              203L
+Chem 101DL Core Concepts in Chemistry or Chem      Chem 101DL Core Concepts in Chemistry or Chem
+110DL or Chem 21 or Academic Writing 101           110DL or Chem 21 or Academic Writing 101
+Math 111L Introductory Calculus I                    Math 112L Introductory Calculus II
+EGR 103L Computational Methods in Engineering or
+EGR 105L Computing for Engineers or CS 201 Data        Physics 151L Introductory Mechanics2
+Structures & Algorithms1
+
+                              Sophomore Year
+Fall Semester                                             Spring Semester
+ECE 110L Fundamentals of ECE                  ECE 230L  / ECE 270DL / ECE 280L
+EGR 201L Mechanics of Solids                   ECE 230L  / ECE 270DL / ECE 280L
+Math 218D-2 Matrices and Vectors                    Math 219 Multivariable Calculus
+                                       COMPSCI 201 Data Structures and Algorithms (if not
+Physics 152L Intro Electricity, Magnetism, Optics2
+                                                          already taken to replace EGR 103L or EGR 105L)
+                                         Chem 210DL Modern Apps Chem Principles or
+BME 244L Quantitative Physiology
+                                         Chem 201DL Organic Chemistry
+
+                                     Junior Year
+Fall Semester                                       Spring Semester
+ECE 250D Computer Architecture                 ECE Concentration Elective 13
+ECE 230L  / ECE 270DL / ECE 280L             BME 354L Intro to Medical Instrumentation
+                                  BME 301L Bioelectricity or
+Math 353 Ordinary & Partial Differential Equations                                  BME 303 Modern Diagnostic Imaging Systems4
+BME 221L Biomaterials or ME 221L Structure and
+                                                                    Statistics Elective5
+Properties of Solids
+BME 260L Modeling Cell & Molecular Systems            Social Science or Humanities Elective 1
+
+                                      Senior Year
+Fall Semester                                       Spring Semester
+ECE Elective6 or ECE Concentration Elective 2         ECE Elective or ECE Concentration Elective 2
+BME design: BME 436L or 464L or 474L7          BME General Elective
+BME Advanced Elective4                                  Social Science or Humanities Elective 4
+Social Science or Humanities Elective 2                    Social Science or Humanities Elective 5
+Social Science or Humanities Elective 3
+
+       1.   Students who place into CompSci 201 are not required to take EGR 103L or EGR 105L.
+       2.   See also the Physics requirements.
+       3.  ECE Concentration Electives: Two courses selected from the set approved for the ECE program. Both courses must be
+            selected from the same area. See Appendix D: Approved ECE Concentration Elective Areas and Courses for a
+          complete course listing.
+       4.    If BME 301L is taken, the Advanced Elective must be in the Electrobiology (EL) Area of Focus.
+              If BME 303 is taken, the Advanced Elective must be in the Imaging and Measurements (IM) Area of Focus.
+          See the BME Undergraduate Program Handbook for details.
+       5.   Statistics Elective selected from the list of approved Statistics electives, found in Appendix E.
+       6.  ECE Elective: Any ECE course at the 300 level or above.
+       7.  BME 474L is the second course in a two-semester design sequence; BME 473L is prereq for it and must also be taken.
+
+
+ Version F24.2 10.25.2024                                                       22

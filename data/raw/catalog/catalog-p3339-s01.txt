@@ -1,0 +1,14 @@
+2026-27 Undergraduate Bulletin: STA410SL - Multilevel and Hierarchical Models (PDF page 3339)
+
+STA410SL - Multilevel and Hierarchical Models
+Course Description
+Variance component models with fixed and random effects. Multilevel and hierarchical models for longitudinal and/or clustered data. Focus on model fitting
+and interpretation. Maximum likelihood and Bayesian inference and computation. Prerequisite: STA 360L or STA 402L. Recommended prerequisite: R
+programming skills.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall Only
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

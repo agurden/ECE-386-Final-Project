@@ -1,0 +1,14 @@
+{
+  "answer": "I don't have enough information in the available sources to answer that question.",
+  "status": "insufficient_evidence",
+  "sources": [],
+  "model": "gemma3:4b",
+  "generation_seconds": 2.8787137,
+  "question": "What is my current GPA?",
+  "retrieved_chunks": [
+    "bulletin-c3-p046:0000",
+    "bulletin-a5-p013:0001",
+    "bulletin-c1-p040:0008"
+  ],
+  "total_seconds": 18.026
+}

@@ -1,0 +1,16 @@
+2026-27 Undergraduate Bulletin: ISS125S - Foundations of Game Design (PDF page 1968)
+
+ISS125S - Foundations of Game Design
+Course Description
+Exploration of the theory and practice of game design with a focus on critical play, game decomposition, and iterative design. Students explore a range of non-
+digital games to discover how design elements combine to form meaningful systems of play. Readings, discussion, and hands-on design exercises prepare
+students as they design, develop, and document meaningful games in a collaborative environment. Programming experience is not required.
+Grading Basis                                 Course Typically Offered
+Graded                                                                   Occasionally
+Units
+Min Units:                               Max Units:
+1                                                               1
+Crosslisted Courses
+VMS125S FOUNDATIONS OF GAME DESIGN, CMAC125S FOUNDATIONS OF GAME DESIGN
+General Education Curriculum Codes
+EI - (EI) Ethical Inquiry, R - (R) Research, CE - (CE) Creating & Engaging with Art: A&S Curriculum, ALP - (ALP) Arts, Literature & Performance

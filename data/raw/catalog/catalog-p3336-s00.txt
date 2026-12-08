@@ -1,0 +1,15 @@
+2026-27 Undergraduate Bulletin: STA325L - Machine Learning and Data Mining (PDF page 3336)
+
+STA325L - Machine Learning and Data Mining
+Course Description
+The rapid growth of digitalized data and the computer power available to analyze it has created immense opportunities for both machine learning and data
+mining. This course introduces machine learning and data mining methods. Topics covered include information retrieval, clustering, classification, modern
+regression, cross validation, boosting, and bagging. Course emphasizes selection of appropriate methods and justification of choice, use of programming for
+implementation of the method, and evaluation and effective communication of results in data analysis reports.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall and/or Spring
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

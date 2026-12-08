@@ -1,0 +1,54 @@
+ECE Undergraduate Handbook (2025-2026 Academic Year, Fall) (duke.app.box.com; applicability unverified) (PDF page 5)
+
+Contents
+
+1. Introduction                                                            7
+
+2. Mission                                                                 7
+
+3. Program Educational Objectives                                           8
+
+4. Student Outcomes and Program Criteria                                   8
+
+5. BSE Degree and ECE Major Requirements                                 9
+    5.1.  General BSE Requirements    .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .    9
+      One Undergraduate Writing Course  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .    9
+        Five Mathematics Courses  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .    9
+      One Chemistry Course  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .    9
+      Two Physics Courses  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .   10
+      One Mathematics or Natural Science Elective   .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .   10
+        Five Liberal Arts Courses   .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .   11
+      One Digital Computation Course   .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .   11
+      One Engineering Design & Communication Course    .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .   11
+    5.2. ECE Required Courses  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .   12
+        Five ECE Core Courses    .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .   12
+        Four ECE Approved Curricular Area Electives  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .   12
+      One ECE Free Elective  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .   12
+      One ECE Extension Elective .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .   13
+      One ECE Approved Design Elective .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .   13
+        Four Unrestricted Electives .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .   13
+
+6. Transcripted Concentrations                                             14
+    6.1.  Transcripted Concentration in Machine Learning .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .   15
+    6.2.  Transcripted Concentration in Software Engineering  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .   16
+
+7. Other Items                                                            17
+    7.1. Second Major, Minor, and Certificate Programs   .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .   17
+    7.2.  Independent Study and Research Opportunities   .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .   17
+    7.3. Graduation with Departmental Distinction  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .   18
+    7.4.  Preparation for Medical School   .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .   18
+    7.5.  Planning for Study Abroad .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .   19
+    7.6. 4 + 1 BSE/Master’s Program (Five-Year Combined Bachelor/Master’s Degree Pro-
+       gram)   .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .   19
+    7.7.  Advising  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .   20
+    7.8.  Information on Internships and Employment  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .   20
+
+8. Minors                                                                21
+    8.1. Requirements for a Minor in Electrical and Computer Engineering  .  .  .  .  .  .  .  .  .  .   22
+    8.2. Requirements for a Minor in Machine Learning and Artificial Intelligence  .  .  .  .  .  .   23
+    8.3. Requirements for a Minor in Software Engineering .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .  .   24
+
+
+
+
+Duke ECE Undergraduate Handbook 2025-2026 v2.0 for Fall 2025 Matriculants and After      5

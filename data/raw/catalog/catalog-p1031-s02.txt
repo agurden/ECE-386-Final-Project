@@ -1,0 +1,11 @@
+2026-27 Undergraduate Bulletin: ECE351 - Software Engineering (PDF page 1031)
+
+ECE351 - Software Engineering
+Course Description
+This course covers requirements analysis, design principles, abstraction, design patterns, software architecture, code reviews, code walks, code inspections,
+testing, maintenance, code improvement, and teamwork. Prerequisite: COMPSCI 210D or COMPSCI/ECE 250D.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall and/or Spring
+Units
+Min Units:                               Max Units:
+1                                                               1

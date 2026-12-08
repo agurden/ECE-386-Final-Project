@@ -1,0 +1,8 @@
+{
+  "model": "gemma3:4b",
+  "base_url": "http://127.0.0.1:11434",
+  "timeout_seconds": 600,
+  "structured_pilot": true,
+  "structured_output": "generate",
+  "options": {"temperature":0,"seed":42,"num_ctx":4096,"num_predict":1024}
+}

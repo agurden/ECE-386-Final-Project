@@ -1,0 +1,12 @@
+[
+  {
+    "id": "signup_without_pronoun",
+    "questions": ["Where can I get free tutoring?", "How do I sign up?"],
+    "review": "User-reported regression. The second turn should resolve to signing up for Duke tutoring even though it has no pronoun. Assess answer completeness separately."
+  },
+  {
+    "id": "signup_with_two_topics",
+    "questions": ["Compare tutoring and writing support at Duke.", "How do I sign up?"],
+    "review": "Negative control: two services remain plausible. Ask which service rather than arbitrarily choosing one."
+  }
+]

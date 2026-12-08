@@ -1,0 +1,15 @@
+2026-27 Undergraduate Bulletin: ECE350L - Digital Systems (PDF page 1031)
+
+ECE350L - Digital Systems
+Course Description
+Design and implementation of combinational and sequential digital systems with special attention to digital computers. The use of computer-aided design
+tools, hardware description languages, and programmable logic chips to facilitate larger and higher performance designs will be stressed. Laboratory exercises
+and group design projects will reinforce the various design techniques discussed in class. Prerequisite: Electrical and Computer Engineering 250D or
+Computer Science 250.
+Grading Basis                                 Course Typically Offered
+Graded                                                                 Spring Only
+Units
+Min Units:                               Max Units:
+1                                                               1
+Crosslisted Courses
+COMPSCI350L DIGITAL SYSTEMS

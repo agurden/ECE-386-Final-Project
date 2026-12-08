@@ -1,0 +1,15 @@
+2026-27 Undergraduate Bulletin: STA450L - Theory and Methods for the Analysis of Social Networks (PDF page 3340)
+
+STA450L - Theory and Methods for the Analysis of Social Networks
+Course Description
+Introduction to basic principles of analyzing relational data. Consider deterministic and probabilistic specifications of networks and graphs, studying structural
+blockmodels, the Erdos-Renyi model, the exponential random graph model, the stochastic blockmodel, generalizations to latent space models and to more
+complex relational data. Development of these models and practical understanding of how to fit them. There is no book, lectures will be supplemented with
+discussions of relevant papers. Prerequisite: Statistical Science 360.
+Grading Basis                                 Course Typically Offered
+Graded                                                                 Spring Only
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+STS - (STS) Science, Technology, and Society, QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

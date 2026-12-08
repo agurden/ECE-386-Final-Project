@@ -1,0 +1,57 @@
+ECE Undergraduate Handbook v1.0 (2025-26, earlier entrants) - Students matriculating Summer 2025 or before (PDF page 4)
+
+Table of Contents
+Mission .......................................................................................................................................................... 6
+Program Educational Objectives ................................................................................................................... 7
+Student Outcomes and Program Criteria ...................................................................................................... 7
+Pratt School of Engineering and ECE Major Requirements ......................................................................... 8
+       Five Social Sciences and Humanities (SSH) Courses ..................................................................... 8
+     Two Physics Courses ....................................................................................................................... 8
+      One Chemistry Course ..................................................................................................................... 9
+       Five Mathematics Courses ............................................................................................................... 9
+      One Statistics Course ....................................................................................................................... 9
+      One Undergraduate Writing Course ................................................................................................ 9
+       Engineering Design and Communication (applies to matriculating classes ≥ 2018) ....................... 9
+       Engineering Computation and Computer Programming................................................................ 10
+     ECE Required Courses (Core) ....................................................................................................... 10
+     ECE Required Courses (Curricular Area Electives) ...................................................................... 10
+     ECE Required Courses (Approved Design Elective) .................................................................... 10
+     ECE Required Courses (Free ECE Electives) ................................................................................ 11
+     ECE Required Courses (ECE Extension Elective) (applies to matriculating classes ≥ 2018) ....... 11
+        Unrestricted Electives .................................................................................................................... 11
+Requirements for a Concentration in Machine Learning ............................................................................ 12
+Requirements for a Minor in Electrical and Computer Engineering .......................................................... 13
+Second Major, Minor, and Certificate Programs ........................................................................................ 15
+Independent Study and Research Opportunities ......................................................................................... 15
+Graduation with Distinction ........................................................................................................................ 16
+Preparation for Medical School .................................................................................................................. 16
+Planning for Study Abroad ......................................................................................................................... 16
+4 + 1 BSE/Master’s Program (Five-Year Combined Bachelor/Master’s Degree Program) ....................... 17
+Advising ...................................................................................................................................................... 17
+Information on Internships and Employment ............................................................................................. 18
+Appendix A: Sample Programs of Study for the ECE Major ..................... Error! Bookmark not defined.
+         Electrical and Computer Engineering (ECE) Major (matric ≥ 2021) ........... Error! Bookmark not
+        defined.
+     ECE Major with Concentration in Machine Learning (matric ≥ 2021) ........ Error! Bookmark not
+        defined.
+     ECE with Computer Science (COMPSCI) Second Major (matric ≥ 2021) .. Error! Bookmark not
+        defined.
+     ECE with Concentration in ML and COMPSCI Second Major (matric ≥ 2021) .Error! Bookmark
+       not defined.
+     ECE with BME Second Major (matric ≥ 2021) ............................. Error! Bookmark not defined.
+     ECE with Physics Second Major (matric ≥ 2021) ......................... Error! Bookmark not defined.
+     ECE Major with Energy Engineering Minor (ME 331L as Ext. Elec) (matric ≥ 2021) ......... Error!
+      Bookmark not defined.
+     ECE Major with Energy Engineering Minor (ECE Design as capstone) (matric ≥ 2021) ..... Error!
+      Bookmark not defined.
+     ECE Major with Junior Fall semester at the Marine Lab (matric ≥ 2021) .... Error! Bookmark not
+        defined. ..................................................................................................................................
+Appendix B: Check Sheets for the ECE Major ........................................................................................... 29
+Appendix C: Major-specific Requirements for the Minor in ECE ............................................................. 37
+Appendix D: Approved ECE Curricular Area Electives............................................................................. 40
+Appendix E: Approved ECE Design, Natural Science, and Statistics Electives ........................................ 43
+       Table E.1 Approved ECE Design Electives................................................................................... 43
+       Table E.2 Approved 200-level ECE Extension Electives .............................................................. 43
+
+
+Version F25.1 10.15.2025                                                        4

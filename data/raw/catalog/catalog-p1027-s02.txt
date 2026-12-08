@@ -1,0 +1,12 @@
+2026-27 Undergraduate Bulletin: ECE280L - Introduction to Signals and Systems (PDF page 1027)
+
+ECE280L - Introduction to Signals and Systems
+Course Description
+Introduction to signals, signal properties, systems, and system properties. Time and frequency domain analysis of signals and systems. Exploration of filtering,
+sampling, communication systems, image processing, and other real-world applications. Laboratory projects using signal processing tools to investigate real
+world scenarios. Computational analysis of one and two dimensional signals and systems.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall and/or Spring
+Units
+Min Units:                               Max Units:
+1                                                               1

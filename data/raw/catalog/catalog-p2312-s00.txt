@@ -1,0 +1,13 @@
+2026-27 Undergraduate Bulletin: MATH222 - Advanced Multivariable Calculus (PDF page 2312)
+
+MATH222 - Advanced Multivariable Calculus
+Course Description
+Partial differentiation, multiple integrals, and topics in differential and integral vector calculus, including Green's theorem, Stokes's theorem, and Gauss's
+theorem for students with a background in linear algebra. Not open to students who have taken Mathematics 202, 212, or 219. Prerequisite: Mathematics 221.
+Grading Basis                                 Course Typically Offered
+Graded                                                                   Occasionally
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

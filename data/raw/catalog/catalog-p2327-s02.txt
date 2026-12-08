@@ -1,0 +1,15 @@
+2026-27 Undergraduate Bulletin: MATH403 - Advanced Linear Algebra (PDF page 2327)
+
+MATH403 - Advanced Linear Algebra
+Course Description
+Topics in linear algebra beyond those in a first course. For example: principal component analysis and other decompositions (singular value, Cholesky, etc.);
+Perron-Frobenius theory; positive semi-definite matrices; linear programming and more general convexity and optimization; basic simplicial topology;
+Gerschgorin theory; classical matrix groups. Applications to computer science, statistics, image processing, economics, or other fields of mathematics and
+science. Prerequisite: Mathematics 212 or 222 and Mathematics 218 or 221.
+Grading Basis                                 Course Typically Offered
+Graded                                                                 Spring Only
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+QC - (QC) Quant & Comp Reasoning: A&S Curriculum, QS - (QS) Quantitative Studies

@@ -1,0 +1,16 @@
+2026-27 Undergraduate Bulletin: COMPSCI174CN - Digital Artifacts with Generative AI: Creating, Understanding, and Analyzing (PDF page 800)
+
+COMPSCI174CN - Digital Artifacts with Generative AI: Creating, Understanding, and
+Analyzing
+Course Description
+How does generative AI help and hinder the process of creating, designing, and delivering different artifacts ranging from written to visual and culminating in
+the design, development, and delivery of web or mobile applications using generative AI. Team-based and peer-evaluated processes for creating digital
+artifacts for all students. The process and the resulting artifacts will be understood, analyzed, and evaluated through legal, ethical, technical, and policy lenses.
+No programming experience required or anticipated.
+Grading Basis                                 Course Typically Offered
+Graded                                                                          Fall Only
+Units
+Min Units:                               Max Units:
+1                                                               1
+General Education Curriculum Codes
+QC - (QC) Quant & Comp Reasoning: A&S Curriculum

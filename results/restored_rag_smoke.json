@@ -1,0 +1,128 @@
+{
+  "answer": "ECE331L has ECE 230L as a prerequisite [2].",
+  "status": "answered",
+  "sources": [
+    {
+      "citation": 2,
+      "chunk_id": "ece-duke-ece-ugrad-handbook-newest-p002:0000",
+      "source_id": "ece-duke-ece-ugrad-handbook-newest-p002",
+      "title": "ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 2)",
+      "url": "https://ece.duke.edu/students/bse-degree-planning/",
+      "accessed_at": "2026-11-27",
+      "text": "ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 2) Highlights of Changes from F27 v1.0 Version • Updated area course lists to include crosslistings. Highlights of Important Changes from S26 Version • Degree checksheets and flowcharts, along with this document and archives of this document, will be available at the ECE BSE Degree Planning page. This document will still contain Sample Programs of Study (see Appendix A). • MATH 219 is now a co-requisite for PHYSICS 152L. • ECE 331L will likely only be taught in the spring semester going forward. Students interested in courses having ECE 331L as a pre-requisite, especially the ECE Design Electives with ECE 331L as a pre-requisite (see Appendix",
+      "academic_year": "2026-2027",
+      "pdf_url": "https://duke.box.com/v/Duke-ECE-ugrad-handbook-newest",
+      "pdf_page": 2,
+      "cohort": "Students matriculating Fall 2025 or later",
+      "score": 0.7695466568244574,
+      "seed_chunk_id": "ece-duke-ece-ugrad-handbook-newest-p002:0000",
+      "evidence_parts": [
+        {
+          "chunk_id": "ece-duke-ece-ugrad-handbook-newest-p002:0000",
+          "source_id": "ece-duke-ece-ugrad-handbook-newest-p002",
+          "title": "ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 2)",
+          "url": "https://ece.duke.edu/students/bse-degree-planning/",
+          "pdf_url": "https://duke.box.com/v/Duke-ECE-ugrad-handbook-newest",
+          "pdf_page": 2
+        }
+      ],
+      "context_expanded": false,
+      "context_incomplete": false,
+      "retrieval_method": "entity_priority_then_cosine"
+    }
+  ],
+  "model": "gemma3:4b",
+  "generation_seconds": 18.1139557,
+  "question": "What prerequisites does ECE 331L have?",
+  "evidence_pipeline": "embedding_retrieval",
+  "retrieved_chunks": [
+    "catalog-p1029-s02:0000",
+    "ece-duke-ece-ugrad-handbook-newest-p002:0000",
+    "ece-duke-ece-ugrad-handbook-newest-p002:0001"
+  ],
+  "retrieved_passages": [
+    {
+      "chunk_id": "catalog-p1029-s02:0000",
+      "source_id": "catalog-p1029-s02",
+      "title": "2026-27 Undergraduate Bulletin: ECE331L - Fundamentals of Microelectronic Circuits (PDF page 1029)",
+      "url": "https://undergraduate.bulletins.duke.edu/",
+      "accessed_at": "2026-11-27",
+      "text": "2026-27 Undergraduate Bulletin: ECE331L - Fundamentals of Microelectronic Circuits (PDF page 1029) ECE331L - Fundamentals of Microelectronic Circuits Course Description Analysis and design of electronic circuits in bipolar and MOS technologies, with emphasis on both large-signal and small-signal methods. Circuits for logic gates, latches, and memories. Single-stage and multistage amplifiers and op amps. Circuits with feedback, including stability and frequency response considerations. Analog and mixed analog/digital circuit applications. Extensive use of SPICE for circuit simulation. Prerequisite: Electrical and Computer Engineering 230L. Grading Basis Course Typically Offered Graded Fall and/or Spring Units Min Units: Max Units: 1 1",
+      "academic_year": "2026-2027",
+      "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+      "pdf_page": 1029,
+      "catalog_kind": "course",
+      "catalog_heading": "ECE331L - Fundamentals of Microelectronic Circuits",
+      "score": 0.5244953761227473,
+      "seed_chunk_id": "catalog-p1029-s02:0000",
+      "evidence_parts": [
+        {
+          "chunk_id": "catalog-p1029-s02:0000",
+          "source_id": "catalog-p1029-s02",
+          "title": "2026-27 Undergraduate Bulletin: ECE331L - Fundamentals of Microelectronic Circuits (PDF page 1029)",
+          "url": "https://undergraduate.bulletins.duke.edu/",
+          "pdf_url": "https://coursedog-static-public.s3.us-east-2.amazonaws.com/duke_peoplesoft/2026-27-Undergraduate-Bulletin.pdf",
+          "pdf_page": 1029
+        }
+      ],
+      "context_expanded": true,
+      "context_incomplete": false,
+      "retrieval_method": "entity_priority_then_cosine"
+    },
+    {
+      "chunk_id": "ece-duke-ece-ugrad-handbook-newest-p002:0000",
+      "source_id": "ece-duke-ece-ugrad-handbook-newest-p002",
+      "title": "ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 2)",
+      "url": "https://ece.duke.edu/students/bse-degree-planning/",
+      "accessed_at": "2026-11-27",
+      "text": "ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 2) Highlights of Changes from F27 v1.0 Version • Updated area course lists to include crosslistings. Highlights of Important Changes from S26 Version • Degree checksheets and flowcharts, along with this document and archives of this document, will be available at the ECE BSE Degree Planning page. This document will still contain Sample Programs of Study (see Appendix A). • MATH 219 is now a co-requisite for PHYSICS 152L. • ECE 331L will likely only be taught in the spring semester going forward. Students interested in courses having ECE 331L as a pre-requisite, especially the ECE Design Electives with ECE 331L as a pre-requisite (see Appendix",
+      "academic_year": "2026-2027",
+      "pdf_url": "https://duke.box.com/v/Duke-ECE-ugrad-handbook-newest",
+      "pdf_page": 2,
+      "cohort": "Students matriculating Fall 2025 or later",
+      "score": 0.7695466568244574,
+      "seed_chunk_id": "ece-duke-ece-ugrad-handbook-newest-p002:0000",
+      "evidence_parts": [
+        {
+          "chunk_id": "ece-duke-ece-ugrad-handbook-newest-p002:0000",
+          "source_id": "ece-duke-ece-ugrad-handbook-newest-p002",
+          "title": "ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 2)",
+          "url": "https://ece.duke.edu/students/bse-degree-planning/",
+          "pdf_url": "https://duke.box.com/v/Duke-ECE-ugrad-handbook-newest",
+          "pdf_page": 2
+        }
+      ],
+      "context_expanded": false,
+      "context_incomplete": false,
+      "retrieval_method": "entity_priority_then_cosine"
+    },
+    {
+      "chunk_id": "ece-duke-ece-ugrad-handbook-newest-p002:0001",
+      "source_id": "ece-duke-ece-ugrad-handbook-newest-p002",
+      "title": "ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 2)",
+      "url": "https://ece.duke.edu/students/bse-degree-planning/",
+      "accessed_at": "2026-11-27",
+      "text": "forward. Students interested in courses having ECE 331L as a pre-requisite, especially the ECE Design Electives with ECE 331L as a pre-requisite (see Appendix D) should plan accordingly. ECE 331L has ECE 230L as a pre-requisite. • ECE 655L Full Stack IoT Systems will be divided into an undergraduate (ECE 355L) and graduate (ECE 755L) version. The administration of this change is not yet in place. Students in the course will be informed when they should move. ECE 355L will count in exactly the same way as ECE 655L did for the undergraduate curriculum. Note: This change will likely start for the Spring 2027 offering. • ECE 480 and ECE 580 are dormant. ECE 386 (cross-listed as COMPSCI 372) has",
+      "academic_year": "2026-2027",
+      "pdf_url": "https://duke.box.com/v/Duke-ECE-ugrad-handbook-newest",
+      "pdf_page": 2,
+      "cohort": "Students matriculating Fall 2025 or later",
+      "score": 0.7165878912120176,
+      "seed_chunk_id": "ece-duke-ece-ugrad-handbook-newest-p002:0001",
+      "evidence_parts": [
+        {
+          "chunk_id": "ece-duke-ece-ugrad-handbook-newest-p002:0001",
+          "source_id": "ece-duke-ece-ugrad-handbook-newest-p002",
+          "title": "ECE Undergraduate Handbook v1.1 (2026-27) - Students matriculating Fall 2025 or later (PDF page 2)",
+          "url": "https://ece.duke.edu/students/bse-degree-planning/",
+          "pdf_url": "https://duke.box.com/v/Duke-ECE-ugrad-handbook-newest",
+          "pdf_page": 2
+        }
+      ],
+      "context_expanded": false,
+      "context_incomplete": false,
+      "retrieval_method": "entity_priority_then_cosine"
+    }
+  ],
+  "total_seconds": 106.89
+}

@@ -1,0 +1,58 @@
+ECE Undergraduate Handbook v1.0 (2025-26, earlier entrants) - Students matriculating Summer 2025 or before (PDF page 12)
+
+Requirements for a Concentration in Machine Learning
+
+Students pursuing a major in ECE who are interested in Machine Learning may focus their
+course selection within the major by following a defined thematic pathway, successful
+completion of which will result in the designation of a Concentration in Machine Learning on
+their official transcript. ECE majors can declare this concentration by selecting this option on
+the Pratt Declaration of Major form.
+
+Completion of the Concentration in Machine Learning requires a minimum of 5 courses. These
+requirements can be met within the general requirements of the ECE major and do not require
+any additional courses; however, the choice of classes has been constrained. The required
+courses are listed below, along with the ECE major requirement being fulfilled (in square
+brackets). No course may be used to fulfill more than one requirement.
+
+
+    Requirements (5 courses):
+
+     1.  ECE 480: Applied Probability for Statistical Learning [ECE Conc. Elective #1 - SPC&C]
+
+     2.  ECE 580: Introduction to Machine Learning [ECE Area Elective #2 - SPC&C]
+
+     3.  One of the following [ECE Area Elective #3 – any area, including SPC&C]:
+            •  ECE 588: Image & Video Processing
+            •  ECE 661: Computer Engineering Machine Learning & Deep Neural Networks
+            •  ECE 662: Machine Learning Acceleration & Neuromorphic Computing
+            •  ECE 663: Machine Learning in Adversarial Settings
+            •  ECE 682D/CS 571/Stat 561: Probabilistic Machine Learning
+            •  ECE 684: Natural Language Processing
+            •  ECE 685D: Introduction to Deep Learning
+            •  ECE 687D/CS 671D/Stat 671D: Theory & Algorithms for Machine Learning
+            •  ECE 495/496/590: Special Topic courses on ML that are approved area electives (with DUS approval)
+                      • ECE 495 Introduction to Natural Language Processing
+                      • ECE 590 Neural Network Based Large Language Models
+
+     4.  One of the following [ECE Free Elective]:
+            •   Any course not already taken from Requirement #3 (above)
+            •  ECE 689/CS 676: Advanced Topics in Deep Learning
+            •  ECE 495/496/590: Special Topic courses on Machine Learning (with DUS approval)
+
+     5.  One of the following [ECE Extension Elective]:
+            •   Any course not already taken from Requirements #3 and #4 (above)
+            •  ECE 495/496/590: Special Topics courses on Machine Learning (with DUS approval)
+            •  BME 590: Machine Learning in Pharmacology (F23)
+            •  COMPSCI 371: Elements of Machine Learning
+            •  COMPSCI 527: Computer Vision
+            •  MATH 412 / COMPSCI 434: Topological Data Analysis
+            •  MATH 465 / COMPSCI 445: Introduction to High Dimensional Data Analysis
+            •  ME 555: Robot Learning (F23)
+            •  STA 340: Introduction to Statistical Decision Analysis
+          •  STA 360: Bayesian Inference and Modern Statistical Methods
+
+
+
+
+
+Version F25.1 10.15.2025                                                       12

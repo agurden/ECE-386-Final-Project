@@ -1,0 +1,51 @@
+Download (cee.duke.edu; applicability unverified) (PDF page 34)
+
+MATH 353          Ordinary and Partial Differential Equations
+
+
+Math AP Credit: AP credit for MATH 21 is accepted in lieu of MATH 111L.
+
+Math AP Credit: AP credit for MATH 22 is accepted in lieu of MATH 112L.
+
+Placement – Q&A: Common questions concerning mathematics placement17 are answered at
+the Department of Mathematics website.
+
+Placement – MATH 21 only math AP: Enroll in MATH 122L.
+
+Placement - Skipped Math Courses: If students are advised by the mathematics department
+to skip any courses in the math sequence listed above, those students must replace the
+skipped courses with additional math courses approved by the CEE DUS. The total number of
+math courses taken at Duke plus the number of math AP or transfer credits must be at least
+five. Approved math classes include: MATH 230, 333, 342, 361S, 451S, 453, 541. CE and EnvE
+majors are permitted to count their statistics requirement (STA 130) as a math course if they
+were instructed to skip a math course.
+
+Math Second Majors: Students wishing to second major with mathematics will need to take
+MATH 111L, MATH 112L, either [MATH 212 and MATH 221] or [MATH 221 and MATH 222], and
+MATH 356.
+
+Digital Computation and Computer Programming
+
+Matriculation in Fall 2024, or later:
+All majors in Pratt must take at least one (1) of the following courses during the first year:
+
+EGR 105L          Computing for Engineers
+COMPSCI 201       Data Structures and Algorithms
+
+
+Matriculation prior to Fall 2024:
+All majors in Pratt must take at least one (1) of the following courses during the first year:
+
+EGR 103L           Computational Methods in Engineering
+COMPSCI 201       Data Structures and Algorithms
+
+Computer Science AP Credit: Students with AP credit for Computer Science should enroll in
+COMPSCI 201. (Students without AP credit for Computer Science should enroll in EGR 103L.)
+
+
+
+
+
+17 https://math.duke.edu/undergraduate/course-placement/faq
+
+18                                                                2025-26 Edition v1
